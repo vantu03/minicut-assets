@@ -1,5 +1,6 @@
 {
   "version": "1.0",
+  "release": "effects-v1.0.0",
   "effects": [
     {
       "id": "clear-ll",
@@ -7,7 +8,13 @@
       "type": "filter",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "clear-ll.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/clear-ll.zip",
+        "size": 147923,
+        "sha256": "4c8e7955c354e775b770f4f460c7b67c190c960d1a4f6615591ec59275cdda2f"
+      }
     },
     {
       "id": "stealthy-flashlight",
@@ -15,7 +22,13 @@
       "type": "motion-in",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "stealthy-flashlight.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/stealthy-flashlight.zip",
+        "size": 540524,
+        "sha256": "2c14e3fd2333489c54a52150211801fde65309dd0e81b1e8a9aec3238d2e544d"
+      }
     },
     {
       "id": "diamond-portal",
@@ -23,7 +36,13 @@
       "type": "motion-in",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "diamond-portal.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/diamond-portal.zip",
+        "size": 311572,
+        "sha256": "731f4ee45c8c1441d6c613a773d69a139f59500653f2e138c86ab1cff9369842"
+      }
     },
     {
       "id": "paint-out",
@@ -31,7 +50,13 @@
       "type": "motion-out",
       "version": 5,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "paint-out.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/paint-out.zip",
+        "size": 143660,
+        "sha256": "1ea3e4e92a59252eae208dfb214d4b7841494980af99d6abf7d87b3139d7a803"
+      }
     },
     {
       "id": "brighten-in",
@@ -39,7 +64,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "brighten-in.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/brighten-in.zip",
+        "size": 682118,
+        "sha256": "6baf12c72b66891e53df1d6c242aefdbb333f09cce697d867b2cba936e38b655"
+      }
     },
     {
       "id": "rotary-expander",
@@ -47,7 +78,13 @@
       "type": "motion-in",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "rotary-expander.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/rotary-expander.zip",
+        "size": 1138217,
+        "sha256": "50a00a26aa5b6dff75056f646aee52ab83130975e53a30eec478ec6abfabbe6c"
+      }
     },
     {
       "id": "rain-on-glass",
@@ -55,7 +92,13 @@
       "type": "effect",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "rain-on-glass.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/rain-on-glass.zip",
+        "size": 9168288,
+        "sha256": "2e11e787c22db72e40526e38754c8c378839aabcf961ca87fdbee4f3b3f630e3"
+      }
     },
     {
       "id": "white-noise",
@@ -63,7 +106,13 @@
       "type": "effect",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "white-noise.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/white-noise.zip",
+        "size": 2105278,
+        "sha256": "550fa7e8bcd884ca372e24c98e1fe79690b17d1fb866411bdcd5262140a388b0"
+      }
     },
     {
       "id": "maple-rain",
@@ -71,7 +120,13 @@
       "type": "effect",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "maple-rain.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/maple-rain.zip",
+        "size": 8560288,
+        "sha256": "ea38343bf6f8051d9209d7f4af92fc655456de246c16098adfc2d5985760d7b9"
+      }
     },
     {
       "id": "haha",
@@ -79,7 +134,13 @@
       "type": "effect",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "haha.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/haha.zip",
+        "size": 2714363,
+        "sha256": "40b07ef1c85375f637b9f688dda603cb35370526a3d13262b2129a4d1e020295"
+      }
     },
     {
       "id": "retro-canvas",
@@ -87,7 +148,13 @@
       "type": "filter",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "retro-canvas.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/retro-canvas.zip",
+        "size": 1182154,
+        "sha256": "f302471477cd5bd2a4b94d06639b25241acd3e63b5b5028e3d7ae1a968e157ac"
+      }
     },
     {
       "id": "violet-array",
@@ -95,7 +162,13 @@
       "type": "effect",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "violet-array.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/violet-array.zip",
+        "size": 2793678,
+        "sha256": "647afa781743dc0f229b190152b96bd62983e6778308cb7c3320085f0cb36f72"
+      }
     },
     {
       "id": "pink-haze",
@@ -103,7 +176,13 @@
       "type": "filter",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "pink-haze.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/pink-haze.zip",
+        "size": 1479090,
+        "sha256": "da2823441ce22748a54954226e8d19a2f04d1cc00bfaa1fba820725870a8c030"
+      }
     },
     {
       "id": "whirlpool-wipe",
@@ -111,7 +190,13 @@
       "type": "effect",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "whirlpool-wipe.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/whirlpool-wipe.zip",
+        "size": 6609270,
+        "sha256": "c1f473a21e21e17345dcf9da1e442b3591de7175ca895ecc4170bcd94db535df"
+      }
     },
     {
       "id": "pumpkin-dessert",
@@ -119,7 +204,13 @@
       "type": "effect",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "pumpkin-dessert.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/pumpkin-dessert.zip",
+        "size": 9349043,
+        "sha256": "0f89844d3901c42f564fa4025d4d302ec1f5d4a8f66ab36e8d4fa7d41dcb5dbd"
+      }
     },
     {
       "id": "water-overlay",
@@ -127,7 +218,13 @@
       "type": "effect",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "water-overlay.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/water-overlay.zip",
+        "size": 1926066,
+        "sha256": "b484a71cba3d6de590909d00b10c2cb3d9f6914bf32579977b822daf214144e5"
+      }
     },
     {
       "id": "pool-reflection",
@@ -135,7 +232,13 @@
       "type": "effect",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "pool-reflection.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/pool-reflection.zip",
+        "size": 4676751,
+        "sha256": "d9f232a5b88cf5b232203f7d3a9347c9f27a6f80e19ff23b79768979da44310b"
+      }
     },
     {
       "id": "analog-flicker",
@@ -143,7 +246,13 @@
       "type": "effect",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "analog-flicker.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/analog-flicker.zip",
+        "size": 1512960,
+        "sha256": "721db1075c13588d113626f8b73857982cff4b0242b6f8ef979ce82966a1ac5d"
+      }
     },
     {
       "id": "eye-rifts",
@@ -151,7 +260,13 @@
       "type": "effect",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "eye-rifts.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/eye-rifts.zip",
+        "size": 7000720,
+        "sha256": "6ac4c27dedd02780507926ee374c9701b2153f70ab9be582bd2e87e2d59d02fd"
+      }
     },
     {
       "id": "unfold",
@@ -159,7 +274,13 @@
       "type": "motion-in",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "unfold.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/unfold.zip",
+        "size": 348530,
+        "sha256": "6bac5294016d84cfa112e829a13fc7d1a50dc6b631d0dbdb16395f8133d0f2aa"
+      }
     },
     {
       "id": "greenery-glow",
@@ -167,7 +288,13 @@
       "type": "filter",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "greenery-glow.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/greenery-glow.zip",
+        "size": 444828,
+        "sha256": "080b9442a633c1a428e1153bbbd96e0452c4284e532ba253eb052df27362b83e"
+      }
     },
     {
       "id": "tearing-open",
@@ -175,7 +302,13 @@
       "type": "motion-in",
       "version": 6,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "tearing-open.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/tearing-open.zip",
+        "size": 143695,
+        "sha256": "e0ce1b125653afcfdfad091f8e7c19fa6a4666e6ac4d8f2cdaca01dac050caf0"
+      }
     },
     {
       "id": "moody-vibe",
@@ -183,7 +316,13 @@
       "type": "filter",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "moody-vibe.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/moody-vibe.zip",
+        "size": 276548,
+        "sha256": "0bcd943a882d8710e8ce3ad858706e00b3de0f7c1bbd04d8b62eb787aa191669"
+      }
     },
     {
       "id": "beige-retro",
@@ -191,7 +330,13 @@
       "type": "filter",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "beige-retro.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/beige-retro.zip",
+        "size": 1513501,
+        "sha256": "067bd64dc329e0193ce4c66c7e69ee8e6829afa17abf31fb6be4a8fbbad139fd"
+      }
     },
     {
       "id": "zagged-rip",
@@ -199,7 +344,13 @@
       "type": "motion-in",
       "version": 5,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "zagged-rip.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/zagged-rip.zip",
+        "size": 142102,
+        "sha256": "2bd51ee06a7ea589a7d075251eaa2378424bc4dae3fc3f98961b4e422ee8a972"
+      }
     },
     {
       "id": "tear-slide-in",
@@ -207,7 +358,13 @@
       "type": "motion-in",
       "version": 7,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "tear-slide-in.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/tear-slide-in.zip",
+        "size": 457025,
+        "sha256": "01b066e003f764f6b89e9150589e77328bdc1990d2b3e4af4efa6981c12ca2dd"
+      }
     },
     {
       "id": "grid-shatter",
@@ -215,7 +372,13 @@
       "type": "motion-out",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "grid-shatter.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/grid-shatter.zip",
+        "size": 133627,
+        "sha256": "ee29b5aa8ff6ff49b2008a0ac4a2efd7eda44ab45f04e09f6d610f6b0ad3b85b"
+      }
     },
     {
       "id": "quick-spin",
@@ -223,7 +386,13 @@
       "type": "motion-in",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "quick-spin.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/quick-spin.zip",
+        "size": 489790,
+        "sha256": "fd648dedada4d53aa018d775dfcde335e7c168f053095e23b9efdf79db58d5ce"
+      }
     },
     {
       "id": "unsplit",
@@ -231,7 +400,13 @@
       "type": "motion-in",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "unsplit.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/unsplit.zip",
+        "size": 348418,
+        "sha256": "69807d0f2f7b86d292292cd3271740945b96738352a5282e9ecaf33791baae78"
+      }
     },
     {
       "id": "fade-in",
@@ -239,7 +414,13 @@
       "type": "motion-in",
       "version": 5,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "fade-in.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/fade-in.zip",
+        "size": 135279,
+        "sha256": "6282182049e0307bdd60baa4dfda62c735eaeee824ab7886b6ed231fb280fb50"
+      }
     },
     {
       "id": "fade-out",
@@ -247,7 +428,13 @@
       "type": "motion-out",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "fade-out.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/fade-out.zip",
+        "size": 135367,
+        "sha256": "e8a972dee38b0d9f963a9a26ef9a8a6eba73da825c7861e65e1d10232ce482ef"
+      }
     },
     {
       "id": "blur-bokeh",
@@ -255,7 +442,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "blur-bokeh.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/blur-bokeh.zip",
+        "size": 1019006,
+        "sha256": "f90c7142079ef7422514523e4091565161227c09bc11e85064c96f5bcf450ea3"
+      }
     },
     {
       "id": "dot-silkscreen",
@@ -263,7 +456,13 @@
       "type": "effect",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "dot-silkscreen.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/dot-silkscreen.zip",
+        "size": 1460741,
+        "sha256": "cf922bd23f21ed5b998b42ea4e3ff54fa53deaac3cc9b837c7415853d1df5d8f"
+      }
     },
     {
       "id": "fade-scan",
@@ -272,6 +471,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "fade-scan.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/fade-scan.zip",
+        "size": 310981,
+        "sha256": "0c49c68bfa8e5aae657274a041f796011d3ed0e50d867954d30bb10dfbdb2a1c"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -287,6 +492,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "diagonal-fade.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/diagonal-fade.zip",
+        "size": 244843,
+        "sha256": "f1bd78f9b4b1b1f2e0a3111927f88516b53ec7d73b51ef1f1fc7a3343e615fdd"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -302,6 +513,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "fade-wipe.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/fade-wipe.zip",
+        "size": 276589,
+        "sha256": "035f90ea3a6181e5e9ad9d1e412528b5f3ef80949a1d2aa8a4f88724d9259b9a"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -317,6 +534,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "slow-fade.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/slow-fade.zip",
+        "size": 263544,
+        "sha256": "265862dc3dfef26c768225dc4e59ecb2388efb9e6718a8017e5329ad5d079047"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -331,7 +554,13 @@
       "type": "effect",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "target-flicker.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/target-flicker.zip",
+        "size": 512099,
+        "sha256": "e312b178464ffde625623c4e3712c9b53d2facefaa24d6b720538cfb2914ea23"
+      }
     },
     {
       "id": "tilt-shift-lens",
@@ -339,7 +568,13 @@
       "type": "effect",
       "version": 5,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "tilt-shift-lens.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/tilt-shift-lens.zip",
+        "size": 208955,
+        "sha256": "6f6d472b7e47af5455ee21be3ca21248ff407351c34464104dd5fa25f08d495a"
+      }
     },
     {
       "id": "flip-out",
@@ -347,7 +582,13 @@
       "type": "motion-out",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "flip-out.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/flip-out.zip",
+        "size": 60871,
+        "sha256": "6df0124452b897a27b7e3af54c7d39279fb50205833e305b03d61e2e57c4310f"
+      }
     },
     {
       "id": "flip-in",
@@ -355,7 +596,13 @@
       "type": "motion-in",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "flip-in.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/flip-in.zip",
+        "size": 179594,
+        "sha256": "a4d9dbcf592eac4a481fa4c95d08159ef80e81c68ed65d9b69854e8c8a98d17f"
+      }
     },
     {
       "id": "mini-zoom-in",
@@ -363,7 +610,13 @@
       "type": "motion-in",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "mini-zoom-in.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/mini-zoom-in.zip",
+        "size": 142258,
+        "sha256": "0ca1e49c5f0b2d9038fb4498b3f03d2355cd612a572cdb9db9291464db4b7f4d"
+      }
     },
     {
       "id": "fuzzy-fire-rain",
@@ -371,7 +624,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "fuzzy-fire-rain.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/fuzzy-fire-rain.zip",
+        "size": 1106580,
+        "sha256": "56454e1b76942c1ab1f4198cc5170b585e78d2c29189480d87dbf45361be17cd"
+      }
     },
     {
       "id": "snake-dancer",
@@ -379,7 +638,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "snake-dancer.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/snake-dancer.zip",
+        "size": 769288,
+        "sha256": "8b9a00c34c15d8394cbf07510ecf35e94e460a2924580e4a97336f807b0028e9"
+      }
     },
     {
       "id": "heart-ascent",
@@ -387,7 +652,13 @@
       "type": "effect",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "heart-ascent.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/heart-ascent.zip",
+        "size": 1273108,
+        "sha256": "9964593ca06c034770b513fe4425ed93c886cf8fc25d21c5f4ce3d6a6badcb41"
+      }
     },
     {
       "id": "water-ripples",
@@ -395,7 +666,13 @@
       "type": "effect",
       "version": 5,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "water-ripples.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/water-ripples.zip",
+        "size": 466007,
+        "sha256": "543a50fb287b9304357852224ef1d7d1973cfd8865c238d388216ee3490ae0f8"
+      }
     },
     {
       "id": "chroma-hex-grid",
@@ -403,7 +680,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "chroma-hex-grid.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/chroma-hex-grid.zip",
+        "size": 464609,
+        "sha256": "34b76374018c6bf3de7ca5555d6e8af16fa58845e2c7b17c7051ecc26e7cd97d"
+      }
     },
     {
       "id": "confetti-rain",
@@ -411,7 +694,13 @@
       "type": "effect",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "confetti-rain.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/confetti-rain.zip",
+        "size": 1806957,
+        "sha256": "e717a02f4057abef416cf68f5e1e006ff44a64d2614e1e6eccba3ce7e9b931f2"
+      }
     },
     {
       "id": "soft-zoom",
@@ -419,7 +708,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "soft-zoom.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/soft-zoom.zip",
+        "size": 678998,
+        "sha256": "2965bab6d91477a39fbbb0af2f0b7b74c01c256c3c580a814b2c98d24810e3bb"
+      }
     },
     {
       "id": "zoom-out-fade-in",
@@ -427,7 +722,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "zoom-out-fade-in.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/zoom-out-fade-in.zip",
+        "size": 268587,
+        "sha256": "7995f7ccefd8364d1755a4682238ad784fcea1910abe737f4806d8f4cd38ec40"
+      }
     },
     {
       "id": "zoom-in-fade-in",
@@ -435,7 +736,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "zoom-in-fade-in.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/zoom-in-fade-in.zip",
+        "size": 186380,
+        "sha256": "d73264af818a2ae862ecd8839b068224cf105e038c63a2bf4b48f0773027eee1"
+      }
     },
     {
       "id": "fade-shift",
@@ -444,6 +751,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "fade-shift.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/fade-shift.zip",
+        "size": 246413,
+        "sha256": "5b553be0c7852bfa2ff34f9e959982c4f8f5e88b65855087e6d140469ebc7be7"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -458,7 +771,13 @@
       "type": "effect",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "halo-blur.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/halo-blur.zip",
+        "size": 365300,
+        "sha256": "e339368ee22ab0ed83084d8f645366ac1936cd878e8611cb6f538a620c598cf2"
+      }
     },
     {
       "id": "neon-love-rise",
@@ -466,7 +785,13 @@
       "type": "effect",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "neon-love-rise.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/neon-love-rise.zip",
+        "size": 7434882,
+        "sha256": "d87e9b8ccb3ed9cfa7d0a59fb50b1b25a75a7e2b958b7fca3d17b859099ab590"
+      }
     },
     {
       "id": "slide-from-right-fade-in",
@@ -474,7 +799,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "slide-from-right-fade-in.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/slide-from-right-fade-in.zip",
+        "size": 231266,
+        "sha256": "a6b0ca4e9e316bbd9d109a870d586fa23bb7b7301c3d0b84051b05208b55e6a3"
+      }
     },
     {
       "id": "slide-to-left-fade-out",
@@ -482,7 +813,13 @@
       "type": "motion-out",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "slide-to-left-fade-out.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/slide-to-left-fade-out.zip",
+        "size": 95880,
+        "sha256": "cb7e68242ff35b70d300ebcc4c59aaea05be64b941454e35768cd13c04723422"
+      }
     },
     {
       "id": "slide-from-left-fade-in",
@@ -490,7 +827,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "slide-from-left-fade-in.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/slide-from-left-fade-in.zip",
+        "size": 240978,
+        "sha256": "c53d0a29283e98d4da005bdb9dc5e842971a5cd65d6d0ab232d8de2fb848ebef"
+      }
     },
     {
       "id": "slide-from-below-fade-in",
@@ -498,7 +841,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "slide-from-below-fade-in.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/slide-from-below-fade-in.zip",
+        "size": 265194,
+        "sha256": "1c25b023daf84d63425937340ffd494e8f6e5f4048ecd49347caaa0dd598063d"
+      }
     },
     {
       "id": "slide-below-fade-out",
@@ -506,7 +855,13 @@
       "type": "motion-out",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "slide-below-fade-out.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/slide-below-fade-out.zip",
+        "size": 104345,
+        "sha256": "065e2cf364e7c07a63a95e6a1cabf6c28e27d7f9f20c2e6fa7a4dec2ba299d70"
+      }
     },
     {
       "id": "virtual-camera",
@@ -514,7 +869,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "virtual-camera.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/virtual-camera.zip",
+        "size": 613605,
+        "sha256": "bcbb8cc71b3bd283f0d934a4cfd57f448d79d75a787729a3aab501f50f88ee7e"
+      }
     },
     {
       "id": "water-twist",
@@ -522,7 +883,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "water-twist.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/water-twist.zip",
+        "size": 1340814,
+        "sha256": "157595a52819c1e5b963beaf44ceb4b9bbb5f75220c3bf03b972584fc0c4b16d"
+      }
     },
     {
       "id": "chalk-circle-i",
@@ -530,7 +897,13 @@
       "type": "motion-in",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "chalk-circle-i.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/chalk-circle-i.zip",
+        "size": 4531764,
+        "sha256": "c7557e9a85530d5fa5004c0aaa2a26aa9e149a5bb5a2a8b4d28def60c9e88331"
+      }
     },
     {
       "id": "energy-tunnel",
@@ -538,7 +911,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "energy-tunnel.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/energy-tunnel.zip",
+        "size": 750769,
+        "sha256": "23666f88e01402f5a0b2c70564735977b06c3ff2fa1e1b73b6b797e80bed1a12"
+      }
     },
     {
       "id": "unfrozen-ripple",
@@ -546,7 +925,13 @@
       "type": "motion-in",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "unfrozen-ripple.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/unfrozen-ripple.zip",
+        "size": 9112118,
+        "sha256": "3a79711ce467178183a47b3e8bc6b7f29586c19603a94f285120e9da7fc844ba"
+      }
     },
     {
       "id": "grid-wire-flow",
@@ -554,7 +939,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "grid-wire-flow.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/grid-wire-flow.zip",
+        "size": 772844,
+        "sha256": "9d8c3f3267a77d5428601ffe922869d9349571539d6127e7e069e150e1ba6f31"
+      }
     },
     {
       "id": "torch-reveal",
@@ -562,7 +953,13 @@
       "type": "motion-in",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "torch-reveal.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/torch-reveal.zip",
+        "size": 546447,
+        "sha256": "feee433de12ab50cc155017142b8addb8cb0deccc34b21c5e609675b01ee8c36"
+      }
     },
     {
       "id": "flower-orbit",
@@ -570,7 +967,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "flower-orbit.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/flower-orbit.zip",
+        "size": 2482804,
+        "sha256": "04e77d5c75f2e77f04e791dd054828fbd0ead72f169aecad34dcc952fce7908f"
+      }
     },
     {
       "id": "blur",
@@ -578,7 +981,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "blur.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/blur.zip",
+        "size": 383332,
+        "sha256": "1da21c3c29d4c03bf673a4409223444b51e27342fe4176dbef63d34cd7aba9dd"
+      }
     },
     {
       "id": "glitter-puddle",
@@ -586,7 +995,13 @@
       "type": "motion-in",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "glitter-puddle.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/glitter-puddle.zip",
+        "size": 7346195,
+        "sha256": "1634e1a414eee069a5ac1644d523f1bccb38bd82e2f46657a6d49751654b0b12"
+      }
     },
     {
       "id": "offset-ocean",
@@ -594,7 +1009,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "offset-ocean.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/offset-ocean.zip",
+        "size": 637431,
+        "sha256": "9ac5b33f4b03414eeb28b0e34fb91d6eaa62c1bed034b67b1a78a1786a966708"
+      }
     },
     {
       "id": "soft",
@@ -602,7 +1023,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "soft.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/soft.zip",
+        "size": 77380,
+        "sha256": "da59c086ca67c7ca0e084959ab1d43d1f721f083f7ba28ca411b61116546c53c"
+      }
     },
     {
       "id": "faint-ink",
@@ -610,7 +1037,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "faint-ink.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/faint-ink.zip",
+        "size": 284555,
+        "sha256": "3b3e7e6109426f93523ed976114ee61295f0ad64f673e78a41c9bfb675ae5992"
+      }
     },
     {
       "id": "water-shine",
@@ -618,7 +1051,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "water-shine.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/water-shine.zip",
+        "size": 814327,
+        "sha256": "b83db696b2a4f9e8349fb0364db4846d084e9138eb9e66e30e7faef856ff0012"
+      }
     },
     {
       "id": "sparkle-overlay",
@@ -626,7 +1065,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "sparkle-overlay.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/sparkle-overlay.zip",
+        "size": 370799,
+        "sha256": "49b89888403dcb3037c1c55cba3b17cce159a504a6e3a0bb13248a6418016c31"
+      }
     },
     {
       "id": "tear-line",
@@ -634,7 +1079,13 @@
       "type": "motion-in",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "tear-line.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/tear-line.zip",
+        "size": 1226801,
+        "sha256": "332b5ff4a2d42c0398bf685b40fd4325c983e2a7148df40cd4c4b18a5926d81a"
+      }
     },
     {
       "id": "vignette",
@@ -642,7 +1093,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vignette.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vignette.zip",
+        "size": 117435,
+        "sha256": "d9a15016117eccdfb92ac61cf31e20a36898ae330fd4f1bd35f3d32ee341e75d"
+      }
     },
     {
       "id": "shatter-grid",
@@ -650,7 +1107,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "shatter-grid.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/shatter-grid.zip",
+        "size": 512540,
+        "sha256": "dddbabfd3f6775c51dac549be08c2dbbe3dcb400f1decf11d81d22eec3ada367"
+      }
     },
     {
       "id": "bar-pumps",
@@ -658,7 +1121,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "bar-pumps.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/bar-pumps.zip",
+        "size": 467094,
+        "sha256": "9a221cc053f184b7c6a6b4cc1ee6e1044d56332a30cda14e80770284ab2f88c7"
+      }
     },
     {
       "id": "torn-dollar",
@@ -666,7 +1135,13 @@
       "type": "motion-in",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "torn-dollar.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/torn-dollar.zip",
+        "size": 4796142,
+        "sha256": "db51c66fff0f7a4771c236304152b2bd6a56d53e2e384dbaf1f172b965aed8cf"
+      }
     },
     {
       "id": "mini-zoom-effect",
@@ -674,7 +1149,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "mini-zoom-effect.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/mini-zoom-effect.zip",
+        "size": 465935,
+        "sha256": "a05f339a380cdefc4bd1c6b3e47b1af0c4af3c1132ccfc8d39500117d09092cb"
+      }
     },
     {
       "id": "diamond-expand",
@@ -682,7 +1163,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "diamond-expand.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/diamond-expand.zip",
+        "size": 142942,
+        "sha256": "68c34adccd4b6b753f0f890da43fbfb81589f316f6b654c49bedc335acb9021b"
+      }
     },
     {
       "id": "patchwork-stitch",
@@ -690,7 +1177,13 @@
       "type": "motion-in",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "patchwork-stitch.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/patchwork-stitch.zip",
+        "size": 739788,
+        "sha256": "2ea81de1296d28ee3a7356e8592a19721256322779b8c687a9b257ce407a25cf"
+      }
     },
     {
       "id": "magnetic-focus",
@@ -698,7 +1191,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "magnetic-focus.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/magnetic-focus.zip",
+        "size": 787116,
+        "sha256": "24f6cd11d855917b846c9d19e8dbe94ddeb4a9baf04c2b90f4a84a037d7208de"
+      }
     },
     {
       "id": "signal-shards",
@@ -706,7 +1205,13 @@
       "type": "motion-out",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "signal-shards.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/signal-shards.zip",
+        "size": 394349,
+        "sha256": "c9a9f1c64e47264d2caa4532bd5aa7e788e6bb6b5fc389d3d92d5c3607e4f064"
+      }
     },
     {
       "id": "water-formation",
@@ -714,7 +1219,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "water-formation.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/water-formation.zip",
+        "size": 473919,
+        "sha256": "775f90bc3e0c9e977ab99b1a66c2d32556308c999660b9adc696f1e38c082e32"
+      }
     },
     {
       "id": "rgb-shake-i",
@@ -722,7 +1233,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "rgb-shake-i.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/rgb-shake-i.zip",
+        "size": 869391,
+        "sha256": "fa5afa278898ce4d7a7b8e98ab0dc76688dbad2e311b136437b0fc9b194dfdc3"
+      }
     },
     {
       "id": "negative-out",
@@ -730,7 +1247,13 @@
       "type": "motion-out",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "negative-out.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/negative-out.zip",
+        "size": 385663,
+        "sha256": "5180ad336316b5db1eb6cedf0d8490d51736abfd276b1a0f1f867427bf88a8b9"
+      }
     },
     {
       "id": "light-wave",
@@ -738,7 +1261,13 @@
       "type": "motion-combo",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "light-wave.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/light-wave.zip",
+        "size": 301562,
+        "sha256": "6767b6ad89771bf7909c77c2b434a5ef674e49024f03814239bf147ec4d90c52"
+      }
     },
     {
       "id": "bass-pulse",
@@ -746,7 +1275,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "bass-pulse.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/bass-pulse.zip",
+        "size": 589001,
+        "sha256": "43044bf9063812e36314c51dbcb7e7dcc1243aba8c5acadb1284ccd848ce27d9"
+      }
     },
     {
       "id": "red-swirl",
@@ -754,7 +1289,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "red-swirl.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/red-swirl.zip",
+        "size": 595997,
+        "sha256": "5f693803fdbcab25c1c0f8a48efbb3b90f0c7cb4557d382b5948385b7fc79638"
+      }
     },
     {
       "id": "jitter-view",
@@ -762,7 +1303,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "jitter-view.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/jitter-view.zip",
+        "size": 897297,
+        "sha256": "5a9e917c999077a8370453538e242eefc103ab0876b1ee44d555a39f208dadbe"
+      }
     },
     {
       "id": "liquid-lens",
@@ -770,7 +1317,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "liquid-lens.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/liquid-lens.zip",
+        "size": 767917,
+        "sha256": "a8f1a1021e284218213b4aaa74553f29d2a854a18e40785252505cb7f43f3360"
+      }
     },
     {
       "id": "spin-scale-fade-in",
@@ -778,7 +1331,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "spin-scale-fade-in.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/spin-scale-fade-in.zip",
+        "size": 241395,
+        "sha256": "316cf38fc0bee0d925209cad55c47cdae98469b5bcb3ec0dbff3a8943ab6281f"
+      }
     },
     {
       "id": "blink",
@@ -786,7 +1345,13 @@
       "type": "effect",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "blink.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/blink.zip",
+        "size": 567890,
+        "sha256": "bdd2597421c56a0dccaf467d95bcf0ebaad4df2c10fc6e9ecf2107d8ae8ab0ff"
+      }
     },
     {
       "id": "panel-trio-flip",
@@ -794,7 +1359,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "panel-trio-flip.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/panel-trio-flip.zip",
+        "size": 434887,
+        "sha256": "a5158952566ca754e125d6d6a7ffb9ab2c09320e8b229e4dd0ab2a440b25df01"
+      }
     },
     {
       "id": "rain",
@@ -802,7 +1373,13 @@
       "type": "effect",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "rain.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/rain.zip",
+        "size": 2053257,
+        "sha256": "0d170a8d7e82a0dbaed2057e684940e1e9049ce0d993e84360c16b2a91a78c3b"
+      }
     },
     {
       "id": "star-rain-2",
@@ -810,7 +1387,13 @@
       "type": "effect",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "star-rain-2.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/star-rain-2.zip",
+        "size": 2041454,
+        "sha256": "ecc79dbb50a12848dd146a9dd5366bfbbc331f2660fe0fc7742f5d86d4a246f8"
+      }
     },
     {
       "id": "static-grid",
@@ -818,7 +1401,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "static-grid.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/static-grid.zip",
+        "size": 597298,
+        "sha256": "34878625414e443b9b32942f79fbd2485afbc0003da7f048ed77998fce49aa04"
+      }
     },
     {
       "id": "mosaic-rotate",
@@ -826,7 +1415,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "mosaic-rotate.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/mosaic-rotate.zip",
+        "size": 904268,
+        "sha256": "ccace61d3a093aa4183248e74172bfd8991c72a56bef91c01e618fd571583da8"
+      }
     },
     {
       "id": "memory-shards",
@@ -834,7 +1429,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "memory-shards.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/memory-shards.zip",
+        "size": 505771,
+        "sha256": "bdaec0ed33741fbf7dd0fc620f0dd353184635388c25345b9cede4f25b700ed3"
+      }
     },
     {
       "id": "bouncy-ripple",
@@ -842,7 +1443,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "bouncy-ripple.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/bouncy-ripple.zip",
+        "size": 489640,
+        "sha256": "237a10bfd0a938021595da0cd9d74a24cb9550592f484888353347a0ec6d0807"
+      }
     },
     {
       "id": "into-soft-tiles",
@@ -850,7 +1457,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "into-soft-tiles.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/into-soft-tiles.zip",
+        "size": 600579,
+        "sha256": "98ef16390a1b81de8b14a44aa7c2aafc3e9ac3dffffaee448ebf68140a845349"
+      }
     },
     {
       "id": "pebble-tiles",
@@ -858,7 +1471,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "pebble-tiles.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/pebble-tiles.zip",
+        "size": 506962,
+        "sha256": "d2e3e350856f1befdc3a7ab2782ab19916d97a92c40ac61809cefd037e3d670d"
+      }
     },
     {
       "id": "led-grid",
@@ -866,7 +1485,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "led-grid.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/led-grid.zip",
+        "size": 679152,
+        "sha256": "0fa61031f89c760d3d62153db6709077713c07baaedc2623c1ccd98612d680f4"
+      }
     },
     {
       "id": "chrome-grid",
@@ -874,7 +1499,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "chrome-grid.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/chrome-grid.zip",
+        "size": 587972,
+        "sha256": "106bf2ffca953c21d826a0d2e3b033cb934127bedae4061d41a29b39b5455746"
+      }
     },
     {
       "id": "mosaic-glass",
@@ -882,7 +1513,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "mosaic-glass.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/mosaic-glass.zip",
+        "size": 393752,
+        "sha256": "4e3c5cf77dbc87a38be37d818384f159688c1c8867fe54525e484da0ea3bb8f8"
+      }
     },
     {
       "id": "mosaic-glass-2",
@@ -890,7 +1527,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "mosaic-glass-2.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/mosaic-glass-2.zip",
+        "size": 506458,
+        "sha256": "591d6c22a4037b42a4cba27e19639ba2dbd5c81e00ab52e7aa815c7c693b3ff3"
+      }
     },
     {
       "id": "grid-mismatch",
@@ -898,7 +1541,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "grid-mismatch.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/grid-mismatch.zip",
+        "size": 779952,
+        "sha256": "3a0ad7395ab49c769ea9cf7320b096668150bb4cf1cd517f2a0e01a2ad42ad59"
+      }
     },
     {
       "id": "blood-drizzle",
@@ -906,7 +1555,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "blood-drizzle.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/blood-drizzle.zip",
+        "size": 418169,
+        "sha256": "87abab2e46736ef7c3fa727377e394b4e831622a8f595ad9a4b1dd073bcc3ce2"
+      }
     },
     {
       "id": "glass-spikes",
@@ -914,7 +1569,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "glass-spikes.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/glass-spikes.zip",
+        "size": 309630,
+        "sha256": "4f3a54a94fc143ec2dc4614ec86da7c11d59bdadbbf0a9af0a249e8a8423dc2f"
+      }
     },
     {
       "id": "snake-twist",
@@ -922,7 +1583,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "snake-twist.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/snake-twist.zip",
+        "size": 918626,
+        "sha256": "2070c65f6ed0c0c351f8f45061b9b34083ded9915e3531e8ab39c1d8b5c3b88a"
+      }
     },
     {
       "id": "stretch-fall",
@@ -930,7 +1597,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "stretch-fall.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/stretch-fall.zip",
+        "size": 534088,
+        "sha256": "dec4bc3d0247241dfa30756189e473c10e87e30750fd922735cefa520be178ce"
+      }
     },
     {
       "id": "flash-fade",
@@ -939,6 +1612,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "flash-fade.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/flash-fade.zip",
+        "size": 949723,
+        "sha256": "6fec0c93094ee1de17b0580585566b9d49240e620dc1dadf23a3249f2110bd61"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -954,6 +1633,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "smudge-fade.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/smudge-fade.zip",
+        "size": 404361,
+        "sha256": "62901f066fb14c0b9d38a2d6a75cd8e4bcf18b4f22c6b7c1acce0f788f0c07c5"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -969,6 +1654,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "soft-wipe.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/soft-wipe.zip",
+        "size": 184754,
+        "sha256": "0094ce606a35f8ffae3dedba828be7b612c25e502a93057389ed7fc5d52f7c7c"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -984,6 +1675,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "bloom-wipe.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/bloom-wipe.zip",
+        "size": 151354,
+        "sha256": "5a5e8f342cc7a71c3301ae9ee26c12560242ef36e44e2872ba80f5c5bfdc2c8e"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -999,6 +1696,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "fade-shift-2.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/fade-shift-2.zip",
+        "size": 223675,
+        "sha256": "81853085d49fa35383d05bddebde2fa08fff62726c8c5b6f52a60c2b49e203b2"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1014,6 +1717,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "mist-fade.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/mist-fade.zip",
+        "size": 203464,
+        "sha256": "cf21f38001e5bf83f740476ce78bfedce522900b159cbcb35bf21f3672bc1682"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1028,7 +1737,13 @@
       "type": "effect",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "cinematic-rain.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/cinematic-rain.zip",
+        "size": 1768698,
+        "sha256": "738d545167e923e11a7378f3260e16e5b6d568e1e6c2d1c5544c7fcd2a1593ba"
+      }
     },
     {
       "id": "show-stack",
@@ -1036,7 +1751,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "show-stack.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/show-stack.zip",
+        "size": 443575,
+        "sha256": "ed486d1ed1d129ea04f2f642c90ad65b37cf2099a0604add35a751f69a67b89d"
+      }
     },
     {
       "id": "fade-swipe",
@@ -1045,6 +1766,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "fade-swipe.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/fade-swipe.zip",
+        "size": 279119,
+        "sha256": "8651b4a68557e2e11d93ad7b79ce6ecc6a3101337cca4a5e5cab9bbf7d1dfea9"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1059,7 +1786,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "fluffy-spark.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/fluffy-spark.zip",
+        "size": 118158,
+        "sha256": "a0f9668e0b5bbddb33506c99967a37e003a1483f36426db25fa1ca4d24535ab5"
+      }
     },
     {
       "id": "disco-light",
@@ -1067,7 +1800,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "disco-light.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/disco-light.zip",
+        "size": 699021,
+        "sha256": "9a23b75c804e026d5f7af8cb40e797e8071cb51ab8b82ca093854936e9ce7717"
+      }
     },
     {
       "id": "red-ghosting",
@@ -1075,7 +1814,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "red-ghosting.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/red-ghosting.zip",
+        "size": 610052,
+        "sha256": "89789017fc7e959ece081b6875508fbf9dc24838cb11d725ca2b3ff248a792f1"
+      }
     },
     {
       "id": "scene-cut",
@@ -1084,6 +1829,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "scene-cut.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/scene-cut.zip",
+        "size": 219175,
+        "sha256": "100f18c32530c987d1b50902956dc0be17bcd366d5d587fe309d23a71589ee0b"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1098,7 +1849,13 @@
       "type": "motion-in",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "anime-hit.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/anime-hit.zip",
+        "size": 2063271,
+        "sha256": "8e57e8cc1327b96b2f0ec833142ae96083e7ea85f0522910861a43c5a3c6f1ce"
+      }
     },
     {
       "id": "rotate",
@@ -1106,7 +1863,13 @@
       "type": "motion-out",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "rotate.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/rotate.zip",
+        "size": 146071,
+        "sha256": "f5b594e842192c764ae0de2ae9a2737c5d9515f146ebeaa9aa96f80cf9dc4681"
+      }
     },
     {
       "id": "frosted-edge",
@@ -1115,6 +1878,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "frosted-edge.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/frosted-edge.zip",
+        "size": 329520,
+        "sha256": "ab93afb261a4332164698fc76e37d66aa11e36e3d3d147536cf8c1a11e9e9138"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1129,7 +1898,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "grim-smoke.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/grim-smoke.zip",
+        "size": 649418,
+        "sha256": "2837628993764546053bbd9a56642be79bb94803562a7014c8f5dd3e7a874b58"
+      }
     },
     {
       "id": "powder-reveal",
@@ -1137,7 +1912,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "powder-reveal.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/powder-reveal.zip",
+        "size": 600698,
+        "sha256": "5d5efa79fbb84a78e04c607c8a0a3c7263d7ea5a859484cb5b301a4bdcf5e111"
+      }
     },
     {
       "id": "dislodged-frame",
@@ -1145,7 +1926,13 @@
       "type": "motion-in",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "dislodged-frame.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/dislodged-frame.zip",
+        "size": 3786901,
+        "sha256": "ea1c76398d8ea9b4e590fe08be39a2720a6eeb73868bee7fa62bbbafe3e56880"
+      }
     },
     {
       "id": "flip-board",
@@ -1154,6 +1941,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "flip-board.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/flip-board.zip",
+        "size": 333249,
+        "sha256": "2bbe147d5385b9db0226ad291542a47f36ebce1130b2268bbfffacf241d1bd3f"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1168,7 +1961,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "wireframe-shape.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/wireframe-shape.zip",
+        "size": 962298,
+        "sha256": "d61a9395221e74e145cfde06aaf8a986ba23c1ac80004c6d614381746a06a3f8"
+      }
     },
     {
       "id": "echo-shift",
@@ -1177,6 +1976,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "echo-shift.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/echo-shift.zip",
+        "size": 408013,
+        "sha256": "40e352316f322913c87bd9322e24e2a91d8b4998f01a744805ab3324d4f94980"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1191,7 +1996,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "zoom-2.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/zoom-2.zip",
+        "size": 210275,
+        "sha256": "4b2b7b810edb9810b5781afa86a50c61d1f12614ef6b649b1e4aedc2f83161a4"
+      }
     },
     {
       "id": "zoom-1",
@@ -1199,7 +2010,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "zoom-1.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/zoom-1.zip",
+        "size": 224394,
+        "sha256": "4f4884c646144714f4a2ef4fdf73857c86ad3320f1fe095dc2ba8da32b8dece0"
+      }
     },
     {
       "id": "tile-align",
@@ -1207,7 +2024,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "tile-align.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/tile-align.zip",
+        "size": 885946,
+        "sha256": "982ae91d89aa6d03be9caeca52b814cf8dc2ed4c1bce23060bcd0a89046e636e"
+      }
     },
     {
       "id": "frozen-lattice",
@@ -1215,7 +2038,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "frozen-lattice.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/frozen-lattice.zip",
+        "size": 553104,
+        "sha256": "c87baeb1237285b361bbb13dd227e864f1c8829e1d23630fce457321e9127e70"
+      }
     },
     {
       "id": "flip-fusion",
@@ -1224,6 +2053,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "flip-fusion.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/flip-fusion.zip",
+        "size": 388777,
+        "sha256": "f15ea52f4a3ecd94c2be05a8c50164fa4d878c2e9b8eb5bf21f32f6ae011ab43"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1238,7 +2073,13 @@
       "type": "motion-out",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "heart-particles.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/heart-particles.zip",
+        "size": 6483895,
+        "sha256": "23c972210d936310e39f26f5745e1351708149ab6643104160798e693effa72b"
+      }
     },
     {
       "id": "rock-vertically",
@@ -1246,7 +2087,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "rock-vertically.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/rock-vertically.zip",
+        "size": 270057,
+        "sha256": "de3f6732fd8ee1e67ee51112cc89b88b3e457abb803125896a53be52c8525801"
+      }
     },
     {
       "id": "rock-horizontally",
@@ -1254,7 +2101,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "rock-horizontally.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/rock-horizontally.zip",
+        "size": 258878,
+        "sha256": "c2db90868794e6c6ed74c02a872626d7c6caeda581ac79c37726da790926f936"
+      }
     },
     {
       "id": "tiles-shatter",
@@ -1262,7 +2115,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "tiles-shatter.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/tiles-shatter.zip",
+        "size": 562218,
+        "sha256": "f3b61cf3eef9c909c74318336fc54de5ed14444260c928c947617a29f7afd638"
+      }
     },
     {
       "id": "flip-right",
@@ -1271,6 +2130,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "flip-right.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/flip-right.zip",
+        "size": 168048,
+        "sha256": "4b978ea612afb3aa5e7c13cd576d105e74d63b76f92fe3c5ffd48c03ebb0eb69"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1285,7 +2150,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "diagonal-spin-blur.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/diagonal-spin-blur.zip",
+        "size": 291217,
+        "sha256": "e3aec4ec145f095d23e6f766ae0e6ed979b13916ca3a7db9ee99dbaa95cabfd7"
+      }
     },
     {
       "id": "zoom-spin-combo",
@@ -1293,7 +2164,13 @@
       "type": "motion-combo",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "zoom-spin-combo.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/zoom-spin-combo.zip",
+        "size": 327129,
+        "sha256": "1d27f38311260de7e4c9b92b00f4f5c84d2501cd8d63561d5237ca35287b1ac2"
+      }
     },
     {
       "id": "corner-spin-blur",
@@ -1301,7 +2178,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "corner-spin-blur.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/corner-spin-blur.zip",
+        "size": 316701,
+        "sha256": "7186f3efe8e5076ab0a4372cd34c27d0ff38bf342a69a83385f7de73150af3dd"
+      }
     },
     {
       "id": "black-fade",
@@ -1310,6 +2193,12 @@
       "version": 1,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "black-fade.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/black-fade.zip",
+        "size": 317825,
+        "sha256": "8407d8e9e19db2e02a6f5bd51e091fc1939f2f25956af4c83f37746d52d1c166"
+      },
       "transition": {
         "overlap": false,
         "duration": {
@@ -1324,7 +2213,13 @@
       "type": "effect",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vortex-dissolve.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vortex-dissolve.zip",
+        "size": 3122470,
+        "sha256": "814d3eced05b9d263a7ffe8f2149043103358e7601517ab5d9aa0351b4d4de96"
+      }
     },
     {
       "id": "whirlpool-body",
@@ -1332,7 +2227,13 @@
       "type": "effect",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "whirlpool-body.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/whirlpool-body.zip",
+        "size": 1014040,
+        "sha256": "010f36f5bf1c413dc0daeb3ec474295805823464da1a6412a31d1e7f7c9f218a"
+      }
     },
     {
       "id": "big-head",
@@ -1340,7 +2241,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "big-head.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/big-head.zip",
+        "size": 782124,
+        "sha256": "6424ed09dc0756d62b625c3bf322e591e1c86c20eca8e0da54cd742df3b35e3c"
+      }
     },
     {
       "id": "woman-4",
@@ -1348,7 +2255,13 @@
       "type": "effect",
       "version": 4,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "woman-4.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/woman-4.zip",
+        "size": 5109296,
+        "sha256": "8ffc467b3d58848e0a9dd61780262f95ed7b07dc02dda58d069317d6413292b8"
+      }
     },
     {
       "id": "flash-bounce",
@@ -1356,7 +2269,13 @@
       "type": "effect",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "flash-bounce.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/flash-bounce.zip",
+        "size": 447547,
+        "sha256": "cd8ffb2d0fc5167a1d0d1dbe65019c8bd9324d083d906b5670a1b70b32a589ae"
+      }
     },
     {
       "id": "lightning-vortex",
@@ -1364,7 +2283,13 @@
       "type": "effect",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "lightning-vortex.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/lightning-vortex.zip",
+        "size": 6722326,
+        "sha256": "21ab2611b9a006e1e7b402f7693cff5a3ea61fe902d647334825b6675e9bfec5"
+      }
     },
     {
       "id": "flip-polaroid",
@@ -1372,7 +2297,13 @@
       "type": "effect",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "flip-polaroid.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/flip-polaroid.zip",
+        "size": 379327,
+        "sha256": "390ad670be670c8c5f749652d9f5cd5505f88a6acf6d4d89828557e51cb3ed83"
+      }
     },
     {
       "id": "landscape-close",
@@ -1380,7 +2311,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "landscape-close.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/landscape-close.zip",
+        "size": 625077,
+        "sha256": "f4e0aeeef17fe46e0cf9e265a3b4b713a08e6fd35a289450d8eece68f6b9fe1b"
+      }
     },
     {
       "id": "sparkling-opening-2",
@@ -1388,7 +2325,13 @@
       "type": "effect",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "sparkling-opening-2.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/sparkling-opening-2.zip",
+        "size": 8574655,
+        "sha256": "4e4869cdc4858eaebae8306f9e7817f5b15fc45bae6eb91587bc39b6c13d43d4"
+      }
     },
     {
       "id": "rain-on-glass-square",
@@ -1396,7 +2339,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "rain-on-glass-square.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/rain-on-glass-square.zip",
+        "size": 5379738,
+        "sha256": "1d6a8d250ee7a1b3cb46853f0787ddafc0b11391c833fc37f85fc61f3ec43e42"
+      }
     },
     {
       "id": "fabric-crease",
@@ -1404,7 +2353,13 @@
       "type": "filter",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "fabric-crease.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/fabric-crease.zip",
+        "size": 10450478,
+        "sha256": "76ef9e7f61a5f9217d9ebc0e59b780cc7e37266803f49d1a25c29924cfea5092"
+      }
     },
     {
       "id": "starry-love-out",
@@ -1412,7 +2367,13 @@
       "type": "effect",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "starry-love-out.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/starry-love-out.zip",
+        "size": 1723616,
+        "sha256": "d551d23af27ded20c2502e0cf4f0dcd5b93ba8cd09fdcf585bb270e1633bf0a8"
+      }
     },
     {
       "id": "book-shut",
@@ -1420,7 +2381,13 @@
       "type": "motion-out",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "book-shut.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/book-shut.zip",
+        "size": 1332799,
+        "sha256": "9c58cea11c3295f9d1b32a46e400ed09a68530fe958d7194f73ef64ba23506f4"
+      }
     },
     {
       "id": "stack-to-color",
@@ -1428,7 +2395,13 @@
       "type": "effect",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "stack-to-color.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/stack-to-color.zip",
+        "size": 341206,
+        "sha256": "78312531133fd1d69d798aaa39810d051c28e8de1a493df8ca918cb0cfc45d95"
+      }
     },
     {
       "id": "rainfall",
@@ -1436,7 +2409,13 @@
       "type": "effect",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "rainfall.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/rainfall.zip",
+        "size": 6480860,
+        "sha256": "5dafa3be3d7e15d3ede8b5de17fa7963a9edab296c3e86da135724b6bad9b198"
+      }
     },
     {
       "id": "poolwater-splash",
@@ -1444,7 +2423,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "poolwater-splash.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/poolwater-splash.zip",
+        "size": 2729193,
+        "sha256": "713ea690d276b02d16e95b40b3d5fc9c9d1c20f220f68e26d75c2766b86f759b"
+      }
     },
     {
       "id": "water-vortex",
@@ -1452,7 +2437,13 @@
       "type": "effect",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "water-vortex.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/water-vortex.zip",
+        "size": 5994370,
+        "sha256": "eaa69f6ebf5cf8cbdb96ecdda3a93cfdd685851dd55634a4818d4e422f186343"
+      }
     },
     {
       "id": "rainy-season-2",
@@ -1460,7 +2451,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "rainy-season-2.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/rainy-season-2.zip",
+        "size": 9580615,
+        "sha256": "1618d079c5ad553b5654a3048e0c0ffea8f9c7aaaebb8f66f2322ce3cb4d7936"
+      }
     },
     {
       "id": "oh-my-god",
@@ -1468,7 +2465,13 @@
       "type": "effect",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "oh-my-god.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/oh-my-god.zip",
+        "size": 1937583,
+        "sha256": "0f5b055e0b729e68c1ca689204d179a1577a78bbfb4ca8738727da5b21137758"
+      }
     },
     {
       "id": "idol-concert",
@@ -1476,7 +2479,13 @@
       "type": "effect",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "idol-concert.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/idol-concert.zip",
+        "size": 9112455,
+        "sha256": "947a9148456c0d68a9456c435ac349ec128b3b087bd24548dd11b38c7314f582"
+      }
     },
     {
       "id": "spring-love",
@@ -1484,7 +2493,13 @@
       "type": "effect",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "spring-love.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/spring-love.zip",
+        "size": 6075319,
+        "sha256": "60d272bfaec4f988e2a9a7a938d42a0bdc4dfb851d9c1f7bc9b8a11d0702edde"
+      }
     },
     {
       "id": "chrome-origami",
@@ -1492,7 +2507,13 @@
       "type": "effect",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "chrome-origami.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/chrome-origami.zip",
+        "size": 6282067,
+        "sha256": "2da430a1b0e9e9b1691b55acbd34b4932c74083a56a6b5da903bb18dc4b7f3b1"
+      }
     },
     {
       "id": "glass-bar",
@@ -1500,7 +2521,13 @@
       "type": "effect",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "glass-bar.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/glass-bar.zip",
+        "size": 349899,
+        "sha256": "2cc2271035824081ae0946e4bd6eb87c67bbcfa4adbfb9ea0e1970cbd6e75c10"
+      }
     },
     {
       "id": "left",
@@ -1509,6 +2536,12 @@
       "version": 1,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "left.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/left.zip",
+        "size": 334792,
+        "sha256": "5021af208406ad9fffb86d3481031756ddc357f3031617c2794a4c3699684e6a"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1524,6 +2557,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "heatwave-flash.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/heatwave-flash.zip",
+        "size": 2649205,
+        "sha256": "c4b0350eda97fda327eb4161b84c490d1dc0bfc320294d2286580f8f8f59dc5c"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1539,6 +2578,12 @@
       "version": 1,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "velocity-flip.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/velocity-flip.zip",
+        "size": 327523,
+        "sha256": "aee312ca6f154e03c0b1112b260378d038830e5f4655c93f9150c65fdd4c03de"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1554,6 +2599,12 @@
       "version": 1,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "journal-page.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/journal-page.zip",
+        "size": 550113,
+        "sha256": "5de0aa67772f2c212655afa598c49068f7f054e5328e2b58d3bd6581086700c5"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1569,6 +2620,12 @@
       "version": 1,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "print-card-push.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/print-card-push.zip",
+        "size": 2654515,
+        "sha256": "4fe1c516fe8509f71661fce9ae0beb9cfbac7f9413ad482e4309f9b725cff591"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1584,6 +2641,12 @@
       "version": 1,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "zoom-swipe.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/zoom-swipe.zip",
+        "size": 836539,
+        "sha256": "ecb3b0538bcbc782b0c6fd9c81b2de392e8190f6972e8c9021313f56029fca2d"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1599,6 +2662,12 @@
       "version": 1,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "shock-zoom.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/shock-zoom.zip",
+        "size": 205851,
+        "sha256": "57b04780447d2a442f25d93a9db1c22222114a1dc9607a1275beb0f771326356"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1614,6 +2683,12 @@
       "version": 1,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "back-drop.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/back-drop.zip",
+        "size": 344554,
+        "sha256": "2d0fd83fd05f3e005dd3c6f33b2b8be624c77143e6017c6bce94898055e636ed"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1629,6 +2704,12 @@
       "version": 3,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "cat-paw-swipe.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/cat-paw-swipe.zip",
+        "size": 484815,
+        "sha256": "d0bc77e248ba6c960bd9671d86cfb8724a36c6de94b08c9652fd728399f1ac6a"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1644,6 +2725,12 @@
       "version": 1,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "door-flap.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/door-flap.zip",
+        "size": 269546,
+        "sha256": "e548d90425806d4a1d8eeef401f351ae3ccbda7b2c832dc4db8a98d7ca65a264"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1659,6 +2746,12 @@
       "version": 1,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "flip-page.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/flip-page.zip",
+        "size": 206207,
+        "sha256": "c501fba93842d58fb4e11980b846a8e8c1ae11ed22cb0847d2d0304514794136"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1674,6 +2767,12 @@
       "version": 2,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "paw-swipe.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/paw-swipe.zip",
+        "size": 3761650,
+        "sha256": "b4b81b57b8c7a48713ca6506e1e76a0f2cfe34eff808bdb7ed76fec4285cac8e"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1689,6 +2788,12 @@
       "version": 1,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "flashy-fade.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/flashy-fade.zip",
+        "size": 305764,
+        "sha256": "551ad10036bc7968fd567e8e8face1babab859546441360c5a5c9e729edad818"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1704,6 +2809,12 @@
       "version": 3,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "xmas-stickers.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/xmas-stickers.zip",
+        "size": 4041937,
+        "sha256": "ebea682d000afdec9a95af396972d10fac263b7a49fabe901cd5c7684f842016"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1719,6 +2830,12 @@
       "version": 1,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "bounce-left.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/bounce-left.zip",
+        "size": 307031,
+        "sha256": "6e0866b1097242d92314503bf3c98b8a6690b2cfc743d2bdf828048c0db0e2d1"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1734,6 +2851,12 @@
       "version": 1,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "cross-fade.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/cross-fade.zip",
+        "size": 322434,
+        "sha256": "61ae191335d791fb56a3db615948a2e303e84ebee90d7e8eced22fff59e0e0cc"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1749,6 +2872,12 @@
       "version": 1,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "shake-and-flash.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/shake-and-flash.zip",
+        "size": 931416,
+        "sha256": "5c6d74727f71daecfcca67b2cbc8b08d2e02b279d5997ce51a513b39821586fe"
+      },
       "transition": {
         "overlap": true,
         "duration": {
@@ -1763,7 +2892,13 @@
       "type": "effect",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "twisted-mockery.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/twisted-mockery.zip",
+        "size": 4808556,
+        "sha256": "539739972000698c2e341d2c545a181009168a23a0dd12a8cb43f6f4a21ef2c7"
+      }
     },
     {
       "id": "gauzy-illusion",
@@ -1771,7 +2906,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "gauzy-illusion.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/gauzy-illusion.zip",
+        "size": 6054538,
+        "sha256": "11855885eb174a606691f97fbb9c4485c29a3c9c7ea80fd2df7410473ec3a1fa"
+      }
     },
     {
       "id": "heart-pulse",
@@ -1779,7 +2920,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "heart-pulse.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/heart-pulse.zip",
+        "size": 6114278,
+        "sha256": "b4fdd42f351e2bc8fd8096b8a2162d5e9c4bb54ab1b63ddf8fcc7f03da642fca"
+      }
     },
     {
       "id": "3d-messenger",
@@ -1787,7 +2934,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "3d-messenger.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/3d-messenger.zip",
+        "size": 7861161,
+        "sha256": "c0157ab658753339e256c62ff42c1110c705188d8e646f8009278a075cc48d22"
+      }
     },
     {
       "id": "gloomy-rain",
@@ -1795,7 +2948,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "gloomy-rain.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/gloomy-rain.zip",
+        "size": 3653250,
+        "sha256": "11c031af4e624def915893bef3d6e130b367c448a10dd93d0685bfff74f2372e"
+      }
     },
     {
       "id": "toxic-grime",
@@ -1803,7 +2962,13 @@
       "type": "effect",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "toxic-grime.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/toxic-grime.zip",
+        "size": 12724471,
+        "sha256": "57e695cc4e3d1a65aac27b4795dd28f9bd6a0568f584ccfd9fc9ae6667774dac"
+      }
     },
     {
       "id": "endless-popup",
@@ -1811,7 +2976,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "endless-popup.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/endless-popup.zip",
+        "size": 280569,
+        "sha256": "8a105dce5e6ef3689944a15d764c4e0b985ea355272d84c611a022cd9cbc4a41"
+      }
     },
     {
       "id": "group-of-five",
@@ -1819,7 +2990,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "group-of-five.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/group-of-five.zip",
+        "size": 362827,
+        "sha256": "f30111944161914433ae58f94f46ebdd9acdf9cbef72c2eaf52facff3fbcc8bf"
+      }
     },
     {
       "id": "page-unfurled",
@@ -1827,7 +3004,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "page-unfurled.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/page-unfurled.zip",
+        "size": 253245,
+        "sha256": "fa6f4ceda78aab948f742ea38c007aa1370f1fc619bf21344e534473a20f07ca"
+      }
     },
     {
       "id": "shake-away",
@@ -1835,7 +3018,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "shake-away.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/shake-away.zip",
+        "size": 337168,
+        "sha256": "6dfd234cf26fa39ec4aa26786ea387a786eaaf0b899ca1e9d2649f12270492e3"
+      }
     },
     {
       "id": "float-in",
@@ -1843,7 +3032,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "float-in.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/float-in.zip",
+        "size": 213477,
+        "sha256": "745b6914cf04c9739c7aeeae962397de7ba32d9d3c466a1995d2486649b54162"
+      }
     },
     {
       "id": "glitch-intro",
@@ -1851,7 +3046,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "glitch-intro.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/glitch-intro.zip",
+        "size": 701537,
+        "sha256": "c547a545db1e9b501200ebd472d5580baeab7ffadbf615f33e73d35296a26cdd"
+      }
     },
     {
       "id": "unstable-view",
@@ -1859,7 +3060,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "unstable-view.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/unstable-view.zip",
+        "size": 681433,
+        "sha256": "5a844d281ebc6e18fdc6ff13ca786f129efc4e75001d3b2b4b248346fa781069"
+      }
     },
     {
       "id": "unmelting",
@@ -1867,7 +3074,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "unmelting.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/unmelting.zip",
+        "size": 467938,
+        "sha256": "d321b953b64e762e17470a4a870c14c7be2e976500bc0e8d6c6dfaefdd4549d3"
+      }
     },
     {
       "id": "cross-shake",
@@ -1875,7 +3088,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "cross-shake.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/cross-shake.zip",
+        "size": 366184,
+        "sha256": "3e0368ab363834dc8772716a93457d45200dfa3069ec4a3ab274b4e2586ee821"
+      }
     },
     {
       "id": "flash-shake",
@@ -1883,7 +3102,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "flash-shake.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/flash-shake.zip",
+        "size": 393004,
+        "sha256": "b90817bce2f4496b9d37d90cd1b984662e9fb855bcf804d0cc634ddab186414e"
+      }
     },
     {
       "id": "flashy-lift-in",
@@ -1891,7 +3116,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "flashy-lift-in.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/flashy-lift-in.zip",
+        "size": 401075,
+        "sha256": "977fdf47a6c83881bcbca736165eac0fd5f2026675cfd80f439dc2f7bd4777ea"
+      }
     },
     {
       "id": "fairys-comet",
@@ -1899,7 +3130,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "fairys-comet.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/fairys-comet.zip",
+        "size": 1240031,
+        "sha256": "8a41ef160e2847b9ebd9e214525840a656cbc8b39cd8ced257e9d4777877bd70"
+      }
     },
     {
       "id": "anime-frame",
@@ -1907,7 +3144,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "anime-frame.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/anime-frame.zip",
+        "size": 393853,
+        "sha256": "a086b0d37014b8c31626dc013f8af14e0674d4fd83a53d8db85b2fc14e2d048c"
+      }
     },
     {
       "id": "jelly-i",
@@ -1915,7 +3158,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "jelly-i.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/jelly-i.zip",
+        "size": 295499,
+        "sha256": "3d87d6bdce66422f195c403be78c2adfed1eee1b65d64a00214f1c445465124c"
+      }
     },
     {
       "id": "smoke",
@@ -1923,7 +3172,13 @@
       "type": "motion-out",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "smoke.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/smoke.zip",
+        "size": 334259,
+        "sha256": "a5ef469a76037b43b86677b0389084a65547a7b13fc873ef3bef6290d491e5a3"
+      }
     },
     {
       "id": "flash-in",
@@ -1931,7 +3186,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "flash-in.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/flash-in.zip",
+        "size": 337698,
+        "sha256": "aa77945166416da1d8d6e2c058c0d8a66f766e75ced7e4fb0d182a32dbd0d85f"
+      }
     },
     {
       "id": "swoosh",
@@ -1939,7 +3200,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "swoosh.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/swoosh.zip",
+        "size": 355250,
+        "sha256": "6b40df131fe862d85914a946de2b0e4e983d258cb57f2d89e7e1c01110b3a245"
+      }
     },
     {
       "id": "angle-2",
@@ -1947,7 +3214,13 @@
       "type": "motion-combo",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "angle-2.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/angle-2.zip",
+        "size": 223397,
+        "sha256": "282a03c12d3ea8638a96624a24668cd9b0cdeaa148fa04dc56c3cd1aadb0068e"
+      }
     },
     {
       "id": "waltzer-1",
@@ -1955,7 +3228,13 @@
       "type": "motion-combo",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "waltzer-1.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/waltzer-1.zip",
+        "size": 243452,
+        "sha256": "a9f4551bbe69b9d2838fca5c01886f2d92ba9ca73c445492c4cb5a5b09eaf611"
+      }
     },
     {
       "id": "pink-gel-swirl",
@@ -1964,6 +3243,12 @@
       "version": 3,
       "status": "active",
       "listed": true,
+      "package": {
+        "file": "pink-gel-swirl.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/pink-gel-swirl.zip",
+        "size": 3255713,
+        "sha256": "56ac903bb78527f6441bfc9708f2e20a77d7942c628c4044f8f5fac68169a57a"
+      },
       "transition": {
         "duration": {
           "value": 2000001,
@@ -1978,7 +3263,13 @@
       "type": "motion-combo",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "flash-enlargement-i.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/flash-enlargement-i.zip",
+        "size": 443105,
+        "sha256": "2c2d22b7d67601fdf8766a084d712073d35c5a4ede8573744fca94c7dba848d4"
+      }
     },
     {
       "id": "horizontal-blur",
@@ -1986,7 +3277,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "horizontal-blur.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/horizontal-blur.zip",
+        "size": 286813,
+        "sha256": "5c41f316c78945fd776e593edfb82a30a273e23732fd23776286c8304c3a084e"
+      }
     },
     {
       "id": "dark-tremors",
@@ -1994,7 +3291,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "dark-tremors.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/dark-tremors.zip",
+        "size": 793494,
+        "sha256": "22b779e360e8c1cae492c134728aef08c1c2d7d3568c264fe1a62aa3efd5a279"
+      }
     },
     {
       "id": "turbulence",
@@ -2002,7 +3305,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "turbulence.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/turbulence.zip",
+        "size": 1783765,
+        "sha256": "19d048589180b5077bfe98e98bfe3fb995dcedf8522894b03c6f9116196c8307"
+      }
     },
     {
       "id": "turbulence-ii",
@@ -2010,7 +3319,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "turbulence-ii.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/turbulence-ii.zip",
+        "size": 1093759,
+        "sha256": "993dc4a348d855ddd71b68d7c179b8599f5050ac7465b206055e1dfb400f1acc"
+      }
     },
     {
       "id": "elastic-zoom",
@@ -2018,7 +3333,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "elastic-zoom.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/elastic-zoom.zip",
+        "size": 401872,
+        "sha256": "6dbae599d6b2cd41468610a862b2c4d26c78c5f332584fb2c2dee6c2ed39770c"
+      }
     },
     {
       "id": "magicking-out",
@@ -2026,7 +3347,13 @@
       "type": "motion-out",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "magicking-out.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/magicking-out.zip",
+        "size": 6249125,
+        "sha256": "235dd8550e4bfe2aba9349b96947f6be540456b5e30f75509db48d6aef822ed6"
+      }
     },
     {
       "id": "blurry-quake",
@@ -2034,7 +3361,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "blurry-quake.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/blurry-quake.zip",
+        "size": 358097,
+        "sha256": "e307a4696ebe922918ba3748959e8661719c98bcf3aed09bfe6f67b7f5bb72eb"
+      }
     },
     {
       "id": "dragon-thunder",
@@ -2042,7 +3375,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "dragon-thunder.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/dragon-thunder.zip",
+        "size": 4867848,
+        "sha256": "48fed28aa6280335ae2cd10d3508e8f9718dc94fdd0613987adcba6e864beec8"
+      }
     },
     {
       "id": "retro-fade-in-2",
@@ -2050,7 +3389,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "retro-fade-in-2.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/retro-fade-in-2.zip",
+        "size": 1629304,
+        "sha256": "432f2c2fdfa8af17067dc71fd427df90f234782823dae7e7f7397438375a45c5"
+      }
     },
     {
       "id": "unblur-zoom-out",
@@ -2058,7 +3403,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "unblur-zoom-out.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/unblur-zoom-out.zip",
+        "size": 378038,
+        "sha256": "6fa8e167ee14b455db55d93697d3583e5a58795908d572608e2186ce6ba281fd"
+      }
     },
     {
       "id": "snowstorm-zoom",
@@ -2066,7 +3417,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "snowstorm-zoom.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/snowstorm-zoom.zip",
+        "size": 4035355,
+        "sha256": "ff38026170c007f7ca015015425c0dd106f4459ccd57a3e7068554e78053dee2"
+      }
     },
     {
       "id": "wave-shake",
@@ -2074,7 +3431,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "wave-shake.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/wave-shake.zip",
+        "size": 656958,
+        "sha256": "ae4345d9f36cc816adcf231950159ec51826aac4fe27dc1054c07d536b1b5ee8"
+      }
     },
     {
       "id": "resonant-diffusion",
@@ -2082,7 +3445,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "resonant-diffusion.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/resonant-diffusion.zip",
+        "size": 799792,
+        "sha256": "17edef1dd6f1979b3f96db9dcf07a5ed0b5b412dcc468cc3dac3576fa56b1baa"
+      }
     },
     {
       "id": "sudden-impact",
@@ -2090,7 +3459,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "sudden-impact.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/sudden-impact.zip",
+        "size": 1016993,
+        "sha256": "0cf01ee980b78f18128b45a4da6a4aa075aaec991a58a4adbb4edbec080d17c9"
+      }
     },
     {
       "id": "recolor-spread",
@@ -2098,7 +3473,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "recolor-spread.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/recolor-spread.zip",
+        "size": 668700,
+        "sha256": "7ff3c83c58afbd209ecbb65fa3f994a2ffe53ff1cefb6b3b57a32553cbce7869"
+      }
     },
     {
       "id": "radial-shrink-left",
@@ -2106,7 +3487,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "radial-shrink-left.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/radial-shrink-left.zip",
+        "size": 496010,
+        "sha256": "b050c5794cacabd8400cc233b6c5a9fb7b331bc19481d6bb651a2dfd7261ea4b"
+      }
     },
     {
       "id": "eroding-in",
@@ -2114,7 +3501,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "eroding-in.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/eroding-in.zip",
+        "size": 434928,
+        "sha256": "2da133bd6d5d044eb29c3b9539813662636b10263bbb86abe64554199ad0ff0a"
+      }
     },
     {
       "id": "square-mesh",
@@ -2122,7 +3515,13 @@
       "type": "motion-out",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "square-mesh.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/square-mesh.zip",
+        "size": 1837943,
+        "sha256": "45d88b0c16833a5a40b58948f67c91ee675ab082b19e8da556d6e5db63515fa2"
+      }
     },
     {
       "id": "cross-close",
@@ -2130,7 +3529,13 @@
       "type": "motion-out",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "cross-close.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/cross-close.zip",
+        "size": 245923,
+        "sha256": "f23858549489aacf93b92fe10279225db09679ecd7d74c2229fbf611e6a9f6a2"
+      }
     },
     {
       "id": "shake-slide",
@@ -2138,7 +3543,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "shake-slide.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/shake-slide.zip",
+        "size": 369100,
+        "sha256": "a2f16641244d78ad4f177ae880b5916f10d8f4cfd26367de1bb856570bd0dd5e"
+      }
     },
     {
       "id": "paddling",
@@ -2146,7 +3557,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "paddling.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/paddling.zip",
+        "size": 392462,
+        "sha256": "9a424bd3b5980790b67fbaa86e6a254019f0af70063db821cbde072c9afc651e"
+      }
     },
     {
       "id": "side-slide",
@@ -2154,7 +3571,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "side-slide.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/side-slide.zip",
+        "size": 367080,
+        "sha256": "fa53a46e986ebf0c7521af09c2ba1a00e7644542397e40923af98e6e7b122f59"
+      }
     },
     {
       "id": "click-open",
@@ -2162,7 +3585,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "click-open.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/click-open.zip",
+        "size": 583635,
+        "sha256": "691205a121be4e855ec2dd29eacbaa21b23b29d1351aefb994388e7088001d46"
+      }
     },
     {
       "id": "loading-timer",
@@ -2170,7 +3599,13 @@
       "type": "motion-in",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "loading-timer.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/loading-timer.zip",
+        "size": 702445,
+        "sha256": "e4d02ab88835d07a928b96d32b7ae1591b8bc7a2226426e1d3ca7e6e02153d7c"
+      }
     },
     {
       "id": "blurry-opening",
@@ -2178,7 +3613,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "blurry-opening.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/blurry-opening.zip",
+        "size": 296300,
+        "sha256": "809675c47df42c0deb35063e3a22383c084618bdf235519fe71488247d5f95d5"
+      }
     },
     {
       "id": "flash-twist",
@@ -2186,7 +3627,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "flash-twist.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/flash-twist.zip",
+        "size": 1089599,
+        "sha256": "92586a34053f6861787285c076aa1684a88a45b43d54afb3bbfd8042c8f36929"
+      }
     },
     {
       "id": "sticky-note",
@@ -2194,7 +3641,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "sticky-note.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/sticky-note.zip",
+        "size": 366214,
+        "sha256": "f308c3d14628e93c8ce5ac189fe51a420e47fe834c41bcc8d94654de48a8c1c7"
+      }
     },
     {
       "id": "puzzle",
@@ -2202,7 +3655,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "puzzle.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/puzzle.zip",
+        "size": 456517,
+        "sha256": "344089859a41e448c8d366ec8f9663202ace4f2a5ffc04bfcd5048ec1a481bd9"
+      }
     },
     {
       "id": "tesseract",
@@ -2210,7 +3669,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "tesseract.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/tesseract.zip",
+        "size": 423580,
+        "sha256": "e2953d5ba42fcca49fd9efd9a799e81a5a8835a80c65228fdb0e4824a3a04cd8"
+      }
     },
     {
       "id": "spin-and-unblur",
@@ -2218,7 +3683,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "spin-and-unblur.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/spin-and-unblur.zip",
+        "size": 741680,
+        "sha256": "2fcfdd6fbf9758a5687c826f6b7b446a5ee9f1972283f24fd43bd9e6782fe203"
+      }
     },
     {
       "id": "brighten-skin",
@@ -2226,7 +3697,13 @@
       "type": "filter",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "brighten-skin.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/brighten-skin.zip",
+        "size": 329359,
+        "sha256": "3dd83d7a10044794cada547a0153d77282b146b43090e18e2dcf0219e296d427"
+      }
     },
     {
       "id": "brighten-portrait",
@@ -2234,7 +3711,13 @@
       "type": "filter",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "brighten-portrait.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/brighten-portrait.zip",
+        "size": 328788,
+        "sha256": "864d09a9def684141e96969f841e428093021dedbd825ef49a37d386d1df0079"
+      }
     },
     {
       "id": "cube-reformatted",
@@ -2242,7 +3725,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "cube-reformatted.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/cube-reformatted.zip",
+        "size": 507293,
+        "sha256": "3af59e11568dac0c38064035789609867a183a9d5b103798e4408bcefa64fa92"
+      }
     },
     {
       "id": "clear-transparency",
@@ -2250,7 +3739,13 @@
       "type": "filter",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "clear-transparency.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/clear-transparency.zip",
+        "size": 3687529,
+        "sha256": "0d5744b660ad12b65277f26fa91a90fbdf114f6c2f701500544d77d486a62487"
+      }
     },
     {
       "id": "skin-rejuvenation",
@@ -2258,7 +3753,13 @@
       "type": "filter",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "skin-rejuvenation.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/skin-rejuvenation.zip",
+        "size": 3691901,
+        "sha256": "6a6a85d2e541aea346f1a55aa063be6d928ce158623998ff1785f5fb71096fb7"
+      }
     },
     {
       "id": "smooth-skin",
@@ -2266,7 +3767,13 @@
       "type": "filter",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "smooth-skin.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/smooth-skin.zip",
+        "size": 1147087,
+        "sha256": "2bc14891a9634c429b69082737065de27a34492e6aff66dde1a336af8d616053"
+      }
     },
     {
       "id": "stagger-out",
@@ -2274,7 +3781,13 @@
       "type": "motion-out",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "stagger-out.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/stagger-out.zip",
+        "size": 558597,
+        "sha256": "5fa08dfd490035be433c3eb38a8f8d9dd0852717f20a13e59045a16fc25b79bb"
+      }
     },
     {
       "id": "warm-ivory",
@@ -2282,7 +3795,13 @@
       "type": "filter",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "warm-ivory.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/warm-ivory.zip",
+        "size": 826759,
+        "sha256": "e4cfc38382d98bb563ed49781b77f2107f3fc5956843e7746993057c1923451d"
+      }
     },
     {
       "id": "walnut",
@@ -2290,7 +3809,13 @@
       "type": "filter",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "walnut.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/walnut.zip",
+        "size": 789496,
+        "sha256": "f80173acf49debfd3ecc2f4dd011083e4179006e28989745fc22fc42b0b5de4a"
+      }
     },
     {
       "id": "warm-honey",
@@ -2298,7 +3823,13 @@
       "type": "filter",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "warm-honey.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/warm-honey.zip",
+        "size": 847828,
+        "sha256": "20fdd1d324d7c0feca3043dd1d465be2de0f63a9d834036695b4b0385d400d07"
+      }
     },
     {
       "id": "almond",
@@ -2306,7 +3837,13 @@
       "type": "filter",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "almond.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/almond.zip",
+        "size": 789928,
+        "sha256": "ee1246eccbbf546475bb52a6bcf49c922d208cf9853509ebff84ccf73f0446ef"
+      }
     },
     {
       "id": "warm-yellow",
@@ -2314,7 +3851,13 @@
       "type": "filter",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "warm-yellow.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/warm-yellow.zip",
+        "size": 704861,
+        "sha256": "094f4e7b73eeeee2422412765e7ee7ecf7b4c27307c32712a8abca587f261e77"
+      }
     },
     {
       "id": "pink-white",
@@ -2322,7 +3865,13 @@
       "type": "filter",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "pink-white.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/pink-white.zip",
+        "size": 878877,
+        "sha256": "2e969dd6c10543f556e35ba2f95f7d44382d8f93607d7e6e75ba1f4f03d41cf1"
+      }
     },
     {
       "id": "matte-wheat",
@@ -2330,7 +3879,13 @@
       "type": "filter",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "matte-wheat.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/matte-wheat.zip",
+        "size": 873293,
+        "sha256": "7a0c043f510d198680980b67c0619a3ff78fb510d14d127d83304db9c7d08a31"
+      }
     },
     {
       "id": "bronzer",
@@ -2338,7 +3893,13 @@
       "type": "filter",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "bronzer.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/bronzer.zip",
+        "size": 969923,
+        "sha256": "5a895e9d0cd359f5816901c03356fb1a60b206cdd0c114d35542011a69b81ce5"
+      }
     },
     {
       "id": "bronze",
@@ -2346,7 +3907,13 @@
       "type": "filter",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "bronze.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/bronze.zip",
+        "size": 911832,
+        "sha256": "d547e42e422193fbdb333d98012ed6f743d8fcacda04ffbdcc03bd8fed10addf"
+      }
     },
     {
       "id": "snapshots",
@@ -2354,7 +3921,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "snapshots.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/snapshots.zip",
+        "size": 505093,
+        "sha256": "6f6fa8425383ea0c7fe815fe6928e865441b386995aca36b5d7651aee20fc932"
+      }
     },
     {
       "id": "white-teeth",
@@ -2362,7 +3935,13 @@
       "type": "filter",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "white-teeth.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/white-teeth.zip",
+        "size": 6678393,
+        "sha256": "16b4645ecb5a51e0f05c5b363c1905900c96346560e40769399cf3dbab21461e"
+      }
     },
     {
       "id": "white-teeth-2",
@@ -2370,7 +3949,13 @@
       "type": "filter",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "white-teeth-2.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/white-teeth-2.zip",
+        "size": 6678611,
+        "sha256": "82427835bbfbcfa37f9026b8cdacff9ba14660df5359a127547bcc36dab54721"
+      }
     },
     {
       "id": "solid-color-stroke",
@@ -2378,7 +3963,13 @@
       "type": "stroke",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "solid-color-stroke.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/solid-color-stroke.zip",
+        "size": 110176,
+        "sha256": "64a0a1df1f8ea85cc635a4c328109edb877712c0bc21e410bcb1c1a8dc4944fb"
+      }
     },
     {
       "id": "luminescence",
@@ -2386,7 +3977,13 @@
       "type": "stroke",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "luminescence.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/luminescence.zip",
+        "size": 121085,
+        "sha256": "f403c56e8fbbcba3f7a94bca8456a7960a8db9003397319cfb3794beda7c154c"
+      }
     },
     {
       "id": "straight-cut-stroke",
@@ -2394,7 +3991,13 @@
       "type": "stroke",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "straight-cut-stroke.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/straight-cut-stroke.zip",
+        "size": 109843,
+        "sha256": "763497625423be05f38f8009f79eb8ac3588442ffc3e19643c2006b70669c258"
+      }
     },
     {
       "id": "dotted-stroke",
@@ -2402,7 +4005,13 @@
       "type": "stroke",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "dotted-stroke.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/dotted-stroke.zip",
+        "size": 114144,
+        "sha256": "ab104d6e2b727845e94324d3a88630ac8e80d4b6b42e184b86d6f6fb42479adf"
+      }
     },
     {
       "id": "hand-drawn-stroke",
@@ -2410,7 +4019,13 @@
       "type": "stroke",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-drawn-stroke.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-drawn-stroke.zip",
+        "size": 315061,
+        "sha256": "71f372e47611751ab7aeb2f096b9d3f897bb92a4fdaad498758a1361f84a660f"
+      }
     },
     {
       "id": "paper-stroke",
@@ -2418,7 +4033,13 @@
       "type": "stroke",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "paper-stroke.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/paper-stroke.zip",
+        "size": 1919721,
+        "sha256": "ec07a44f00f3f47bfb49ea5ed3041ea3c868ab413404c106747d7f7785f9c445"
+      }
     },
     {
       "id": "offset-stroke",
@@ -2426,7 +4047,13 @@
       "type": "stroke",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "offset-stroke.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/offset-stroke.zip",
+        "size": 101477,
+        "sha256": "1356ef144115b426770d0f5735f9656605b0d314b55459c0da66e1f651ba601f"
+      }
     },
     {
       "id": "hand-paint-in",
@@ -2434,7 +4061,13 @@
       "type": "motion-in",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-paint-in.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-paint-in.zip",
+        "size": 1008872,
+        "sha256": "1162badad86a972dbd809f94d8374ee1a55f23d7c74a391ee97eed8a1ad26064"
+      }
     },
     {
       "id": "hand-paint-in-vertical",
@@ -2442,7 +4075,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-paint-in-vertical.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-paint-in-vertical.zip",
+        "size": 998201,
+        "sha256": "c235e570ba545627b6c2336cc7e8ef443b100c569c24c1e8e2009ddabf7b79d9"
+      }
     },
     {
       "id": "hand-paint-in-diagonal-down",
@@ -2450,7 +4089,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-paint-in-diagonal-down.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-paint-in-diagonal-down.zip",
+        "size": 1018639,
+        "sha256": "f7ec219879da4d50db754f931ab5c2a3f15573f4bffe4c10c890486c87d63306"
+      }
     },
     {
       "id": "hand-paint-in-diagonal-up",
@@ -2458,7 +4103,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-paint-in-diagonal-up.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-paint-in-diagonal-up.zip",
+        "size": 1011545,
+        "sha256": "a21017cdfc1d43f59df8d0625f29df0392509cb6b60cd9398dbbd6170dd10173"
+      }
     },
     {
       "id": "hand-paint-in-diagonal-zigzag",
@@ -2466,7 +4117,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-paint-in-diagonal-zigzag.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-paint-in-diagonal-zigzag.zip",
+        "size": 1004052,
+        "sha256": "a315c196dfc4a2d2cb886825ec8ed38e03171850076a278fe0aef46843ecee34"
+      }
     },
     {
       "id": "hand-place-in",
@@ -2474,7 +4131,13 @@
       "type": "motion-in",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-place-in.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-place-in.zip",
+        "size": 706625,
+        "sha256": "2c4ef7d21ae40ab5baca9ed18e17d1787b3014bbb5da2aab58903a2a1ba1c7e0"
+      }
     },
     {
       "id": "hand-push-in",
@@ -2482,7 +4145,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-push-in.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-push-in.zip",
+        "size": 684609,
+        "sha256": "0bf90ef02bc68c17efe52d59d19bb0fdabe91777856d5ae1a44ca1b24e9f4daf"
+      }
     },
     {
       "id": "hand-push-in-left",
@@ -2490,7 +4159,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-push-in-left.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-push-in-left.zip",
+        "size": 721104,
+        "sha256": "fc2329f8f58866db0c1af471292049b317875ba1225c2125ea3968cd6fa5038e"
+      }
     },
     {
       "id": "hand-push-in-right",
@@ -2498,7 +4173,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-push-in-right.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-push-in-right.zip",
+        "size": 726633,
+        "sha256": "3380549ee180ba788e80019272870cbf448a8ba7fc3ad9f097bf9b09acde0c07"
+      }
     },
     {
       "id": "hand-push-in-top",
@@ -2506,7 +4187,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-push-in-top.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-push-in-top.zip",
+        "size": 684275,
+        "sha256": "ffadc5ea1b45b4973ce98ee936ae23ea26c0cffb09e9497690739d4bbbce636b"
+      }
     },
     {
       "id": "hand-push-in-bottom",
@@ -2514,7 +4201,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-push-in-bottom.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-push-in-bottom.zip",
+        "size": 684693,
+        "sha256": "d1b71fffc451c58dede7781bc22fb6a55a5b0a4aa0e262ac68f9a788e8698be8"
+      }
     },
     {
       "id": "hand-push-in-top-left",
@@ -2522,7 +4215,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-push-in-top-left.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-push-in-top-left.zip",
+        "size": 664206,
+        "sha256": "c05e9179ae97365306a8a5268ce83df220d0a67fbc093f9cc74c334596fbb8c2"
+      }
     },
     {
       "id": "hand-push-in-top-right",
@@ -2530,7 +4229,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-push-in-top-right.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-push-in-top-right.zip",
+        "size": 694311,
+        "sha256": "f56346a073d22affd03f77e3029b9cd1e7063aaf16f6da8d5ea1aaad559d2cb6"
+      }
     },
     {
       "id": "hand-push-in-bottom-left",
@@ -2538,7 +4243,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-push-in-bottom-left.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-push-in-bottom-left.zip",
+        "size": 689621,
+        "sha256": "e9fb22ab226a862c44715607f40af3dfd68cae89daa63bd3eef79e767ca6e925"
+      }
     },
     {
       "id": "hand-push-in-bottom-right",
@@ -2546,7 +4257,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-push-in-bottom-right.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-push-in-bottom-right.zip",
+        "size": 670103,
+        "sha256": "5529c9c5fc23a2cbf311c9d2780233f470a0d4cf5c40e5b99b5e30f6041cbab8"
+      }
     },
     {
       "id": "hand-push-out",
@@ -2554,7 +4271,13 @@
       "type": "motion-out",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-push-out.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-push-out.zip",
+        "size": 699545,
+        "sha256": "4c588041fc965be6d341b84a056292b890e474c7703bed076514eab9a503e9e5"
+      }
     },
     {
       "id": "hand-push-out-left",
@@ -2562,7 +4285,13 @@
       "type": "motion-out",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-push-out-left.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-push-out-left.zip",
+        "size": 764345,
+        "sha256": "e62bec51a44a2bb05be1b7a12258f69d7ca3edbd3cc94211da4f93f1aadbcfcf"
+      }
     },
     {
       "id": "hand-push-out-right",
@@ -2570,7 +4299,13 @@
       "type": "motion-out",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-push-out-right.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-push-out-right.zip",
+        "size": 786649,
+        "sha256": "85e06493b6988f8b6665c3af7400d616932f7ce8e19a34cc22c446767923e68d"
+      }
     },
     {
       "id": "hand-push-out-top",
@@ -2578,7 +4313,13 @@
       "type": "motion-out",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-push-out-top.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-push-out-top.zip",
+        "size": 705198,
+        "sha256": "6ef16e08d239518b0c07f380273dd18563b636ba17810a6831f670651690d05f"
+      }
     },
     {
       "id": "hand-push-out-bottom",
@@ -2586,7 +4327,13 @@
       "type": "motion-out",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-push-out-bottom.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-push-out-bottom.zip",
+        "size": 699629,
+        "sha256": "492329a4703dac7e9bbc6f46b2d97eb455ba3a638c907ffd62f98238e4392e49"
+      }
     },
     {
       "id": "hand-push-out-top-left",
@@ -2594,7 +4341,13 @@
       "type": "motion-out",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-push-out-top-left.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-push-out-top-left.zip",
+        "size": 698094,
+        "sha256": "515ac52d3b6ba091791f53fc796c0d4e2cfc037d8b35700f8e5f8b831f2e177a"
+      }
     },
     {
       "id": "hand-push-out-top-right",
@@ -2602,7 +4355,13 @@
       "type": "motion-out",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-push-out-top-right.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-push-out-top-right.zip",
+        "size": 689688,
+        "sha256": "aa4a0eacbd633a552cecf3dee8b64753c73e304732657dc4ab85e4137a0dd3dd"
+      }
     },
     {
       "id": "hand-push-out-bottom-left",
@@ -2610,7 +4369,13 @@
       "type": "motion-out",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-push-out-bottom-left.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-push-out-bottom-left.zip",
+        "size": 700281,
+        "sha256": "87ed3e359cd706cfca60b0886f42b45f812fe3e8b67ee6717c29ec111b695e1d"
+      }
     },
     {
       "id": "hand-push-out-bottom-right",
@@ -2618,7 +4383,13 @@
       "type": "motion-out",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-push-out-bottom-right.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-push-out-bottom-right.zip",
+        "size": 694787,
+        "sha256": "c5fea95c5828735f39109b6de9b184bda2f64dfd0789e9f1f4d8bfb6fdd35815"
+      }
     },
     {
       "id": "hand-pull-in",
@@ -2626,7 +4397,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-pull-in.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-pull-in.zip",
+        "size": 699333,
+        "sha256": "c1f461829ba44069c40f82b2cd167ff12828eece039e4b0b05f566216e16a396"
+      }
     },
     {
       "id": "hand-pull-in-left",
@@ -2634,7 +4411,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-pull-in-left.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-pull-in-left.zip",
+        "size": 739050,
+        "sha256": "1a08887cb072e3641e65c80a844d5c1e5301022cc7772b74828b0d4111cc2de9"
+      }
     },
     {
       "id": "hand-pull-in-right",
@@ -2642,7 +4425,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-pull-in-right.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-pull-in-right.zip",
+        "size": 762786,
+        "sha256": "b89d5dceb924a64560fd163ad0f6e2b576e0c362c5e1691e55ea9280282a263a"
+      }
     },
     {
       "id": "hand-pull-in-top",
@@ -2650,7 +4439,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-pull-in-top.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-pull-in-top.zip",
+        "size": 709732,
+        "sha256": "5c65c3ac2d677248ae86aea3b3fda8e619e60663e3d88a52e69b6f3b77a16802"
+      }
     },
     {
       "id": "hand-pull-in-bottom",
@@ -2658,7 +4453,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-pull-in-bottom.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-pull-in-bottom.zip",
+        "size": 699417,
+        "sha256": "5ccf2f9eae190269731f7c9f22d5bca6f04947bd91b24be109490eba856dc3b1"
+      }
     },
     {
       "id": "hand-pull-in-top-left",
@@ -2666,7 +4467,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-pull-in-top-left.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-pull-in-top-left.zip",
+        "size": 703917,
+        "sha256": "b2f8c0d2fc393c3d0b6ac352ac33823feac59e2c41a49e73d441cdc66e32b614"
+      }
     },
     {
       "id": "hand-pull-in-top-right",
@@ -2674,7 +4481,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-pull-in-top-right.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-pull-in-top-right.zip",
+        "size": 695045,
+        "sha256": "27df35f3ec3532576e545e7dfa8e849c72e1d22f1e820ea3afcced4a99d05002"
+      }
     },
     {
       "id": "hand-pull-in-bottom-left",
@@ -2682,7 +4495,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-pull-in-bottom-left.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-pull-in-bottom-left.zip",
+        "size": 704196,
+        "sha256": "49cac1f60a2343c5d6dc20a382774371a5ce1a1ba2c8c37a4bb4f5cd4d66e159"
+      }
     },
     {
       "id": "hand-pull-in-bottom-right",
@@ -2690,7 +4509,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-pull-in-bottom-right.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-pull-in-bottom-right.zip",
+        "size": 701667,
+        "sha256": "d407006513acfdd06b431085051df108979fb15a2462faf4778fbb03b6f9c9c5"
+      }
     },
     {
       "id": "hand-pull-out",
@@ -2698,7 +4523,13 @@
       "type": "motion-out",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-pull-out.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-pull-out.zip",
+        "size": 712587,
+        "sha256": "0e72474c3e1b8e2f5e8cabc0c09e29ca34da4e34eef2393444b979b53cf4d10b"
+      }
     },
     {
       "id": "hand-pull-out-left",
@@ -2706,7 +4537,13 @@
       "type": "motion-out",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-pull-out-left.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-pull-out-left.zip",
+        "size": 754237,
+        "sha256": "f621fbc167e78f8300ff30f4810b663a380689d33f82369a0464f39621b3a6f1"
+      }
     },
     {
       "id": "hand-pull-out-right",
@@ -2714,7 +4551,13 @@
       "type": "motion-out",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-pull-out-right.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-pull-out-right.zip",
+        "size": 756315,
+        "sha256": "f39a5833cae7a5fe673b25cff274494b17d9f69cfa1aad0610a1dcc239782009"
+      }
     },
     {
       "id": "hand-pull-out-top",
@@ -2722,7 +4565,13 @@
       "type": "motion-out",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-pull-out-top.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-pull-out-top.zip",
+        "size": 712679,
+        "sha256": "ffe576c88d14119b3218d8df4a2efb924622ece312af59fe89c5f48b774945c6"
+      }
     },
     {
       "id": "hand-pull-out-bottom",
@@ -2730,7 +4579,13 @@
       "type": "motion-out",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-pull-out-bottom.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-pull-out-bottom.zip",
+        "size": 712671,
+        "sha256": "0ffa820a32179e5bbadfe75882e5ba469d7b8cfacd17c7c76c469fac9fb24bf6"
+      }
     },
     {
       "id": "hand-pull-out-top-left",
@@ -2738,7 +4593,13 @@
       "type": "motion-out",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-pull-out-top-left.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-pull-out-top-left.zip",
+        "size": 686088,
+        "sha256": "80cf90a3aa91b189e2ea67694fe714167e1826c0d57289133693df99fc9a19cf"
+      }
     },
     {
       "id": "hand-pull-out-top-right",
@@ -2746,7 +4607,13 @@
       "type": "motion-out",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-pull-out-top-right.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-pull-out-top-right.zip",
+        "size": 719565,
+        "sha256": "04b217be09f317ccd4674b38252da38c52d14c98d648ded8561e1d5a109a3e08"
+      }
     },
     {
       "id": "hand-pull-out-bottom-left",
@@ -2754,7 +4621,13 @@
       "type": "motion-out",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-pull-out-bottom-left.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-pull-out-bottom-left.zip",
+        "size": 716130,
+        "sha256": "7c56359b6b78833655709fea097b6bd3c5db8f129f9b3ced27150fdbdedd0d49"
+      }
     },
     {
       "id": "hand-pull-out-bottom-right",
@@ -2762,7 +4635,13 @@
       "type": "motion-out",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-pull-out-bottom-right.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-pull-out-bottom-right.zip",
+        "size": 687052,
+        "sha256": "01a1dd7cce0975ec1d7d63224589d429ebcbe646dadc5506d11d09a1e9eb4fc5"
+      }
     },
     {
       "id": "hand-paint-in-place",
@@ -2770,7 +4649,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-paint-in-place.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-paint-in-place.zip",
+        "size": 1302993,
+        "sha256": "006732bb6270c089bd5a4090e31e9025199500036ac843d3c98c4db353ffc8fc"
+      }
     },
     {
       "id": "hand-paint-in-place-vertical-bottom",
@@ -2778,7 +4663,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-paint-in-place-vertical-bottom.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-paint-in-place-vertical-bottom.zip",
+        "size": 1145621,
+        "sha256": "02ee7b5ba05635beee8ec6ce2507cf9c8f476fd9c21ce3d9ec658b64e549ec5d"
+      }
     },
     {
       "id": "hand-place-in-top",
@@ -2786,7 +4677,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-place-in-top.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-place-in-top.zip",
+        "size": 706652,
+        "sha256": "38817afec890e14e1ef1c202435ebda1a4c6107c5f2e51b2f526073438c995ed"
+      }
     },
     {
       "id": "hand-paint-in-place-horizontal-bottom",
@@ -2794,7 +4691,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-paint-in-place-horizontal-bottom.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-paint-in-place-horizontal-bottom.zip",
+        "size": 1208257,
+        "sha256": "6b542531882dc5ccae902fdc46517094e95dd58d19c1d01e838a52a14f7a6a93"
+      }
     },
     {
       "id": "hand-paint-in-place-diagonal-down",
@@ -2802,7 +4705,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-paint-in-place-diagonal-down.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-paint-in-place-diagonal-down.zip",
+        "size": 1215934,
+        "sha256": "1cde04bfc9cf877bbadb34043e4740d42a4b0199d0ef2e9bbcbdd33bf50a1b28"
+      }
     },
     {
       "id": "hand-paint-in-place-diagonal-up",
@@ -2810,7 +4719,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-paint-in-place-diagonal-up.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-paint-in-place-diagonal-up.zip",
+        "size": 1202150,
+        "sha256": "3831d65bf1912cc4c1bb8ab242f78a9bd69d0769e7cc0fcd316a0eddaabb3dbc"
+      }
     },
     {
       "id": "hand-paint-in-place-diagonal-zigzag",
@@ -2818,7 +4733,13 @@
       "type": "motion-in",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hand-paint-in-place-diagonal-zigzag.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hand-paint-in-place-diagonal-zigzag.zip",
+        "size": 1182015,
+        "sha256": "f9dc0f5de357bb9b3361d43faf807dbb0e4b7de3eee917f2304b177beb540d48"
+      }
     },
     {
       "id": "normal",
@@ -2826,7 +4747,13 @@
       "type": "blend",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "normal.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/normal.zip",
+        "size": 477406,
+        "sha256": "2aa39dca1634ea1148b2ef8d2a35c8ecdd32c369b71e949e9e3bbb2933b355a8"
+      }
     },
     {
       "id": "multiply",
@@ -2834,7 +4761,13 @@
       "type": "blend",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "multiply.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/multiply.zip",
+        "size": 390623,
+        "sha256": "e7cffa597783dd809b983142dec79f1ec2870cf50c20630651fdca5dae16d05f"
+      }
     },
     {
       "id": "screen",
@@ -2842,7 +4775,13 @@
       "type": "blend",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "screen.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/screen.zip",
+        "size": 269873,
+        "sha256": "137be1b36b67bda4f2a304ec6f45675f33f6b3970506bcd3e58dc678ecb587a7"
+      }
     },
     {
       "id": "overlay",
@@ -2850,7 +4789,13 @@
       "type": "blend",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "overlay.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/overlay.zip",
+        "size": 435472,
+        "sha256": "491abee690564647849b3e1bd5f66195498412fc96dd84197844b299e15e940c"
+      }
     },
     {
       "id": "darken",
@@ -2858,7 +4803,13 @@
       "type": "blend",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "darken.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/darken.zip",
+        "size": 348785,
+        "sha256": "17d99c1817e8b946fd8f306d4685cee03d19fa6a8d4239a992d3b56c0c2a4cb4"
+      }
     },
     {
       "id": "lighten",
@@ -2866,7 +4817,13 @@
       "type": "blend",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "lighten.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/lighten.zip",
+        "size": 299624,
+        "sha256": "49f7b0b1584624cd0a91df82dda832a26adf3f7a1d912c5cdd1d8bf2ae7fa65b"
+      }
     },
     {
       "id": "soft-light",
@@ -2874,7 +4831,13 @@
       "type": "blend",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "soft-light.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/soft-light.zip",
+        "size": 436041,
+        "sha256": "d41f0a42110c37f306e492da7852e30edd0ad827f6d68a7f77d204596ab4924a"
+      }
     },
     {
       "id": "hard-light",
@@ -2882,7 +4845,13 @@
       "type": "blend",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "hard-light.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/hard-light.zip",
+        "size": 452626,
+        "sha256": "35b5d411b7eaaeb693f5f06df3e1251dac74773043749262f8995284b8e64a42"
+      }
     },
     {
       "id": "color-burn",
@@ -2890,7 +4859,13 @@
       "type": "blend",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "color-burn.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/color-burn.zip",
+        "size": 450343,
+        "sha256": "bf1fad2619b102b17c31da3515f94b338b0cfcbeb6cc97d4c3e6c5452961e237"
+      }
     },
     {
       "id": "color-dodge",
@@ -2898,7 +4873,13 @@
       "type": "blend",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "color-dodge.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/color-dodge.zip",
+        "size": 282000,
+        "sha256": "a3c7fc8db30e33b17d30827c2ab963bd4bc30b91e78d903ea4f13854231f03d6"
+      }
     },
     {
       "id": "linear-burn",
@@ -2906,7 +4887,13 @@
       "type": "blend",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "linear-burn.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/linear-burn.zip",
+        "size": 465061,
+        "sha256": "13e1cc8304196dcdd9be42422f2a95e0682791007b9692e14672d33a0e5aab70"
+      }
     },
     {
       "id": "auto-removal-01",
@@ -2914,7 +4901,13 @@
       "type": "background",
       "version": 3,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "auto-removal-01.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/auto-removal-01.zip",
+        "size": 877679,
+        "sha256": "df3ff6052ef09c34fc7df3ee7459e31b6b4eb8ed986c364ade5b6aeca3ee9ba5"
+      }
     },
     {
       "id": "object-removal-02",
@@ -2922,7 +4915,13 @@
       "type": "background",
       "version": 2,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "object-removal-02.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/object-removal-02.zip",
+        "size": 607934,
+        "sha256": "32c99d27081cb0ca14ea879521c999e587192034ab59762c12c91289d5c5d346"
+      }
     },
     {
       "id": "vc-chipmunk",
@@ -2930,7 +4929,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-chipmunk.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-chipmunk.zip",
+        "size": 3826,
+        "sha256": "7c9d1c8d30ffc82babba32bdca2995f3e14aa343cdb362da5f758a4fee46f012"
+      }
     },
     {
       "id": "vc-deep",
@@ -2938,7 +4943,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-deep.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-deep.zip",
+        "size": 3795,
+        "sha256": "07cd5f624f28b16460832449ee7269784b4d58670d6e23795362f82c811c6a0b"
+      }
     },
     {
       "id": "vc-high",
@@ -2946,7 +4957,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-high.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-high.zip",
+        "size": 3819,
+        "sha256": "0efd64d65d714448aed6fe557f750d2f1931cabb1e93f478de57f4600290897b"
+      }
     },
     {
       "id": "vc-low",
@@ -2954,7 +4971,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-low.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-low.zip",
+        "size": 3784,
+        "sha256": "ad1697447b0a963a00c4490c973cb7e1a536c0a8c5a1f1751893c312bed21281"
+      }
     },
     {
       "id": "vc-megaphone",
@@ -2962,7 +4985,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-megaphone.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-megaphone.zip",
+        "size": 4029,
+        "sha256": "1baf95720e211c218d434f2450ea3f93f282f654990f96ed8ecf93bbbfd0ad94"
+      }
     },
     {
       "id": "vc-echo",
@@ -2970,7 +4999,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-echo.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-echo.zip",
+        "size": 4243,
+        "sha256": "aadfe99729f9bd594dd3da28213ca297b14c9af8a3ed55ed9138627492e8762f"
+      }
     },
     {
       "id": "vc-tremble",
@@ -2978,7 +5013,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-tremble.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-tremble.zip",
+        "size": 3624,
+        "sha256": "b47133a4285fba16e91536b706779e4eae7a708e4fb3e782925077d6e117ed1f"
+      }
     },
     {
       "id": "vc-distorted",
@@ -2986,7 +5027,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-distorted.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-distorted.zip",
+        "size": 3881,
+        "sha256": "4e31fba62da0839c09a89668e0387c37c0fd5575529320c292c6fb20f597c10a"
+      }
     },
     {
       "id": "vc-mic-hog",
@@ -2994,7 +5041,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-mic-hog.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-mic-hog.zip",
+        "size": 4170,
+        "sha256": "c81b7621778648301086e5f20730e0cfe43be09c7334ac517d58b6fbd0c27652"
+      }
     },
     {
       "id": "vc-bass-boost",
@@ -3002,7 +5055,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-bass-boost.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-bass-boost.zip",
+        "size": 3614,
+        "sha256": "263e45dbcca9ba2a68fbc4d074de66a71d3736b68aa43f2ec3e2b3bdf9ac24e4"
+      }
     },
     {
       "id": "vc-phonograph",
@@ -3010,7 +5069,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-phonograph.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-phonograph.zip",
+        "size": 4061,
+        "sha256": "fcda27dad19e1ca138a0cb10f058c5cb5c4746e5a33c29e1b52bd2ae161ba752"
+      }
     },
     {
       "id": "vc-church",
@@ -3018,7 +5083,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-church.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-church.zip",
+        "size": 4385,
+        "sha256": "d4990dfc7bebf7bf1df455a5332035b2fdd79d160bab8f9c75924ce730464e17"
+      }
     },
     {
       "id": "vc-helium",
@@ -3026,7 +5097,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-helium.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-helium.zip",
+        "size": 3952,
+        "sha256": "0b8e27548e633eb7574305556c957b979a05f1ca7ff93063077992078b4f7e47"
+      }
     },
     {
       "id": "vc-radio-announcer",
@@ -3034,7 +5111,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-radio-announcer.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-radio-announcer.zip",
+        "size": 3969,
+        "sha256": "1958a420ab88938c0555eb31f376e2fc7a7b07b7e9b05cdc92a7fb72410d37d2"
+      }
     },
     {
       "id": "vc-cave",
@@ -3042,7 +5125,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-cave.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-cave.zip",
+        "size": 4537,
+        "sha256": "c16d56437104c2257242574e68dc1901ed070330729bac597404952ae1b4a92e"
+      }
     },
     {
       "id": "vc-reverb",
@@ -3050,7 +5139,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-reverb.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-reverb.zip",
+        "size": 4607,
+        "sha256": "0c27634dd6779b0fa3bf79b4bd0a196f9660476c6e2901855a0d59a7c7966bca"
+      }
     },
     {
       "id": "vc-super-reverb",
@@ -3058,7 +5153,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-super-reverb.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-super-reverb.zip",
+        "size": 4560,
+        "sha256": "94d78b753e128d14ab2f614daf95894a082309f0b6e15c7ed326c62ae0af3fc5"
+      }
     },
     {
       "id": "vc-underwater",
@@ -3066,7 +5167,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-underwater.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-underwater.zip",
+        "size": 3878,
+        "sha256": "c25432a6ee91f16430c9f1e4a4518825cbc4c31794925b86e57989707d5b4120"
+      }
     },
     {
       "id": "vc-studio-mic",
@@ -3074,7 +5181,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-studio-mic.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-studio-mic.zip",
+        "size": 4583,
+        "sha256": "5bd9d026f2d7173c8ae0d828e1a6f4b4305858f2251e67a8148080d7deb7b63d"
+      }
     },
     {
       "id": "vc-electronic",
@@ -3082,7 +5195,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-electronic.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-electronic.zip",
+        "size": 4648,
+        "sha256": "8c4683779a61569f6b624adbfa96efcfe25084286ab4c6962ad9871c9b85dea3"
+      }
     },
     {
       "id": "vc-magnetic",
@@ -3090,7 +5209,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-magnetic.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-magnetic.zip",
+        "size": 4032,
+        "sha256": "246fe8287dcb5a74beafd71d6443ae85d135a1c4392d42c23bbd7c694f39ff87"
+      }
     },
     {
       "id": "vc-teenager",
@@ -3098,7 +5223,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-teenager.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-teenager.zip",
+        "size": 3991,
+        "sha256": "e5c39696243d6a0340d7b44c26454cfea4cde8d3038e8ba1d8d322bf06570f40"
+      }
     },
     {
       "id": "vc-sweet",
@@ -3106,7 +5237,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-sweet.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-sweet.zip",
+        "size": 4029,
+        "sha256": "4894e24a1a154f0db57694faa9ba0ac911cebc157cac30f2b6b94ccd25c7f3ea"
+      }
     },
     {
       "id": "vc-energetic",
@@ -3114,7 +5251,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-energetic.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-energetic.zip",
+        "size": 4104,
+        "sha256": "d5f20fac24a86ab307004a8eef6727f490a871478b43dfcc978e4ce6110daaed"
+      }
     },
     {
       "id": "vc-intercom",
@@ -3122,7 +5265,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-intercom.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-intercom.zip",
+        "size": 3597,
+        "sha256": "557ef1d17b6f4b473f3c64bae643789d1bbe61275521fb8a3e362c356f882dbd"
+      }
     },
     {
       "id": "vc-big-house",
@@ -3130,7 +5279,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-big-house.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-big-house.zip",
+        "size": 4549,
+        "sha256": "6c52d18114bb389b8bd92d7144eb2355163ac98c34db715cc683a5a8c516d2fa"
+      }
     },
     {
       "id": "vc-mermaid",
@@ -3138,7 +5293,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-mermaid.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-mermaid.zip",
+        "size": 4591,
+        "sha256": "697d13ba2e27bfa1c701d62fd428bc49537e31d572420a3052776f3551261df9"
+      }
     },
     {
       "id": "vc-distorted-electron",
@@ -3146,7 +5307,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-distorted-electron.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-distorted-electron.zip",
+        "size": 4249,
+        "sha256": "e43e5a94ee9c6b3d4c9bc07812f813d2cca9a1523373b06d98cc9b428a54743e"
+      }
     },
     {
       "id": "vc-losing-sanity",
@@ -3154,7 +5321,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-losing-sanity.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-losing-sanity.zip",
+        "size": 3610,
+        "sha256": "b99e67c0e67f79c85b22bb1ffe3379c9e5d11dadeff1d14b096b82b1476192e1"
+      }
     },
     {
       "id": "vc-echoey",
@@ -3162,7 +5335,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-echoey.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-echoey.zip",
+        "size": 4306,
+        "sha256": "370df98e31bcf8026ba86b578d3f669831c7eed7f7c3a6d7c4eb34597dd7d2ba"
+      }
     },
     {
       "id": "vc-deep-2",
@@ -3170,7 +5349,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-deep-2.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-deep-2.zip",
+        "size": 4628,
+        "sha256": "5d6d4a112886f4bc1327f1a1598082da1a766f4f80e3e284a6f252e4d1268921"
+      }
     },
     {
       "id": "vc-echo-plus",
@@ -3178,7 +5363,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-echo-plus.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-echo-plus.zip",
+        "size": 4397,
+        "sha256": "be1e246c57c8e6c026e2cff303124b6c9a570d67cc9ca39973482db17f5d482b"
+      }
     },
     {
       "id": "vc-time-machine",
@@ -3186,7 +5377,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-time-machine.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-time-machine.zip",
+        "size": 3845,
+        "sha256": "4eb66976895f16df052d12562643b827fbdb6dea6878efd4d3ebf9a0627a4235"
+      }
     },
     {
       "id": "vc-super-bass",
@@ -3194,7 +5391,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-super-bass.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-super-bass.zip",
+        "size": 3903,
+        "sha256": "777635ee1b7798b3b3110ee060dcaeb1ff0ed31ddbeb2be014078241819727c9"
+      }
     },
     {
       "id": "vc-memories",
@@ -3202,7 +5405,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-memories.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-memories.zip",
+        "size": 4175,
+        "sha256": "13cfa25896e42e0e508e689f150a01c06ab01542f3e9fdf3dc85135bc35c8e33"
+      }
     },
     {
       "id": "vc-sonic-destructor",
@@ -3210,7 +5419,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-sonic-destructor.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-sonic-destructor.zip",
+        "size": 3481,
+        "sha256": "bccbb09ad774a334ad37aa72cc45085f78c7fd1d76d2232eddab0c0fedab7d9f"
+      }
     },
     {
       "id": "vc-echo-ii",
@@ -3218,7 +5433,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-echo-ii.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-echo-ii.zip",
+        "size": 4604,
+        "sha256": "99911fa977191282e483673e5d84a7b0dafc906d2f61f20ca4cdd2363744ba4b"
+      }
     },
     {
       "id": "vc-full-voice",
@@ -3226,7 +5447,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-full-voice.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-full-voice.zip",
+        "size": 3448,
+        "sha256": "6e5866122425e9e76148565cf74208f9964b42c86530d985ca330436525fa525"
+      }
     },
     {
       "id": "vc-rap-attitude",
@@ -3234,7 +5461,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-rap-attitude.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-rap-attitude.zip",
+        "size": 4535,
+        "sha256": "0ee4d4d8c228e61a6b24797c2586d03e4e70cd09b872e159cf9067b8922e0c2d"
+      }
     },
     {
       "id": "vc-radiant-echo",
@@ -3242,7 +5475,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-radiant-echo.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-radiant-echo.zip",
+        "size": 4849,
+        "sha256": "958933957562fbbee0a627f4c5d78260db93478a4a8c737a8b339c14a701fc05"
+      }
     },
     {
       "id": "vc-alien-distortion",
@@ -3250,7 +5489,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-alien-distortion.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-alien-distortion.zip",
+        "size": 4510,
+        "sha256": "9d07f6add2e741d402a0b02ee38ebf0f212fb6664da3d4f18794309213fa3519"
+      }
     },
     {
       "id": "vc-bahh",
@@ -3258,7 +5503,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-bahh.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-bahh.zip",
+        "size": 4256,
+        "sha256": "758e819a0395fdbba942df164da3f94e7d5377d2e5759c4d7e7645d91ee9445f"
+      }
     },
     {
       "id": "vc-vinnie",
@@ -3266,7 +5517,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-vinnie.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-vinnie.zip",
+        "size": 4080,
+        "sha256": "30035787553420305e67fda1c913b7502f313521f57801d5bbef24de42fbc8fd"
+      }
     },
     {
       "id": "vc-broken-mic",
@@ -3274,7 +5531,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-broken-mic.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-broken-mic.zip",
+        "size": 3471,
+        "sha256": "2a52ec1fa8a2400a03db3c52e745c2f7b4e09d9fd17320dd64bbcb35e511da70"
+      }
     },
     {
       "id": "vc-guardian-doll",
@@ -3282,7 +5545,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-guardian-doll.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-guardian-doll.zip",
+        "size": 4310,
+        "sha256": "5357e4a6a5375eedad3e5244d00894a3e7552dba6a77c7fe44d82d62aa258fca"
+      }
     },
     {
       "id": "vc-infinite-echoes",
@@ -3290,7 +5559,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-infinite-echoes.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-infinite-echoes.zip",
+        "size": 4332,
+        "sha256": "46563b2aafc796b1d50ce13b09e98b7ee43efa3527088787dcb03e9ed03f42ec"
+      }
     },
     {
       "id": "vc-tweeting",
@@ -3298,7 +5573,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-tweeting.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-tweeting.zip",
+        "size": 4028,
+        "sha256": "25f4596a779c59c16aadabf3577615b0c2e61f2c4d19d9e34866e66415b3104c"
+      }
     },
     {
       "id": "vc-hamsters",
@@ -3306,7 +5587,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-hamsters.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-hamsters.zip",
+        "size": 4496,
+        "sha256": "030862c22b3aedab2220e040eb8deaf99ddbad3542ab0a2844ff11780bb6fa4b"
+      }
     },
     {
       "id": "vc-drift",
@@ -3314,7 +5601,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-drift.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-drift.zip",
+        "size": 4458,
+        "sha256": "bf6c46b2e0dd7c0054af294760f6e3e137657c1ccb0a0006dbbab9cf51c3c5c4"
+      }
     },
     {
       "id": "vc-mic-echo",
@@ -3322,7 +5615,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-mic-echo.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-mic-echo.zip",
+        "size": 4384,
+        "sha256": "74861e8ec36a74c5bfd87fc766e397032ac4b39fdb9796b12c591f9e3c452ea1"
+      }
     },
     {
       "id": "vc-ecko",
@@ -3330,7 +5629,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-ecko.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-ecko.zip",
+        "size": 5106,
+        "sha256": "c7c8e93b1dc9570fafa9ef19960309d6c5519ca6a05421b81f49c865e2fd1e4a"
+      }
     },
     {
       "id": "vc-voice-crisper",
@@ -3338,7 +5643,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-voice-crisper.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-voice-crisper.zip",
+        "size": 3867,
+        "sha256": "ca60c79a4b5309afe8430682d18f85d020692708b80727a501eed781c8583de6"
+      }
     },
     {
       "id": "vc-crystal-clear",
@@ -3346,7 +5657,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-crystal-clear.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-crystal-clear.zip",
+        "size": 3996,
+        "sha256": "c8c29a69d223f2adabf6ce6ad4c61951e193451e6bf3a224c0ce82ef591d75c3"
+      }
     },
     {
       "id": "vc-voice-focus",
@@ -3354,7 +5671,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-voice-focus.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-voice-focus.zip",
+        "size": 4007,
+        "sha256": "a61574907a783d9bcefd62390cf0f8c4af341f6febce2dc7010485d4e2c10bb5"
+      }
     },
     {
       "id": "vc-fuller-voice",
@@ -3362,7 +5685,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-fuller-voice.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-fuller-voice.zip",
+        "size": 3972,
+        "sha256": "dcf3005c69da7da7491638ef8f76b309e38ebf93426e1c10f41c023631c7e28d"
+      }
     },
     {
       "id": "vc-bar-performance",
@@ -3370,7 +5699,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-bar-performance.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-bar-performance.zip",
+        "size": 4549,
+        "sha256": "f2574a7a73d58473d5249ff9cf05c03b59b5019cea39e07de69a54be5473520d"
+      }
     },
     {
       "id": "vc-sound-widener",
@@ -3378,7 +5713,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-sound-widener.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-sound-widener.zip",
+        "size": 4552,
+        "sha256": "f071d7da802da0836e3a1f7b1e8a12553d26a3e3e60c6aeacd911ec47d677995"
+      }
     },
     {
       "id": "vc-demonized",
@@ -3386,7 +5727,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-demonized.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-demonized.zip",
+        "size": 4180,
+        "sha256": "6ae3429f547fb14e8cebf668caaef01567fbba984041db6703840af9fd02c3d7"
+      }
     },
     {
       "id": "vc-flashback",
@@ -3394,7 +5741,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-flashback.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-flashback.zip",
+        "size": 4476,
+        "sha256": "1800dd6cc1bf5afc2c7433d1fbc412ff25debb7bdf6fe2a7556062fab5a016fa"
+      }
     },
     {
       "id": "vc-bad-mic",
@@ -3402,7 +5755,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-bad-mic.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-bad-mic.zip",
+        "size": 3388,
+        "sha256": "0cbfd9b7db2410564fccd67b0a10a56880f8b0aeb75ebf73eebe0814ff3ca5b7"
+      }
     },
     {
       "id": "vc-evil-spirit",
@@ -3410,7 +5769,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-evil-spirit.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-evil-spirit.zip",
+        "size": 4555,
+        "sha256": "4904022e1fca471c2b0efb54cb7b641b52f4eef6ec5729524da81842fa8d1e94"
+      }
     },
     {
       "id": "vc-sinister-twist",
@@ -3418,7 +5783,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-sinister-twist.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-sinister-twist.zip",
+        "size": 4182,
+        "sha256": "a369325ac1eaa36eac0a7a0771d5984faa3366b1f21f1a3de7bb1de10dc7f0e2"
+      }
     },
     {
       "id": "vc-alien-distorter",
@@ -3426,7 +5797,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-alien-distorter.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-alien-distorter.zip",
+        "size": 4107,
+        "sha256": "7b85440adff2e0b5d7297d792429b81c2bfb86c2d4ceeed5687dd1fd05a2dc65"
+      }
     },
     {
       "id": "vc-metallic-hell",
@@ -3434,7 +5811,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-metallic-hell.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-metallic-hell.zip",
+        "size": 4522,
+        "sha256": "0d89979841faf40b15e6d3ebe93ed4f932a6814b784e759dd8173683d181141d"
+      }
     },
     {
       "id": "vc-air-light",
@@ -3442,7 +5825,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-air-light.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-air-light.zip",
+        "size": 4519,
+        "sha256": "15658debba37c75aadfd347638f1217ede5f5dfa344bc229ad3aea76847a768b"
+      }
     },
     {
       "id": "vc-practice-room",
@@ -3450,7 +5839,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-practice-room.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-practice-room.zip",
+        "size": 4420,
+        "sha256": "ded07116892c703c67568a0fc8f936405aa4f4f3ba925d1de69d32a035846e95"
+      }
     },
     {
       "id": "vc-live-stage",
@@ -3458,7 +5853,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-live-stage.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-live-stage.zip",
+        "size": 4569,
+        "sha256": "68892f3dcea0009d3ef5d117a027196af3ded7d7ec9695b3eaa52b78b4bcad55"
+      }
     },
     {
       "id": "vc-heavy-synth-droid",
@@ -3466,7 +5867,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-heavy-synth-droid.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-heavy-synth-droid.zip",
+        "size": 4189,
+        "sha256": "a44ef25e7faaae62a0ca7b4a409f0205337f6b8979a7706b3100e2ace25df5fc"
+      }
     },
     {
       "id": "vc-deep-and-clear",
@@ -3474,7 +5881,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-deep-and-clear.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-deep-and-clear.zip",
+        "size": 4432,
+        "sha256": "612efe98ea65cb67266b5328443246548e348bca1de116d5cb9a119faf944f39"
+      }
     },
     {
       "id": "vc-rider-helmet",
@@ -3482,7 +5895,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-rider-helmet.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-rider-helmet.zip",
+        "size": 4430,
+        "sha256": "9e4df32c2b82a1156ea676c310d113c0c59db154c69ec8e0bf3f7d5e7779450a"
+      }
     },
     {
       "id": "vc-emergency",
@@ -3490,7 +5909,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-emergency.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-emergency.zip",
+        "size": 4121,
+        "sha256": "51b7ef55889ccc47308fa5593c79cca7f4dea64abe19b2d479fffaf3c329309f"
+      }
     },
     {
       "id": "vc-deep-mic",
@@ -3498,7 +5923,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-deep-mic.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-deep-mic.zip",
+        "size": 4120,
+        "sha256": "1d2e7ec48c8b9a40333bd65ccf5bebf9987cb32882fab6b2a6fc934f7440fa1f"
+      }
     },
     {
       "id": "vc-mischievous-elf",
@@ -3506,7 +5937,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-mischievous-elf.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-mischievous-elf.zip",
+        "size": 4116,
+        "sha256": "b97838b7b4b30e3d7730e2c256d9044bb5f3b97d362feb1a698da1ed86e7b947"
+      }
     },
     {
       "id": "vc-echo-siren",
@@ -3514,7 +5951,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-echo-siren.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-echo-siren.zip",
+        "size": 4421,
+        "sha256": "29fb9725b2b7772111a6c1038637e2a94c05761877e1bb4556baa7ccaed56925"
+      }
     },
     {
       "id": "vc-signal-glitch",
@@ -3522,7 +5965,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-signal-glitch.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-signal-glitch.zip",
+        "size": 3837,
+        "sha256": "36bdd0665288d71057ea8e850c4823c1959c4119827c3fe138c3a2c53e9b9765"
+      }
     },
     {
       "id": "vc-chime-echo",
@@ -3530,7 +5979,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-chime-echo.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-chime-echo.zip",
+        "size": 5160,
+        "sha256": "116cce24d1fb75aa3383878cab725cbb0d0d274be75c5c62fcb4bc2a900ca2ad"
+      }
     },
     {
       "id": "vc-fire-beast",
@@ -3538,7 +5993,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-fire-beast.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-fire-beast.zip",
+        "size": 4750,
+        "sha256": "da6f42554c0a9023357622e27bef2454d02b001352de171231c0076aa5810611"
+      }
     },
     {
       "id": "vc-echo-giant",
@@ -3546,7 +6007,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-echo-giant.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-echo-giant.zip",
+        "size": 4648,
+        "sha256": "40e2e6a66e2be73b4b8db6d7cd787f6acf822320db5925d773545029f54265b9"
+      }
     },
     {
       "id": "vc-shadow-ai",
@@ -3554,7 +6021,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-shadow-ai.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-shadow-ai.zip",
+        "size": 4714,
+        "sha256": "96873cd879ffa2d7905af63574c267a4c7fbba3d28eb6b4c66beecd08c0f8fd0"
+      }
     },
     {
       "id": "vc-cyber-mermaid",
@@ -3562,7 +6035,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-cyber-mermaid.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-cyber-mermaid.zip",
+        "size": 4168,
+        "sha256": "800fd85bd672abad7c8cda612c5eb49a5b0cc5e033955fdd1dc99a718c140e82"
+      }
     },
     {
       "id": "vc-hive-mind",
@@ -3570,7 +6049,13 @@
       "type": "voice-changer",
       "version": 1,
       "status": "active",
-      "listed": true
+      "listed": true,
+      "package": {
+        "file": "vc-hive-mind.zip",
+        "url": "https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/vc-hive-mind.zip",
+        "size": 4565,
+        "sha256": "d294483bf19e25c9f9276fc954c6f32c788182ece03fdc10e88947e1d9c1a002"
+      }
     }
   ]
 }
