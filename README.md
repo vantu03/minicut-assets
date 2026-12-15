@@ -14,14 +14,22 @@ assets/
 │               ├── thumbnail.png        # (or thumbnail.jpeg)
 │               ├── preview.gif          # (optional, or preview.png)
 │               └── package.zip          # effects.json + assets/ (+ runtime files)
-└── stickers/
+├── stickers/
+│   ├── manifest.json
+│   └── packages/
+│       └── <id>/
+│           └── <version>/
+│               ├── thumbnail.png        # (or thumbnail.jpeg)
+│               ├── preview.gif          # (optional, or preview.png)
+│               └── package.zip          # sticker.json + assets/ (+ runtime files)
+└── shapes/
     ├── manifest.json
     └── packages/
         └── <id>/
             └── <version>/
                 ├── thumbnail.png        # (or thumbnail.jpeg)
                 ├── preview.gif          # (optional, or preview.png)
-                └── package.zip          # sticker.json + assets/ (+ runtime files)
+                └── package.zip          # shape.json + optional assets/
 ```
 
 ## Endpoints
@@ -38,3 +46,9 @@ assets/
   - Thumbnail: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/stickers/packages/<id>/<version>/thumbnail.png`
   - Preview: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/stickers/packages/<id>/<version>/preview.gif`
   - Package ZIP: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/stickers/packages/<id>/<version>/package.zip`
+- **Shapes manifest (JSON):**
+  https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/shapes/manifest.json
+- **Per-shape files (resolved relative to `assets/shapes/manifest.json`):**
+  - Thumbnail: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/shapes/packages/<id>/<version>/thumbnail.png`
+  - Preview: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/shapes/packages/<id>/<version>/preview.gif`
+  - Package ZIP: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/shapes/packages/<id>/<version>/package.zip`

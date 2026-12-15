@@ -1,0 +1,330 @@
+{
+  "version": "1.0",
+  "shapes": [
+    {
+      "id": "rectangle",
+      "name": "Rectangle",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/rectangle/1/thumbnail.png",
+      "package": {
+        "path": "packages/rectangle/1/package.zip",
+        "size": 560,
+        "sha256": "937e4843e18dcfaf016d99a1b001ecedb7234c8a57ff940d137993ebe21c9c88"
+      }
+    },
+    {
+      "id": "rounded-rect",
+      "name": "Rounded",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/rounded-rect/1/thumbnail.png",
+      "package": {
+        "path": "packages/rounded-rect/1/package.zip",
+        "size": 670,
+        "sha256": "c4d3d488dae411e3103535fcae3798c6c459a37567d745fb17104e3f36229fb0"
+      }
+    },
+    {
+      "id": "pill",
+      "name": "Pill",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/pill/1/thumbnail.png",
+      "package": {
+        "path": "packages/pill/1/package.zip",
+        "size": 652,
+        "sha256": "a3cc32eb8822909a329e74aebaccf659cf1c13acb6b793e942fefbf513df9c7c"
+      }
+    },
+    {
+      "id": "ellipse",
+      "name": "Circle",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/ellipse/1/thumbnail.png",
+      "package": {
+        "path": "packages/ellipse/1/package.zip",
+        "size": 636,
+        "sha256": "95b9d76abaeaef5166871571e5cb3d392106d8624ef112f41e5de8db08754b1a"
+      }
+    },
+    {
+      "id": "ring",
+      "name": "Ring",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/ring/1/thumbnail.png",
+      "package": {
+        "path": "packages/ring/1/package.zip",
+        "size": 618,
+        "sha256": "444089e6fdc20083d87bacdd00ada669996ec9d5c1eeb8cf6844d4be5321cf59"
+      }
+    },
+    {
+      "id": "triangle",
+      "name": "Triangle",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/triangle/1/thumbnail.png",
+      "package": {
+        "path": "packages/triangle/1/package.zip",
+        "size": 561,
+        "sha256": "f471cb9c33e736770036fa2355e621920d42c5b5998e5a8136ecb9538bf02eaa"
+      }
+    },
+    {
+      "id": "diamond",
+      "name": "Diamond",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/diamond/1/thumbnail.png",
+      "package": {
+        "path": "packages/diamond/1/package.zip",
+        "size": 557,
+        "sha256": "d979b1c5acbd34daea273cb2640ec56c7f1a4c11e7f65a04b940e5b85a70f2b4"
+      }
+    },
+    {
+      "id": "pentagon",
+      "name": "Pentagon",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/pentagon/1/thumbnail.png",
+      "package": {
+        "path": "packages/pentagon/1/package.zip",
+        "size": 589,
+        "sha256": "d209f0133df304160c7cb80cf67ac0720d49e6e1224be8c6cfedb529965bc431"
+      }
+    },
+    {
+      "id": "hexagon",
+      "name": "Hexagon",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/hexagon/1/thumbnail.png",
+      "package": {
+        "path": "packages/hexagon/1/package.zip",
+        "size": 579,
+        "sha256": "e72a7d544db43dd825314c73e59cc36bdc755b4067602b161b6c994af7aa400f"
+      }
+    },
+    {
+      "id": "octagon",
+      "name": "Octagon",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/octagon/1/thumbnail.png",
+      "package": {
+        "path": "packages/octagon/1/package.zip",
+        "size": 599,
+        "sha256": "a38b52a94a37e7bf6d7bf53e4c2737d66f88ae7c1ad6a673fe394584f1c133b3"
+      }
+    },
+    {
+      "id": "star",
+      "name": "Star",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/star/1/thumbnail.png",
+      "package": {
+        "path": "packages/star/1/package.zip",
+        "size": 636,
+        "sha256": "83a029973043b60a8adbebb5269cd0d72eb4e3cbe07b457b448170031616f9b8"
+      }
+    },
+    {
+      "id": "sparkle",
+      "name": "Sparkle",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/sparkle/1/thumbnail.png",
+      "package": {
+        "path": "packages/sparkle/1/package.zip",
+        "size": 625,
+        "sha256": "d22739260f622ce0bc6c03f3e853af723afc7481fee12db91a2774ed40962cd3"
+      }
+    },
+    {
+      "id": "badge-burst",
+      "name": "Starburst",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/badge-burst/1/thumbnail.png",
+      "package": {
+        "path": "packages/badge-burst/1/package.zip",
+        "size": 760,
+        "sha256": "6ca8ad8a190818a3feceeee52509947f7c2a2b5b9651e7eed5df6fd6d752f706"
+      }
+    },
+    {
+      "id": "heart",
+      "name": "Heart",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/heart/1/thumbnail.png",
+      "package": {
+        "path": "packages/heart/1/package.zip",
+        "size": 682,
+        "sha256": "cd1b83d048c30e5dbd68c4ffe91f31d49acd0ab5b4c45aca29f442fefe50bbaf"
+      }
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/cloud/1/thumbnail.png",
+      "package": {
+        "path": "packages/cloud/1/package.zip",
+        "size": 702,
+        "sha256": "a2fb6fa81b01a13468ea23db93b6afdc3a5cbe2f99ff6851dd463d05873dcc50"
+      }
+    },
+    {
+      "id": "shield",
+      "name": "Shield",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/shield/1/thumbnail.png",
+      "package": {
+        "path": "packages/shield/1/package.zip",
+        "size": 670,
+        "sha256": "aa7502e4e795dbd1f0efd4602928edb84b19197f851612f0a37405ea573213cc"
+      }
+    },
+    {
+      "id": "speech-bubble",
+      "name": "Speech Bubble",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/speech-bubble/1/thumbnail.png",
+      "package": {
+        "path": "packages/speech-bubble/1/package.zip",
+        "size": 742,
+        "sha256": "6c5636d7df2e3c512849b9b01b6e47cc011786f24c1233a3c7407134432f2116"
+      }
+    },
+    {
+      "id": "ribbon-banner",
+      "name": "Banner",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/ribbon-banner/1/thumbnail.png",
+      "package": {
+        "path": "packages/ribbon-banner/1/package.zip",
+        "size": 581,
+        "sha256": "0dca661324ac218a84b7f40eb44c37490bd2d651dd2e4f5dd9e1b2cef630642c"
+      }
+    },
+    {
+      "id": "plus-cross",
+      "name": "Plus",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/plus-cross/1/thumbnail.png",
+      "package": {
+        "path": "packages/plus-cross/1/package.zip",
+        "size": 622,
+        "sha256": "aa368f4a3b76915a996dcab778fc6c3397f0126ab5ba2381b440f98d4c38e486"
+      }
+    },
+    {
+      "id": "line",
+      "name": "Line",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/line/1/thumbnail.png",
+      "package": {
+        "path": "packages/line/1/package.zip",
+        "size": 517,
+        "sha256": "2ad482568e6c154cc6bd988759812751f98756f5f3587c667c32588731fae480"
+      }
+    },
+    {
+      "id": "arrow",
+      "name": "Arrow",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/arrow/1/thumbnail.png",
+      "package": {
+        "path": "packages/arrow/1/package.zip",
+        "size": 564,
+        "sha256": "aa6fc58dcd56232d4b5a5a393c89b6ac5f70d6e77eca99e84b1b14afa9f144b7"
+      }
+    },
+    {
+      "id": "arrow-double",
+      "name": "Double Arrow",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/arrow-double/1/thumbnail.png",
+      "package": {
+        "path": "packages/arrow-double/1/package.zip",
+        "size": 600,
+        "sha256": "6d61c85d9e8d52fa720809ab9c027d3c2e492ee2eed87fbae5b7f6fb16cf434b"
+      }
+    },
+    {
+      "id": "arrow-block",
+      "name": "Block Arrow",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/arrow-block/1/thumbnail.png",
+      "package": {
+        "path": "packages/arrow-block/1/package.zip",
+        "size": 588,
+        "sha256": "e36b6646ce96e45c41728ff1bf741ddd90491cd95c2b5999e3e802556d9389fa"
+      }
+    },
+    {
+      "id": "frame-corners",
+      "name": "Viewfinder",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/frame-corners/1/thumbnail.png",
+      "package": {
+        "path": "packages/frame-corners/1/package.zip",
+        "size": 636,
+        "sha256": "1de3ddcfacd4c6f5086f309c2b5f4a6cda79c6387007170147fddc76b1916165"
+      }
+    },
+    {
+      "id": "play-badge",
+      "name": "Play Button",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "thumbnail": "packages/play-badge/1/thumbnail.png",
+      "package": {
+        "path": "packages/play-badge/1/package.zip",
+        "size": 728,
+        "sha256": "ec1d1f510cea33a255bc624292d2257bc4471ceb7b45888dcce62d3e7ed01c1e"
+      }
+    }
+  ]
+}
