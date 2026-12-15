@@ -172,13 +172,13 @@
     {
       "id": "cubic-out",
       "name": "Cubic Out",
-      "version": 2,
+      "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "packages/cubic-out/2/thumbnail.png",
-      "preview": "packages/cubic-out/2/preview.png",
+      "thumbnail": "packages/cubic-out/1/thumbnail.png",
+      "preview": "packages/cubic-out/1/preview.png",
       "package": {
-        "path": "packages/cubic-out/2/package.zip",
+        "path": "packages/cubic-out/1/package.zip",
         "size": 505407,
         "sha256": "e0b7387e89467b1b04a98c1ce96082b24fe9608721cfebf49ecefabef7f251e1"
       }
@@ -676,13 +676,13 @@
     {
       "id": "qingrenjie-hudan",
       "name": "qingrenjie-hudan",
-      "version": 2,
+      "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "packages/qingrenjie-hudan/2/thumbnail.png",
-      "preview": "packages/qingrenjie-hudan/2/preview.gif",
+      "thumbnail": "packages/qingrenjie-hudan/1/thumbnail.png",
+      "preview": "packages/qingrenjie-hudan/1/preview.gif",
       "package": {
-        "path": "packages/qingrenjie-hudan/2/package.zip",
+        "path": "packages/qingrenjie-hudan/1/package.zip",
         "size": 354829,
         "sha256": "e7e560dfcb974bca21dbf44251064b7bdc92658fafea6fde31879bf6a3e51e02"
       }
@@ -816,13 +816,13 @@
     {
       "id": "sticker-7233666055439158534",
       "name": "Sticker 7233666055439158534",
-      "version": 2,
+      "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "packages/sticker-7233666055439158534/2/thumbnail.png",
-      "preview": "packages/sticker-7233666055439158534/2/preview.gif",
+      "thumbnail": "packages/sticker-7233666055439158534/1/thumbnail.png",
+      "preview": "packages/sticker-7233666055439158534/1/preview.gif",
       "package": {
-        "path": "packages/sticker-7233666055439158534/2/package.zip",
+        "path": "packages/sticker-7233666055439158534/1/package.zip",
         "size": 319113,
         "sha256": "4acb7a62417e5df133aa7af3493d5f96a6ec9ef582023e2cad760c454ee4b7d8"
       }
@@ -830,13 +830,13 @@
     {
       "id": "sticker-7233684615003720965",
       "name": "Sticker 7233684615003720965",
-      "version": 2,
+      "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "packages/sticker-7233684615003720965/2/thumbnail.png",
-      "preview": "packages/sticker-7233684615003720965/2/preview.gif",
+      "thumbnail": "packages/sticker-7233684615003720965/1/thumbnail.png",
+      "preview": "packages/sticker-7233684615003720965/1/preview.gif",
       "package": {
-        "path": "packages/sticker-7233684615003720965/2/package.zip",
+        "path": "packages/sticker-7233684615003720965/1/package.zip",
         "size": 81920,
         "sha256": "b82b61c86c46673b1225b3ace30200af45bb753b077cc3623a78fdf480753f07"
       }
@@ -844,13 +844,13 @@
     {
       "id": "sticker-7233684620229807366",
       "name": "Sticker 7233684620229807366",
-      "version": 2,
+      "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "packages/sticker-7233684620229807366/2/thumbnail.png",
-      "preview": "packages/sticker-7233684620229807366/2/preview.gif",
+      "thumbnail": "packages/sticker-7233684620229807366/1/thumbnail.png",
+      "preview": "packages/sticker-7233684620229807366/1/preview.gif",
       "package": {
-        "path": "packages/sticker-7233684620229807366/2/package.zip",
+        "path": "packages/sticker-7233684620229807366/1/package.zip",
         "size": 48266,
         "sha256": "93dc72db073ada443eb3f285840372a3d24f9d131414474afe22d11ec18b1909"
       }
@@ -858,13 +858,13 @@
     {
       "id": "sticker-7233684624705129734",
       "name": "Sticker 7233684624705129734",
-      "version": 2,
+      "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "packages/sticker-7233684624705129734/2/thumbnail.png",
-      "preview": "packages/sticker-7233684624705129734/2/preview.gif",
+      "thumbnail": "packages/sticker-7233684624705129734/1/thumbnail.png",
+      "preview": "packages/sticker-7233684624705129734/1/preview.gif",
       "package": {
-        "path": "packages/sticker-7233684624705129734/2/package.zip",
+        "path": "packages/sticker-7233684624705129734/1/package.zip",
         "size": 185919,
         "sha256": "e1afe47bb141ddb49d43bceff01953c60aabf277c9c4e7beb858867a91ffd6de"
       }
@@ -872,13 +872,13 @@
     {
       "id": "sticker-7233769175058042118",
       "name": "Sticker 7233769175058042118",
-      "version": 2,
+      "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "packages/sticker-7233769175058042118/2/thumbnail.png",
-      "preview": "packages/sticker-7233769175058042118/2/preview.gif",
+      "thumbnail": "packages/sticker-7233769175058042118/1/thumbnail.png",
+      "preview": "packages/sticker-7233769175058042118/1/preview.gif",
       "package": {
-        "path": "packages/sticker-7233769175058042118/2/package.zip",
+        "path": "packages/sticker-7233769175058042118/1/package.zip",
         "size": 180589,
         "sha256": "5ce04b7d71b9579d82ca6ed4000076c22fa994d09b293da036c61a938641de19"
       }
@@ -886,13 +886,13 @@
     {
       "id": "sticker-7233769820687191301",
       "name": "Sticker 7233769820687191301",
-      "version": 2,
+      "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "packages/sticker-7233769820687191301/2/thumbnail.png",
-      "preview": "packages/sticker-7233769820687191301/2/preview.gif",
+      "thumbnail": "packages/sticker-7233769820687191301/1/thumbnail.png",
+      "preview": "packages/sticker-7233769820687191301/1/preview.gif",
       "package": {
-        "path": "packages/sticker-7233769820687191301/2/package.zip",
+        "path": "packages/sticker-7233769820687191301/1/package.zip",
         "size": 3387589,
         "sha256": "a720eca7704862625cc8131a45d859ddbd2b62e3113d4e5fea9bb08eef200e95"
       }
@@ -900,13 +900,13 @@
     {
       "id": "sticker-7233770811994279174",
       "name": "Sticker 7233770811994279174",
-      "version": 2,
+      "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "packages/sticker-7233770811994279174/2/thumbnail.png",
-      "preview": "packages/sticker-7233770811994279174/2/preview.gif",
+      "thumbnail": "packages/sticker-7233770811994279174/1/thumbnail.png",
+      "preview": "packages/sticker-7233770811994279174/1/preview.gif",
       "package": {
-        "path": "packages/sticker-7233770811994279174/2/package.zip",
+        "path": "packages/sticker-7233770811994279174/1/package.zip",
         "size": 37445,
         "sha256": "9db9d48666f99f9206e278a777f9eb4fb960bfe31db14b81e3a811de97d0952c"
       }
@@ -914,13 +914,13 @@
     {
       "id": "sticker-7233770882706033925",
       "name": "Sticker 7233770882706033925",
-      "version": 2,
+      "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "packages/sticker-7233770882706033925/2/thumbnail.png",
-      "preview": "packages/sticker-7233770882706033925/2/preview.gif",
+      "thumbnail": "packages/sticker-7233770882706033925/1/thumbnail.png",
+      "preview": "packages/sticker-7233770882706033925/1/preview.gif",
       "package": {
-        "path": "packages/sticker-7233770882706033925/2/package.zip",
+        "path": "packages/sticker-7233770882706033925/1/package.zip",
         "size": 49879,
         "sha256": "815834709b803d8d62ec3761a3935174d92e82bf645f90fbc80561788031a725"
       }
