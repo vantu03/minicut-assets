@@ -1,23 +1,24 @@
 # minicut-assets
 
-Public asset catalogue and release packages for **MiniCut**.
+Public asset catalogue for **MiniCut**.
+
+## Layout
+
+```text
+effects/
+├── manifest.json
+└── <id>/
+    └── <version>/
+        ├── thumbnail.png        # (or thumbnail.jpeg)
+        ├── preview.gif          # (optional, or preview.png)
+        └── package.zip          # effects.json + assets/ (+ runtime files)
+```
 
 ## Endpoints
 
 - **Effects manifest (JSON):**
   https://raw.githubusercontent.com/vantu03/minicut-assets/main/effects/manifest.json
-- **Effect package archive (`<id>.zip`, rooted at `<id>/`):**
-  https://github.com/vantu03/minicut-assets/releases/download/effects-v1.0.0/<id>.zip
-
-## Package Structure
-
-Each `<id>.zip` archive contains a single top-level `<id>/` directory preserving the package layout:
-
-```text
-<id>.zip
-└── <id>/
-    ├── effects.json
-    ├── thumbnail.*
-    ├── preview.*
-    └── assets/...
-```
+- **Per-effect files (resolved relative to `effects/manifest.json`):**
+  - Thumbnail: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/effects/<id>/<version>/thumbnail.png`
+  - Preview: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/effects/<id>/<version>/preview.gif`
+  - Package ZIP: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/effects/<id>/<version>/package.zip`
