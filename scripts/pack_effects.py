@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Build versioned MiniCut effect directories under assets/effects/<id>/<version>/.
+"""Build versioned MiniCut effect directories under assets/effects/packages/<id>/<version>/.
 
 Layout per effect:
-  assets/effects/<id>/<version>/
+  assets/effects/packages/<id>/<version>/
     thumbnail.png | thumbnail.jpeg    (when present in source)
     preview.gif   | preview.png       (when present in source)
     package.zip                       (effects.json + assets/ + runtime files)
@@ -138,12 +138,12 @@ def main() -> int:
             print(f"ERROR: missing package directory: {pkg_dir}", file=sys.stderr)
             return 1
 
-        ver_dir = args.effects_out_dir / effect_id / str(version)
+        ver_dir = args.effects_out_dir / "packages" / effect_id / str(version)
         if ver_dir.exists():
             shutil.rmtree(ver_dir)
         ver_dir.mkdir(parents=True, exist_ok=True)
 
-        rel_prefix = f"{effect_id}/{version}"
+        rel_prefix = f"packages/{effect_id}/{version}"
         thumbnail_rel: str | None = None
         for name in THUMBNAIL_NAMES:
             src_file = pkg_dir / name

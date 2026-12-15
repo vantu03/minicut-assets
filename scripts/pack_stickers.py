@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Build versioned MiniCut sticker directories under assets/stickers/<id>/<version>/.
+"""Build versioned MiniCut sticker directories under assets/stickers/packages/<id>/<version>/.
 
 Layout per sticker:
-  assets/stickers/<id>/<version>/
+  assets/stickers/packages/<id>/<version>/
     thumbnail.png | thumbnail.jpeg    (when present in source)
     preview.gif   | preview.png       (when present in source)
     package.zip                       (sticker.json + assets/ + runtime files)
@@ -138,12 +138,12 @@ def main() -> int:
             print(f"ERROR: missing sticker package directory: {pkg_dir}", file=sys.stderr)
             return 1
 
-        ver_dir = args.stickers_out_dir / sticker_id / str(version)
+        ver_dir = args.stickers_out_dir / "packages" / sticker_id / str(version)
         if ver_dir.exists():
             shutil.rmtree(ver_dir)
         ver_dir.mkdir(parents=True, exist_ok=True)
 
-        rel_prefix = f"{sticker_id}/{version}"
+        rel_prefix = f"packages/{sticker_id}/{version}"
         thumbnail_rel: str | None = None
         for name in THUMBNAIL_NAMES:
             src_file = pkg_dir / name

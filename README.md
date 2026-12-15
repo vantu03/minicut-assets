@@ -8,18 +8,20 @@ Public asset catalogue for **MiniCut**.
 assets/
 ├── effects/
 │   ├── manifest.json
-│   └── <id>/
-│       └── <version>/
-│           ├── thumbnail.png        # (or thumbnail.jpeg)
-│           ├── preview.gif          # (optional, or preview.png)
-│           └── package.zip          # effects.json + assets/ (+ runtime files)
+│   └── packages/
+│       └── <id>/
+│           └── <version>/
+│               ├── thumbnail.png        # (or thumbnail.jpeg)
+│               ├── preview.gif          # (optional, or preview.png)
+│               └── package.zip          # effects.json + assets/ (+ runtime files)
 └── stickers/
     ├── manifest.json
-    └── <id>/
-        └── <version>/
-            ├── thumbnail.png        # (or thumbnail.jpeg)
-            ├── preview.gif          # (optional, or preview.png)
-            └── package.zip          # sticker.json + assets/ (+ runtime files)
+    └── packages/
+        └── <id>/
+            └── <version>/
+                ├── thumbnail.png        # (or thumbnail.jpeg)
+                ├── preview.gif          # (optional, or preview.png)
+                └── package.zip          # sticker.json + assets/ (+ runtime files)
 ```
 
 ## Endpoints
@@ -27,12 +29,12 @@ assets/
 - **Effects manifest (JSON):**
   https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/effects/manifest.json
 - **Per-effect files (resolved relative to `assets/effects/manifest.json`):**
-  - Thumbnail: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/effects/<id>/<version>/thumbnail.png`
-  - Preview: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/effects/<id>/<version>/preview.gif`
-  - Package ZIP: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/effects/<id>/<version>/package.zip`
+  - Thumbnail: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/effects/packages/<id>/<version>/thumbnail.png`
+  - Preview: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/effects/packages/<id>/<version>/preview.gif`
+  - Package ZIP: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/effects/packages/<id>/<version>/package.zip`
 - **Stickers manifest (JSON):**
   https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/stickers/manifest.json
 - **Per-sticker files (resolved relative to `assets/stickers/manifest.json`):**
-  - Thumbnail: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/stickers/<id>/<version>/thumbnail.png`
-  - Preview: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/stickers/<id>/<version>/preview.gif`
-  - Package ZIP: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/stickers/<id>/<version>/package.zip`
+  - Thumbnail: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/stickers/packages/<id>/<version>/thumbnail.png`
+  - Preview: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/stickers/packages/<id>/<version>/preview.gif`
+  - Package ZIP: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/stickers/packages/<id>/<version>/package.zip`

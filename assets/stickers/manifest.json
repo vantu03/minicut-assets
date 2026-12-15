@@ -7,10 +7,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "audio-spectrum-v3/1/thumbnail.png",
-      "preview": "audio-spectrum-v3/1/preview.gif",
+      "thumbnail": "packages/audio-spectrum-v3/1/thumbnail.png",
+      "preview": "packages/audio-spectrum-v3/1/preview.gif",
       "package": {
-        "path": "audio-spectrum-v3/1/package.zip",
+        "path": "packages/audio-spectrum-v3/1/package.zip",
         "size": 218943,
         "sha256": "89e8cbd0af7afbff76eb9a5695d967b88906a8bc3ed0c0c0761d2a429aeb0320"
       }
@@ -21,10 +21,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "awesome-face-svg/1/thumbnail.png",
-      "preview": "awesome-face-svg/1/preview.png",
+      "thumbnail": "packages/awesome-face-svg/1/thumbnail.png",
+      "preview": "packages/awesome-face-svg/1/preview.png",
       "package": {
-        "path": "awesome-face-svg/1/package.zip",
+        "path": "packages/awesome-face-svg/1/package.zip",
         "size": 71669,
         "sha256": "932b5c79b6684c6bd97c3b5b957962806850d0a2c7e8ed323913644cf3d04da3"
       }
@@ -35,10 +35,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "black-friday/1/thumbnail.png",
-      "preview": "black-friday/1/preview.gif",
+      "thumbnail": "packages/black-friday/1/thumbnail.png",
+      "preview": "packages/black-friday/1/preview.gif",
       "package": {
-        "path": "black-friday/1/package.zip",
+        "path": "packages/black-friday/1/package.zip",
         "size": 1100181,
         "sha256": "80d0705cc0e0ecb92a5b89435b47c2b0d1d468518ca663d152611ce6e84f02c9"
       }
@@ -49,10 +49,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "blur/1/thumbnail.png",
-      "preview": "blur/1/preview.png",
+      "thumbnail": "packages/blur/1/thumbnail.png",
+      "preview": "packages/blur/1/preview.png",
       "package": {
-        "path": "blur/1/package.zip",
+        "path": "packages/blur/1/package.zip",
         "size": 46365,
         "sha256": "d59394b24bd8be3359a6328ab0d946cc47c7c8d844bd90d3f5fc51c99ca5e0b1"
       }
@@ -63,10 +63,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "blur-censored-en-dark-censored/1/thumbnail.png",
-      "preview": "blur-censored-en-dark-censored/1/preview.gif",
+      "thumbnail": "packages/blur-censored-en-dark-censored/1/thumbnail.png",
+      "preview": "packages/blur-censored-en-dark-censored/1/preview.gif",
       "package": {
-        "path": "blur-censored-en-dark-censored/1/package.zip",
+        "path": "packages/blur-censored-en-dark-censored/1/package.zip",
         "size": 124331,
         "sha256": "7dc10eec952f8f11acad0382e043e0f01f7d1b89397c0224882f2f3d5e0abcb1"
       }
@@ -77,10 +77,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "blur-censored-stickers-en/1/thumbnail.png",
-      "preview": "blur-censored-stickers-en/1/preview.gif",
+      "thumbnail": "packages/blur-censored-stickers-en/1/thumbnail.png",
+      "preview": "packages/blur-censored-stickers-en/1/preview.gif",
       "package": {
-        "path": "blur-censored-stickers-en/1/package.zip",
+        "path": "packages/blur-censored-stickers-en/1/package.zip",
         "size": 815593,
         "sha256": "f208c9f9d85359a4b580e7566dcd6c5f53e940326fd8c568e38aed5bc50e22e4"
       }
@@ -91,10 +91,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "cambodia-flower-en-sticker-icon/1/thumbnail.png",
-      "preview": "cambodia-flower-en-sticker-icon/1/preview.png",
+      "thumbnail": "packages/cambodia-flower-en-sticker-icon/1/thumbnail.png",
+      "preview": "packages/cambodia-flower-en-sticker-icon/1/preview.png",
       "package": {
-        "path": "cambodia-flower-en-sticker-icon/1/package.zip",
+        "path": "packages/cambodia-flower-en-sticker-icon/1/package.zip",
         "size": 90849,
         "sha256": "c12dfc6ddd8d87d53ecb98e89b4cae2780fe1254b2da94b872db0de028058839"
       }
@@ -105,10 +105,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "cat/1/thumbnail.png",
-      "preview": "cat/1/preview.png",
+      "thumbnail": "packages/cat/1/thumbnail.png",
+      "preview": "packages/cat/1/preview.png",
       "package": {
-        "path": "cat/1/package.zip",
+        "path": "packages/cat/1/package.zip",
         "size": 203578,
         "sha256": "61b8b7cd8483a518ce84435cbe8ed34c5796c91b09d83bb852dc739d81c527ac"
       }
@@ -119,10 +119,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "censor-en-censored/1/thumbnail.png",
-      "preview": "censor-en-censored/1/preview.gif",
+      "thumbnail": "packages/censor-en-censored/1/thumbnail.png",
+      "preview": "packages/censor-en-censored/1/preview.gif",
       "package": {
-        "path": "censor-en-censored/1/package.zip",
+        "path": "packages/censor-en-censored/1/package.zip",
         "size": 297476,
         "sha256": "b62ecbad73ffab55ba5a7baf5522a29b29f0aac7a87fd89a565f94a553dbdd19"
       }
@@ -133,10 +133,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "cherry-blossom-season-en-flower/1/thumbnail.png",
-      "preview": "cherry-blossom-season-en-flower/1/preview.png",
+      "thumbnail": "packages/cherry-blossom-season-en-flower/1/thumbnail.png",
+      "preview": "packages/cherry-blossom-season-en-flower/1/preview.png",
       "package": {
-        "path": "cherry-blossom-season-en-flower/1/package.zip",
+        "path": "packages/cherry-blossom-season-en-flower/1/package.zip",
         "size": 314071,
         "sha256": "e06591bf9aaba7c9cb29aa8e8795f4a47a8ee22ad718fc3e199a9f02f58885c5"
       }
@@ -147,10 +147,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "christmas-cartoon-emoji-snowman-gift-box/1/thumbnail.png",
-      "preview": "christmas-cartoon-emoji-snowman-gift-box/1/preview.png",
+      "thumbnail": "packages/christmas-cartoon-emoji-snowman-gift-box/1/thumbnail.png",
+      "preview": "packages/christmas-cartoon-emoji-snowman-gift-box/1/preview.png",
       "package": {
-        "path": "christmas-cartoon-emoji-snowman-gift-box/1/package.zip",
+        "path": "packages/christmas-cartoon-emoji-snowman-gift-box/1/package.zip",
         "size": 197096,
         "sha256": "b73383e222a993f71781dcd0b1a385955629ca5be5d198fea9293c6ea5494c67"
       }
@@ -161,10 +161,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "christmas-snowman-2/1/thumbnail.png",
-      "preview": "christmas-snowman-2/1/preview.png",
+      "thumbnail": "packages/christmas-snowman-2/1/thumbnail.png",
+      "preview": "packages/christmas-snowman-2/1/preview.png",
       "package": {
-        "path": "christmas-snowman-2/1/package.zip",
+        "path": "packages/christmas-snowman-2/1/package.zip",
         "size": 21984,
         "sha256": "e5b1520a37b64b51bb47f97483464fd5b1c174f1a150c043ecb0a1a61375f7dc"
       }
@@ -175,10 +175,10 @@
       "version": 2,
       "status": "active",
       "listed": true,
-      "thumbnail": "cubic-out/2/thumbnail.png",
-      "preview": "cubic-out/2/preview.png",
+      "thumbnail": "packages/cubic-out/2/thumbnail.png",
+      "preview": "packages/cubic-out/2/preview.png",
       "package": {
-        "path": "cubic-out/2/package.zip",
+        "path": "packages/cubic-out/2/package.zip",
         "size": 505407,
         "sha256": "e0b7387e89467b1b04a98c1ce96082b24fe9608721cfebf49ecefabef7f251e1"
       }
@@ -189,10 +189,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "cute-music-mood-en/1/thumbnail.png",
-      "preview": "cute-music-mood-en/1/preview.gif",
+      "thumbnail": "packages/cute-music-mood-en/1/thumbnail.png",
+      "preview": "packages/cute-music-mood-en/1/preview.gif",
       "package": {
-        "path": "cute-music-mood-en/1/package.zip",
+        "path": "packages/cute-music-mood-en/1/package.zip",
         "size": 37345,
         "sha256": "21a223faaa710061e89c874cacb5fcf5fbe160cd5b96987ab3a5e57aae12f8fe"
       }
@@ -203,10 +203,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "doodle-en-emphasis/1/thumbnail.png",
-      "preview": "doodle-en-emphasis/1/preview.gif",
+      "thumbnail": "packages/doodle-en-emphasis/1/thumbnail.png",
+      "preview": "packages/doodle-en-emphasis/1/preview.gif",
       "package": {
-        "path": "doodle-en-emphasis/1/package.zip",
+        "path": "packages/doodle-en-emphasis/1/package.zip",
         "size": 6359,
         "sha256": "5f522acc729cade7f65629bb10e117f81844f308944b875f30ccc330184da47a"
       }
@@ -217,10 +217,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "dynamic-smug-cat-money/1/thumbnail.png",
-      "preview": "dynamic-smug-cat-money/1/preview.gif",
+      "thumbnail": "packages/dynamic-smug-cat-money/1/thumbnail.png",
+      "preview": "packages/dynamic-smug-cat-money/1/preview.gif",
       "package": {
-        "path": "dynamic-smug-cat-money/1/package.zip",
+        "path": "packages/dynamic-smug-cat-money/1/package.zip",
         "size": 333606,
         "sha256": "2323c0fe0153d5b5d7bb7a478f9c96e5de90f3e0f3e432860eb3086899cfe83f"
       }
@@ -231,10 +231,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "emoji-en-sassy/1/thumbnail.png",
-      "preview": "emoji-en-sassy/1/preview.gif",
+      "thumbnail": "packages/emoji-en-sassy/1/thumbnail.png",
+      "preview": "packages/emoji-en-sassy/1/preview.gif",
       "package": {
-        "path": "emoji-en-sassy/1/package.zip",
+        "path": "packages/emoji-en-sassy/1/package.zip",
         "size": 88162,
         "sha256": "cf38b037cdcad3f3e263f3c3650319842a49eea2583d145635d9b7abeaeac8ce"
       }
@@ -245,10 +245,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "emphasized-en-pointing-arrow/1/thumbnail.png",
-      "preview": "emphasized-en-pointing-arrow/1/preview.gif",
+      "thumbnail": "packages/emphasized-en-pointing-arrow/1/thumbnail.png",
+      "preview": "packages/emphasized-en-pointing-arrow/1/preview.gif",
       "package": {
-        "path": "emphasized-en-pointing-arrow/1/package.zip",
+        "path": "packages/emphasized-en-pointing-arrow/1/package.zip",
         "size": 23950,
         "sha256": "f0ef53d18c94c76be35bbfd7317353e8378d2620fbf632e2d87c3b9775f59aa8"
       }
@@ -259,10 +259,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "face-blocking-en-emoji-peace/1/thumbnail.png",
-      "preview": "face-blocking-en-emoji-peace/1/preview.png",
+      "thumbnail": "packages/face-blocking-en-emoji-peace/1/thumbnail.png",
+      "preview": "packages/face-blocking-en-emoji-peace/1/preview.png",
       "package": {
-        "path": "face-blocking-en-emoji-peace/1/package.zip",
+        "path": "packages/face-blocking-en-emoji-peace/1/package.zip",
         "size": 198610,
         "sha256": "f9ae4ad27be1f185214720c29a3b21ba5aa050a1fdb425150b2895fea993f2a4"
       }
@@ -273,10 +273,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "football-vibes-paper-cut-collage/1/thumbnail.png",
-      "preview": "football-vibes-paper-cut-collage/1/preview.png",
+      "thumbnail": "packages/football-vibes-paper-cut-collage/1/thumbnail.png",
+      "preview": "packages/football-vibes-paper-cut-collage/1/preview.png",
       "package": {
-        "path": "football-vibes-paper-cut-collage/1/package.zip",
+        "path": "packages/football-vibes-paper-cut-collage/1/package.zip",
         "size": 285167,
         "sha256": "27526bc99d24c9e8d2301ad2ef4cd2dcb3cfbc2bc5fa9ddd49d7622f8c69d92f"
       }
@@ -287,10 +287,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "funny-cat-stickers-an/1/thumbnail.png",
-      "preview": "funny-cat-stickers-an/1/preview.gif",
+      "thumbnail": "packages/funny-cat-stickers-an/1/thumbnail.png",
+      "preview": "packages/funny-cat-stickers-an/1/preview.gif",
       "package": {
-        "path": "funny-cat-stickers-an/1/package.zip",
+        "path": "packages/funny-cat-stickers-an/1/package.zip",
         "size": 1787297,
         "sha256": "038d6f03ba271096e0c57d8a62656c7342d1864986613d199dd529f9cf7ca926"
       }
@@ -301,10 +301,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "goth-archive-m2-compact-disk/1/thumbnail.png",
-      "preview": "goth-archive-m2-compact-disk/1/preview.gif",
+      "thumbnail": "packages/goth-archive-m2-compact-disk/1/thumbnail.png",
+      "preview": "packages/goth-archive-m2-compact-disk/1/preview.gif",
       "package": {
-        "path": "goth-archive-m2-compact-disk/1/package.zip",
+        "path": "packages/goth-archive-m2-compact-disk/1/package.zip",
         "size": 3491552,
         "sha256": "b8434dcfec4aeb84a19d36b00a5023f346b14f017f087b60d1c1ce0228f64944"
       }
@@ -315,10 +315,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "greenscren-vfx-en-money-falling/1/thumbnail.png",
-      "preview": "greenscren-vfx-en-money-falling/1/preview.gif",
+      "thumbnail": "packages/greenscren-vfx-en-money-falling/1/thumbnail.png",
+      "preview": "packages/greenscren-vfx-en-money-falling/1/preview.gif",
       "package": {
-        "path": "greenscren-vfx-en-money-falling/1/package.zip",
+        "path": "packages/greenscren-vfx-en-money-falling/1/package.zip",
         "size": 969410,
         "sha256": "31f489f8fb33189463602d7f8cb793edd150a9c002641804bed0fef506b3dd3d"
       }
@@ -329,10 +329,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "haha-laughing-cat/1/thumbnail.png",
-      "preview": "haha-laughing-cat/1/preview.png",
+      "thumbnail": "packages/haha-laughing-cat/1/thumbnail.png",
+      "preview": "packages/haha-laughing-cat/1/preview.png",
       "package": {
-        "path": "haha-laughing-cat/1/package.zip",
+        "path": "packages/haha-laughing-cat/1/package.zip",
         "size": 340094,
         "sha256": "c213ac9266bebecb56c099e594bb34d936881e9b163f39cc0e613e7682972751"
       }
@@ -343,10 +343,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "hand-drawn-en-colorful-water-gun-toy/1/thumbnail.png",
-      "preview": "hand-drawn-en-colorful-water-gun-toy/1/preview.gif",
+      "thumbnail": "packages/hand-drawn-en-colorful-water-gun-toy/1/thumbnail.png",
+      "preview": "packages/hand-drawn-en-colorful-water-gun-toy/1/preview.gif",
       "package": {
-        "path": "hand-drawn-en-colorful-water-gun-toy/1/package.zip",
+        "path": "packages/hand-drawn-en-colorful-water-gun-toy/1/package.zip",
         "size": 4622553,
         "sha256": "8c4b52b359e9c00bd7ca5a3b2ab582105076e155dcfaa3a224da52289910e314"
       }
@@ -357,10 +357,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "happy-birthday/1/thumbnail.png",
-      "preview": "happy-birthday/1/preview.png",
+      "thumbnail": "packages/happy-birthday/1/thumbnail.png",
+      "preview": "packages/happy-birthday/1/preview.png",
       "package": {
-        "path": "happy-birthday/1/package.zip",
+        "path": "packages/happy-birthday/1/package.zip",
         "size": 291460,
         "sha256": "7f6a62d8eb55b483ef2a9d74a684b6cb2d80b444e11a5b7dc8cf810b6c3e980f"
       }
@@ -371,10 +371,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "highlight-en-guidance/1/thumbnail.png",
-      "preview": "highlight-en-guidance/1/preview.gif",
+      "thumbnail": "packages/highlight-en-guidance/1/thumbnail.png",
+      "preview": "packages/highlight-en-guidance/1/preview.gif",
       "package": {
-        "path": "highlight-en-guidance/1/package.zip",
+        "path": "packages/highlight-en-guidance/1/package.zip",
         "size": 140226,
         "sha256": "4a49895135412235e60eb674e900b661ade8394f94c80987caa45f4c4209a57f"
       }
@@ -385,10 +385,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "highlight-en-highlight-box/1/thumbnail.png",
-      "preview": "highlight-en-highlight-box/1/preview.gif",
+      "thumbnail": "packages/highlight-en-highlight-box/1/thumbnail.png",
+      "preview": "packages/highlight-en-highlight-box/1/preview.gif",
       "package": {
-        "path": "highlight-en-highlight-box/1/package.zip",
+        "path": "packages/highlight-en-highlight-box/1/package.zip",
         "size": 46438,
         "sha256": "8383c09d63084949eb2d7d5ea46274dccdd4525417c1edea808b0e16564b70da"
       }
@@ -399,10 +399,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "interface-stickers-socmed-en/1/thumbnail.png",
-      "preview": "interface-stickers-socmed-en/1/preview.gif",
+      "thumbnail": "packages/interface-stickers-socmed-en/1/thumbnail.png",
+      "preview": "packages/interface-stickers-socmed-en/1/preview.gif",
       "package": {
-        "path": "interface-stickers-socmed-en/1/package.zip",
+        "path": "packages/interface-stickers-socmed-en/1/package.zip",
         "size": 863043,
         "sha256": "ea4979173532068e94cbb6b55e1a681d4bd6de727dce0bc29c8629b622b5c918"
       }
@@ -413,10 +413,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "jp-dots-series-en-starlight/1/thumbnail.png",
-      "preview": "jp-dots-series-en-starlight/1/preview.png",
+      "thumbnail": "packages/jp-dots-series-en-starlight/1/thumbnail.png",
+      "preview": "packages/jp-dots-series-en-starlight/1/preview.png",
       "package": {
-        "path": "jp-dots-series-en-starlight/1/package.zip",
+        "path": "packages/jp-dots-series-en-starlight/1/package.zip",
         "size": 152768,
         "sha256": "7d45ef6b2c499c1167aff2e336fda8344894d60d454b408f90a357f4ff83fa89"
       }
@@ -427,10 +427,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "maltese-lunar-new-year-dance/1/thumbnail.png",
-      "preview": "maltese-lunar-new-year-dance/1/preview.gif",
+      "thumbnail": "packages/maltese-lunar-new-year-dance/1/thumbnail.png",
+      "preview": "packages/maltese-lunar-new-year-dance/1/preview.gif",
       "package": {
-        "path": "maltese-lunar-new-year-dance/1/package.zip",
+        "path": "packages/maltese-lunar-new-year-dance/1/package.zip",
         "size": 101492,
         "sha256": "38f0114598d7cf996ff311e7485cd78a0c49194580fe54651233afe0d0adadc1"
       }
@@ -441,10 +441,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "money-en-money/1/thumbnail.png",
-      "preview": "money-en-money/1/preview.gif",
+      "thumbnail": "packages/money-en-money/1/thumbnail.png",
+      "preview": "packages/money-en-money/1/preview.gif",
       "package": {
-        "path": "money-en-money/1/package.zip",
+        "path": "packages/money-en-money/1/package.zip",
         "size": 109177,
         "sha256": "c92235e6d2960f07f753f1a72eaf1ddc6bbc4caf2d6759cb682084400e736da7"
       }
@@ -455,10 +455,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "money-rolling-in-en-05/1/thumbnail.png",
-      "preview": "money-rolling-in-en-05/1/preview.gif",
+      "thumbnail": "packages/money-rolling-in-en-05/1/thumbnail.png",
+      "preview": "packages/money-rolling-in-en-05/1/preview.gif",
       "package": {
-        "path": "money-rolling-in-en-05/1/package.zip",
+        "path": "packages/money-rolling-in-en-05/1/package.zip",
         "size": 1777541,
         "sha256": "5dce337c58422f2325e4144a28f778650568d041b79f144fa8137619544483d5"
       }
@@ -469,10 +469,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "money-rolling-in-en-06/1/thumbnail.png",
-      "preview": "money-rolling-in-en-06/1/preview.gif",
+      "thumbnail": "packages/money-rolling-in-en-06/1/thumbnail.png",
+      "preview": "packages/money-rolling-in-en-06/1/preview.gif",
       "package": {
-        "path": "money-rolling-in-en-06/1/package.zip",
+        "path": "packages/money-rolling-in-en-06/1/package.zip",
         "size": 1651234,
         "sha256": "948f31f5b45a7dce61e0c85466f461a8518f1844301717876feba206a4d54925"
       }
@@ -483,10 +483,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "mustache-en/1/thumbnail.png",
-      "preview": "mustache-en/1/preview.gif",
+      "thumbnail": "packages/mustache-en/1/thumbnail.png",
+      "preview": "packages/mustache-en/1/preview.gif",
       "package": {
-        "path": "mustache-en/1/package.zip",
+        "path": "packages/mustache-en/1/package.zip",
         "size": 16451,
         "sha256": "7c36e398c6e34845740a29b77019907449cf53763e1e6dc8d93768886f774cd3"
       }
@@ -497,10 +497,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "pet-en-pet-meme/1/thumbnail.png",
-      "preview": "pet-en-pet-meme/1/preview.gif",
+      "thumbnail": "packages/pet-en-pet-meme/1/thumbnail.png",
+      "preview": "packages/pet-en-pet-meme/1/preview.gif",
       "package": {
-        "path": "pet-en-pet-meme/1/package.zip",
+        "path": "packages/pet-en-pet-meme/1/package.zip",
         "size": 100568,
         "sha256": "5ab4f4def6bd35f9bd76a6e42d446e3918876467fabce4cdf939bfe677ec55ea"
       }
@@ -511,10 +511,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "pet-en-pet-meme-5305992/1/thumbnail.png",
-      "preview": "pet-en-pet-meme-5305992/1/preview.gif",
+      "thumbnail": "packages/pet-en-pet-meme-5305992/1/thumbnail.png",
+      "preview": "packages/pet-en-pet-meme-5305992/1/preview.gif",
       "package": {
-        "path": "pet-en-pet-meme-5305992/1/package.zip",
+        "path": "packages/pet-en-pet-meme-5305992/1/package.zip",
         "size": 79245,
         "sha256": "637c60e25ae377ade2f41445d8f564d90a58b90fe73b96f4ffdb29dd68e78b1e"
       }
@@ -525,10 +525,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "pet-en-pet-meme-9067922/1/thumbnail.png",
-      "preview": "pet-en-pet-meme-9067922/1/preview.gif",
+      "thumbnail": "packages/pet-en-pet-meme-9067922/1/thumbnail.png",
+      "preview": "packages/pet-en-pet-meme-9067922/1/preview.gif",
       "package": {
-        "path": "pet-en-pet-meme-9067922/1/package.zip",
+        "path": "packages/pet-en-pet-meme-9067922/1/package.zip",
         "size": 96657,
         "sha256": "e17b85b76c8496c03215d39a57e0d648a7845aec8d067b1577efc0dd962750b8"
       }
@@ -539,10 +539,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "pet-en-pet-meme-9665928/1/thumbnail.png",
-      "preview": "pet-en-pet-meme-9665928/1/preview.gif",
+      "thumbnail": "packages/pet-en-pet-meme-9665928/1/thumbnail.png",
+      "preview": "packages/pet-en-pet-meme-9665928/1/preview.gif",
       "package": {
-        "path": "pet-en-pet-meme-9665928/1/package.zip",
+        "path": "packages/pet-en-pet-meme-9665928/1/package.zip",
         "size": 90590,
         "sha256": "7270423d3f13aee56f9016750999c4a27852159dff9bffe80f96d81c040599aa"
       }
@@ -553,10 +553,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "pet-meme-en/1/thumbnail.png",
-      "preview": "pet-meme-en/1/preview.png",
+      "thumbnail": "packages/pet-meme-en/1/thumbnail.png",
+      "preview": "packages/pet-meme-en/1/preview.png",
       "package": {
-        "path": "pet-meme-en/1/package.zip",
+        "path": "packages/pet-meme-en/1/package.zip",
         "size": 243169,
         "sha256": "39829f49c6189b2337a1180934c225bf2689a8a2b66f67944918d09fa9a2f2b8"
       }
@@ -567,10 +567,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "pet-meme-en-cute-inloce-pussy/1/thumbnail.png",
-      "preview": "pet-meme-en-cute-inloce-pussy/1/preview.png",
+      "thumbnail": "packages/pet-meme-en-cute-inloce-pussy/1/thumbnail.png",
+      "preview": "packages/pet-meme-en-cute-inloce-pussy/1/preview.png",
       "package": {
-        "path": "pet-meme-en-cute-inloce-pussy/1/package.zip",
+        "path": "packages/pet-meme-en-cute-inloce-pussy/1/package.zip",
         "size": 188870,
         "sha256": "5052698269816d916bec442e9f1b95f2412c3761ece1bedfeaac40ee7a83e64b"
       }
@@ -581,10 +581,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "pet-meme-en-white-cat-shocked-surprised/1/thumbnail.png",
-      "preview": "pet-meme-en-white-cat-shocked-surprised/1/preview.gif",
+      "thumbnail": "packages/pet-meme-en-white-cat-shocked-surprised/1/thumbnail.png",
+      "preview": "packages/pet-meme-en-white-cat-shocked-surprised/1/preview.gif",
       "package": {
-        "path": "pet-meme-en-white-cat-shocked-surprised/1/package.zip",
+        "path": "packages/pet-meme-en-white-cat-shocked-surprised/1/package.zip",
         "size": 1478172,
         "sha256": "f9a16c2d2134922e5c04a91c871e8f4f617d2127b2d7e96cdd87b52b0cdde322"
       }
@@ -595,10 +595,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "pets-en-pet-meme/1/thumbnail.png",
-      "preview": "pets-en-pet-meme/1/preview.gif",
+      "thumbnail": "packages/pets-en-pet-meme/1/thumbnail.png",
+      "preview": "packages/pets-en-pet-meme/1/preview.gif",
       "package": {
-        "path": "pets-en-pet-meme/1/package.zip",
+        "path": "packages/pets-en-pet-meme/1/package.zip",
         "size": 90526,
         "sha256": "262467b87655c1a5f6dd340076c947a1c114b1fe31368e10da4c94cac6223778"
       }
@@ -609,10 +609,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "pets-en-pet-meme-0094773/1/thumbnail.png",
-      "preview": "pets-en-pet-meme-0094773/1/preview.gif",
+      "thumbnail": "packages/pets-en-pet-meme-0094773/1/thumbnail.png",
+      "preview": "packages/pets-en-pet-meme-0094773/1/preview.gif",
       "package": {
-        "path": "pets-en-pet-meme-0094773/1/package.zip",
+        "path": "packages/pets-en-pet-meme-0094773/1/package.zip",
         "size": 508563,
         "sha256": "78de4c3e0754279f6cae1bc578f65a45da8c2db49bb048bc4aaa497d2e9ec5aa"
       }
@@ -623,10 +623,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "pets-en-pet-meme-0460936/1/thumbnail.png",
-      "preview": "pets-en-pet-meme-0460936/1/preview.gif",
+      "thumbnail": "packages/pets-en-pet-meme-0460936/1/thumbnail.png",
+      "preview": "packages/pets-en-pet-meme-0460936/1/preview.gif",
       "package": {
-        "path": "pets-en-pet-meme-0460936/1/package.zip",
+        "path": "packages/pets-en-pet-meme-0460936/1/package.zip",
         "size": 80235,
         "sha256": "407af2a3f1864c907104a600dfc925d2c2f0cdfd463798f1fc7455ad106e6084"
       }
@@ -637,10 +637,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "pets-en-pet-meme-2292485/1/thumbnail.png",
-      "preview": "pets-en-pet-meme-2292485/1/preview.gif",
+      "thumbnail": "packages/pets-en-pet-meme-2292485/1/thumbnail.png",
+      "preview": "packages/pets-en-pet-meme-2292485/1/preview.gif",
       "package": {
-        "path": "pets-en-pet-meme-2292485/1/package.zip",
+        "path": "packages/pets-en-pet-meme-2292485/1/package.zip",
         "size": 417088,
         "sha256": "e870fa056e1e9c1d6215a77ee9ad4174af462095fd8fba352b5a94224736eba5"
       }
@@ -651,10 +651,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "pixel-en-pet-blur/1/thumbnail.png",
-      "preview": "pixel-en-pet-blur/1/preview.gif",
+      "thumbnail": "packages/pixel-en-pet-blur/1/thumbnail.png",
+      "preview": "packages/pixel-en-pet-blur/1/preview.gif",
       "package": {
-        "path": "pixel-en-pet-blur/1/package.zip",
+        "path": "packages/pixel-en-pet-blur/1/package.zip",
         "size": 79798,
         "sha256": "a52a3306843f4918c87a46888a422721bf406650520ca13973b17a08a9392653"
       }
@@ -665,10 +665,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "plumeria-flower-sticker/1/thumbnail.png",
-      "preview": "plumeria-flower-sticker/1/preview.png",
+      "thumbnail": "packages/plumeria-flower-sticker/1/thumbnail.png",
+      "preview": "packages/plumeria-flower-sticker/1/preview.png",
       "package": {
-        "path": "plumeria-flower-sticker/1/package.zip",
+        "path": "packages/plumeria-flower-sticker/1/package.zip",
         "size": 266556,
         "sha256": "fb27f4d22f4e05eaf1e21fb964081af8d3ede0d560508989f4c4c337527df77b"
       }
@@ -679,10 +679,10 @@
       "version": 2,
       "status": "active",
       "listed": true,
-      "thumbnail": "qingrenjie-hudan/2/thumbnail.png",
-      "preview": "qingrenjie-hudan/2/preview.gif",
+      "thumbnail": "packages/qingrenjie-hudan/2/thumbnail.png",
+      "preview": "packages/qingrenjie-hudan/2/preview.gif",
       "package": {
-        "path": "qingrenjie-hudan/2/package.zip",
+        "path": "packages/qingrenjie-hudan/2/package.zip",
         "size": 354829,
         "sha256": "e7e560dfcb974bca21dbf44251064b7bdc92658fafea6fde31879bf6a3e51e02"
       }
@@ -693,10 +693,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "retro-en-money/1/thumbnail.png",
-      "preview": "retro-en-money/1/preview.gif",
+      "thumbnail": "packages/retro-en-money/1/thumbnail.png",
+      "preview": "packages/retro-en-money/1/preview.gif",
       "package": {
-        "path": "retro-en-money/1/package.zip",
+        "path": "packages/retro-en-money/1/package.zip",
         "size": 181626,
         "sha256": "0afeff82af8625b9f5196a18d4475d561c55bf7dfe82e20bbac022fa405b3bad"
       }
@@ -707,10 +707,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "ribbon-bow-en-pink-ribbon/1/thumbnail.png",
-      "preview": "ribbon-bow-en-pink-ribbon/1/preview.gif",
+      "thumbnail": "packages/ribbon-bow-en-pink-ribbon/1/thumbnail.png",
+      "preview": "packages/ribbon-bow-en-pink-ribbon/1/preview.gif",
       "package": {
-        "path": "ribbon-bow-en-pink-ribbon/1/package.zip",
+        "path": "packages/ribbon-bow-en-pink-ribbon/1/package.zip",
         "size": 3040699,
         "sha256": "755194f762a79346643176bcbf15c6120f8f69eabd98483a1e25ce9f20a0506c"
       }
@@ -721,10 +721,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "ribbon-bow-stickers-en-simple/1/thumbnail.png",
-      "preview": "ribbon-bow-stickers-en-simple/1/preview.png",
+      "thumbnail": "packages/ribbon-bow-stickers-en-simple/1/thumbnail.png",
+      "preview": "packages/ribbon-bow-stickers-en-simple/1/preview.png",
       "package": {
-        "path": "ribbon-bow-stickers-en-simple/1/package.zip",
+        "path": "packages/ribbon-bow-stickers-en-simple/1/package.zip",
         "size": 52204,
         "sha256": "3397ae6e741625f4c2262109800444d84f96ca3ea63d4f9f0aefd31b6c9a1111"
       }
@@ -735,10 +735,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sakura-blossom/1/thumbnail.png",
-      "preview": "sakura-blossom/1/preview.gif",
+      "thumbnail": "packages/sakura-blossom/1/thumbnail.png",
+      "preview": "packages/sakura-blossom/1/preview.gif",
       "package": {
-        "path": "sakura-blossom/1/package.zip",
+        "path": "packages/sakura-blossom/1/package.zip",
         "size": 527038,
         "sha256": "f8688bef7af390db751dc4a48a1ee42123dfed18f2fdc1fe3878a8dd377fad29"
       }
@@ -749,10 +749,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "shock-orange-cat-meme/1/thumbnail.png",
-      "preview": "shock-orange-cat-meme/1/preview.gif",
+      "thumbnail": "packages/shock-orange-cat-meme/1/thumbnail.png",
+      "preview": "packages/shock-orange-cat-meme/1/preview.gif",
       "package": {
-        "path": "shock-orange-cat-meme/1/package.zip",
+        "path": "packages/shock-orange-cat-meme/1/package.zip",
         "size": 1075841,
         "sha256": "cf1fe474047e96e248f43a40e8b63c15368c20a49123926837ea6946d7e685ec"
       }
@@ -763,10 +763,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sigma-emoji-en-sticker-icon/1/thumbnail.png",
-      "preview": "sigma-emoji-en-sticker-icon/1/preview.png",
+      "thumbnail": "packages/sigma-emoji-en-sticker-icon/1/thumbnail.png",
+      "preview": "packages/sigma-emoji-en-sticker-icon/1/preview.png",
       "package": {
-        "path": "sigma-emoji-en-sticker-icon/1/package.zip",
+        "path": "packages/sigma-emoji-en-sticker-icon/1/package.zip",
         "size": 164183,
         "sha256": "2b744659d1a315b21fbe404844c5c48032a2e643dd26840214a42039d0c91e4f"
       }
@@ -777,10 +777,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "socialmedia-3d-subscribe-follow-like-cta/1/thumbnail.png",
-      "preview": "socialmedia-3d-subscribe-follow-like-cta/1/preview.gif",
+      "thumbnail": "packages/socialmedia-3d-subscribe-follow-like-cta/1/thumbnail.png",
+      "preview": "packages/socialmedia-3d-subscribe-follow-like-cta/1/preview.gif",
       "package": {
-        "path": "socialmedia-3d-subscribe-follow-like-cta/1/package.zip",
+        "path": "packages/socialmedia-3d-subscribe-follow-like-cta/1/package.zip",
         "size": 633321,
         "sha256": "3f9b88e02e398e95d8937e00f3f5719f4ecc78f8192c73598897c31bc9637372"
       }
@@ -791,10 +791,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "star-en-white-blurry-aesthetic/1/thumbnail.png",
-      "preview": "star-en-white-blurry-aesthetic/1/preview.png",
+      "thumbnail": "packages/star-en-white-blurry-aesthetic/1/thumbnail.png",
+      "preview": "packages/star-en-white-blurry-aesthetic/1/preview.png",
       "package": {
-        "path": "star-en-white-blurry-aesthetic/1/package.zip",
+        "path": "packages/star-en-white-blurry-aesthetic/1/package.zip",
         "size": 206926,
         "sha256": "47bd566b2bce30bb4007c065fd4efea18854467e561cdf67b2d82e073167f2dc"
       }
@@ -805,10 +805,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "star-polkadot-dots/1/thumbnail.png",
-      "preview": "star-polkadot-dots/1/preview.gif",
+      "thumbnail": "packages/star-polkadot-dots/1/thumbnail.png",
+      "preview": "packages/star-polkadot-dots/1/preview.gif",
       "package": {
-        "path": "star-polkadot-dots/1/package.zip",
+        "path": "packages/star-polkadot-dots/1/package.zip",
         "size": 29502,
         "sha256": "754732d74bf09ba1d42ca4dfd3b7530242e627d46e020ff413a693374b999fdb"
       }
@@ -819,10 +819,10 @@
       "version": 2,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7233666055439158534/2/thumbnail.png",
-      "preview": "sticker-7233666055439158534/2/preview.gif",
+      "thumbnail": "packages/sticker-7233666055439158534/2/thumbnail.png",
+      "preview": "packages/sticker-7233666055439158534/2/preview.gif",
       "package": {
-        "path": "sticker-7233666055439158534/2/package.zip",
+        "path": "packages/sticker-7233666055439158534/2/package.zip",
         "size": 319113,
         "sha256": "4acb7a62417e5df133aa7af3493d5f96a6ec9ef582023e2cad760c454ee4b7d8"
       }
@@ -833,10 +833,10 @@
       "version": 2,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7233684615003720965/2/thumbnail.png",
-      "preview": "sticker-7233684615003720965/2/preview.gif",
+      "thumbnail": "packages/sticker-7233684615003720965/2/thumbnail.png",
+      "preview": "packages/sticker-7233684615003720965/2/preview.gif",
       "package": {
-        "path": "sticker-7233684615003720965/2/package.zip",
+        "path": "packages/sticker-7233684615003720965/2/package.zip",
         "size": 81920,
         "sha256": "b82b61c86c46673b1225b3ace30200af45bb753b077cc3623a78fdf480753f07"
       }
@@ -847,10 +847,10 @@
       "version": 2,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7233684620229807366/2/thumbnail.png",
-      "preview": "sticker-7233684620229807366/2/preview.gif",
+      "thumbnail": "packages/sticker-7233684620229807366/2/thumbnail.png",
+      "preview": "packages/sticker-7233684620229807366/2/preview.gif",
       "package": {
-        "path": "sticker-7233684620229807366/2/package.zip",
+        "path": "packages/sticker-7233684620229807366/2/package.zip",
         "size": 48266,
         "sha256": "93dc72db073ada443eb3f285840372a3d24f9d131414474afe22d11ec18b1909"
       }
@@ -861,10 +861,10 @@
       "version": 2,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7233684624705129734/2/thumbnail.png",
-      "preview": "sticker-7233684624705129734/2/preview.gif",
+      "thumbnail": "packages/sticker-7233684624705129734/2/thumbnail.png",
+      "preview": "packages/sticker-7233684624705129734/2/preview.gif",
       "package": {
-        "path": "sticker-7233684624705129734/2/package.zip",
+        "path": "packages/sticker-7233684624705129734/2/package.zip",
         "size": 185919,
         "sha256": "e1afe47bb141ddb49d43bceff01953c60aabf277c9c4e7beb858867a91ffd6de"
       }
@@ -875,10 +875,10 @@
       "version": 2,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7233769175058042118/2/thumbnail.png",
-      "preview": "sticker-7233769175058042118/2/preview.gif",
+      "thumbnail": "packages/sticker-7233769175058042118/2/thumbnail.png",
+      "preview": "packages/sticker-7233769175058042118/2/preview.gif",
       "package": {
-        "path": "sticker-7233769175058042118/2/package.zip",
+        "path": "packages/sticker-7233769175058042118/2/package.zip",
         "size": 180589,
         "sha256": "5ce04b7d71b9579d82ca6ed4000076c22fa994d09b293da036c61a938641de19"
       }
@@ -889,10 +889,10 @@
       "version": 2,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7233769820687191301/2/thumbnail.png",
-      "preview": "sticker-7233769820687191301/2/preview.gif",
+      "thumbnail": "packages/sticker-7233769820687191301/2/thumbnail.png",
+      "preview": "packages/sticker-7233769820687191301/2/preview.gif",
       "package": {
-        "path": "sticker-7233769820687191301/2/package.zip",
+        "path": "packages/sticker-7233769820687191301/2/package.zip",
         "size": 3387589,
         "sha256": "a720eca7704862625cc8131a45d859ddbd2b62e3113d4e5fea9bb08eef200e95"
       }
@@ -903,10 +903,10 @@
       "version": 2,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7233770811994279174/2/thumbnail.png",
-      "preview": "sticker-7233770811994279174/2/preview.gif",
+      "thumbnail": "packages/sticker-7233770811994279174/2/thumbnail.png",
+      "preview": "packages/sticker-7233770811994279174/2/preview.gif",
       "package": {
-        "path": "sticker-7233770811994279174/2/package.zip",
+        "path": "packages/sticker-7233770811994279174/2/package.zip",
         "size": 37445,
         "sha256": "9db9d48666f99f9206e278a777f9eb4fb960bfe31db14b81e3a811de97d0952c"
       }
@@ -917,10 +917,10 @@
       "version": 2,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7233770882706033925/2/thumbnail.png",
-      "preview": "sticker-7233770882706033925/2/preview.gif",
+      "thumbnail": "packages/sticker-7233770882706033925/2/thumbnail.png",
+      "preview": "packages/sticker-7233770882706033925/2/preview.gif",
       "package": {
-        "path": "sticker-7233770882706033925/2/package.zip",
+        "path": "packages/sticker-7233770882706033925/2/package.zip",
         "size": 49879,
         "sha256": "815834709b803d8d62ec3761a3935174d92e82bf645f90fbc80561788031a725"
       }
@@ -931,10 +931,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7233771076956769541/1/thumbnail.png",
-      "preview": "sticker-7233771076956769541/1/preview.png",
+      "thumbnail": "packages/sticker-7233771076956769541/1/thumbnail.png",
+      "preview": "packages/sticker-7233771076956769541/1/preview.png",
       "package": {
-        "path": "sticker-7233771076956769541/1/package.zip",
+        "path": "packages/sticker-7233771076956769541/1/package.zip",
         "size": 2442,
         "sha256": "42d0dc52a01e7f7d21c67ba70b55f817571b080337de05323b82255d4ca77af8"
       }
@@ -945,10 +945,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7322862667658710278/1/thumbnail.png",
-      "preview": "sticker-7322862667658710278/1/preview.png",
+      "thumbnail": "packages/sticker-7322862667658710278/1/thumbnail.png",
+      "preview": "packages/sticker-7322862667658710278/1/preview.png",
       "package": {
-        "path": "sticker-7322862667658710278/1/package.zip",
+        "path": "packages/sticker-7322862667658710278/1/package.zip",
         "size": 122115,
         "sha256": "850c9889c44cc64bd6a617ed41bac1f16599c0f4d0f34788c5604b9e310512b3"
       }
@@ -959,10 +959,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7498237973062798653/1/thumbnail.png",
-      "preview": "sticker-7498237973062798653/1/preview.gif",
+      "thumbnail": "packages/sticker-7498237973062798653/1/thumbnail.png",
+      "preview": "packages/sticker-7498237973062798653/1/preview.gif",
       "package": {
-        "path": "sticker-7498237973062798653/1/package.zip",
+        "path": "packages/sticker-7498237973062798653/1/package.zip",
         "size": 101897,
         "sha256": "f6b63bb322677cae53eaf075c07719dc7a9cd9d1e0f56eb6cae16a8a99fc4082"
       }
@@ -973,10 +973,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7513601084653423933/1/thumbnail.png",
-      "preview": "sticker-7513601084653423933/1/preview.gif",
+      "thumbnail": "packages/sticker-7513601084653423933/1/thumbnail.png",
+      "preview": "packages/sticker-7513601084653423933/1/preview.gif",
       "package": {
-        "path": "sticker-7513601084653423933/1/package.zip",
+        "path": "packages/sticker-7513601084653423933/1/package.zip",
         "size": 36705,
         "sha256": "9ac08e06f6a8e9b587d0847fa6f0949e4ca0164f791e43051c4582c616db0ecf"
       }
@@ -987,10 +987,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7526043191385050421/1/thumbnail.png",
-      "preview": "sticker-7526043191385050421/1/preview.gif",
+      "thumbnail": "packages/sticker-7526043191385050421/1/thumbnail.png",
+      "preview": "packages/sticker-7526043191385050421/1/preview.gif",
       "package": {
-        "path": "sticker-7526043191385050421/1/package.zip",
+        "path": "packages/sticker-7526043191385050421/1/package.zip",
         "size": 79420,
         "sha256": "e546b7a4ef332d55d824bc27b2802321f767251564a98f2db08b42be39b1b1dc"
       }
@@ -1001,10 +1001,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7529752453542071613/1/thumbnail.png",
-      "preview": "sticker-7529752453542071613/1/preview.gif",
+      "thumbnail": "packages/sticker-7529752453542071613/1/thumbnail.png",
+      "preview": "packages/sticker-7529752453542071613/1/preview.gif",
       "package": {
-        "path": "sticker-7529752453542071613/1/package.zip",
+        "path": "packages/sticker-7529752453542071613/1/package.zip",
         "size": 367169,
         "sha256": "4303d7a9c1cd5526b14cc285ba86314e4ef44e7ccd2ba041717ac8c051a4dfbe"
       }
@@ -1015,10 +1015,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7530007103302421813/1/thumbnail.png",
-      "preview": "sticker-7530007103302421813/1/preview.gif",
+      "thumbnail": "packages/sticker-7530007103302421813/1/thumbnail.png",
+      "preview": "packages/sticker-7530007103302421813/1/preview.gif",
       "package": {
-        "path": "sticker-7530007103302421813/1/package.zip",
+        "path": "packages/sticker-7530007103302421813/1/package.zip",
         "size": 666447,
         "sha256": "2a79ed4fc3613a8e9f8374cbd2452fcb73728428031ebb92dafb9b027c2a6e2a"
       }
@@ -1029,10 +1029,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7531373788542405941/1/thumbnail.png",
-      "preview": "sticker-7531373788542405941/1/preview.gif",
+      "thumbnail": "packages/sticker-7531373788542405941/1/thumbnail.png",
+      "preview": "packages/sticker-7531373788542405941/1/preview.gif",
       "package": {
-        "path": "sticker-7531373788542405941/1/package.zip",
+        "path": "packages/sticker-7531373788542405941/1/package.zip",
         "size": 218501,
         "sha256": "54be8e30582548037f1a824fe9cb4804f58ce14cccb6b7a34ba42b9bd1841875"
       }
@@ -1043,10 +1043,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7532899407260290357/1/thumbnail.png",
-      "preview": "sticker-7532899407260290357/1/preview.gif",
+      "thumbnail": "packages/sticker-7532899407260290357/1/thumbnail.png",
+      "preview": "packages/sticker-7532899407260290357/1/preview.gif",
       "package": {
-        "path": "sticker-7532899407260290357/1/package.zip",
+        "path": "packages/sticker-7532899407260290357/1/package.zip",
         "size": 221889,
         "sha256": "8cf2f8acd55bfaef2f19d0d6075976e3d56d513d096d407f519df9a227547d33"
       }
@@ -1057,10 +1057,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7533192122304843069/1/thumbnail.png",
-      "preview": "sticker-7533192122304843069/1/preview.gif",
+      "thumbnail": "packages/sticker-7533192122304843069/1/thumbnail.png",
+      "preview": "packages/sticker-7533192122304843069/1/preview.gif",
       "package": {
-        "path": "sticker-7533192122304843069/1/package.zip",
+        "path": "packages/sticker-7533192122304843069/1/package.zip",
         "size": 113515,
         "sha256": "3989d5783aea26d4b64a112151ac4e56454aa20740d015369b4bcbabbf39b1de"
       }
@@ -1071,10 +1071,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7563553012770163973/1/thumbnail.png",
-      "preview": "sticker-7563553012770163973/1/preview.gif",
+      "thumbnail": "packages/sticker-7563553012770163973/1/thumbnail.png",
+      "preview": "packages/sticker-7563553012770163973/1/preview.gif",
       "package": {
-        "path": "sticker-7563553012770163973/1/package.zip",
+        "path": "packages/sticker-7563553012770163973/1/package.zip",
         "size": 40583,
         "sha256": "4d27954d51588b2131bfb286cde9d2de64a05280bd3f0fcf1078201c88e7bc7b"
       }
@@ -1085,10 +1085,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7572596776948108549/1/thumbnail.png",
-      "preview": "sticker-7572596776948108549/1/preview.png",
+      "thumbnail": "packages/sticker-7572596776948108549/1/thumbnail.png",
+      "preview": "packages/sticker-7572596776948108549/1/preview.png",
       "package": {
-        "path": "sticker-7572596776948108549/1/package.zip",
+        "path": "packages/sticker-7572596776948108549/1/package.zip",
         "size": 569418,
         "sha256": "c95cd17d3e4bdb6a26637f8f700ba0170e5fcb3ccb4c74241f7729c03d7f6a75"
       }
@@ -1099,10 +1099,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7580318930628283653/1/thumbnail.png",
-      "preview": "sticker-7580318930628283653/1/preview.png",
+      "thumbnail": "packages/sticker-7580318930628283653/1/thumbnail.png",
+      "preview": "packages/sticker-7580318930628283653/1/preview.png",
       "package": {
-        "path": "sticker-7580318930628283653/1/package.zip",
+        "path": "packages/sticker-7580318930628283653/1/package.zip",
         "size": 196682,
         "sha256": "9cd27616abe0ff4c7a55c99b211971adcbeb88ab07b519daf52f1f63593afc0c"
       }
@@ -1113,10 +1113,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7611747608226286856/1/thumbnail.png",
-      "preview": "sticker-7611747608226286856/1/preview.png",
+      "thumbnail": "packages/sticker-7611747608226286856/1/thumbnail.png",
+      "preview": "packages/sticker-7611747608226286856/1/preview.png",
       "package": {
-        "path": "sticker-7611747608226286856/1/package.zip",
+        "path": "packages/sticker-7611747608226286856/1/package.zip",
         "size": 47208,
         "sha256": "641ff8e1836b1eae41c8c8bee4c7c918a432df7444930d1f9a9183afbe051e19"
       }
@@ -1127,10 +1127,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7627326793162165524/1/thumbnail.png",
-      "preview": "sticker-7627326793162165524/1/preview.png",
+      "thumbnail": "packages/sticker-7627326793162165524/1/thumbnail.png",
+      "preview": "packages/sticker-7627326793162165524/1/preview.png",
       "package": {
-        "path": "sticker-7627326793162165524/1/package.zip",
+        "path": "packages/sticker-7627326793162165524/1/package.zip",
         "size": 310838,
         "sha256": "617dc521435feeeabc00882c766e015acaf038df9b60bf8c688dc03a7b81597c"
       }
@@ -1141,10 +1141,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7655159699544739073/1/thumbnail.png",
-      "preview": "sticker-7655159699544739073/1/preview.png",
+      "thumbnail": "packages/sticker-7655159699544739073/1/thumbnail.png",
+      "preview": "packages/sticker-7655159699544739073/1/preview.png",
       "package": {
-        "path": "sticker-7655159699544739073/1/package.zip",
+        "path": "packages/sticker-7655159699544739073/1/package.zip",
         "size": 241467,
         "sha256": "5cd5cec8bb408367ed8f0b9afd0074d5d7c99073a80c8587cba8460ba4c2ef8e"
       }
@@ -1155,10 +1155,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7661977567158701328/1/thumbnail.png",
-      "preview": "sticker-7661977567158701328/1/preview.gif",
+      "thumbnail": "packages/sticker-7661977567158701328/1/thumbnail.png",
+      "preview": "packages/sticker-7661977567158701328/1/preview.gif",
       "package": {
-        "path": "sticker-7661977567158701328/1/package.zip",
+        "path": "packages/sticker-7661977567158701328/1/package.zip",
         "size": 2442212,
         "sha256": "afbd1fbdc05490d0a89670cf31d7fac70fafffcd3776073c1cc0a523cc3c69c9"
       }
@@ -1169,10 +1169,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7662966636508466433/1/thumbnail.png",
-      "preview": "sticker-7662966636508466433/1/preview.png",
+      "thumbnail": "packages/sticker-7662966636508466433/1/thumbnail.png",
+      "preview": "packages/sticker-7662966636508466433/1/preview.png",
       "package": {
-        "path": "sticker-7662966636508466433/1/package.zip",
+        "path": "packages/sticker-7662966636508466433/1/package.zip",
         "size": 351778,
         "sha256": "f7c3051d44e34a31906bd164b32c4874792431645a1b653692f2aa881a983e47"
       }
@@ -1183,10 +1183,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7680773295054195988/1/thumbnail.png",
-      "preview": "sticker-7680773295054195988/1/preview.png",
+      "thumbnail": "packages/sticker-7680773295054195988/1/thumbnail.png",
+      "preview": "packages/sticker-7680773295054195988/1/preview.png",
       "package": {
-        "path": "sticker-7680773295054195988/1/package.zip",
+        "path": "packages/sticker-7680773295054195988/1/package.zip",
         "size": 313074,
         "sha256": "4a3eba3121ce6c9166e43f8cde2b88873ac152aebbdde8313dcfaaef9861cfc6"
       }
@@ -1197,10 +1197,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "sticker-7688574601974025489/1/thumbnail.png",
-      "preview": "sticker-7688574601974025489/1/preview.gif",
+      "thumbnail": "packages/sticker-7688574601974025489/1/thumbnail.png",
+      "preview": "packages/sticker-7688574601974025489/1/preview.gif",
       "package": {
-        "path": "sticker-7688574601974025489/1/package.zip",
+        "path": "packages/sticker-7688574601974025489/1/package.zip",
         "size": 2677003,
         "sha256": "e707af98525b14457b6bef138fe1697b784a86db6cdd0d7eef594b94b0b5fa9d"
       }
@@ -1211,10 +1211,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "valentines-en-cat-shy/1/thumbnail.png",
-      "preview": "valentines-en-cat-shy/1/preview.gif",
+      "thumbnail": "packages/valentines-en-cat-shy/1/thumbnail.png",
+      "preview": "packages/valentines-en-cat-shy/1/preview.gif",
       "package": {
-        "path": "valentines-en-cat-shy/1/package.zip",
+        "path": "packages/valentines-en-cat-shy/1/package.zip",
         "size": 58215,
         "sha256": "d4e8d01dc1978e775834829eb02cf549742e4eeb6ded33aa80a7b509f54645fc"
       }
@@ -1225,10 +1225,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "yellow-emoji-en-humor-style-sticker-icon/1/thumbnail.png",
-      "preview": "yellow-emoji-en-humor-style-sticker-icon/1/preview.png",
+      "thumbnail": "packages/yellow-emoji-en-humor-style-sticker-icon/1/thumbnail.png",
+      "preview": "packages/yellow-emoji-en-humor-style-sticker-icon/1/preview.png",
       "package": {
-        "path": "yellow-emoji-en-humor-style-sticker-icon/1/package.zip",
+        "path": "packages/yellow-emoji-en-humor-style-sticker-icon/1/package.zip",
         "size": 231027,
         "sha256": "1b76b023da522bfbf4111fa46a096a616dcbcacf8c1c3ab0269adf83a6e66cff"
       }
@@ -1239,10 +1239,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "yellow-emoji-en-humor-style-sticker-icon-8354196/1/thumbnail.png",
-      "preview": "yellow-emoji-en-humor-style-sticker-icon-8354196/1/preview.png",
+      "thumbnail": "packages/yellow-emoji-en-humor-style-sticker-icon-8354196/1/thumbnail.png",
+      "preview": "packages/yellow-emoji-en-humor-style-sticker-icon-8354196/1/preview.png",
       "package": {
-        "path": "yellow-emoji-en-humor-style-sticker-icon-8354196/1/package.zip",
+        "path": "packages/yellow-emoji-en-humor-style-sticker-icon-8354196/1/package.zip",
         "size": 158983,
         "sha256": "beac00de0f198a8cd9224648715fe4ced95e02a12ea6be04426e303c083efce2"
       }
@@ -1253,10 +1253,10 @@
       "version": 1,
       "status": "active",
       "listed": true,
-      "thumbnail": "yellow-meme-emoji-en-humor-sticker-icon/1/thumbnail.png",
-      "preview": "yellow-meme-emoji-en-humor-sticker-icon/1/preview.png",
+      "thumbnail": "packages/yellow-meme-emoji-en-humor-sticker-icon/1/thumbnail.png",
+      "preview": "packages/yellow-meme-emoji-en-humor-sticker-icon/1/preview.png",
       "package": {
-        "path": "yellow-meme-emoji-en-humor-sticker-icon/1/package.zip",
+        "path": "packages/yellow-meme-emoji-en-humor-sticker-icon/1/package.zip",
         "size": 134464,
         "sha256": "2f9236714c781c6b60fe866b3ec1891deb8f40f68f0e3180c64eba349e3a36e2"
       }
