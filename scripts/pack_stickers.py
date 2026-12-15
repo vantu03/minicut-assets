@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Build versioned MiniCut sticker directories under stickers/<id>/<version>/.
+"""Build versioned MiniCut sticker directories under assets/stickers/<id>/<version>/.
 
 Layout per sticker:
-  stickers/<id>/<version>/
+  assets/stickers/<id>/<version>/
     thumbnail.png | thumbnail.jpeg    (when present in source)
     preview.gif   | preview.png       (when present in source)
     package.zip                       (sticker.json + assets/ + runtime files)
@@ -102,7 +102,7 @@ def main() -> int:
         "--stickers-out-dir",
         type=Path,
         required=True,
-        help="Output stickers/ directory inside minicut-assets repo",
+        help="Output assets/stickers/ directory inside minicut-assets repo",
     )
     args = parser.parse_args()
 

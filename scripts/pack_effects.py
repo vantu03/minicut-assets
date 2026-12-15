@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Build versioned MiniCut effect directories under effects/<id>/<version>/.
+"""Build versioned MiniCut effect directories under assets/effects/<id>/<version>/.
 
 Layout per effect:
-  effects/<id>/<version>/
+  assets/effects/<id>/<version>/
     thumbnail.png | thumbnail.jpeg    (when present in source)
     preview.gif   | preview.png       (when present in source)
     package.zip                       (effects.json + assets/ + runtime files)
@@ -102,7 +102,7 @@ def main() -> int:
         "--effects-out-dir",
         type=Path,
         required=True,
-        help="Output effects/ directory inside minicut-assets repo",
+        help="Output assets/effects/ directory inside minicut-assets repo",
     )
     args = parser.parse_args()
 
