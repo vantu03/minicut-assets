@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+dist/
+.tmp/
+__pycache__/
+*.pyc
