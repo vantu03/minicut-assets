@@ -37,7 +37,7 @@ assets/
 - **Effects manifest (JSON):**
   https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/effects/manifest.json
   - Supported `type` values: `effect`, `filter`, `motion-in`, `motion-out`, `motion-combo`, `transition`, `stroke`, `blend`, `background`, `voice-changer`, `caption`.
-  - Motion entries (`motion-in`, `motion-out`, `motion-combo`) include `"scope"`: `"video"` (video, image, compound, project clips), `"text"` (text clips), or `"shape"` (shared for shape and sticker clips).
+  - Every effect entry includes a required `"scope"`: `"video"` (default — video, image, compound, project clips, filters, general effects, transitions, blends, strokes, backgrounds, voice changers), `"text"` (text clips and captions), or `"shape"` (shared for shape and sticker clips).
 - **Per-effect files (resolved relative to `assets/effects/manifest.json`):**
   - Thumbnail: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/effects/packages/<id>/<version>/thumbnail.png`
   - Preview: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/effects/packages/<id>/<version>/preview.gif`

@@ -23,6 +23,7 @@ THUMBNAIL_NAMES = ("thumbnail.png", "thumbnail.jpeg", "thumbnail.jpg")
 PREVIEW_NAMES = ("preview.gif", "preview.png", "preview.webp")
 UI_ROOT_FILES = set(THUMBNAIL_NAMES) | set(PREVIEW_NAMES)
 VALID_SCOPES = ("video", "text", "shape")
+TEXT_DEFAULT_TYPES = {"motion-text", "caption"}
 VALID_TYPES = {
     "effect",
     "filter",
@@ -37,7 +38,6 @@ VALID_TYPES = {
     "voice-changer",
     "caption",
 }
-MOTION_TYPES = {"motion-in", "motion-out", "motion-combo"}
 
 STORED_EXTENSIONS = {
     ".mp4",
@@ -210,22 +210,25 @@ def main() -> int:
                 f"Invalid type {effect_type!r} for effect {effect_id}; "
                 f"expected one of {', '.join(sorted(VALID_TYPES))}"
             )
-        raw_scope = entry.get("scope") if "scope" in entry else prev.get("scope")
-        if raw_scope is None and effect_type in MOTION_TYPES:
-            raw_scope = "video"
-        if raw_scope is not None:
+        if "scope" in entry:
+            raw_scope = entry["scope"]
             if not isinstance(raw_scope, str) or raw_scope not in VALID_SCOPES:
                 raise RuntimeError(
                     f"Invalid scope {raw_scope!r} for effect {effect_id}; "
                     f"expected one of {', '.join(VALID_SCOPES)}"
                 )
+        else:
+            prev_scope = prev.get("scope")
+            if isinstance(prev_scope, str) and prev_scope in VALID_SCOPES:
+                raw_scope = prev_scope
+            else:
+                raw_scope = "text" if effect_type in TEXT_DEFAULT_TYPES else "video"
         item: dict[str, object] = {
             "id": entry["id"],
             "name": entry["name"],
             "type": effect_type,
+            "scope": raw_scope,
         }
-        if raw_scope is not None:
-            item["scope"] = raw_scope
         item["version"] = version
         item["status"] = prev.get("status", "active")
         item["listed"] = prev.get("listed", True)
