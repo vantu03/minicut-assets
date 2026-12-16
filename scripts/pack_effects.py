@@ -22,6 +22,22 @@ from pathlib import Path
 THUMBNAIL_NAMES = ("thumbnail.png", "thumbnail.jpeg", "thumbnail.jpg")
 PREVIEW_NAMES = ("preview.gif", "preview.png", "preview.webp")
 UI_ROOT_FILES = set(THUMBNAIL_NAMES) | set(PREVIEW_NAMES)
+VALID_SCOPES = ("video", "text", "shape")
+VALID_TYPES = {
+    "effect",
+    "filter",
+    "motion-in",
+    "motion-out",
+    "motion-combo",
+    "transition",
+    "motion-text",
+    "stroke",
+    "blend",
+    "background",
+    "voice-changer",
+    "caption",
+}
+MOTION_TYPES = {"motion-in", "motion-out", "motion-combo"}
 
 STORED_EXTENSIONS = {
     ".mp4",
@@ -188,14 +204,31 @@ def main() -> int:
                 raise RuntimeError(f"Unexpected entry count in {zip_path}")
 
         prev = existing_manifest.get(effect_id, {})
+        effect_type = str(entry["type"])
+        if effect_type not in VALID_TYPES:
+            raise RuntimeError(
+                f"Invalid type {effect_type!r} for effect {effect_id}; "
+                f"expected one of {', '.join(sorted(VALID_TYPES))}"
+            )
+        raw_scope = entry.get("scope") if "scope" in entry else prev.get("scope")
+        if raw_scope is None and effect_type in MOTION_TYPES:
+            raw_scope = "video"
+        if raw_scope is not None:
+            if not isinstance(raw_scope, str) or raw_scope not in VALID_SCOPES:
+                raise RuntimeError(
+                    f"Invalid scope {raw_scope!r} for effect {effect_id}; "
+                    f"expected one of {', '.join(VALID_SCOPES)}"
+                )
         item: dict[str, object] = {
             "id": entry["id"],
             "name": entry["name"],
-            "type": entry["type"],
-            "version": version,
-            "status": prev.get("status", "active"),
-            "listed": prev.get("listed", True),
+            "type": effect_type,
         }
+        if raw_scope is not None:
+            item["scope"] = raw_scope
+        item["version"] = version
+        item["status"] = prev.get("status", "active")
+        item["listed"] = prev.get("listed", True)
         if thumbnail_rel is not None:
             item["thumbnail"] = thumbnail_rel
         if preview_rel is not None:
