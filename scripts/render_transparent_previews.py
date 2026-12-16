@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import ctypes
+import hashlib
 import json
 import math
 import os
@@ -31,71 +32,78 @@ WIDTH = 384
 HEIGHT = 216
 FPS = 24
 
-# Per-effect thumbnail hero timestamp overrides (fraction of clip duration, or
-# exact milliseconds when > 1.0) so every thumbnail displays a crisp, readable,
-# signature frame of the effect.
+# Per-effect thumbnail hero timestamp overrides (exact milliseconds) so every
+# thumbnail displays a crisp, large, unmistakable mid-action signature frame.
 THUMBNAIL_TIME_OVERRIDES_MS: dict[str, int] = {
     # Captions (2000ms clips)
-    "caption-word-highlight": 950,
-    "caption-word-pop": 920,
-    "caption-highlight-box": 950,
-    "caption-karaoke-sweep": 860,
-    "caption-karaoke-underline": 860,
-    "caption-word-reveal": 1350,
-    "caption-one-word-punch": 260,
-    "caption-line-focus": 720,
-    # Text motions — tailored hero timestamps
-    "text-typewriter-in": 660,
-    "text-flip-verbatim": 480,
+    "caption-highlight-box": 300,
+    "caption-word-highlight": 300,
+    "caption-word-pop": 1545,
+    "caption-karaoke-sweep": 1300,
+    "caption-karaoke-underline": 1300,
+    "caption-word-reveal": 1580,
+    "caption-one-word-punch": 320,
+    "caption-line-focus": 300,
+    # Text motions — tailored mid-action hero timestamps
+    "text-typewriter-in": 600,
+    "text-flip-verbatim": 440,
     "text-drop-letter": 560,
-    "text-spring-twist": 580,
+    "text-spring-twist": 440,
     "text-elastic-unfold": 440,
     "text-stellar-curve": 460,
-    "text-neon-fade": 520,
-    "text-neon-arrow": 520,
-    "text-fade-out": 980,
-    "text-typewriter-out": 820,
-    "text-circle-implode-out": 820,
+    "text-neon-fade": 280,
+    "text-neon-arrow": 260,
+    "text-fade-out": 1180,
+    "text-typewriter-out": 800,
+    "text-circle-implode-out": 1140,
     "text-snake-2": 420,
     "text-script-loop": 360,
-    "text-led-pixel": 540,
+    "text-led-pixel": 520,
     "text-ode-to-joy": 460,
-    "text-surprise-jump": 460,
-    "text-neon-spasm": 500,
+    "text-surprise-jump": 360,
+    "text-neon-spasm": 480,
     "text-smooth-tempo": 440,
-    "text-fast-landing": 480,
-    "text-letter-fade-in": 560,
-    "text-letter-pop-in": 520,
-    "text-circle-text": 480,
-    "text-popup-queue": 520,
+    "text-fast-landing": 440,
+    "text-letter-fade-in": 310,
+    "text-letter-pop-in": 240,
+    "text-circle-text": 450,
+    "text-popup-queue": 300,
     "text-pink-beep-in": 360,
     "text-lime-bling": 480,
     "text-fiery-lotus": 440,
-    "text-focus-fade-in": 540,
-    "text-gradual-approach": 500,
-    "text-windy-spark": 840,
+    "text-focus-fade-in": 300,
+    "text-gradual-approach": 210,
+    "text-windy-spark": 740,
     "text-fluid-scatter": 860,
     "text-square-eraser": 860,
     "text-flame-swirl-out": 860,
     "text-gold-burst-exit": 840,
-    # Shape motions — tuned mid-action hero timestamps
-    "shape-spiral": 580,
-    "shape-vrille": 580,
-    "shape-wipe-up-in": 240,
-    "shape-wipe-down-in": 240,
-    "shape-wipe-left-in": 240,
-    "shape-wipe-right-in": 240,
-    "shape-dissolve-in": 240,
-    "shape-spin-out-1": 620,
-    "shape-spin-out-2": 620,
-    "shape-circle-close": 680,
-    "shape-dissolve-out": 650,
+    # Shape motions — tuned mid-action hero timestamps (no awkward edge clipping)
+    "shape-slide-up-in": 525,
+    "shape-bouncy-entrance": 545,
+    "shape-spiral": 650,
+    "shape-vrille": 560,
+    "shape-slide-up-out": 635,
+    "shape-slide-down-out": 645,
+    "shape-pulse": 240,
+    "shape-wipe-up-in": 280,
+    "shape-wipe-down-in": 280,
+    "shape-wipe-left-in": 280,
+    "shape-wipe-right-in": 280,
+    "shape-dissolve-in": 280,
+    "shape-spin-out-1": 550,
+    "shape-spin-out-2": 550,
+    "shape-circle-close": 650,
+    "shape-clockwise-washer-out": 650,
+    "shape-anticlockwise-washer-out": 650,
+    "shape-dissolve-out": 680,
     "shape-wipe-up-out": 680,
     "shape-wipe-down-out": 680,
     "shape-wipe-left-out": 680,
     "shape-wipe-right-out": 680,
-    "shape-glow-disruption": 180,
-    "shape-glitch": 180,
+    "shape-flip-2": 768,
+    "shape-glow-disruption": 624,
+    "shape-glitch": 504,
 }
 
 
@@ -372,6 +380,7 @@ def build_effect_graph(
 
     if etype == "caption":
         clip_ms = 2000
+        line_spacing = 1.05
         if eid == "caption-line-focus":
             content = "Make it\npop now"
             words = [
@@ -380,15 +389,15 @@ def build_effect_graph(
                 {"start": 8, "length": 3, "offset": {"value": 1000, "timescale": 1000}, "duration": {"value": 500, "timescale": 1000}},
                 {"start": 12, "length": 3, "offset": {"value": 1500, "timescale": 1000}, "duration": {"value": 500, "timescale": 1000}},
             ]
-            font_size = 56.0
+            font_size = 88.0
         elif eid == "caption-one-word-punch":
-            content = "Make it pop"
+            content = "POP IT NOW"
             words = [
-                {"start": 0, "length": 4, "offset": {"value": 0, "timescale": 1000}, "duration": {"value": 650, "timescale": 1000}},
-                {"start": 5, "length": 2, "offset": {"value": 650, "timescale": 1000}, "duration": {"value": 650, "timescale": 1000}},
-                {"start": 8, "length": 3, "offset": {"value": 1300, "timescale": 1000}, "duration": {"value": 700, "timescale": 1000}},
+                {"start": 0, "length": 3, "offset": {"value": 0, "timescale": 1000}, "duration": {"value": 650, "timescale": 1000}},
+                {"start": 4, "length": 2, "offset": {"value": 650, "timescale": 1000}, "duration": {"value": 650, "timescale": 1000}},
+                {"start": 7, "length": 3, "offset": {"value": 1300, "timescale": 1000}, "duration": {"value": 700, "timescale": 1000}},
             ]
-            font_size = 72.0
+            font_size = 104.0
         elif eid in ("caption-karaoke-sweep", "caption-karaoke-underline", "caption-word-reveal"):
             content = "Make it\npop now"
             words = [
@@ -397,15 +406,16 @@ def build_effect_graph(
                 {"start": 8, "length": 3, "offset": {"value": 1000, "timescale": 1000}, "duration": {"value": 500, "timescale": 1000}},
                 {"start": 12, "length": 3, "offset": {"value": 1500, "timescale": 1000}, "duration": {"value": 500, "timescale": 1000}},
             ]
-            font_size = 52.0
+            font_size = 72.0
         else:
-            content = "Make it pop"
+            # 2-line 3-word layout fills Inspector cards cleanly at ~76x43 px.
+            content = "Make it\npop"
             words = [
                 {"start": 0, "length": 4, "offset": {"value": 0, "timescale": 1000}, "duration": {"value": 650, "timescale": 1000}},
                 {"start": 5, "length": 2, "offset": {"value": 650, "timescale": 1000}, "duration": {"value": 650, "timescale": 1000}},
                 {"start": 8, "length": 3, "offset": {"value": 1300, "timescale": 1000}, "duration": {"value": 700, "timescale": 1000}},
             ]
-            font_size = 54.0
+            font_size = 70.0 if eid == "caption-highlight-box" else 74.0
 
         clip = {
             "id": "clip-1",
@@ -423,7 +433,7 @@ def build_effect_graph(
                 "color": "#FFFFFFFF",
                 "horizontalAlign": "center",
                 "verticalAlign": "middle",
-                "lineSpacing": 1.15,
+                "lineSpacing": line_spacing,
                 "words": words,
             },
             "effects": [
@@ -462,10 +472,10 @@ def build_effect_graph(
                 "duration": {"value": clip_ms, "timescale": 1000},
             },
             "text": {
-                "content": "ABC123",
+                "content": "Text",
                 "fontFamily": "Lato",
                 "fontWeight": 800,
-                "fontSize": 56.0,
+                "fontSize": 96.0,
                 "fontSizeUnit": "sequence-pixels",
                 "color": "#FFFFFFFF",
                 "horizontalAlign": "center",
@@ -514,7 +524,7 @@ def build_effect_graph(
                             {
                                 "id": "c-1",
                                 "closed": True,
-                                "points": make_star_points(62.0, 26.5),
+                                "points": make_star_points(78.0, 34.0),
                             }
                         ],
                         "fill": {
@@ -522,19 +532,19 @@ def build_effect_graph(
                             "type": "gradient",
                             "gradient": {
                                 "type": "linear",
-                                "start": {"x": 0.0, "y": -62.0},
-                                "end": {"x": 0.0, "y": 62.0},
+                                "start": {"x": 0.0, "y": -78.0},
+                                "end": {"x": 0.0, "y": 78.0},
                                 "stops": [
-                                    {"offset": 0.0, "color": "#FF60A5FA"},
-                                    {"offset": 1.0, "color": "#FF4F46E5"},
+                                    {"offset": 0.0, "color": "#FF38BDF8"},
+                                    {"offset": 1.0, "color": "#FF6366F1"},
                                 ],
                             },
                         },
                         "stroke": {
                             "enabled": True,
                             "color": "#FFFFFFFF",
-                            "opacity": 0.95,
-                            "width": 3.5,
+                            "opacity": 0.96,
+                            "width": 4.5,
                             "join": "round",
                         },
                     }
@@ -599,6 +609,37 @@ def build_contact_sheet(items: list[tuple[str, Path]], out_path: Path, cols: int
         draw.text((x0, y0 - 16), label[:28], fill=(225, 230, 240, 255))
     out_path.parent.mkdir(parents=True, exist_ok=True)
     sheet.convert("RGB").save(out_path)
+
+
+def sha256_file(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as f:
+        for chunk in iter(lambda: f.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def sync_manifest_ui_hashes(effects_root: Path) -> int:
+    manifest_path = effects_root / "manifest.json"
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    updated = 0
+    for entry in manifest["effects"]:
+        pkg_dir = effects_root / "packages" / str(entry["id"])
+        for field, fname in (("thumbnail", "thumbnail.webp"), ("preview", "preview.webp")):
+            fpath = pkg_dir / fname
+            if fpath.is_file():
+                info = {"size": fpath.stat().st_size, "sha256": sha256_file(fpath)}
+                if entry.get(field) != info:
+                    entry[field] = info
+                    updated += 1
+            elif field in entry:
+                del entry[field]
+                updated += 1
+    manifest_path.write_text(
+        json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    return updated
 
 
 def main() -> int:
@@ -736,10 +777,12 @@ def main() -> int:
             build_contact_sheet(shape_items, p, cols=5)
             print("Wrote QA sheet:", p)
 
+    synced = sync_manifest_ui_hashes(effects_root)
     print(
         f"Done! Rendered {len(targets)} effects | "
         f"thumbnails={total_thumb_bytes / 1024:.1f} KB | "
-        f"previews={total_preview_bytes / (1024 * 1024):.2f} MB"
+        f"previews={total_preview_bytes / (1024 * 1024):.2f} MB | "
+        f"manifest hash entries updated={synced}"
     )
     return 0
 

@@ -164,23 +164,27 @@ def main() -> int:
         out_pkg_dir.mkdir(parents=True, exist_ok=True)
 
         rel_prefix = f"packages/{effect_id}"
+        thumb_info: dict[str, object] | None = None
         for name in THUMBNAIL_NAMES:
             src_file = pkg_dir / name
             if src_file.is_file():
                 dst_name = "thumbnail.webp"
                 dst_file = out_pkg_dir / dst_name
                 sz = convert_image_to_webp(src_file, dst_file)
+                thumb_info = {"size": sz, "sha256": sha256_file(dst_file)}
                 total_ui_bytes += sz
                 if sz > max_file[0]:
                     max_file = (sz, f"{rel_prefix}/{dst_name}")
                 break
 
+        preview_info: dict[str, object] | None = None
         for name in PREVIEW_NAMES:
             src_file = pkg_dir / name
             if src_file.is_file():
                 dst_name = "preview.webp"
                 dst_file = out_pkg_dir / dst_name
                 sz = convert_image_to_webp(src_file, dst_file)
+                preview_info = {"size": sz, "sha256": sha256_file(dst_file)}
                 total_ui_bytes += sz
                 if sz > max_file[0]:
                     max_file = (sz, f"{rel_prefix}/{dst_name}")
@@ -236,6 +240,10 @@ def main() -> int:
             "size": zip_size,
             "sha256": zip_sha,
         }
+        if thumb_info is not None:
+            item["thumbnail"] = thumb_info
+        if preview_info is not None:
+            item["preview"] = preview_info
         if "transition" in entry:
             item["transition"] = entry["transition"]
         packed_entries.append(item)
