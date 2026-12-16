@@ -1,0 +1,748 @@
+#!/usr/bin/env python3
+"""Render crisp, CapCut-style transparent RGBA WebP thumbnails and animated
+hover previews for MiniCut text motions, captions, and shape motions using the
+real MC native engine (libmc.so).
+
+Output per effect under assets/effects/packages/<id>/:
+  - thumbnail.webp  (384x216, transparent RGBA, lossless/high-quality static WebP)
+  - preview.webp    (384x216, transparent RGBA, 24 fps animated WebP via MC WebP exporter)
+"""
+
+from __future__ import annotations
+
+import argparse
+import ctypes
+import json
+import math
+import os
+import struct
+import sys
+import tempfile
+import threading
+import zipfile
+from pathlib import Path
+
+from PIL import Image, ImageDraw
+
+from webp_media import _encode_static_webp, parse_webp_animation_info
+
+DEFAULT_LIBMC = "/home/vantu/Desktop/projects/cpp/mc/build/linux-x64-release/bindings/c/libmc.so"
+WIDTH = 384
+HEIGHT = 216
+FPS = 24
+
+# Per-effect thumbnail hero timestamp overrides (fraction of clip duration, or
+# exact milliseconds when > 1.0) so every thumbnail displays a crisp, readable,
+# signature frame of the effect.
+THUMBNAIL_TIME_OVERRIDES_MS: dict[str, int] = {
+    # Captions (2000ms clips)
+    "caption-word-highlight": 950,
+    "caption-word-pop": 920,
+    "caption-highlight-box": 950,
+    "caption-karaoke-sweep": 860,
+    "caption-karaoke-underline": 860,
+    "caption-word-reveal": 1350,
+    "caption-one-word-punch": 260,
+    "caption-line-focus": 720,
+    # Text motions — tailored hero timestamps
+    "text-typewriter-in": 660,
+    "text-flip-verbatim": 480,
+    "text-drop-letter": 560,
+    "text-spring-twist": 580,
+    "text-elastic-unfold": 440,
+    "text-stellar-curve": 460,
+    "text-neon-fade": 520,
+    "text-neon-arrow": 520,
+    "text-fade-out": 980,
+    "text-typewriter-out": 820,
+    "text-circle-implode-out": 820,
+    "text-snake-2": 420,
+    "text-script-loop": 360,
+    "text-led-pixel": 540,
+    "text-ode-to-joy": 460,
+    "text-surprise-jump": 460,
+    "text-neon-spasm": 500,
+    "text-smooth-tempo": 440,
+    "text-fast-landing": 480,
+    "text-letter-fade-in": 560,
+    "text-letter-pop-in": 520,
+    "text-circle-text": 480,
+    "text-popup-queue": 520,
+    "text-pink-beep-in": 360,
+    "text-lime-bling": 480,
+    "text-fiery-lotus": 440,
+    "text-focus-fade-in": 540,
+    "text-gradual-approach": 500,
+    "text-windy-spark": 840,
+    "text-fluid-scatter": 860,
+    "text-square-eraser": 860,
+    "text-flame-swirl-out": 860,
+    "text-gold-burst-exit": 840,
+    # Shape motions — tuned mid-action hero timestamps
+    "shape-spiral": 580,
+    "shape-vrille": 580,
+    "shape-wipe-up-in": 240,
+    "shape-wipe-down-in": 240,
+    "shape-wipe-left-in": 240,
+    "shape-wipe-right-in": 240,
+    "shape-dissolve-in": 240,
+    "shape-spin-out-1": 620,
+    "shape-spin-out-2": 620,
+    "shape-circle-close": 680,
+    "shape-dissolve-out": 650,
+    "shape-wipe-up-out": 680,
+    "shape-wipe-down-out": 680,
+    "shape-wipe-left-out": 680,
+    "shape-wipe-right-out": 680,
+    "shape-glow-disruption": 180,
+    "shape-glitch": 180,
+}
+
+
+def encode_mc_wire(value) -> bytes:
+    out = bytearray(b"MCW\x01")
+
+    def write(v):
+        if v is None:
+            out.append(0)
+        elif isinstance(v, bool):
+            out.append(2 if v else 1)
+        elif isinstance(v, int):
+            out.append(3)
+            out.extend(struct.pack("<q", v))
+        elif isinstance(v, float):
+            out.append(4)
+            out.extend(struct.pack("<d", v))
+        elif isinstance(v, str):
+            b = v.encode("utf-8")
+            out.append(5)
+            out.extend(struct.pack("<I", len(b)))
+            out.extend(b)
+        elif isinstance(v, (bytes, bytearray)):
+            out.append(6)
+            out.extend(struct.pack("<I", len(v)))
+            out.extend(v)
+        elif isinstance(v, list):
+            out.append(7)
+            out.extend(struct.pack("<I", len(v)))
+            for item in v:
+                write(item)
+        elif isinstance(v, dict):
+            out.append(8)
+            out.extend(struct.pack("<I", len(v)))
+            for k, val in v.items():
+                kb = str(k).encode("utf-8")
+                out.extend(struct.pack("<I", len(kb)))
+                out.extend(kb)
+                write(val)
+        else:
+            raise TypeError(f"Unsupported MC wire type: {type(v)}")
+
+    write(value)
+    return bytes(out)
+
+
+class McTime(ctypes.Structure):
+    _fields_ = [("value", ctypes.c_int64), ("timescale", ctypes.c_int64)]
+
+
+class McExportOutput(ctypes.Structure):
+    _fields_ = [
+        ("format", ctypes.c_int32),
+        ("video_codec", ctypes.c_int32),
+        ("audio_codec", ctypes.c_int32),
+        ("utf8_path", ctypes.c_char_p),
+        ("width", ctypes.c_int32),
+        ("height", ctypes.c_int32),
+        ("fps_num", ctypes.c_int32),
+        ("fps_den", ctypes.c_int32),
+        ("sample_rate", ctypes.c_int32),
+        ("channels", ctypes.c_int32),
+        ("video_bitrate", ctypes.c_int64),
+        ("audio_bitrate", ctypes.c_int64),
+        ("gif_loop", ctypes.c_int32),
+        ("gif_palette_colors", ctypes.c_int32),
+        ("video_preset", ctypes.c_char_p),
+        ("hardware_mode", ctypes.c_int32),
+        ("video_encoder", ctypes.c_char_p),
+    ]
+
+
+class McExportOutputV2(ctypes.Structure):
+    _fields_ = [
+        ("output", McExportOutput),
+        ("metadata", ctypes.c_void_p),
+        ("metadata_count", ctypes.c_size_t),
+    ]
+
+
+class McExportOutputV3(ctypes.Structure):
+    _fields_ = [
+        ("v2", McExportOutputV2),
+        ("has_background", ctypes.c_int32),
+        ("background_argb", ctypes.c_uint32),
+    ]
+
+
+class McExportEvent(ctypes.Structure):
+    _fields_ = [
+        ("kind", ctypes.c_int32),
+        ("progress", ctypes.c_double),
+        ("error_message", ctypes.c_char_p),
+    ]
+
+
+MC_EXPORT_CB = ctypes.CFUNCTYPE(None, ctypes.POINTER(McExportEvent), ctypes.c_void_p)
+MC_THUMB_CB = ctypes.CFUNCTYPE(
+    None,
+    ctypes.c_int64,
+    ctypes.c_int64,
+    ctypes.c_int32,
+    ctypes.c_int32,
+    ctypes.c_int64,
+    ctypes.POINTER(ctypes.c_uint8),
+)
+
+
+def load_mc(lib_path: str):
+    lib = ctypes.CDLL(lib_path)
+    lib.mc_abi_version.restype = ctypes.c_uint32
+    lib.mc_error.restype = ctypes.c_char_p
+    lib.mc_export_event_release.argtypes = [ctypes.POINTER(McExportEvent)]
+    lib.mc_export_start_v3.argtypes = [
+        ctypes.c_char_p,
+        ctypes.c_size_t,
+        ctypes.POINTER(McExportOutputV3),
+        ctypes.c_size_t,
+        ctypes.c_int32,
+        MC_EXPORT_CB,
+        ctypes.c_void_p,
+    ]
+    lib.mc_export_start_v3.restype = ctypes.c_void_p
+    lib.mc_export_release.argtypes = [ctypes.c_void_p]
+    lib.mc_project_thumbnails.argtypes = [
+        ctypes.c_char_p,
+        ctypes.c_size_t,
+        ctypes.POINTER(McTime),
+        ctypes.c_int64,
+        ctypes.c_int32,
+        ctypes.c_int32,
+        ctypes.c_void_p,
+        MC_THUMB_CB,
+    ]
+    lib.mc_project_thumbnails.restype = ctypes.c_int32
+    return lib
+
+
+def export_animated_webp(
+    lib,
+    wire: bytes,
+    out_path: Path,
+    width: int = WIDTH,
+    height: int = HEIGHT,
+    fps: int = FPS,
+    preset: bytes = b"balanced",
+) -> None:
+    if out_path.exists():
+        out_path.unlink()
+    out = McExportOutputV3()
+    out.v2.output.format = 12  # MC_EXPORT_FORMAT_WEBP
+    out.v2.output.video_codec = 9  # MC_VIDEO_CODEC_WEBP
+    out.v2.output.audio_codec = 0
+    out.v2.output.utf8_path = str(out_path).encode("utf-8")
+    out.v2.output.width = width
+    out.v2.output.height = height
+    out.v2.output.fps_num = fps
+    out.v2.output.fps_den = 1
+    out.v2.output.sample_rate = 48000
+    out.v2.output.channels = 2
+    out.v2.output.video_bitrate = 0
+    out.v2.output.audio_bitrate = 0
+    out.v2.output.gif_loop = 0
+    out.v2.output.gif_palette_colors = 256
+    out.v2.output.video_preset = preset
+    out.v2.output.hardware_mode = 0
+    out.v2.output.video_encoder = None
+    out.v2.metadata = None
+    out.v2.metadata_count = 0
+    out.has_background = 1
+    out.background_argb = 0x00000000  # 100% transparent RGBA
+
+    done = threading.Event()
+    result: dict[str, object] = {"ok": False, "error": None}
+
+    @MC_EXPORT_CB
+    def cb(ev_ptr, _user):
+        ev = ev_ptr.contents
+        if ev.kind == 2:
+            result["ok"] = True
+        elif ev.kind == 4:
+            result["error"] = (
+                ev.error_message.decode("utf-8", "replace")
+                if ev.error_message
+                else "export failed"
+            )
+        elif ev.kind == 5:
+            done.set()
+        lib.mc_export_event_release(ev_ptr)
+
+    job = lib.mc_export_start_v3(
+        wire,
+        len(wire),
+        ctypes.byref(out),
+        1,
+        1,  # MC_HW_DECODE_PREFERRED (enables GPU OpenGL text/shader pipeline)
+        cb,
+        None,
+    )
+    if not job:
+        err = lib.mc_error()
+        raise RuntimeError(
+            f"mc_export_start_v3 returned NULL: {err.decode('utf-8', 'replace') if err else ''}"
+        )
+    if not done.wait(timeout=60):
+        raise RuntimeError(f"mc_export_start_v3 timed out for {out_path}")
+    lib.mc_export_release(job)
+    if not result["ok"]:
+        raise RuntimeError(f"Export failed for {out_path}: {result['error']}")
+
+
+def render_thumbnail_frame(lib, wire: bytes, time_ms: int, extent: int = WIDTH) -> Image.Image:
+    times = (McTime * 1)(McTime(time_ms, 1000))
+    captured: list[Image.Image] = []
+
+    @MC_THUMB_CB
+    def cb(_val, _ts, w, h, stride, ptr):
+        raw = ctypes.string_at(ptr, h * stride)
+        im = Image.frombytes("RGBA", (w, h), raw, "raw", "RGBA", stride, 1)
+        captured.append(im.copy())
+
+    status = lib.mc_project_thumbnails(wire, len(wire), times, 1, extent, 1, None, cb)
+    if status != 0 or not captured:
+        err = lib.mc_error()
+        raise RuntimeError(
+            f"mc_project_thumbnails failed (status={status}): {err.decode('utf-8', 'replace') if err else ''}"
+        )
+    return captured[0]
+
+
+def load_effect_entry(effects_root: Path, eid: str, extract_dir: Path) -> dict:
+    zp = effects_root / "packages" / eid / "package.zip"
+    with zipfile.ZipFile(zp) as zf:
+        zf.extractall(extract_dir)
+    ej = json.loads((extract_dir / "effects.json").read_text(encoding="utf-8"))
+    graph = ej.get("graph", {})
+    for asset in graph.get("assets", []):
+        if "path" in asset and asset["path"]:
+            asset["path"] = str((extract_dir / asset["path"]).resolve())
+        for page in asset.get("atlasPages", []):
+            if "path" in page and page["path"]:
+                page["path"] = str((extract_dir / page["path"]).resolve())
+    ej["id"] = eid
+    return ej
+
+
+def make_star_points(outer_r: float, inner_r: float) -> list[dict]:
+    pts = []
+    for i in range(10):
+        angle = -math.pi / 2 + i * math.pi / 5
+        r = outer_r if i % 2 == 0 else inner_r
+        pts.append(
+            {
+                "id": f"pt-{i}",
+                "x": r * math.cos(angle),
+                "y": r * math.sin(angle),
+            }
+        )
+    return pts
+
+
+def build_effect_graph(
+    eid: str,
+    etype: str,
+    escope: str,
+    effect_pkg: dict,
+    width: int = WIDTH,
+    height: int = HEIGHT,
+    fps: int = FPS,
+) -> tuple[dict, int, int]:
+    """Return `(graph_dict, clip_duration_ms, default_thumb_time_ms)`."""
+    pb_dur = effect_pkg.get("playback", {}).get("duration", {"value": 800, "timescale": 1000})
+    pb_ms = int(round(pb_dur["value"] * 1000.0 / pb_dur["timescale"]))
+
+    if etype == "caption":
+        clip_ms = 2000
+        if eid == "caption-line-focus":
+            content = "Make it\npop now"
+            words = [
+                {"start": 0, "length": 4, "offset": {"value": 0, "timescale": 1000}, "duration": {"value": 500, "timescale": 1000}},
+                {"start": 5, "length": 2, "offset": {"value": 500, "timescale": 1000}, "duration": {"value": 500, "timescale": 1000}},
+                {"start": 8, "length": 3, "offset": {"value": 1000, "timescale": 1000}, "duration": {"value": 500, "timescale": 1000}},
+                {"start": 12, "length": 3, "offset": {"value": 1500, "timescale": 1000}, "duration": {"value": 500, "timescale": 1000}},
+            ]
+            font_size = 56.0
+        elif eid == "caption-one-word-punch":
+            content = "Make it pop"
+            words = [
+                {"start": 0, "length": 4, "offset": {"value": 0, "timescale": 1000}, "duration": {"value": 650, "timescale": 1000}},
+                {"start": 5, "length": 2, "offset": {"value": 650, "timescale": 1000}, "duration": {"value": 650, "timescale": 1000}},
+                {"start": 8, "length": 3, "offset": {"value": 1300, "timescale": 1000}, "duration": {"value": 700, "timescale": 1000}},
+            ]
+            font_size = 72.0
+        elif eid in ("caption-karaoke-sweep", "caption-karaoke-underline", "caption-word-reveal"):
+            content = "Make it\npop now"
+            words = [
+                {"start": 0, "length": 4, "offset": {"value": 0, "timescale": 1000}, "duration": {"value": 500, "timescale": 1000}},
+                {"start": 5, "length": 2, "offset": {"value": 500, "timescale": 1000}, "duration": {"value": 500, "timescale": 1000}},
+                {"start": 8, "length": 3, "offset": {"value": 1000, "timescale": 1000}, "duration": {"value": 500, "timescale": 1000}},
+                {"start": 12, "length": 3, "offset": {"value": 1500, "timescale": 1000}, "duration": {"value": 500, "timescale": 1000}},
+            ]
+            font_size = 52.0
+        else:
+            content = "Make it pop"
+            words = [
+                {"start": 0, "length": 4, "offset": {"value": 0, "timescale": 1000}, "duration": {"value": 650, "timescale": 1000}},
+                {"start": 5, "length": 2, "offset": {"value": 650, "timescale": 1000}, "duration": {"value": 650, "timescale": 1000}},
+                {"start": 8, "length": 3, "offset": {"value": 1300, "timescale": 1000}, "duration": {"value": 700, "timescale": 1000}},
+            ]
+            font_size = 54.0
+
+        clip = {
+            "id": "clip-1",
+            "type": "text",
+            "timeline": {
+                "start": {"value": 0, "timescale": 1000},
+                "duration": {"value": clip_ms, "timescale": 1000},
+            },
+            "text": {
+                "content": content,
+                "fontFamily": "Lato",
+                "fontWeight": 800,
+                "fontSize": font_size,
+                "fontSizeUnit": "sequence-pixels",
+                "color": "#FFFFFFFF",
+                "horizontalAlign": "center",
+                "verticalAlign": "middle",
+                "lineSpacing": 1.15,
+                "words": words,
+            },
+            "effects": [
+                {
+                    "id": "fx-caption-1",
+                    "type": "caption",
+                    "enabled": True,
+                    "caption": {"effectId": eid},
+                }
+            ],
+        }
+        track_type = "text"
+        default_thumb_ms = 900
+    elif escope == "text":
+        if etype == "motion-in":
+            anim_ms = max(850, min(1100, pb_ms))
+            clip_ms = anim_ms + 550
+            motion_payload = {"in": {"effectId": eid, "duration": {"value": anim_ms, "timescale": 1000}}}
+            default_thumb_ms = int(anim_ms * 0.56)
+        elif etype == "motion-out":
+            anim_ms = max(850, min(1100, pb_ms))
+            hold_ms = 500
+            clip_ms = hold_ms + anim_ms
+            motion_payload = {"out": {"effectId": eid, "duration": {"value": anim_ms, "timescale": 1000}}}
+            default_thumb_ms = hold_ms + int(anim_ms * 0.36)
+        else:
+            clip_ms = max(1200, pb_ms)
+            motion_payload = {"combo": {"effectId": eid}}
+            default_thumb_ms = int(clip_ms * 0.35)
+
+        clip = {
+            "id": "clip-1",
+            "type": "text",
+            "timeline": {
+                "start": {"value": 0, "timescale": 1000},
+                "duration": {"value": clip_ms, "timescale": 1000},
+            },
+            "text": {
+                "content": "ABC123",
+                "fontFamily": "Lato",
+                "fontWeight": 800,
+                "fontSize": 56.0,
+                "fontSizeUnit": "sequence-pixels",
+                "color": "#FFFFFFFF",
+                "horizontalAlign": "center",
+                "verticalAlign": "middle",
+            },
+            "effects": [
+                {
+                    "id": "fx-motion-1",
+                    "type": "motion",
+                    "enabled": True,
+                    "motion": motion_payload,
+                }
+            ],
+        }
+        track_type = "text"
+    else:
+        if etype == "motion-in":
+            anim_ms = max(750, min(1000, pb_ms))
+            clip_ms = anim_ms + 500
+            motion_payload = {"in": {"effectId": eid, "duration": {"value": anim_ms, "timescale": 1000}}}
+            default_thumb_ms = int(anim_ms * 0.55)
+        elif etype == "motion-out":
+            anim_ms = max(750, min(1000, pb_ms))
+            hold_ms = 500
+            clip_ms = hold_ms + anim_ms
+            motion_payload = {"out": {"effectId": eid, "duration": {"value": anim_ms, "timescale": 1000}}}
+            default_thumb_ms = hold_ms + int(anim_ms * 0.35)
+        else:
+            clip_ms = max(1200, pb_ms)
+            motion_payload = {"combo": {"effectId": eid}}
+            default_thumb_ms = int(clip_ms * 0.32)
+
+        clip = {
+            "id": "clip-1",
+            "type": "shape",
+            "timeline": {
+                "start": {"value": 0, "timescale": 1000},
+                "duration": {"value": clip_ms, "timescale": 1000},
+            },
+            "shape": {
+                "sequence": {"width": width, "height": height},
+                "paths": [
+                    {
+                        "id": "star-1",
+                        "contours": [
+                            {
+                                "id": "c-1",
+                                "closed": True,
+                                "points": make_star_points(62.0, 26.5),
+                            }
+                        ],
+                        "fill": {
+                            "enabled": True,
+                            "type": "gradient",
+                            "gradient": {
+                                "type": "linear",
+                                "start": {"x": 0.0, "y": -62.0},
+                                "end": {"x": 0.0, "y": 62.0},
+                                "stops": [
+                                    {"offset": 0.0, "color": "#FF60A5FA"},
+                                    {"offset": 1.0, "color": "#FF4F46E5"},
+                                ],
+                            },
+                        },
+                        "stroke": {
+                            "enabled": True,
+                            "color": "#FFFFFFFF",
+                            "opacity": 0.95,
+                            "width": 3.5,
+                            "join": "round",
+                        },
+                    }
+                ],
+            },
+            "effects": [
+                {
+                    "id": "fx-motion-1",
+                    "type": "motion",
+                    "enabled": True,
+                    "motion": motion_payload,
+                }
+            ],
+        }
+        track_type = "shape"
+
+    graph = {
+        "width": width,
+        "height": height,
+        "sequence": {
+            "width": width,
+            "height": height,
+            "fps": {"num": fps, "den": 1},
+            "audioSampleRate": 48000,
+        },
+        "paths": {},
+        "effects": [effect_pkg],
+        "tracks": [
+            {
+                "id": "track-1",
+                "type": track_type,
+                "clips": [clip],
+            }
+        ],
+    }
+    return graph, clip_ms, default_thumb_ms
+
+
+def build_contact_sheet(items: list[tuple[str, Path]], out_path: Path, cols: int = 5) -> None:
+    if not items:
+        return
+    tw, th = 224, 126
+    pad = 10
+    header = 20
+    cw, ch = tw + pad * 2, th + header + pad
+    rows = (len(items) + cols - 1) // cols
+    sheet = Image.new("RGBA", (cols * cw, rows * ch), (22, 24, 28, 255))
+    draw = ImageDraw.Draw(sheet)
+    for idx, (label, thumb_path) in enumerate(items):
+        r, c = divmod(idx, cols)
+        x0, y0 = c * cw + pad, r * ch + header
+        # Left 170px = #000000 (MiniCut card bg), right 54px = checkerboard (alpha proof)
+        draw.rectangle([x0, y0, x0 + 170, y0 + th], fill=(0, 0, 0, 255))
+        for yy in range(0, th, 9):
+            for xx in range(170, tw, 9):
+                col = (52, 56, 64, 255) if ((xx // 9 + yy // 9) % 2 == 0) else (34, 38, 44, 255)
+                draw.rectangle([x0 + xx, y0 + yy, x0 + min(tw, xx + 9), y0 + min(th, yy + 9)], fill=col)
+        with Image.open(thumb_path) as im:
+            rgba = im.convert("RGBA").resize((tw, th), Image.Resampling.LANCZOS)
+        sheet.alpha_composite(rgba, (x0, y0))
+        draw.rectangle([x0, y0, x0 + tw - 1, y0 + th - 1], outline=(60, 65, 75, 255))
+        draw.text((x0, y0 - 16), label[:28], fill=(225, 230, 240, 255))
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    sheet.convert("RGB").save(out_path)
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--libmc", default=DEFAULT_LIBMC, help="Path to libmc.so")
+    parser.add_argument(
+        "--scope",
+        choices=("text", "shape", "all"),
+        default="all",
+        help="Effect scope(s) to re-render",
+    )
+    parser.add_argument(
+        "--only",
+        default="",
+        help="Optional comma-separated effect IDs to render",
+    )
+    parser.add_argument(
+        "--sheet-dir",
+        type=Path,
+        default=None,
+        help="Optional directory to write QA contact sheets",
+    )
+    args = parser.parse_args()
+
+    repo_root = Path(__file__).resolve().parent.parent
+    effects_root = repo_root / "assets" / "effects"
+    manifest = json.loads((effects_root / "manifest.json").read_text(encoding="utf-8"))
+
+    only_set = {s.strip() for s in args.only.split(",") if s.strip()}
+    targets = []
+    for entry in manifest["effects"]:
+        eid = str(entry["id"])
+        etype = str(entry["type"])
+        escope = str(entry.get("scope", "video"))
+        if only_set and eid not in only_set:
+            continue
+        is_text = escope == "text" or etype == "caption"
+        is_shape = escope == "shape"
+        if args.scope == "text" and not is_text:
+            continue
+        if args.scope == "shape" and not is_shape:
+            continue
+        if args.scope == "all" and not (is_text or is_shape):
+            continue
+        targets.append((eid, etype, escope))
+
+    lib = load_mc(args.libmc)
+    print(f"Loaded {args.libmc} (ABI v{lib.mc_abi_version()}). Rendering {len(targets)} effects at {WIDTH}x{HEIGHT}@{FPS}fps transparent RGBA...")
+
+    total_thumb_bytes = 0
+    total_preview_bytes = 0
+    text_items: list[tuple[str, Path]] = []
+    shape_items: list[tuple[str, Path]] = []
+
+    with tempfile.TemporaryDirectory() as tmp_root:
+        tmp_path = Path(tmp_root)
+        for i, (eid, etype, escope) in enumerate(targets, start=1):
+            pkg_dir = effects_root / "packages" / eid
+            ext_dir = tmp_path / eid
+            effect_pkg = load_effect_entry(effects_root, eid, ext_dir)
+            graph, clip_ms, default_thumb_ms = build_effect_graph(eid, etype, escope, effect_pkg)
+            wire = encode_mc_wire(graph)
+
+            # 1. Animated transparent hover preview via MC's native WebP exporter
+            preview_tmp = tmp_path / f"{eid}_preview.webp"
+            export_animated_webp(lib, wire, preview_tmp, WIDTH, HEIGHT, FPS, preset=b"balanced")
+
+            # Verify animated WebP
+            preview_bytes = preview_tmp.read_bytes()
+            is_anim, loop_count, durs = parse_webp_animation_info(preview_bytes)
+            with Image.open(preview_tmp) as im:
+                if im.size != (WIDTH, HEIGHT):
+                    raise RuntimeError(f"Size mismatch for {eid} preview: {im.size}")
+                n_frames = getattr(im, "n_frames", 1)
+                im.seek(min(n_frames - 1, max(0, n_frames // 2)))
+                a_min, a_max = im.convert("RGBA").getchannel("A").getextrema()
+                if a_min != 0:
+                    raise RuntimeError(f"Preview {eid} is not transparent (alpha min={a_min})")
+            if not is_anim or len(durs) < 2:
+                raise RuntimeError(f"Preview {eid} lost animation (frames={len(durs)})")
+            if loop_count != 0:
+                raise RuntimeError(f"Preview {eid} loop count != 0 (got {loop_count})")
+
+            # 2. Static transparent hero thumbnail via raw RGBA mc_project_thumbnails
+            thumb_ms = min(clip_ms - 42, max(0, THUMBNAIL_TIME_OVERRIDES_MS.get(eid, default_thumb_ms)))
+            thumb_img = render_thumbnail_frame(lib, wire, thumb_ms, extent=WIDTH)
+            a_min, a_max = thumb_img.getchannel("A").getextrema()
+            # Safety net: if a motion frame happens to be too faint, sample a few candidate timestamps
+            if a_max < 200:
+                best = (a_max, thumb_img)
+                for frac in (0.45, 0.55, 0.65, 0.35, 0.75, 0.25):
+                    cand = render_thumbnail_frame(lib, wire, int(clip_ms * frac), extent=WIDTH)
+                    cmin, cmax = cand.getchannel("A").getextrema()
+                    if cmin == 0 and cmax > best[0]:
+                        best = (cmax, cand)
+                thumb_img = best[1]
+                a_min, a_max = thumb_img.getchannel("A").getextrema()
+            if thumb_img.size != (WIDTH, HEIGHT):
+                raise RuntimeError(f"Size mismatch for {eid} thumbnail: {thumb_img.size}")
+            if a_min != 0 or a_max < 120:
+                raise RuntimeError(f"Thumbnail {eid} invalid alpha range: ({a_min}, {a_max})")
+
+            thumb_bytes = _encode_static_webp(thumb_img)
+
+            # Atomic write into packages/<id>/
+            thumb_dst = pkg_dir / "thumbnail.webp"
+            preview_dst = pkg_dir / "preview.webp"
+            t_tmp = pkg_dir / "thumbnail.webp.tmp"
+            p_tmp = pkg_dir / "preview.webp.tmp"
+            t_tmp.write_bytes(thumb_bytes)
+            p_tmp.write_bytes(preview_bytes)
+            t_tmp.replace(thumb_dst)
+            p_tmp.replace(preview_dst)
+
+            total_thumb_bytes += len(thumb_bytes)
+            total_preview_bytes += len(preview_bytes)
+            if escope == "text" or etype == "caption":
+                text_items.append((eid, thumb_dst))
+            else:
+                shape_items.append((eid, thumb_dst))
+
+            print(
+                f"  [{i:2d}/{len(targets)}] {eid:32s} | "
+                f"thumb={len(thumb_bytes)/1024:5.1f}KB | "
+                f"preview={len(preview_bytes)/1024:5.1f}KB ({len(durs):2d}f)"
+            )
+
+    if args.sheet_dir:
+        if text_items:
+            p = args.sheet_dir / "qa_text_caption_thumbs.png"
+            build_contact_sheet(text_items, p, cols=5)
+            print("Wrote QA sheet:", p)
+        if shape_items:
+            p = args.sheet_dir / "qa_shape_thumbs.png"
+            build_contact_sheet(shape_items, p, cols=5)
+            print("Wrote QA sheet:", p)
+
+    print(
+        f"Done! Rendered {len(targets)} effects | "
+        f"thumbnails={total_thumb_bytes / 1024:.1f} KB | "
+        f"previews={total_preview_bytes / (1024 * 1024):.2f} MB"
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

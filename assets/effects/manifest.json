@@ -6535,8 +6535,8 @@
       "status": "active",
       "listed": true,
       "package": {
-        "size": 752,
-        "sha256": "5d8a4dcec1d4fe15eeb3405ec9e79c728926c31596c71ca406ea15886239c6b0"
+        "size": 653,
+        "sha256": "dc9d423dc74b5b0a431e953b62c804863383af6757031ae8da9959aa63a45da3"
       }
     },
     {
@@ -6548,8 +6548,8 @@
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1150,
-        "sha256": "392f613371d801beda1a331dd2415d753b3395de72c44e5338a24693c4875ce9"
+        "size": 1078,
+        "sha256": "625f278e1ed1248d43ee3b2e0ae7b507423ce56b9c603b858224db12f52f064f"
       }
     },
     {
@@ -6561,8 +6561,8 @@
       "status": "active",
       "listed": true,
       "package": {
-        "size": 895,
-        "sha256": "91dbaa0b4d60c6851e416aad404a882445fd5ae6f3369202b16c5a740eff859e"
+        "size": 750,
+        "sha256": "fb585a39191e3357f6d1fa51166715a8d2db517f626b2e36570e0fdadfabea8b"
       }
     },
     {
@@ -6574,8 +6574,8 @@
       "status": "active",
       "listed": true,
       "package": {
-        "size": 971,
-        "sha256": "af2d26245870408693c5a69c5ea8f22855a26973ee2b937f323aec2fdea95da1"
+        "size": 935,
+        "sha256": "f965f67a71fb87ae1136876dbaf1e74d5cfe0a06aff3c8056cce223dd4c15a11"
       }
     },
     {
@@ -6587,8 +6587,8 @@
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1020,
-        "sha256": "8bb0ee0efc1fa78fbbc163103ae634644095fa3143777e27e744e0d06078006c"
+        "size": 915,
+        "sha256": "ca41b12776b956e99f837c7103333104d39f6c574c7ceb1edf552ac0f2084ace"
       }
     },
     {
@@ -6600,8 +6600,8 @@
       "status": "active",
       "listed": true,
       "package": {
-        "size": 924,
-        "sha256": "996cc8cfc4494438e5718f41d716049b970b5cc4b51ec8dbec7834c0d26b263c"
+        "size": 948,
+        "sha256": "3a463582451003f52e6602c04d4f889f2748ed3ff7f90f2df30467e50ea4652f"
       }
     },
     {
@@ -6613,8 +6613,8 @@
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2444,
-        "sha256": "e7fa54c3490fee01e4a0d56a79785e4b302fd910f39730f5068bd88cee35d1c5"
+        "size": 2400,
+        "sha256": "1101863a02b19715c0c7c1afd50a3faf993e960a6c389d5d780a66f1a5f5226d"
       }
     },
     {
@@ -6626,8 +6626,8 @@
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1075,
-        "sha256": "17196fc788cad5f8f4a4079a234f742a04bccfe779f664770175adf4ee663e38"
+        "size": 1006,
+        "sha256": "0d236ec11c6c66b79748377cedd38acef6ce9cd06a5f600525fd8bc5fd40825a"
       }
     },
     {
