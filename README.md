@@ -20,13 +20,18 @@ assets/
 │           ├── thumbnail.webp
 │           ├── preview.webp         # (optional, animated or static WebP)
 │           └── package.zip          # sticker.json + assets/ (+ runtime files)
-└── shapes/
+├── shapes/
+│   ├── manifest.json
+│   └── packages/
+│       └── <id>/
+│           ├── thumbnail.webp
+│           ├── preview.webp         # (optional, animated or static WebP)
+│           └── package.zip          # shape.json + optional assets/
+└── fonts/
     ├── manifest.json
     └── packages/
         └── <id>/
-            ├── thumbnail.webp
-            ├── preview.webp         # (optional, animated or static WebP)
-            └── package.zip          # shape.json + optional assets/
+            └── package.zip          # font.json + .ttf/.otf face files (+ OFL.txt)
 ```
 
 Manifests intentionally omit `thumbnail`, `preview`, and `package.path` fields;
@@ -55,3 +60,7 @@ and use the numeric `version` field for cache invalidation.
   - Thumbnail: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/shapes/packages/<id>/thumbnail.webp`
   - Preview: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/shapes/packages/<id>/preview.webp`
   - Package ZIP: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/shapes/packages/<id>/package.zip`
+- **Fonts manifest (JSON):**
+  https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/fonts/manifest.json
+- **Per-font files (resolved by convention relative to `assets/fonts/manifest.json`):**
+  - Package ZIP: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/fonts/packages/<id>/package.zip`

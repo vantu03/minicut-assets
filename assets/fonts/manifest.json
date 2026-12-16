@@ -1,0 +1,245 @@
+{
+  "version": "1.0",
+  "fonts": [
+    {
+      "id": "anton",
+      "name": "Anton",
+      "family": "Anton",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 81976,
+        "sha256": "117b1ad427b16bdd3a1c29965f172fe413b5d5ae3ca1421c9b8c6aceba7f3934"
+      }
+    },
+    {
+      "id": "bangers",
+      "name": "Bangers",
+      "family": "Bangers",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 49081,
+        "sha256": "ab116c121c6dfd41ef0596bcea52f5af5a85047fec7e154c8641c7b81a99de62"
+      }
+    },
+    {
+      "id": "barlow-condensed",
+      "name": "Barlow Condensed",
+      "family": "Barlow Condensed",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 266427,
+        "sha256": "3aca1de50b9792bd344364cd6a1219076a7e46ccb3163cc993873d6734093d8f"
+      }
+    },
+    {
+      "id": "be-vietnam-pro",
+      "name": "Be Vietnam Pro",
+      "family": "Be Vietnam Pro",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 436431,
+        "sha256": "de7494b1e40158177081a925a8ea565e1b03977e5589f5fb7fe203d32559efa7"
+      }
+    },
+    {
+      "id": "crimson-pro",
+      "name": "Crimson Pro",
+      "family": "Crimson Pro",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 223763,
+        "sha256": "086e53ccf83d87f37325b269e5ff2f2e785c435e22ceed434c4d863f7a8c1347"
+      }
+    },
+    {
+      "id": "dancing-script",
+      "name": "Dancing Script",
+      "family": "Dancing Script",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 76911,
+        "sha256": "e85957e98705eab8153b675a0a69da1d6f93404101c0b2594a591bc705d0d2ed"
+      }
+    },
+    {
+      "id": "inter",
+      "name": "Inter",
+      "family": "Inter",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 961598,
+        "sha256": "d7f80bbce2fadee50be6a2f5e8c75173eb6ae348116977bc0cda2a45fc446eb5"
+      }
+    },
+    {
+      "id": "jetbrains-mono",
+      "name": "JetBrains Mono",
+      "family": "JetBrains Mono",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 190664,
+        "sha256": "59670a12ce8dcd890ab095568269b98610897d87627b425f7c16f15d13169185"
+      }
+    },
+    {
+      "id": "lexend",
+      "name": "Lexend",
+      "family": "Lexend",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 92705,
+        "sha256": "63ca7d85cd7c4a7c1aa1dbb24de1165abe2dd896d2b4d55d0a110d15fe5e30fd"
+      }
+    },
+    {
+      "id": "lora",
+      "name": "Lora",
+      "family": "Lora",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 224840,
+        "sha256": "da7fd8ecac0648a07d6968148ca3cb73fcafeb80da388dc05d27cf07d5c6ed30"
+      }
+    },
+    {
+      "id": "montserrat",
+      "name": "Montserrat",
+      "family": "Montserrat",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 619597,
+        "sha256": "8a235b99fb36bbc83cec74a6eae89518436c0a9c08a69c4378b2453ce7593d8c"
+      }
+    },
+    {
+      "id": "nunito",
+      "name": "Nunito",
+      "family": "Nunito",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 269311,
+        "sha256": "6b4d33b522f47c85dca1924bc452bed0169858646e24420f5aa5aa332c437608"
+      }
+    },
+    {
+      "id": "open-sans",
+      "name": "Open Sans",
+      "family": "Open Sans",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 740370,
+        "sha256": "bc5e4aa59b52ba0a69fb3352783f1ef71e74262426caaa1bd718b7ae7c1feb0e"
+      }
+    },
+    {
+      "id": "oswald",
+      "name": "Oswald",
+      "family": "Oswald",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 93512,
+        "sha256": "1e18ff00aaba7beb6f9dc09d78caef334691614ea4a8ea745866cc921c8cd1e9"
+      }
+    },
+    {
+      "id": "pacifico",
+      "name": "Pacifico",
+      "family": "Pacifico",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 147260,
+        "sha256": "80530fbbbea59ae50b197292917ef7d2975a514477fe439bbdb8f77c2ff4ad81"
+      }
+    },
+    {
+      "id": "paytone-one",
+      "name": "Paytone One",
+      "family": "Paytone One",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 56137,
+        "sha256": "09026aa8dd0067682ddbe4970e214bca26c18df408f3c5a76cf1e5605d44db5f"
+      }
+    },
+    {
+      "id": "playfair-display",
+      "name": "Playfair Display",
+      "family": "Playfair Display",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 270538,
+        "sha256": "81a3fea588537371f305b6e2dc02a1e3692dbd141bc0067ca8a962578a74adbf"
+      }
+    },
+    {
+      "id": "plus-jakarta-sans",
+      "name": "Plus Jakarta Sans",
+      "family": "Plus Jakarta Sans",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 168392,
+        "sha256": "e892d1917b8b7ef81bd76c8331202af7e3ef092d5cdde74bb80e25f2e8317b93"
+      }
+    },
+    {
+      "id": "quicksand",
+      "name": "Quicksand",
+      "family": "Quicksand",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 68630,
+        "sha256": "97e680fe939954672563003ea893aae61c02e58fca0a93ca4af32c1962c78035"
+      }
+    },
+    {
+      "id": "roboto",
+      "name": "Roboto",
+      "family": "Roboto",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 608046,
+        "sha256": "b1d2fa9d3d442ef08cad2bb2fb804e7345f19290ef2b55ee30798aa39521fa5f"
+      }
+    }
+  ]
+}
