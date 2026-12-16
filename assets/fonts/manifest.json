@@ -2,6 +2,18 @@
   "version": "1.0",
   "fonts": [
     {
+      "id": "amatic-sc",
+      "name": "Amatic SC",
+      "family": "Amatic SC",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 81179,
+        "sha256": "83026fd4ed07c1471d560abde3bb808d898d599f4f1982d37921d179c10cc410"
+      }
+    },
+    {
       "id": "anton",
       "name": "Anton",
       "family": "Anton",
@@ -50,6 +62,42 @@
       }
     },
     {
+      "id": "cardo",
+      "name": "Cardo",
+      "family": "Cardo",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 560475,
+        "sha256": "61fe6a6c94acdfcb9dbde6c36b829763faeaf595ac1c2c77df37d158c705edcf"
+      }
+    },
+    {
+      "id": "coiny",
+      "name": "Coiny",
+      "family": "Coiny",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 51887,
+        "sha256": "9d8006d1609feec68d112b78a844d9af25c3a54c0dd6a6cf15297c02ba5c0aef"
+      }
+    },
+    {
+      "id": "corben",
+      "name": "Corben",
+      "family": "Corben",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 59884,
+        "sha256": "2eef87857e142bb8c711ef1e9346dfa4ce0cd99385c3dda439eba418d245e5d4"
+      }
+    },
+    {
       "id": "crimson-pro",
       "name": "Crimson Pro",
       "family": "Crimson Pro",
@@ -71,6 +119,54 @@
       "package": {
         "size": 76911,
         "sha256": "e85957e98705eab8153b675a0a69da1d6f93404101c0b2594a591bc705d0d2ed"
+      }
+    },
+    {
+      "id": "do-hyeon",
+      "name": "Do Hyeon",
+      "family": "Do Hyeon",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 331898,
+        "sha256": "40aad1771a33af4cb3c836bd019f755953058d9a0eaa659b9e1f273dfddad0be"
+      }
+    },
+    {
+      "id": "dynapuff",
+      "name": "DynaPuff",
+      "family": "DynaPuff",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 67084,
+        "sha256": "f782c632f3d6393b366fb9ab41ee86a4be294376c0b677575e8a46af9a74b67c"
+      }
+    },
+    {
+      "id": "fredoka",
+      "name": "Fredoka",
+      "family": "Fredoka",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 100734,
+        "sha256": "254984998d76162318b00e5fcd9c77a13f44f6d57b98d854d4a442f4128f18c0"
+      }
+    },
+    {
+      "id": "google-sans",
+      "name": "Google Sans",
+      "family": "Google Sans",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2444451,
+        "sha256": "7ee6199a4116ff7ebfc9d45e47f5656130a3c1761fddd74a3d9219355d22841e"
       }
     },
     {
@@ -131,6 +227,18 @@
       "package": {
         "size": 619597,
         "sha256": "8a235b99fb36bbc83cec74a6eae89518436c0a9c08a69c4378b2453ce7593d8c"
+      }
+    },
+    {
+      "id": "noto-sans",
+      "name": "Noto Sans",
+      "family": "Noto Sans",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 264695,
+        "sha256": "0abf50cbf1340cd1f5c00d0cdbaaab8c56178ca67838a55e78f837981904705e"
       }
     },
     {
@@ -239,6 +347,30 @@
       "package": {
         "size": 608046,
         "sha256": "b1d2fa9d3d442ef08cad2bb2fb804e7345f19290ef2b55ee30798aa39521fa5f"
+      }
+    },
+    {
+      "id": "sigmar-one",
+      "name": "Sigmar One",
+      "family": "Sigmar One",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 85588,
+        "sha256": "cef9bd4a217d34efbcbef7f690b5167fa2130c76f28a69bca8878c4b2e31b26a"
+      }
+    },
+    {
+      "id": "stilu",
+      "name": "Stilu",
+      "family": "Stilu",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 67684,
+        "sha256": "73941c8398c22a630a2a75062c9b486e0c2e8a53794cd0113de256cc7388d6c8"
       }
     }
   ]
