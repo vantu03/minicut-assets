@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Build versioned MiniCut shape directories under assets/shapes/packages/<id>/<version>/.
+"""Build MiniCut shape directories under assets/shapes/packages/<id>/.
 
 Layout per shape:
-  assets/shapes/packages/<id>/<version>/
-    thumbnail.png | thumbnail.jpeg    (when present in source)
-    preview.gif   | preview.png       (when present in source)
+  assets/shapes/packages/<id>/
+    thumbnail.webp                    (converted from source thumbnail.* when present)
+    preview.webp                      (converted from source preview.* when present)
     package.zip                       (shape.json + optional assets/ + runtime files)
 """
 
@@ -19,9 +19,12 @@ import sys
 import zipfile
 from pathlib import Path
 
-THUMBNAIL_NAMES = ("thumbnail.png", "thumbnail.jpeg", "thumbnail.jpg")
-PREVIEW_NAMES = ("preview.gif", "preview.png", "preview.webp")
-UI_ROOT_FILES = set(THUMBNAIL_NAMES) | set(PREVIEW_NAMES)
+from webp_media import (
+    PREVIEW_NAMES,
+    THUMBNAIL_NAMES,
+    UI_ROOT_FILES,
+    convert_image_to_webp,
+)
 
 STORED_EXTENSIONS = {
     ".mp4",
@@ -162,39 +165,35 @@ def main() -> int:
             print(f"ERROR: missing shape package directory: {pkg_dir}", file=sys.stderr)
             return 1
 
-        ver_dir = args.shapes_out_dir / "packages" / shape_id / str(version)
-        if ver_dir.exists():
-            shutil.rmtree(ver_dir)
-        ver_dir.mkdir(parents=True, exist_ok=True)
+        out_pkg_dir = args.shapes_out_dir / "packages" / shape_id
+        if out_pkg_dir.exists():
+            shutil.rmtree(out_pkg_dir)
+        out_pkg_dir.mkdir(parents=True, exist_ok=True)
 
-        rel_prefix = f"packages/{shape_id}/{version}"
-        thumbnail_rel: str | None = None
+        rel_prefix = f"packages/{shape_id}"
         for name in THUMBNAIL_NAMES:
             src_file = pkg_dir / name
             if src_file.is_file():
-                dst_file = ver_dir / name
-                shutil.copy2(src_file, dst_file)
-                sz = dst_file.stat().st_size
+                dst_name = "thumbnail.webp"
+                dst_file = out_pkg_dir / dst_name
+                sz = convert_image_to_webp(src_file, dst_file)
                 total_ui_bytes += sz
                 if sz > max_file[0]:
-                    max_file = (sz, f"{rel_prefix}/{name}")
-                thumbnail_rel = f"{rel_prefix}/{name}"
+                    max_file = (sz, f"{rel_prefix}/{dst_name}")
                 break
 
-        preview_rel: str | None = None
         for name in PREVIEW_NAMES:
             src_file = pkg_dir / name
             if src_file.is_file():
-                dst_file = ver_dir / name
-                shutil.copy2(src_file, dst_file)
-                sz = dst_file.stat().st_size
+                dst_name = "preview.webp"
+                dst_file = out_pkg_dir / dst_name
+                sz = convert_image_to_webp(src_file, dst_file)
                 total_ui_bytes += sz
                 if sz > max_file[0]:
-                    max_file = (sz, f"{rel_prefix}/{name}")
-                preview_rel = f"{rel_prefix}/{name}"
+                    max_file = (sz, f"{rel_prefix}/{dst_name}")
                 break
 
-        zip_path = ver_dir / "package.zip"
+        zip_path = out_pkg_dir / "package.zip"
         zip_size, zip_sha, inner_count = pack_payload_zip(pkg_dir, zip_path)
         total_zip_bytes += zip_size
         if zip_size > max_file[0]:
@@ -219,12 +218,7 @@ def main() -> int:
             "status": prev.get("status", "active"),
             "listed": prev.get("listed", True),
         }
-        if thumbnail_rel is not None:
-            item["thumbnail"] = thumbnail_rel
-        if preview_rel is not None:
-            item["preview"] = preview_rel
         item["package"] = {
-            "path": f"{rel_prefix}/package.zip",
             "size": zip_size,
             "sha256": zip_sha,
         }
@@ -241,7 +235,7 @@ def main() -> int:
 
     total_kb = (total_zip_bytes + total_ui_bytes) / 1024
     print(
-        f"Built {len(packed_entries)} versioned shapes -> "
+        f"Built {len(packed_entries)} shapes -> "
         f"UI={total_ui_bytes / 1024:.1f} KB, "
         f"package.zip={total_zip_bytes / 1024:.1f} KB, "
         f"total={total_kb:.1f} KB; "
