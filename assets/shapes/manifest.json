@@ -792,6 +792,160 @@
         "size": 1035,
         "sha256": "4ef3eb2370efaebf4d889c7629a0df3cf0cfca95daf9e46167f211bc89d0ee2b"
       }
+    },
+    {
+      "id": "doodle-microphone",
+      "name": "Doodle Microphone",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1454,
+        "sha256": "1ccf5c9f788da5956df6956763377bd0347ad3c632bdca4f1785cebbd5a1df3a"
+      }
+    },
+    {
+      "id": "doodle-backpack",
+      "name": "Doodle Backpack",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1453,
+        "sha256": "35bd36686f0ce5d7bd6f8845f02b0f76184200c056c3b2baebfb1e4521453b58"
+      }
+    },
+    {
+      "id": "doodle-coffee-cup",
+      "name": "Doodle Coffee Cup",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 968,
+        "sha256": "e7758feb92e5d4188457bb36bc7981da5b8091dad97393d8eb59ededdf344800"
+      }
+    },
+    {
+      "id": "doodle-pointer-stick",
+      "name": "Doodle Pointer Stick",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 679,
+        "sha256": "ea656de77c8634c19052ebbacbbddf116a9af61ecec9a832b70e574297d5e1d5"
+      }
+    },
+    {
+      "id": "doodle-glasses",
+      "name": "Doodle Glasses",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 957,
+        "sha256": "f9397f84128ed807915775cf07dd2ea355add32b9912c540c95376bea4e23e5d"
+      }
+    },
+    {
+      "id": "doodle-round-glasses",
+      "name": "Doodle Round Glasses",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 886,
+        "sha256": "5769fd816cd2ac2627a73cac43a6b31bafaa46d6e182588879356b71d74977b0"
+      }
+    },
+    {
+      "id": "doodle-sunglasses",
+      "name": "Doodle Sunglasses",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 939,
+        "sha256": "c0c9b9c6e0ce889341c32f13c61e6f2d5ea236b99a911016265dc062b64d768b"
+      }
+    },
+    {
+      "id": "doodle-hard-hat",
+      "name": "Doodle Hard Hat",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 832,
+        "sha256": "55d1565437957d797f45a591c65e0171cc6ab098391f84045c9bdf110de16ca0"
+      }
+    },
+    {
+      "id": "doodle-graduation-cap",
+      "name": "Doodle Graduation Cap",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 860,
+        "sha256": "bb7d4c25452afac8757e46fdc726cc6c9c28e5b34564e1b16ef206c6c3773811"
+      }
+    },
+    {
+      "id": "doodle-crown",
+      "name": "Doodle Crown",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 687,
+        "sha256": "5af74cf9c82b22e040d268d3c5b7d7a2e1d45609f2131d547bcdb0b2a4d4194c"
+      }
+    },
+    {
+      "id": "doodle-chef-hat",
+      "name": "Doodle Chef Hat",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 927,
+        "sha256": "fd9deaceefc4d3fa2720795b054d10a4e7f1bf6a5754176909dc1535161498e9"
+      }
+    },
+    {
+      "id": "doodle-fedora",
+      "name": "Doodle Fedora",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 897,
+        "sha256": "9f3d59642a881e92cebe7db1ef516dc19dbe6b03c6637528ebb60af93a45f1e4"
+      }
+    },
+    {
+      "id": "doodle-newsboy-cap",
+      "name": "Doodle Newsboy Cap",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1031,
+        "sha256": "99d1b461f8563bde7dbaa1a45c6912838afe29ccc91fb83670f465e577b7174b"
+      }
+    },
+    {
+      "id": "doodle-beanie",
+      "name": "Doodle Beanie",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 867,
+        "sha256": "63f832c715f10f49c7814997f690488454799382d9acfdb96ccde0bd9ef365d6"
+      }
     }
   ]
 }
