@@ -27,6 +27,13 @@ assets/
 │           ├── thumbnail.webp
 │           ├── preview.webp         # (optional, animated or static WebP)
 │           └── package.zip          # shape.json + optional assets/
+├── mattes/
+│   ├── manifest.json
+│   └── packages/
+│       └── <id>/
+│           ├── thumbnail.webp
+│           ├── preview.webp         # (optional, animated or static WebP)
+│           └── package.zip          # matte.json + optional assets/
 └── fonts/
     ├── manifest.json
     └── packages/
@@ -60,6 +67,12 @@ and use the numeric `version` field for cache invalidation.
   - Thumbnail: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/shapes/packages/<id>/thumbnail.webp`
   - Preview: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/shapes/packages/<id>/preview.webp`
   - Package ZIP: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/shapes/packages/<id>/package.zip`
+- **Mattes manifest (JSON):**
+  https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/mattes/manifest.json
+- **Per-matte files (resolved by convention relative to `assets/mattes/manifest.json`):**
+  - Thumbnail: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/mattes/packages/<id>/thumbnail.webp`
+  - Preview: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/mattes/packages/<id>/preview.webp`
+  - Package ZIP: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/mattes/packages/<id>/package.zip`
 - **Fonts manifest (JSON):**
   https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/fonts/manifest.json
 - **Per-font files (resolved by convention relative to `assets/fonts/manifest.json`):**
