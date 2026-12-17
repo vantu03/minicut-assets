@@ -211,6 +211,17 @@
       }
     },
     {
+      "id": "torn-paper",
+      "name": "Torn Paper",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2640,
+        "sha256": "88b33e7b3d65284929d1b505e89f8506bf9fa1ae8e4e67883093651998c2c7f4"
+      }
+    },
+    {
       "id": "triangle",
       "name": "Triangle",
       "version": 1,
