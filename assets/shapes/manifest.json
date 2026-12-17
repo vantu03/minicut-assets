@@ -488,12 +488,12 @@
     {
       "id": "doodle-office-desk",
       "name": "Doodle Office Desk",
-      "version": 2,
+      "version": 3,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2969,
-        "sha256": "3835b978b5213abfac03e4902c89d028c91569fc3359e896dea2c4c93a6a643c"
+        "size": 2888,
+        "sha256": "97a57ef19f6c8200079ce032e5d0e4ec9082fddccb43336c408509511e5fce0c"
       }
     },
     {
@@ -970,17 +970,6 @@
       }
     },
     {
-      "id": "doodle-server-cluster",
-      "name": "Doodle Server Cluster",
-      "version": 1,
-      "status": "active",
-      "listed": true,
-      "package": {
-        "size": 4076,
-        "sha256": "578675759ace947b9070bb441a42e4cabad74f66148bd2b91c6b74f441c1ba1b"
-      }
-    },
-    {
       "id": "doodle-warehouse",
       "name": "Doodle Warehouse",
       "version": 1,
@@ -994,12 +983,12 @@
     {
       "id": "doodle-fortress-tower",
       "name": "Doodle Construction Tower",
-      "version": 1,
+      "version": 2,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1825,
-        "sha256": "10ff0e19de4bbe30cab2bb0cdc0b652316d1a145b4a52120d54094ea04c6e760"
+        "size": 1852,
+        "sha256": "1518bfc5f8a28ef5c7698e264180cf4dd439202f6c485e1f9e85e27f3bebc318"
       }
     },
     {
@@ -1044,28 +1033,6 @@
       "package": {
         "size": 2154,
         "sha256": "9a66e41bc6316f376b978870ca864ddc022b49342422275cd7fe31e4b8017775"
-      }
-    },
-    {
-      "id": "doodle-video-phone",
-      "name": "Doodle Video Phone",
-      "version": 1,
-      "status": "active",
-      "listed": true,
-      "package": {
-        "size": 3271,
-        "sha256": "a46ca9464f825b89cf052f6f769aa87b44a880f64e79e18e27ba29da5e16f564"
-      }
-    },
-    {
-      "id": "doodle-episode-phone",
-      "name": "Doodle Episode Phone",
-      "version": 1,
-      "status": "active",
-      "listed": true,
-      "package": {
-        "size": 5665,
-        "sha256": "9037122969262bba1239c30538c0b357c61da2f25c97895d8cb892ac24a3c318"
       }
     },
     {
@@ -1121,17 +1088,6 @@
       "package": {
         "size": 1158,
         "sha256": "80b549f324b004724f53aa608a2cd91a55c9a9b6303e4e857f68d20e48f9ed01"
-      }
-    },
-    {
-      "id": "doodle-badge-money-bag",
-      "name": "Doodle Money Bag Badge",
-      "version": 1,
-      "status": "active",
-      "listed": true,
-      "package": {
-        "size": 1755,
-        "sha256": "9ed4ea2bf2be0f3e87ce7b20ecc548b965bb71d97b3556beadb0d64a06648b20"
       }
     },
     {
@@ -1198,17 +1154,6 @@
       "package": {
         "size": 1459,
         "sha256": "cc9f8cc572f9995069172361fd7420f29ad21eaeb6fca20f60b688dc800c132d"
-      }
-    },
-    {
-      "id": "doodle-document-link",
-      "name": "Doodle Linked Document",
-      "version": 1,
-      "status": "active",
-      "listed": true,
-      "package": {
-        "size": 2978,
-        "sha256": "fd0234b8db359fe9e27299aac635ec227010244271d3564ac7a7e3a38a97577f"
       }
     },
     {
@@ -1286,17 +1231,6 @@
       "package": {
         "size": 1595,
         "sha256": "0fa14411c197b63bacd9106d06dc146292ccc8e8e48e6c52bc2a909f52302949"
-      }
-    },
-    {
-      "id": "doodle-folder-papers",
-      "name": "Doodle Folder & Papers",
-      "version": 1,
-      "status": "active",
-      "listed": true,
-      "package": {
-        "size": 1718,
-        "sha256": "895e2eac5696cfd9b14113df486b4eddaf8256d8d20372e1775afa7ed9c4182a"
       }
     },
     {
@@ -1652,17 +1586,6 @@
       }
     },
     {
-      "id": "doodle-blocked-arrow",
-      "name": "Doodle Blocked Arrow",
-      "version": 1,
-      "status": "active",
-      "listed": true,
-      "package": {
-        "size": 1124,
-        "sha256": "43c180ca0d0a515dd5a6f2dae4b65298ca2f7fbcbce33aa30cacf437f6408ed1"
-      }
-    },
-    {
       "id": "doodle-exchange-arrows",
       "name": "Doodle Exchange Arrows",
       "version": 1,
@@ -1740,61 +1663,6 @@
       }
     },
     {
-      "id": "doodle-badge-circuit",
-      "name": "Doodle Circuit Badge",
-      "version": 1,
-      "status": "active",
-      "listed": true,
-      "package": {
-        "size": 3161,
-        "sha256": "870a416fa0ac0536d8120cf503dfd014b7d1e03b960c44ee358ff33834b76ef7"
-      }
-    },
-    {
-      "id": "doodle-badge-network",
-      "name": "Doodle Network Badge",
-      "version": 1,
-      "status": "active",
-      "listed": true,
-      "package": {
-        "size": 1609,
-        "sha256": "39eb41ddaac991a472fb515f8b3384548bbb29013393840f66675095ad8d6483"
-      }
-    },
-    {
-      "id": "doodle-badge-gamepad",
-      "name": "Doodle Gaming Badge",
-      "version": 1,
-      "status": "active",
-      "listed": true,
-      "package": {
-        "size": 1784,
-        "sha256": "a9040e443412c1d960ab3b5989e67661c378b5449e2f10eac2aa72c98340859f"
-      }
-    },
-    {
-      "id": "doodle-badge-brain",
-      "name": "Doodle Brain Badge",
-      "version": 1,
-      "status": "active",
-      "listed": true,
-      "package": {
-        "size": 1802,
-        "sha256": "db6ce06058a5cced55097fe9c263cebbec0b8987f3a75bbc29dcd82612b3668f"
-      }
-    },
-    {
-      "id": "doodle-badge-medical",
-      "name": "Doodle Medical Badge",
-      "version": 1,
-      "status": "active",
-      "listed": true,
-      "package": {
-        "size": 1146,
-        "sha256": "fb173f8f88cecaff3ec8efebdb45d6d6c1ee87f97097d4f9b3bdfb3352e1962d"
-      }
-    },
-    {
       "id": "doodle-badge-info",
       "name": "Doodle Info Badge",
       "version": 1,
@@ -1806,58 +1674,113 @@
       }
     },
     {
-      "id": "doodle-badge-switch",
-      "name": "Doodle Switch Badge",
+      "id": "doodle-swivel-chair",
+      "name": "Doodle Swivel Chair",
       "version": 1,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1368,
-        "sha256": "52a853dec92375233c3c40ddddfad687b57fecd520364a4fa85901b9cf0be2b4"
+        "size": 3067,
+        "sha256": "b2636067aa3c8bc4961c324f87bec00e6080a142acf8a7ac0ddc09e39cb63881"
       }
     },
     {
-      "id": "doodle-badge-money",
-      "name": "Doodle Revenue Badge",
+      "id": "doodle-smartphone",
+      "name": "Doodle Smartphone",
       "version": 1,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1836,
-        "sha256": "6de05b26479281827f78f93f7772a9e12314cd9b6668496e88f8d1357a090092"
+        "size": 2341,
+        "sha256": "4b63f9338002da115e49796d761b6f13f810ce0e4b7b67fda762f0a65f0ce43b"
       }
     },
     {
-      "id": "doodle-badge-document",
-      "name": "Doodle Document Badge",
+      "id": "doodle-document",
+      "name": "Doodle Document",
       "version": 1,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1292,
-        "sha256": "861c18aaa16a353c9a71166b516fa8e76137cc54cc1680e63159b37fb915fd7e"
+        "size": 1247,
+        "sha256": "66e15b109676a8f9b079c597c98ebe4f1c998c7e6bedaede26d119b37eed25b4"
       }
     },
     {
-      "id": "doodle-badge-warning",
-      "name": "Doodle Alert Badge",
+      "id": "doodle-notebook",
+      "name": "Doodle Notebook",
       "version": 1,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1050,
-        "sha256": "25bfaaaf501665f3dbafe84358e56e47bd0b2f1f19678398f2184514e19d8bfc"
+        "size": 1490,
+        "sha256": "f495c98b299dba8c2cdb5b56b478e1e2edb212de2c4f7f10716aefe2faadceab"
       }
     },
     {
-      "id": "doodle-badge-user",
-      "name": "Doodle User Badge",
+      "id": "doodle-gamepad",
+      "name": "Doodle Gamepad",
       "version": 1,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1293,
-        "sha256": "c566926f973d6ab1967494c47b1a4be5aa2de37246d12531132c744020f68a0b"
+        "size": 2460,
+        "sha256": "4366fb19a49d7484a96f34ca3470b2bfe586cf1fa99c5e1cd0a58f774d3d5d95"
+      }
+    },
+    {
+      "id": "doodle-circuit-chip",
+      "name": "Doodle Circuit Chip",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 3253,
+        "sha256": "b74bf7bfe211c39d2fcf4a84bf742af84c3afdf18fb4884daefc5b66229208fa"
+      }
+    },
+    {
+      "id": "doodle-neural-graph",
+      "name": "Doodle Neural Graph",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1475,
+        "sha256": "c15733cba810652a94d1d947042f7dec04bcbf9c6f62b1009f75a27c89228451"
+      }
+    },
+    {
+      "id": "doodle-medical-cross",
+      "name": "Doodle Medical Cross",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1014,
+        "sha256": "94385d7b22802b30ac1ec929f5836fa0769e671fa38ef686512e8bb7af081a70"
+      }
+    },
+    {
+      "id": "doodle-dollar-bill",
+      "name": "Doodle Dollar Bill",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1713,
+        "sha256": "804c83f92ca35e485fdac33601e3cb81e28c104dcc6a557ad22e822db9cb7a2c"
+      }
+    },
+    {
+      "id": "doodle-switch-arrows",
+      "name": "Doodle Switch Arrows",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1262,
+        "sha256": "82a6e722b45022c76f97d6159b9055b6da251a26b4b58e13c36306ce9494f8c8"
       }
     }
   ]
