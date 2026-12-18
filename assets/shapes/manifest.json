@@ -1973,23 +1973,23 @@
     {
       "id": "story-white-horse",
       "name": "Story White Horse",
-      "version": 2,
+      "version": 3,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3203,
-        "sha256": "aeacded988c6d9902b7b509b34e2b0286a8f5c549252f9a2c2ffcf70a1c3e977"
+        "size": 6983,
+        "sha256": "b4bd1db037e448e01f70a3b305d1477b89053b24dacd1b56f28597bbae8e0774"
       }
     },
     {
       "id": "story-brown-horse",
       "name": "Story Brown Horse",
-      "version": 2,
+      "version": 3,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3112,
-        "sha256": "f584b6eab7a8f0fd94a485150f408b6f33da4be68bbfcf76c4c5ef2cafbf542f"
+        "size": 6844,
+        "sha256": "e5a41f2bb78961acb98a54b783aba0f40114db4d490aeaf0d533a2d6a471e6c1"
       }
     },
     {
