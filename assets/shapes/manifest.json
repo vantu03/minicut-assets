@@ -2424,12 +2424,12 @@
     {
       "id": "story-blackboard",
       "name": "Story Classroom Blackboard",
-      "version": 1,
+      "version": 2,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1290,
-        "sha256": "bea845bd1b3e79630556c7ef77b41d8e685800ffd77db4fe6d54e3fcac1d09b5"
+        "size": 1162,
+        "sha256": "e69d205f2999f4993555d5c05108dc13ca1ebbba350a6c260eeaa09a205d8742"
       }
     },
     {
