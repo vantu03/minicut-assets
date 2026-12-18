@@ -1839,17 +1839,6 @@
       }
     },
     {
-      "id": "story-hand-fist",
-      "name": "Story Hand Fist",
-      "version": 1,
-      "status": "active",
-      "listed": true,
-      "package": {
-        "size": 1631,
-        "sha256": "980994e0f482c6697dca60b3fd20cd8001834f7f9e0e23b5599d9fe0aeaee46f"
-      }
-    },
-    {
       "id": "story-hand-clasp",
       "name": "Story Hand Clasp",
       "version": 5,
