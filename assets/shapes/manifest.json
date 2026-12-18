@@ -1797,12 +1797,12 @@
     {
       "id": "story-hand-point",
       "name": "Story Hand Point",
-      "version": 4,
+      "version": 5,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1235,
-        "sha256": "13e11737e9125c0dc4bf3a692f996ec1e03f38be1c788823b9f485f8f83bb6ec"
+        "size": 1279,
+        "sha256": "5477dd7d83e6b4891891454c896dac3f44663dce99b14bbdcd1bfc71a43cdf7a"
       }
     },
     {
@@ -1830,23 +1830,23 @@
     {
       "id": "story-hand-clasp",
       "name": "Story Hand Clasp",
-      "version": 4,
+      "version": 5,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1338,
-        "sha256": "918cd5b6c9c3ece21c1af1c2f387a613a362fc2ec047e3496ce9784b713cb1c6"
+        "size": 1490,
+        "sha256": "78136b105c47cd71234f94ee9d2623c443a6be46265d2105683f6539ecc6dab1"
       }
     },
     {
       "id": "story-hand-shake",
       "name": "Story Hand Shake",
-      "version": 4,
+      "version": 5,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2017,
-        "sha256": "d71be53e859d331d3a7fa3af627c9bcb9882d8eee0be97d2dc61427423aadbc8"
+        "size": 1849,
+        "sha256": "a3d36e75e5b1179af75b536aaf01e998aa45eee7b4fc15e63b498f26818f0b67"
       }
     },
     {
