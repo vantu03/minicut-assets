@@ -1786,78 +1786,78 @@
     {
       "id": "story-hand-thumbs-up",
       "name": "Story Hand Thumbs Up",
-      "version": 2,
+      "version": 3,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 996,
-        "sha256": "7023e847aaeaef87109fcd344b336e452d3618271f87b57f3c6c9ea3773b102b"
+        "size": 1044,
+        "sha256": "b8c94dc1d2f3838d931497f3abec35dd164799da99c5fffe0af8aef5396ddb09"
       }
     },
     {
       "id": "story-hand-point",
       "name": "Story Hand Point",
-      "version": 2,
+      "version": 3,
       "status": "active",
       "listed": true,
       "package": {
         "size": 1132,
-        "sha256": "4776bfa5a993fd50a2c4bce7ea25abb0fd36fa998cf54070747d295339615e59"
+        "sha256": "0870b146a6855d7aae47953e62cdddd924b82bf1b37e266185442ad4f875afe5"
       }
     },
     {
       "id": "story-hand-peace",
       "name": "Story Hand Peace",
-      "version": 2,
+      "version": 3,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1225,
-        "sha256": "cd5e18db4b447f8ce6963691edf80ebbf84cf9fbb49ce98c286e0be85ba1a612"
+        "size": 1414,
+        "sha256": "a2ca5b6810d6763e8e348e6f5f7700f78fc64b162e2d857ae8ff11c6d00ee111"
       }
     },
     {
       "id": "story-hand-open",
       "name": "Story Hand Open Palm",
-      "version": 2,
+      "version": 3,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1226,
-        "sha256": "d9fd95dc3e6a2bf7a4d67c259690e157f5a77bddd5c01689af93ba82021a4821"
+        "size": 1401,
+        "sha256": "03f75f7163431eeb104ca959a9a0c8ddb04a70da12b543b245aad5b1fcee5092"
       }
     },
     {
       "id": "story-hand-clasp",
       "name": "Story Hand Clasp",
-      "version": 2,
+      "version": 3,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1226,
-        "sha256": "bc6eabfdcf57a3097edc03ebf783f66d9e9cc6e45672510d8704ce782799c5f8"
+        "size": 1560,
+        "sha256": "79c7ba7a2d7a9afedc96e803dabce3b76a6bfdcc2a34662e5244ecc967e81947"
       }
     },
     {
       "id": "story-hand-shake",
       "name": "Story Hand Shake",
-      "version": 2,
+      "version": 3,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2775,
-        "sha256": "f44342b357289bf13cc70d1447838831463e0202305690fbef9bb0dea33c9f86"
+        "size": 2206,
+        "sha256": "0ff4984c7edb6f754ca777e6cfd41bedf3c3b5a069e1eda320b3901620bb2da3"
       }
     },
     {
       "id": "story-hand-bicep",
       "name": "Story Hand Bicep Flex",
-      "version": 2,
+      "version": 3,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1193,
-        "sha256": "13f36b943a947fbcbb3c2c7f474c180ec56331c67c253129db2d63a6c6898ab4"
+        "size": 1332,
+        "sha256": "e0d64aa08d7da0a00d8176d4d6998a2fa1c32ae5ce2703e7d009cd2b1b72a462"
       }
     },
     {
