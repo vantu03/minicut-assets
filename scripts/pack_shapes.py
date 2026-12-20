@@ -19,6 +19,7 @@ import sys
 import zipfile
 from pathlib import Path
 
+from catalogue_metadata import localized_name_fields
 from webp_media import (
     PREVIEW_NAMES,
     THUMBNAIL_NAMES,
@@ -160,6 +161,8 @@ def main() -> int:
     for entry in raw["shapes"]:
         shape_id = str(entry["id"])
         version = int(entry["version"])
+        prev = existing_manifest.get(shape_id, {})
+        localized = localized_name_fields(entry, prev)
         pkg_dir = src_packages_dir / shape_id
         if not pkg_dir.is_dir():
             print(f"ERROR: missing shape package directory: {pkg_dir}", file=sys.stderr)
@@ -210,11 +213,12 @@ def main() -> int:
             if len(names) != inner_count:
                 raise RuntimeError(f"Unexpected entry count in {zip_path}")
 
-        prev = existing_manifest.get(shape_id, {})
         item: dict[str, object] = {
             "id": entry["id"],
             "name": entry["name"],
+            **localized,
             "version": version,
+            "score": entry.get("score", prev.get("score", 0)),
             "status": prev.get("status", "active"),
             "listed": prev.get("listed", True),
         }

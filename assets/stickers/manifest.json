@@ -4,18 +4,20 @@
     {
       "id": "audio-spectrum-v3",
       "name": "AUDIO SPECTRUM V3",
-      "version": 1,
+      "version": 2,
+      "score": 9400,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 218943,
-        "sha256": "89e8cbd0af7afbff76eb9a5695d967b88906a8bc3ed0c0c0761d2a429aeb0320"
+        "size": 218954,
+        "sha256": "a844b2ce605cdd9d389cfb56788bc48323ebffe2904aeff7fcbed814bcbde95c"
       }
     },
     {
       "id": "awesome-face-svg",
       "name": "Awesome_Face.svg",
       "version": 1,
+      "score": 10000,
       "status": "active",
       "listed": true,
       "package": {
@@ -26,18 +28,20 @@
     {
       "id": "black-friday",
       "name": "Black Friday",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1100181,
-        "sha256": "80d0705cc0e0ecb92a5b89435b47c2b0d1d468518ca663d152611ce6e84f02c9"
+        "size": 1100192,
+        "sha256": "6323948334caeaea80b99cd1a8879d8d0d0ddb19726324ad5912cfb789320f98"
       }
     },
     {
       "id": "blur",
       "name": "Blur",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -48,29 +52,32 @@
     {
       "id": "blur-censored-en-dark-censored",
       "name": "Blur censored EN dark censored",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 124331,
-        "sha256": "7dc10eec952f8f11acad0382e043e0f01f7d1b89397c0224882f2f3d5e0abcb1"
+        "size": 124342,
+        "sha256": "e28c9b735f1b9d6aa82cc9ca4ceff0750bf3e6442321475d7fea133dd6426d46"
       }
     },
     {
       "id": "blur-censored-stickers-en",
       "name": "Blur & Censored Stickers EN",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 815593,
-        "sha256": "f208c9f9d85359a4b580e7566dcd6c5f53e940326fd8c568e38aed5bc50e22e4"
+        "size": 815604,
+        "sha256": "8184685b54358ba8de6fcd603a6da1aa889087c7dae14f6eb1434b11dce1aa40"
       }
     },
     {
       "id": "cambodia-flower-en-sticker-icon",
       "name": "Cambodia Flower EN Sticker Icon",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -82,6 +89,7 @@
       "id": "cat",
       "name": "猫",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -92,18 +100,20 @@
     {
       "id": "censor-en-censored",
       "name": "Censor EN - Censored",
-      "version": 1,
+      "version": 2,
+      "score": 7200,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 297476,
-        "sha256": "b62ecbad73ffab55ba5a7baf5522a29b29f0aac7a87fd89a565f94a553dbdd19"
+        "size": 297487,
+        "sha256": "e68392eeda626f00c8af7fc7201500a7710379b7c840a500a3b0a8020b0f8fcc"
       }
     },
     {
       "id": "cherry-blossom-season-en-flower",
       "name": "Cherry Blossom Season EN Flower",
       "version": 1,
+      "score": 8400,
       "status": "active",
       "listed": true,
       "package": {
@@ -115,6 +125,7 @@
       "id": "christmas-cartoon-emoji-snowman-gift-box",
       "name": "Christmas_cartoon emoji_Snowman Gift Box",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -126,6 +137,7 @@
       "id": "christmas-snowman-2",
       "name": "Christmas_snowman-2",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -136,73 +148,80 @@
     {
       "id": "cubic-out",
       "name": "Cubic Out",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 505407,
-        "sha256": "e0b7387e89467b1b04a98c1ce96082b24fe9608721cfebf49ecefabef7f251e1"
+        "size": 505417,
+        "sha256": "3fa1c62ff025392dde4a29fa26c2127b95bc57664f8324ba7a2628064cd3b1a2"
       }
     },
     {
       "id": "cute-music-mood-en",
       "name": "Cute Music Mood EN",
-      "version": 1,
+      "version": 2,
+      "score": 7400,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 37345,
-        "sha256": "21a223faaa710061e89c874cacb5fcf5fbe160cd5b96987ab3a5e57aae12f8fe"
+        "size": 37356,
+        "sha256": "9d1bdc2966129d9415364b6ab6c95a3576ad7e2cb5d35eee666bc1c8ee8468ad"
       }
     },
     {
       "id": "doodle-en-emphasis",
       "name": "Doodle EN Emphasis",
-      "version": 1,
+      "version": 2,
+      "score": 9000,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 6359,
-        "sha256": "5f522acc729cade7f65629bb10e117f81844f308944b875f30ccc330184da47a"
+        "size": 6370,
+        "sha256": "93b510fb13db3c0b0fe93ea17b6d617ea70efcd970972a86b883e3a5af518c3f"
       }
     },
     {
       "id": "dynamic-smug-cat-money",
       "name": "Dynamic-Smug Cat Money",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 333606,
-        "sha256": "2323c0fe0153d5b5d7bb7a478f9c96e5de90f3e0f3e432860eb3086899cfe83f"
+        "size": 333617,
+        "sha256": "b2c7f2ea02e0c67676a7875f740e814a01c1f478433e517f0c7474aeed06116f"
       }
     },
     {
       "id": "emoji-en-sassy",
       "name": "EMOJI EN Sassy",
-      "version": 1,
+      "version": 2,
+      "score": 6800,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 88162,
-        "sha256": "cf38b037cdcad3f3e263f3c3650319842a49eea2583d145635d9b7abeaeac8ce"
+        "size": 88173,
+        "sha256": "67d6a8016be172dee49f2f16aa2c7dc7e745cd110361178bdef67badee42065c"
       }
     },
     {
       "id": "emphasized-en-pointing-arrow",
       "name": "Emphasized EN Pointing Arrow",
-      "version": 1,
+      "version": 2,
+      "score": 9800,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 23950,
-        "sha256": "f0ef53d18c94c76be35bbfd7317353e8378d2620fbf632e2d87c3b9775f59aa8"
+        "size": 23961,
+        "sha256": "9e8cc23251300f2d387fc54eac53fa376f90dfd0a3a3fc58d7519c67e4f9f549"
       }
     },
     {
       "id": "face-blocking-en-emoji-peace",
       "name": "Face-blocking EN - Emoji Peace",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -214,6 +233,7 @@
       "id": "football-vibes-paper-cut-collage",
       "name": "Football Vibes Paper-cut Collage",
       "version": 1,
+      "score": 7000,
       "status": "active",
       "listed": true,
       "package": {
@@ -224,40 +244,44 @@
     {
       "id": "funny-cat-stickers-an",
       "name": "Funny Cat Stickers AN",
-      "version": 1,
+      "version": 2,
+      "score": 7800,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1787297,
-        "sha256": "038d6f03ba271096e0c57d8a62656c7342d1864986613d199dd529f9cf7ca926"
+        "size": 1787308,
+        "sha256": "61dd3c9ef618b978b4aa946c70d7b778b2c01dad5f120a9616537bcef1883e01"
       }
     },
     {
       "id": "goth-archive-m2-compact-disk",
       "name": "Goth Archive M2 Compact Disk",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3491552,
-        "sha256": "b8434dcfec4aeb84a19d36b00a5023f346b14f017f087b60d1c1ce0228f64944"
+        "size": 3491563,
+        "sha256": "9da6136fddca7fe7bbb31086beb32cfccfd3f0b5c646a2ad7c024b32cbf2c0d7"
       }
     },
     {
       "id": "greenscren-vfx-en-money-falling",
       "name": "Greenscren VFX EN Money Falling",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 969410,
-        "sha256": "31f489f8fb33189463602d7f8cb793edd150a9c002641804bed0fef506b3dd3d"
+        "size": 969421,
+        "sha256": "0d9a7d6055cb13cdc64ee74bf5b1caed1481f573555d55ff33702e5f512e6d3d"
       }
     },
     {
       "id": "haha-laughing-cat",
       "name": "HaHa Laughing Cat",
       "version": 1,
+      "score": 9600,
       "status": "active",
       "listed": true,
       "package": {
@@ -268,18 +292,20 @@
     {
       "id": "hand-drawn-en-colorful-water-gun-toy",
       "name": "Hand-drawn EN Colorful Water Gun Toy",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 4622553,
-        "sha256": "8c4b52b359e9c00bd7ca5a3b2ab582105076e155dcfaa3a224da52289910e314"
+        "size": 4622564,
+        "sha256": "07e150c806a5c194b7f3fb15f1ea148682b5bc4c131e81784cc277c9dd3518ac"
       }
     },
     {
       "id": "happy-birthday",
       "name": "ぷくぷく_文字_HAPPY_BIRTHDAY_レインボー",
       "version": 1,
+      "score": 8200,
       "status": "active",
       "listed": true,
       "package": {
@@ -290,40 +316,44 @@
     {
       "id": "highlight-en-guidance",
       "name": "Highlight EN - Guidance",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 140226,
-        "sha256": "4a49895135412235e60eb674e900b661ade8394f94c80987caa45f4c4209a57f"
+        "size": 140237,
+        "sha256": "51a7ddb0877c0fb92e95cdc4a7aa7a50afcfb508a93f4c7e4f8cc9f90936047d"
       }
     },
     {
       "id": "highlight-en-highlight-box",
       "name": "HIGHLIGHT EN - Highlight Box",
-      "version": 1,
+      "version": 2,
+      "score": 8800,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 46438,
-        "sha256": "8383c09d63084949eb2d7d5ea46274dccdd4525417c1edea808b0e16564b70da"
+        "size": 46449,
+        "sha256": "da8254e2bdd3a162ad2a32145e6e502b042c6d81fa173fd3d99b48e9bda5e153"
       }
     },
     {
       "id": "interface-stickers-socmed-en",
       "name": "Interface Stickers Socmed EN",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 863043,
-        "sha256": "ea4979173532068e94cbb6b55e1a681d4bd6de727dce0bc29c8629b622b5c918"
+        "size": 863054,
+        "sha256": "7afda6396aae01238e756b1a836aaf69e3ac8c9daf73a14e2436338a0dc5ccf5"
       }
     },
     {
       "id": "jp-dots-series-en-starlight",
       "name": "JP-Dots Series EN Starlight",
       "version": 1,
+      "score": 8000,
       "status": "active",
       "listed": true,
       "package": {
@@ -334,106 +364,116 @@
     {
       "id": "maltese-lunar-new-year-dance",
       "name": "Maltese_Lunar New Year Dance",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 101492,
-        "sha256": "38f0114598d7cf996ff311e7485cd78a0c49194580fe54651233afe0d0adadc1"
+        "size": 101503,
+        "sha256": "e249e14c241913eabd62244a2c56418f8571a326ca0f8d5a38541f66ad846e21"
       }
     },
     {
       "id": "money-en-money",
       "name": "Money EN - Money",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 109177,
-        "sha256": "c92235e6d2960f07f753f1a72eaf1ddc6bbc4caf2d6759cb682084400e736da7"
+        "size": 109188,
+        "sha256": "0eedc9a9a2084c309fc58dbd35162ad519b995465a2fc9ed48e87066a8518511"
       }
     },
     {
       "id": "money-rolling-in-en-05",
       "name": "Money Rolling In EN 05",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1777541,
-        "sha256": "5dce337c58422f2325e4144a28f778650568d041b79f144fa8137619544483d5"
+        "size": 1777552,
+        "sha256": "7ec7d99ae0a0d60b0317142280a03db3af015c093ab14551125e91fc41cf1ea3"
       }
     },
     {
       "id": "money-rolling-in-en-06",
       "name": "Money Rolling In EN 06",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1651234,
-        "sha256": "948f31f5b45a7dce61e0c85466f461a8518f1844301717876feba206a4d54925"
+        "size": 1651245,
+        "sha256": "0880ec1cebdec02cecf4e73a435bb63e999858cbfad05d03fb056068841e120d"
       }
     },
     {
       "id": "mustache-en",
       "name": "Mustache EN",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 16451,
-        "sha256": "7c36e398c6e34845740a29b77019907449cf53763e1e6dc8d93768886f774cd3"
+        "size": 16462,
+        "sha256": "21c7fbd765a76d66e64652bf0f7f1843d37c83f2e158937b3721d8ff20da8926"
       }
     },
     {
       "id": "pet-en-pet-meme",
       "name": "Pet EN - Pet Meme",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 100568,
-        "sha256": "5ab4f4def6bd35f9bd76a6e42d446e3918876467fabce4cdf939bfe677ec55ea"
+        "size": 100579,
+        "sha256": "8d05040b0dcc66afad431c6d4743828bd09903f3ee12182066ffedfb6cea666d"
       }
     },
     {
       "id": "pet-en-pet-meme-5305992",
       "name": "Pet EN - Pet Meme",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 79245,
-        "sha256": "637c60e25ae377ade2f41445d8f564d90a58b90fe73b96f4ffdb29dd68e78b1e"
+        "size": 79256,
+        "sha256": "1a26d6c750ede3dd7a041fd168048a58707041586d785f9f5f552047012ff2a5"
       }
     },
     {
       "id": "pet-en-pet-meme-9067922",
       "name": "Pet EN - Pet Meme",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 96657,
-        "sha256": "e17b85b76c8496c03215d39a57e0d648a7845aec8d067b1577efc0dd962750b8"
+        "size": 96668,
+        "sha256": "56644c53fea8360b78c877d69f2d0f0838d7ba157fd072f1eaf16359556ae719"
       }
     },
     {
       "id": "pet-en-pet-meme-9665928",
       "name": "Pet EN - Pet Meme",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 90590,
-        "sha256": "7270423d3f13aee56f9016750999c4a27852159dff9bffe80f96d81c040599aa"
+        "size": 90601,
+        "sha256": "ce05951ba96a35a48fa2bf7de2f324f30295f54a13972c0c66459430196faf94"
       }
     },
     {
       "id": "pet-meme-en",
       "name": "Pet Meme - EN",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -445,6 +485,7 @@
       "id": "pet-meme-en-cute-inloce-pussy",
       "name": "Pet Meme EN Cute Inloce Pussy",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -455,73 +496,80 @@
     {
       "id": "pet-meme-en-white-cat-shocked-surprised",
       "name": "Pet Meme EN white cat shocked surprised",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1478172,
-        "sha256": "f9a16c2d2134922e5c04a91c871e8f4f617d2127b2d7e96cdd87b52b0cdde322"
+        "size": 1478183,
+        "sha256": "09dea7825644bcfa7c5b80477be99421a0be601e05243f91704be15cad36f8f0"
       }
     },
     {
       "id": "pets-en-pet-meme",
       "name": "Pets EN - Pet Meme",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 90526,
-        "sha256": "262467b87655c1a5f6dd340076c947a1c114b1fe31368e10da4c94cac6223778"
+        "size": 90537,
+        "sha256": "00a8c0461a5b7e61a36ea14a2a7d7c7784cc759144d3d701bded42b5d72f9a78"
       }
     },
     {
       "id": "pets-en-pet-meme-0094773",
       "name": "Pets EN - Pet Meme",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 508563,
-        "sha256": "78de4c3e0754279f6cae1bc578f65a45da8c2db49bb048bc4aaa497d2e9ec5aa"
+        "size": 508574,
+        "sha256": "6779c589d4c4b8dc20381b109966255ce12feadc3f37cb8d7ac073356adb6381"
       }
     },
     {
       "id": "pets-en-pet-meme-0460936",
       "name": "Pets EN - Pet Meme",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 80235,
-        "sha256": "407af2a3f1864c907104a600dfc925d2c2f0cdfd463798f1fc7455ad106e6084"
+        "size": 80246,
+        "sha256": "0b453a42d1d72d56bc8019b2abd5ad1852602691a01cd66889f40cbb8d0a237e"
       }
     },
     {
       "id": "pets-en-pet-meme-2292485",
       "name": "Pets EN - Pet Meme",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 417088,
-        "sha256": "e870fa056e1e9c1d6215a77ee9ad4174af462095fd8fba352b5a94224736eba5"
+        "size": 417099,
+        "sha256": "7bda22729dc3b99c7bcb742604a8bad9f12ea7895e2330a49a5f334f3a6934ac"
       }
     },
     {
       "id": "pixel-en-pet-blur",
       "name": "Pixel EN - Pet Blur",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 79798,
-        "sha256": "a52a3306843f4918c87a46888a422721bf406650520ca13973b17a08a9392653"
+        "size": 79809,
+        "sha256": "ce3cef5214b235a9a4b670c6a588cd1d246badf8dee5c7a8c5dd2700cd14be93"
       }
     },
     {
       "id": "plumeria-flower-sticker",
       "name": "Plumeria Flower Sticker",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -532,40 +580,44 @@
     {
       "id": "qingrenjie-hudan",
       "name": "qingrenjie-hudan",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 354829,
-        "sha256": "e7e560dfcb974bca21dbf44251064b7bdc92658fafea6fde31879bf6a3e51e02"
+        "size": 354838,
+        "sha256": "d60f00de46773b6a47b23c66559c340b36d9d2eadad1325fe3d88d0110dce398"
       }
     },
     {
       "id": "retro-en-money",
       "name": "Retro EN Money",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 181626,
-        "sha256": "0afeff82af8625b9f5196a18d4475d561c55bf7dfe82e20bbac022fa405b3bad"
+        "size": 181637,
+        "sha256": "44ff81aff66eb713a0e394c0dfa263d4f9b38048bc1c738f055f3b49613b85f8"
       }
     },
     {
       "id": "ribbon-bow-en-pink-ribbon",
       "name": "Ribbon Bow EN Pink Ribbon",
-      "version": 1,
+      "version": 2,
+      "score": 8600,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3040699,
-        "sha256": "755194f762a79346643176bcbf15c6120f8f69eabd98483a1e25ce9f20a0506c"
+        "size": 3040710,
+        "sha256": "1b9d4fd939b87ce447b2094bdef58e5644a7dd5ae99ff3a23b1837217b4e7695"
       }
     },
     {
       "id": "ribbon-bow-stickers-en-simple",
       "name": "Ribbon Bow Stickers EN Simple",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -576,29 +628,32 @@
     {
       "id": "sakura-blossom",
       "name": "Sakura Blossom",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 527038,
-        "sha256": "f8688bef7af390db751dc4a48a1ee42123dfed18f2fdc1fe3878a8dd377fad29"
+        "size": 527049,
+        "sha256": "601f6be1581a63dd645643a5947f600912fd15db755799d28633cb23c7192302"
       }
     },
     {
       "id": "shock-orange-cat-meme",
       "name": "shock orange cat meme",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1075841,
-        "sha256": "cf1fe474047e96e248f43a40e8b63c15368c20a49123926837ea6946d7e685ec"
+        "size": 1075852,
+        "sha256": "0825d7feba381d6067904f218ae0c613c17d7bea8a73ed13d739c23c39ac53c0"
       }
     },
     {
       "id": "sigma-emoji-en-sticker-icon",
       "name": "Sigma Emoji EN Sticker Icon",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -609,18 +664,20 @@
     {
       "id": "socialmedia-3d-subscribe-follow-like-cta",
       "name": "socialmedia 3d subscribe follow like cta",
-      "version": 1,
+      "version": 2,
+      "score": 9200,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 633321,
-        "sha256": "3f9b88e02e398e95d8937e00f3f5719f4ecc78f8192c73598897c31bc9637372"
+        "size": 633332,
+        "sha256": "cbd8cc845d289d8eb2f959d58b0f157d8568ec502b5080427a94566d0e28ffb9"
       }
     },
     {
       "id": "star-en-white-blurry-aesthetic",
       "name": "Star EN White Blurry Aesthetic",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -631,117 +688,128 @@
     {
       "id": "star-polkadot-dots",
       "name": "Star Polkadot Dots",
-      "version": 1,
+      "version": 2,
+      "score": 7600,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 29502,
-        "sha256": "754732d74bf09ba1d42ca4dfd3b7530242e627d46e020ff413a693374b999fdb"
+        "size": 29513,
+        "sha256": "b1bad0564217e0475d30ee0d93c5babdd7b857c711121895b53866f22b2da079"
       }
     },
     {
       "id": "sticker-7233666055439158534",
       "name": "Sticker 7233666055439158534",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 319113,
-        "sha256": "4acb7a62417e5df133aa7af3493d5f96a6ec9ef582023e2cad760c454ee4b7d8"
+        "size": 319124,
+        "sha256": "492a44bab9f288555013c310dbdfe9eae05b8e400dcf4a48267aedad53d3917d"
       }
     },
     {
       "id": "sticker-7233684615003720965",
       "name": "Sticker 7233684615003720965",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 81920,
-        "sha256": "b82b61c86c46673b1225b3ace30200af45bb753b077cc3623a78fdf480753f07"
+        "size": 81932,
+        "sha256": "7cada7e8c15ec18b7e5d58049dd6f3a32203f0e5925ae5676595d53fe4bdff14"
       }
     },
     {
       "id": "sticker-7233684620229807366",
       "name": "Sticker 7233684620229807366",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 48266,
-        "sha256": "93dc72db073ada443eb3f285840372a3d24f9d131414474afe22d11ec18b1909"
+        "size": 48278,
+        "sha256": "6b5551b161ba29e49f461c3bb5d4c9663ee8d7dd66084518a42a679ef736166e"
       }
     },
     {
       "id": "sticker-7233684624705129734",
       "name": "Sticker 7233684624705129734",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 185919,
-        "sha256": "e1afe47bb141ddb49d43bceff01953c60aabf277c9c4e7beb858867a91ffd6de"
+        "size": 185930,
+        "sha256": "84edb9ae5363415ff9d722e9b5746f5a84b713ebc98707af7053ba778e4c4c48"
       }
     },
     {
       "id": "sticker-7233769175058042118",
       "name": "Sticker 7233769175058042118",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 180589,
-        "sha256": "5ce04b7d71b9579d82ca6ed4000076c22fa994d09b293da036c61a938641de19"
+        "size": 180598,
+        "sha256": "efe25b57431278dfa48ec8064e1dee0f09dafe81d13e52952fee9656c0b9ff34"
       }
     },
     {
       "id": "sticker-7233769820687191301",
       "name": "Sticker 7233769820687191301",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3387589,
-        "sha256": "a720eca7704862625cc8131a45d859ddbd2b62e3113d4e5fea9bb08eef200e95"
+        "size": 3387600,
+        "sha256": "eeb55be68251d8404f84a7b5746374b49b451f14e101b8c4729eb4ff01ae6003"
       }
     },
     {
       "id": "sticker-7233770811994279174",
       "name": "Sticker 7233770811994279174",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 37445,
-        "sha256": "9db9d48666f99f9206e278a777f9eb4fb960bfe31db14b81e3a811de97d0952c"
+        "size": 37457,
+        "sha256": "fa41efb154c78bb785c9cb0afa64bdd2448356445bec091dc4897a1946ff93b1"
       }
     },
     {
       "id": "sticker-7233770882706033925",
       "name": "Sticker 7233770882706033925",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 49879,
-        "sha256": "815834709b803d8d62ec3761a3935174d92e82bf645f90fbc80561788031a725"
+        "size": 49888,
+        "sha256": "096aa187c45d3f599fec1e077d696de419d975cdf565455b0ffce39ea5984b62"
       }
     },
     {
       "id": "sticker-7233771076956769541",
       "name": "Sticker 7233771076956769541",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2442,
-        "sha256": "42d0dc52a01e7f7d21c67ba70b55f817571b080337de05323b82255d4ca77af8"
+        "size": 2454,
+        "sha256": "3af8769f27c7e245e7f3e5b434e054972e48aaa20dcae6f50056d690754ab410"
       }
     },
     {
       "id": "sticker-7322862667658710278",
       "name": "Sticker 7322862667658710278",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -752,106 +820,116 @@
     {
       "id": "sticker-7498237973062798653",
       "name": "Sticker 7498237973062798653",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 101897,
-        "sha256": "f6b63bb322677cae53eaf075c07719dc7a9cd9d1e0f56eb6cae16a8a99fc4082"
+        "size": 101908,
+        "sha256": "5ff8fc8bbd597e46b4cf8d4767b054b3befaed5db8a5c945d8b519fb53f8a866"
       }
     },
     {
       "id": "sticker-7513601084653423933",
       "name": "Sticker 7513601084653423933",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 36705,
-        "sha256": "9ac08e06f6a8e9b587d0847fa6f0949e4ca0164f791e43051c4582c616db0ecf"
+        "size": 36716,
+        "sha256": "084dab062391214097f32c759259d9d38d2134cbdc1570a4ae2a2b28f7d03679"
       }
     },
     {
       "id": "sticker-7526043191385050421",
       "name": "Sticker 7526043191385050421",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 79420,
-        "sha256": "e546b7a4ef332d55d824bc27b2802321f767251564a98f2db08b42be39b1b1dc"
+        "size": 79431,
+        "sha256": "2e6d43f228b56cb9f5b6233543dc99fc2e1e94a2d5be4de91eb4cd11eb858287"
       }
     },
     {
       "id": "sticker-7529752453542071613",
       "name": "Sticker 7529752453542071613",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 367169,
-        "sha256": "4303d7a9c1cd5526b14cc285ba86314e4ef44e7ccd2ba041717ac8c051a4dfbe"
+        "size": 367180,
+        "sha256": "6f2f4a803fafb1e4e30a96011958887b5325d0ec2a6eb8c1979b74cb2b0748c4"
       }
     },
     {
       "id": "sticker-7530007103302421813",
       "name": "Sticker 7530007103302421813",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 666447,
-        "sha256": "2a79ed4fc3613a8e9f8374cbd2452fcb73728428031ebb92dafb9b027c2a6e2a"
+        "size": 666458,
+        "sha256": "5210581a987ebee4bec413cca3c0d964ad14d43f3f24a1fdc77046cd5446ead5"
       }
     },
     {
       "id": "sticker-7531373788542405941",
       "name": "Sticker 7531373788542405941",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 218501,
-        "sha256": "54be8e30582548037f1a824fe9cb4804f58ce14cccb6b7a34ba42b9bd1841875"
+        "size": 218512,
+        "sha256": "0988d6aeef5b825b065b779d6d493582cd2cbdd4905871f1d4c51c7aa246533f"
       }
     },
     {
       "id": "sticker-7532899407260290357",
       "name": "Sticker 7532899407260290357",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 221889,
-        "sha256": "8cf2f8acd55bfaef2f19d0d6075976e3d56d513d096d407f519df9a227547d33"
+        "size": 221900,
+        "sha256": "82c14fd56943c2f380dff6b07a9e7d164a951898b59e3d69f29df9b2a131ddc7"
       }
     },
     {
       "id": "sticker-7533192122304843069",
       "name": "Sticker 7533192122304843069",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 113515,
-        "sha256": "3989d5783aea26d4b64a112151ac4e56454aa20740d015369b4bcbabbf39b1de"
+        "size": 113526,
+        "sha256": "0428f838406028b30a45f15cbb06ca523b4e0f7a5523045900ce2e3e62d4bdb4"
       }
     },
     {
       "id": "sticker-7563553012770163973",
       "name": "Sticker 7563553012770163973",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 40583,
-        "sha256": "4d27954d51588b2131bfb286cde9d2de64a05280bd3f0fcf1078201c88e7bc7b"
+        "size": 40594,
+        "sha256": "263cdfa11d82507037912c9d6dca04c4f948f2f85d093317ae510db3397b9d51"
       }
     },
     {
       "id": "sticker-7572596776948108549",
       "name": "Sticker 7572596776948108549",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -863,6 +941,7 @@
       "id": "sticker-7580318930628283653",
       "name": "Sticker 7580318930628283653",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -874,6 +953,7 @@
       "id": "sticker-7611747608226286856",
       "name": "Sticker 7611747608226286856",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -885,6 +965,7 @@
       "id": "sticker-7627326793162165524",
       "name": "Sticker 7627326793162165524",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -896,6 +977,7 @@
       "id": "sticker-7655159699544739073",
       "name": "Sticker 7655159699544739073",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -906,18 +988,20 @@
     {
       "id": "sticker-7661977567158701328",
       "name": "Sticker 7661977567158701328",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2442212,
-        "sha256": "afbd1fbdc05490d0a89670cf31d7fac70fafffcd3776073c1cc0a523cc3c69c9"
+        "size": 2442223,
+        "sha256": "415c441c8e36c66d4f1685a8fbf524fe7a73a802ee8a7067f2c86de305773bd5"
       }
     },
     {
       "id": "sticker-7662966636508466433",
       "name": "Sticker 7662966636508466433",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -929,6 +1013,7 @@
       "id": "sticker-7680773295054195988",
       "name": "Sticker 7680773295054195988",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -939,29 +1024,32 @@
     {
       "id": "sticker-7688574601974025489",
       "name": "Sticker 7688574601974025489",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2677003,
-        "sha256": "e707af98525b14457b6bef138fe1697b784a86db6cdd0d7eef594b94b0b5fa9d"
+        "size": 2677014,
+        "sha256": "3ca138ef03fb665bf6bda6acff1ed15ed1e870252818be78a14976f9892d7b59"
       }
     },
     {
       "id": "valentines-en-cat-shy",
       "name": "Valentines EN cat shy",
-      "version": 1,
+      "version": 2,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 58215,
-        "sha256": "d4e8d01dc1978e775834829eb02cf549742e4eeb6ded33aa80a7b509f54645fc"
+        "size": 58226,
+        "sha256": "0a6aa20c7c6831a1b818191a7d14a529c2620b1591bf980b3eb1e91ac78a617e"
       }
     },
     {
       "id": "yellow-emoji-en-humor-style-sticker-icon",
       "name": "Yellow Emoji EN Humor Style Sticker Icon",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -973,6 +1061,7 @@
       "id": "yellow-emoji-en-humor-style-sticker-icon-8354196",
       "name": "Yellow Emoji EN Humor Style Sticker Icon",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -984,6 +1073,7 @@
       "id": "yellow-meme-emoji-en-humor-sticker-icon",
       "name": "Yellow Meme Emoji EN Humor Sticker Icon",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {

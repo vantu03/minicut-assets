@@ -20,6 +20,7 @@ import sys
 import zipfile
 from pathlib import Path
 
+from catalogue_metadata import localized_name_fields
 from webp_media import (
     PREVIEW_NAMES,
     THUMBNAIL_NAMES,
@@ -226,6 +227,8 @@ def main() -> int:
             print(f"ERROR: invalid font id: {font_id}", file=sys.stderr)
             return 1
         version = int(entry.get("version", 1))
+        prev = existing_manifest.get(font_id, {})
+        localized = localized_name_fields(entry, prev)
         pkg_dir = src_packages_dir / font_id
         if not pkg_dir.is_dir():
             print(f"ERROR: missing font package directory: {pkg_dir}", file=sys.stderr)
@@ -280,12 +283,13 @@ def main() -> int:
             if len(names) != inner_count:
                 raise RuntimeError(f"Unexpected entry count in {zip_path}")
 
-        prev = existing_manifest.get(font_id, {})
         item: dict[str, object] = {
             "id": font_id,
             "name": entry.get("name", font_meta["name"]),
+            **localized,
             "family": entry.get("family", font_meta["family"]),
             "version": version,
+            "score": entry.get("score", prev.get("score", 0)),
             "status": prev.get("status", "active"),
             "listed": prev.get("listed", True),
             "package": {

@@ -19,6 +19,7 @@ import sys
 import zipfile
 from pathlib import Path
 
+from catalogue_metadata import localized_name_fields
 from webp_media import (
     PREVIEW_NAMES,
     THUMBNAIL_NAMES,
@@ -153,6 +154,8 @@ def main() -> int:
     for entry in raw["effects"]:
         effect_id = str(entry["id"])
         version = int(entry["version"])
+        prev = existing_manifest.get(effect_id, {})
+        localized = localized_name_fields(entry, prev)
         pkg_dir = src_packages_dir / effect_id
         if not pkg_dir.is_dir():
             print(f"ERROR: missing package directory: {pkg_dir}", file=sys.stderr)
@@ -207,7 +210,6 @@ def main() -> int:
             if len(names) != inner_count:
                 raise RuntimeError(f"Unexpected entry count in {zip_path}")
 
-        prev = existing_manifest.get(effect_id, {})
         effect_type = str(entry["type"])
         if effect_type not in VALID_TYPES:
             raise RuntimeError(
@@ -230,10 +232,12 @@ def main() -> int:
         item: dict[str, object] = {
             "id": entry["id"],
             "name": entry["name"],
+            **localized,
             "type": effect_type,
             "scope": raw_scope,
         }
         item["version"] = version
+        item["score"] = entry.get("score", prev.get("score", 0))
         item["status"] = prev.get("status", "active")
         item["listed"] = prev.get("listed", True)
         item["package"] = {

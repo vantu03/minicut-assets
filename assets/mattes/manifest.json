@@ -5,6 +5,7 @@
       "id": "split",
       "name": "Split",
       "version": 1,
+      "score": 9600,
       "status": "active",
       "listed": true,
       "package": {
@@ -16,6 +17,7 @@
       "id": "filmstrip",
       "name": "Filmstrip",
       "version": 1,
+      "score": 9400,
       "status": "active",
       "listed": true,
       "package": {
@@ -27,6 +29,7 @@
       "id": "circle",
       "name": "Circle",
       "version": 1,
+      "score": 9800,
       "status": "active",
       "listed": true,
       "package": {
@@ -38,6 +41,7 @@
       "id": "rectangle",
       "name": "Rectangle",
       "version": 1,
+      "score": 10000,
       "status": "active",
       "listed": true,
       "package": {
@@ -49,6 +53,7 @@
       "id": "heart",
       "name": "Heart",
       "version": 1,
+      "score": 9200,
       "status": "active",
       "listed": true,
       "package": {
@@ -60,6 +65,7 @@
       "id": "star",
       "name": "Star",
       "version": 1,
+      "score": 9000,
       "status": "active",
       "listed": true,
       "package": {
@@ -71,6 +77,7 @@
       "id": "split-vertical",
       "name": "Split Vertical",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -82,6 +89,7 @@
       "id": "letterbox-wide",
       "name": "Letterbox",
       "version": 1,
+      "score": 8800,
       "status": "active",
       "listed": true,
       "package": {
@@ -93,6 +101,7 @@
       "id": "split-diagonal",
       "name": "Split Diagonal",
       "version": 1,
+      "score": 7200,
       "status": "active",
       "listed": true,
       "package": {
@@ -104,6 +113,7 @@
       "id": "strip-vertical",
       "name": "Vertical Strip",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -115,6 +125,7 @@
       "id": "square",
       "name": "Square",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -126,6 +137,7 @@
       "id": "portrait-frame",
       "name": "Portrait",
       "version": 1,
+      "score": 8600,
       "status": "active",
       "listed": true,
       "package": {
@@ -137,6 +149,7 @@
       "id": "landscape-frame",
       "name": "Landscape",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -148,6 +161,7 @@
       "id": "pill",
       "name": "Pill",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -159,6 +173,7 @@
       "id": "arch",
       "name": "Arch",
       "version": 1,
+      "score": 7800,
       "status": "active",
       "listed": true,
       "package": {
@@ -170,6 +185,7 @@
       "id": "speech-bubble",
       "name": "Speech Bubble",
       "version": 1,
+      "score": 7400,
       "status": "active",
       "listed": true,
       "package": {
@@ -181,6 +197,7 @@
       "id": "cloud",
       "name": "Cloud",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -192,6 +209,7 @@
       "id": "frame-rect",
       "name": "Frame",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -203,6 +221,7 @@
       "id": "quad-grid",
       "name": "Quad Grid",
       "version": 1,
+      "score": 8400,
       "status": "active",
       "listed": true,
       "package": {
@@ -214,6 +233,7 @@
       "id": "torn-paper",
       "name": "Torn Paper",
       "version": 1,
+      "score": 8200,
       "status": "active",
       "listed": true,
       "package": {
@@ -225,6 +245,7 @@
       "id": "triangle",
       "name": "Triangle",
       "version": 1,
+      "score": 8000,
       "status": "active",
       "listed": true,
       "package": {
@@ -236,6 +257,7 @@
       "id": "diamond",
       "name": "Diamond",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -247,6 +269,7 @@
       "id": "pentagon",
       "name": "Pentagon",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -258,6 +281,7 @@
       "id": "hexagon",
       "name": "Hexagon",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -269,6 +293,7 @@
       "id": "octagon",
       "name": "Octagon",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -280,6 +305,7 @@
       "id": "star-4",
       "name": "4-Point Star",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -291,6 +317,7 @@
       "id": "star-8",
       "name": "8-Point Star",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -302,6 +329,7 @@
       "id": "ring",
       "name": "Ring",
       "version": 1,
+      "score": 7600,
       "status": "active",
       "listed": true,
       "package": {
@@ -313,6 +341,7 @@
       "id": "crescent",
       "name": "Crescent",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -324,6 +353,7 @@
       "id": "keyhole",
       "name": "Keyhole",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -335,6 +365,7 @@
       "id": "shield",
       "name": "Shield",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -346,6 +377,7 @@
       "id": "arrow-right",
       "name": "Arrow",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -357,6 +389,7 @@
       "id": "cross-plus",
       "name": "Cross",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -368,6 +401,7 @@
       "id": "clover",
       "name": "Clover",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -379,6 +413,7 @@
       "id": "burst",
       "name": "Burst",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {

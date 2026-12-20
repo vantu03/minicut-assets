@@ -45,6 +45,13 @@ Manifests intentionally omit `thumbnail`, `preview`, and `package.path` fields;
 clients resolve all three files directly by convention under `packages/<id>/`
 and use the numeric `version` field for cache invalidation.
 
+### Shape names
+
+Use a short English object name in title case for the public `name` field.
+Distinguish variants by visible features, such as `Red Heart` or `Gold Folding Fan`.
+Leave out collection names, series titles and intended video genres. Keep existing
+IDs and package paths stable when editing display names.
+
 ## Endpoints
 
 - **Effects manifest (JSON):**

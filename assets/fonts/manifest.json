@@ -6,6 +6,7 @@
       "name": "Amatic SC",
       "family": "Amatic SC",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -18,6 +19,7 @@
       "name": "Anton",
       "family": "Anton",
       "version": 1,
+      "score": 8000,
       "status": "active",
       "listed": true,
       "package": {
@@ -30,6 +32,7 @@
       "name": "Bangers",
       "family": "Bangers",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -42,6 +45,7 @@
       "name": "Barlow Condensed",
       "family": "Barlow Condensed",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -54,6 +58,7 @@
       "name": "Be Vietnam Pro",
       "family": "Be Vietnam Pro",
       "version": 1,
+      "score": 10000,
       "status": "active",
       "listed": true,
       "package": {
@@ -66,6 +71,7 @@
       "name": "Cardo",
       "family": "Cardo",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -78,6 +84,7 @@
       "name": "Coiny",
       "family": "Coiny",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -90,6 +97,7 @@
       "name": "Corben",
       "family": "Corben",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -102,6 +110,7 @@
       "name": "Crimson Pro",
       "family": "Crimson Pro",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -114,6 +123,7 @@
       "name": "Dancing Script",
       "family": "Dancing Script",
       "version": 1,
+      "score": 7000,
       "status": "active",
       "listed": true,
       "package": {
@@ -126,6 +136,7 @@
       "name": "Do Hyeon",
       "family": "Do Hyeon",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -138,6 +149,7 @@
       "name": "DynaPuff",
       "family": "DynaPuff",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -150,6 +162,7 @@
       "name": "Fredoka",
       "family": "Fredoka",
       "version": 1,
+      "score": 7800,
       "status": "active",
       "listed": true,
       "package": {
@@ -162,6 +175,7 @@
       "name": "Google Sans",
       "family": "Google Sans",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -174,6 +188,7 @@
       "name": "Inter",
       "family": "Inter",
       "version": 1,
+      "score": 9800,
       "status": "active",
       "listed": true,
       "package": {
@@ -186,6 +201,7 @@
       "name": "JetBrains Mono",
       "family": "JetBrains Mono",
       "version": 1,
+      "score": 7600,
       "status": "active",
       "listed": true,
       "package": {
@@ -198,6 +214,7 @@
       "name": "Lexend",
       "family": "Lexend",
       "version": 1,
+      "score": 7200,
       "status": "active",
       "listed": true,
       "package": {
@@ -210,6 +227,7 @@
       "name": "Lora",
       "family": "Lora",
       "version": 1,
+      "score": 7400,
       "status": "active",
       "listed": true,
       "package": {
@@ -222,6 +240,7 @@
       "name": "Montserrat",
       "family": "Montserrat",
       "version": 1,
+      "score": 9200,
       "status": "active",
       "listed": true,
       "package": {
@@ -234,6 +253,7 @@
       "name": "Noto Sans",
       "family": "Noto Sans",
       "version": 1,
+      "score": 9600,
       "status": "active",
       "listed": true,
       "package": {
@@ -246,6 +266,7 @@
       "name": "Nunito",
       "family": "Nunito",
       "version": 1,
+      "score": 8600,
       "status": "active",
       "listed": true,
       "package": {
@@ -258,6 +279,7 @@
       "name": "Open Sans",
       "family": "Open Sans",
       "version": 1,
+      "score": 8800,
       "status": "active",
       "listed": true,
       "package": {
@@ -270,6 +292,7 @@
       "name": "Oswald",
       "family": "Oswald",
       "version": 1,
+      "score": 8400,
       "status": "active",
       "listed": true,
       "package": {
@@ -282,6 +305,7 @@
       "name": "Pacifico",
       "family": "Pacifico",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -294,6 +318,7 @@
       "name": "Paytone One",
       "family": "Paytone One",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -306,6 +331,7 @@
       "name": "Playfair Display",
       "family": "Playfair Display",
       "version": 1,
+      "score": 8200,
       "status": "active",
       "listed": true,
       "package": {
@@ -318,6 +344,7 @@
       "name": "Plus Jakarta Sans",
       "family": "Plus Jakarta Sans",
       "version": 1,
+      "score": 9400,
       "status": "active",
       "listed": true,
       "package": {
@@ -330,6 +357,7 @@
       "name": "Quicksand",
       "family": "Quicksand",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -342,6 +370,7 @@
       "name": "Roboto",
       "family": "Roboto",
       "version": 1,
+      "score": 9000,
       "status": "active",
       "listed": true,
       "package": {
@@ -354,6 +383,7 @@
       "name": "Sigmar One",
       "family": "Sigmar One",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
@@ -366,6 +396,7 @@
       "name": "Stilu",
       "family": "Stilu",
       "version": 1,
+      "score": 0,
       "status": "active",
       "listed": true,
       "package": {
