@@ -2655,12 +2655,12 @@
     {
       "id": "story-hand-knuckles",
       "name": "Front View Fist",
-      "version": 1,
+      "version": 2,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 855,
-        "sha256": "41323279764e517f55381b36d0ce83a5abf805820255ef98ac6bb05e4b8819b7"
+        "size": 964,
+        "sha256": "c104abcce8d5261172f5073e600adbdd01747fd6a7901bd9bd43ad64474d0272"
       }
     },
     {
@@ -2798,12 +2798,12 @@
     {
       "id": "story-hand-support",
       "name": "Supporting Palm",
-      "version": 1,
+      "version": 2,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 879,
-        "sha256": "b4907c9f36ffc88656e4d4421607b26eeb0bdf5ab1ffa082e10bf5a510b63507"
+        "size": 886,
+        "sha256": "e790f8b9036aa17b6aebbf74163cf76f78cb929df2f6d2f859fa0b164d7da8e6"
       }
     },
     {
@@ -2831,12 +2831,12 @@
     {
       "id": "story-hand-pinch-pair",
       "name": "Two-Finger Pinch",
-      "version": 1,
+      "version": 2,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1110,
-        "sha256": "2d263ec6f279794878baa6b8855d48c747028c9513ebcda38e5815ea9359fd24"
+        "size": 1155,
+        "sha256": "03f9cc128974378196a307b4b79868e3adecfd3f8971560f1e768a7876bd2217"
       }
     },
     {
