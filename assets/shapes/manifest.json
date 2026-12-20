@@ -2959,6 +2959,292 @@
         "size": 1405,
         "sha256": "6a42165b2af744446358f911bce999d3246f0086bf9fdf814b8b9a2718d96349"
       }
+    },
+    {
+      "id": "story-lattice-double-door",
+      "name": "Lattice Double Door",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1353,
+        "sha256": "c2553eb427b418c2d6678620888cb17fb33aa6240c677fd0c88bef301729b90f"
+      }
+    },
+    {
+      "id": "story-moonlit-round-window",
+      "name": "Moonlit Round Window",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1070,
+        "sha256": "326433411ebedf9120cfbd0dd9a804bc836087020d830d294a5c2467a1715c1f"
+      }
+    },
+    {
+      "id": "story-bamboo-window",
+      "name": "Bamboo Window",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1131,
+        "sha256": "8a47f0d11bc9542290adee5a0abd6fc0fcd1ccf159f6711dd4ee5f6dc2148e67"
+      }
+    },
+    {
+      "id": "story-wooden-writing-table",
+      "name": "Wooden Writing Table",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 634,
+        "sha256": "a2c7c798204c04e1fcb29008ecf5071dc9f09dee4a48f9b04133a331efefc047"
+      }
+    },
+    {
+      "id": "story-bamboo-cot",
+      "name": "Bamboo Cot",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1606,
+        "sha256": "9d03e9b39a3783f9d355acc5a0ab730b369d382e454af587cc126f18d8220c80"
+      }
+    },
+    {
+      "id": "story-woven-bolster",
+      "name": "Woven Bolster",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 782,
+        "sha256": "fed7b4152a1446bf58764f340762b490eb4b0a580d2a3ea082479b945405967a"
+      }
+    },
+    {
+      "id": "story-canopy-bed",
+      "name": "Canopy Bed",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1832,
+        "sha256": "d4e21a1ce5b8ea2c26afc12702347e28c8ac414e39f66eb5fce801b8e845ff85"
+      }
+    },
+    {
+      "id": "story-framed-hills",
+      "name": "Framed Hills",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 982,
+        "sha256": "f326475977285cb1e0403153ac613660f0e772c86f84716d57b95e83a36b56d8"
+      }
+    },
+    {
+      "id": "story-wooden-bookcase",
+      "name": "Wooden Bookcase",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 4647,
+        "sha256": "11b398da81e6c35c42df601ffcbe01c113adceaa97266a7cfc479131984cd18f"
+      }
+    },
+    {
+      "id": "story-tied-silk-curtain",
+      "name": "Tied Silk Curtain",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1036,
+        "sha256": "c9262901be0c466bd1cea2cf04cd2409cdc57989434b7ca7c9974e6d78ec9e3b"
+      }
+    },
+    {
+      "id": "story-timber-post",
+      "name": "Timber Post",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 758,
+        "sha256": "e3def1be3fee1e339623fac893d4998e62fadd7310e99e6197462433992115da"
+      }
+    },
+    {
+      "id": "story-sun-screen",
+      "name": "Sun Motif Panel",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 618,
+        "sha256": "113d1a7622649a2fee2bd6cb832f892c473f9fbdf9375f4e4d4e24e28aab8dc3"
+      }
+    },
+    {
+      "id": "story-stone-dais",
+      "name": "Stone Dais",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 571,
+        "sha256": "3ff764f20af21dd75f7747c8ceabe3c3cf0c66468a1f4fd6a7b8b8fd52cdee2d"
+      }
+    },
+    {
+      "id": "story-magistrate-desk",
+      "name": "Magistrate Desk",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 613,
+        "sha256": "311bdf7640f568bece75606c27c9fd52f18345fee23f58729d23295b573a49a8"
+      }
+    },
+    {
+      "id": "story-timber-balustrade",
+      "name": "Timber Balustrade",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1164,
+        "sha256": "5283b1ed08c9893d693137cc394550cba3a8fa61c4a2307562efd84955785e80"
+      }
+    },
+    {
+      "id": "story-gold-trimmed-column",
+      "name": "Gold-Trimmed Column",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 877,
+        "sha256": "53410665bf500bf35b5e856ee0a9a81ec2acfcd87128401a5d723089a8127d79"
+      }
+    },
+    {
+      "id": "story-plum-curtain",
+      "name": "Plum Curtain",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1052,
+        "sha256": "fbeedcf131c60717ee0249842e22fae4991cda9519cbcb8843b1d467d7bc4a57"
+      }
+    },
+    {
+      "id": "story-moon-gate-wall",
+      "name": "Moon Gate Wall",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2100,
+        "sha256": "5eb5bbf9f05ef0babbfe75e394675f5888bb420f147033031bf67d8e3585a3c0"
+      }
+    },
+    {
+      "id": "story-tennis-net",
+      "name": "Tennis Net",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1705,
+        "sha256": "fcedf459858972c119cdc7f4768c9d2d05a5290168f65339430fa54682b63ba7"
+      }
+    },
+    {
+      "id": "story-timber-mansion",
+      "name": "Two-Story Timber Mansion",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 3639,
+        "sha256": "3ad0c30c8469a483c34da5b27700b9efff92cd94f999e18a86b19254778885ad"
+      }
+    },
+    {
+      "id": "story-terracotta-townhouse",
+      "name": "Terracotta Townhouse",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1485,
+        "sha256": "06fd5e1ce04b3009601bf9c30d3f2227520b00d91fd7fc2b993fa43d41847ae8"
+      }
+    },
+    {
+      "id": "story-ochre-townhouse",
+      "name": "Ochre Townhouse",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1719,
+        "sha256": "00932e386041aed6301e7d421bbdf2df498f726bca4393213d1388d97aaadca4"
+      }
+    },
+    {
+      "id": "story-peach-townhouse",
+      "name": "Peach Townhouse",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1583,
+        "sha256": "e47ae678fe8e2d9efdb94b00db3c867a716d44c701948a46a976ba94f25a08ea"
+      }
+    },
+    {
+      "id": "story-sage-townhouse",
+      "name": "Sage Townhouse",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1785,
+        "sha256": "93ae997646c70236d2866bf0e316c08174a41fbeb87f4fe79fcb9eb1a789a3c4"
+      }
+    },
+    {
+      "id": "story-wooden-desk-front",
+      "name": "Wooden Desk Front",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 893,
+        "sha256": "6d72bca1aff93f0d93fe4688f4dab2139ee5a5f3330167708edfa10e8acd5a15"
+      }
+    },
+    {
+      "id": "story-vermilion-pillar",
+      "name": "Vermilion Pillar",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 545,
+        "sha256": "001995279dc32001791c255423605bae733ac3324ed3223c704350ab3a7ba8d8"
+      }
     }
   ]
 }
