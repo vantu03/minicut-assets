@@ -2849,6 +2849,116 @@
         "size": 629,
         "sha256": "9e8207abd8661ecbb578ce48c75a4e6f6a96057f94c4bb2c6e90c325018cf0e7"
       }
+    },
+    {
+      "id": "story-stone-garden-lantern",
+      "name": "Stone Garden Lantern",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2193,
+        "sha256": "5d2935f9e54d944e9e0022e4a2e1287f8b1f8deb8adcbb4dd31acb7f0594fcb8"
+      }
+    },
+    {
+      "id": "story-silk-floor-lantern",
+      "name": "Silk Floor Lantern",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1848,
+        "sha256": "d439a6ea613e5e56e8947e3c6aaddef5fce032406ff8fc27b624e6419a8657ee"
+      }
+    },
+    {
+      "id": "story-hanging-paper-lantern",
+      "name": "Hanging Paper Lantern",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1866,
+        "sha256": "6b0ebc175ec868cef98fc297ce65629df0f4639ba4dfcd5415f466c2d0ee0f4a"
+      }
+    },
+    {
+      "id": "story-old-shade-tree",
+      "name": "Old Shade Tree",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 7682,
+        "sha256": "dab8f8d81cc813d456053e644dbe31ef6029a8251da0e0e9f9c5c98874400460"
+      }
+    },
+    {
+      "id": "story-bamboo-cluster",
+      "name": "Bamboo Cluster",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 11910,
+        "sha256": "7a53fdae2e280e856af2e1525bf4822b0a7861bda64e9d561ca88c45fda92551"
+      }
+    },
+    {
+      "id": "story-flowering-peach-tree",
+      "name": "Flowering Peach Tree",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 20291,
+        "sha256": "e5434c9739d19750f300a6f4c9c5f06199fa6882e159f0f8b0b43adbb1e2d2c3"
+      }
+    },
+    {
+      "id": "story-garden-stones",
+      "name": "Garden Stones",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1240,
+        "sha256": "5df7adf947fe7bc7e1dcdfaa0276c6da384441bbf09bc2c5f05b6046d8cf9e90"
+      }
+    },
+    {
+      "id": "story-leafy-shrub",
+      "name": "Leafy Shrub",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1793,
+        "sha256": "df9e21f3bff0a53bea74a6af9bb3c5cccf2a5e453e8d0154f93298d9b3ef6262"
+      }
+    },
+    {
+      "id": "story-thatched-cottage",
+      "name": "Thatched Cottage",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1899,
+        "sha256": "5bb0a593820b10fa6c312e5d0fab627e0816231f907cae4cef49fa1a66f86d7d"
+      }
+    },
+    {
+      "id": "story-woven-bamboo-fence",
+      "name": "Woven Bamboo Fence",
+      "version": 1,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1405,
+        "sha256": "6a42165b2af744446358f911bce999d3246f0086bf9fdf814b8b9a2718d96349"
+      }
     }
   ]
 }
