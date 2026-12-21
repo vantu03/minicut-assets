@@ -6,13 +6,15 @@ real MC native engine (libmc.so).
 Output per effect under assets/effects/packages/<id>/:
   - thumbnail.webp  (384x216, transparent RGBA, lossless/high-quality static WebP)
   - preview.webp    (384x216, transparent RGBA, 24 fps animated WebP via MC WebP exporter)
+
+Requires MC C ABI 3. The manifest is left untouched: clients resolve both files
+by convention under packages/<id>/ and invalidate caches by the entry version.
 """
 
 from __future__ import annotations
 
 import argparse
 import ctypes
-import hashlib
 import json
 import math
 import os
@@ -150,6 +152,9 @@ def encode_mc_wire(value) -> bytes:
     return bytes(out)
 
 
+MC_C_ABI_VERSION = 3
+
+
 class McTime(ctypes.Structure):
     _fields_ = [("value", ctypes.c_int64), ("timescale", ctypes.c_int64)]
 
@@ -173,22 +178,11 @@ class McExportOutput(ctypes.Structure):
         ("video_preset", ctypes.c_char_p),
         ("hardware_mode", ctypes.c_int32),
         ("video_encoder", ctypes.c_char_p),
-    ]
-
-
-class McExportOutputV2(ctypes.Structure):
-    _fields_ = [
-        ("output", McExportOutput),
         ("metadata", ctypes.c_void_p),
         ("metadata_count", ctypes.c_size_t),
-    ]
-
-
-class McExportOutputV3(ctypes.Structure):
-    _fields_ = [
-        ("v2", McExportOutputV2),
         ("has_background", ctypes.c_int32),
         ("background_argb", ctypes.c_uint32),
+        ("color_space", ctypes.c_int32),
     ]
 
 
@@ -215,18 +209,21 @@ MC_THUMB_CB = ctypes.CFUNCTYPE(
 def load_mc(lib_path: str):
     lib = ctypes.CDLL(lib_path)
     lib.mc_abi_version.restype = ctypes.c_uint32
+    abi = lib.mc_abi_version()
+    if abi != MC_C_ABI_VERSION:
+        raise RuntimeError(f"{lib_path} has MC C ABI {abi}; this script requires ABI {MC_C_ABI_VERSION}")
     lib.mc_error.restype = ctypes.c_char_p
     lib.mc_export_event_release.argtypes = [ctypes.POINTER(McExportEvent)]
-    lib.mc_export_start_v3.argtypes = [
+    lib.mc_export_start.argtypes = [
         ctypes.c_char_p,
         ctypes.c_size_t,
-        ctypes.POINTER(McExportOutputV3),
+        ctypes.POINTER(McExportOutput),
         ctypes.c_size_t,
         ctypes.c_int32,
         MC_EXPORT_CB,
         ctypes.c_void_p,
     ]
-    lib.mc_export_start_v3.restype = ctypes.c_void_p
+    lib.mc_export_start.restype = ctypes.c_void_p
     lib.mc_export_release.argtypes = [ctypes.c_void_p]
     lib.mc_project_thumbnails.argtypes = [
         ctypes.c_char_p,
@@ -253,28 +250,29 @@ def export_animated_webp(
 ) -> None:
     if out_path.exists():
         out_path.unlink()
-    out = McExportOutputV3()
-    out.v2.output.format = 12  # MC_EXPORT_FORMAT_WEBP
-    out.v2.output.video_codec = 9  # MC_VIDEO_CODEC_WEBP
-    out.v2.output.audio_codec = 0
-    out.v2.output.utf8_path = str(out_path).encode("utf-8")
-    out.v2.output.width = width
-    out.v2.output.height = height
-    out.v2.output.fps_num = fps
-    out.v2.output.fps_den = 1
-    out.v2.output.sample_rate = 48000
-    out.v2.output.channels = 2
-    out.v2.output.video_bitrate = 0
-    out.v2.output.audio_bitrate = 0
-    out.v2.output.gif_loop = 0
-    out.v2.output.gif_palette_colors = 256
-    out.v2.output.video_preset = preset
-    out.v2.output.hardware_mode = 0
-    out.v2.output.video_encoder = None
-    out.v2.metadata = None
-    out.v2.metadata_count = 0
+    out = McExportOutput()
+    out.format = 12  # MC_EXPORT_FORMAT_WEBP
+    out.video_codec = 9  # MC_VIDEO_CODEC_WEBP
+    out.audio_codec = 0
+    out.utf8_path = str(out_path).encode("utf-8")
+    out.width = width
+    out.height = height
+    out.fps_num = fps
+    out.fps_den = 1
+    out.sample_rate = 48000
+    out.channels = 2
+    out.video_bitrate = 0
+    out.audio_bitrate = 0
+    out.gif_loop = 0
+    out.gif_palette_colors = 256
+    out.video_preset = preset
+    out.hardware_mode = 0
+    out.video_encoder = None
+    out.metadata = None
+    out.metadata_count = 0
     out.has_background = 1
     out.background_argb = 0x00000000  # 100% transparent RGBA
+    out.color_space = 0  # inherit the project sequence (Rec. 709)
 
     done = threading.Event()
     result: dict[str, object] = {"ok": False, "error": None}
@@ -294,7 +292,7 @@ def export_animated_webp(
             done.set()
         lib.mc_export_event_release(ev_ptr)
 
-    job = lib.mc_export_start_v3(
+    job = lib.mc_export_start(
         wire,
         len(wire),
         ctypes.byref(out),
@@ -306,10 +304,10 @@ def export_animated_webp(
     if not job:
         err = lib.mc_error()
         raise RuntimeError(
-            f"mc_export_start_v3 returned NULL: {err.decode('utf-8', 'replace') if err else ''}"
+            f"mc_export_start returned NULL: {err.decode('utf-8', 'replace') if err else ''}"
         )
     if not done.wait(timeout=60):
-        raise RuntimeError(f"mc_export_start_v3 timed out for {out_path}")
+        raise RuntimeError(f"mc_export_start timed out for {out_path}")
     lib.mc_export_release(job)
     if not result["ok"]:
         raise RuntimeError(f"Export failed for {out_path}: {result['error']}")
@@ -611,37 +609,6 @@ def build_contact_sheet(items: list[tuple[str, Path]], out_path: Path, cols: int
     sheet.convert("RGB").save(out_path)
 
 
-def sha256_file(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as f:
-        for chunk in iter(lambda: f.read(1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
-
-
-def sync_manifest_ui_hashes(effects_root: Path) -> int:
-    manifest_path = effects_root / "manifest.json"
-    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-    updated = 0
-    for entry in manifest["effects"]:
-        pkg_dir = effects_root / "packages" / str(entry["id"])
-        for field, fname in (("thumbnail", "thumbnail.webp"), ("preview", "preview.webp")):
-            fpath = pkg_dir / fname
-            if fpath.is_file():
-                info = {"size": fpath.stat().st_size, "sha256": sha256_file(fpath)}
-                if entry.get(field) != info:
-                    entry[field] = info
-                    updated += 1
-            elif field in entry:
-                del entry[field]
-                updated += 1
-    manifest_path.write_text(
-        json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
-    return updated
-
-
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--libmc", default=DEFAULT_LIBMC, help="Path to libmc.so")
@@ -777,12 +744,10 @@ def main() -> int:
             build_contact_sheet(shape_items, p, cols=5)
             print("Wrote QA sheet:", p)
 
-    synced = sync_manifest_ui_hashes(effects_root)
     print(
         f"Done! Rendered {len(targets)} effects | "
         f"thumbnails={total_thumb_bytes / 1024:.1f} KB | "
-        f"previews={total_preview_bytes / (1024 * 1024):.2f} MB | "
-        f"manifest hash entries updated={synced}"
+        f"previews={total_preview_bytes / (1024 * 1024):.2f} MB"
     )
     return 0
 
