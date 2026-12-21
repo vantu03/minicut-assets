@@ -34,6 +34,13 @@ assets/
 │           ├── thumbnail.webp
 │           ├── preview.webp         # (optional, animated or static WebP)
 │           └── package.zip          # matte.json + optional assets/
+├── brushes/
+│   ├── manifest.json
+│   └── packages/
+│       └── <id>/
+│           ├── thumbnail.webp
+│           ├── preview.webp         # (optional, animated or static WebP)
+│           └── package.zip          # brush.json + optional assets/
 └── fonts/
     ├── manifest.json
     └── packages/
@@ -58,6 +65,18 @@ Use a short English object name in title case for the public `name` field.
 Distinguish variants by visible features, such as `Red Heart` or `Gold Folding Fan`.
 Leave out collection names, series titles and intended video genres. Keep existing
 IDs and package paths stable when editing display names.
+
+### Brushes
+
+`brush.json` has exactly three root keys: `control`, `sequence` and `stroke`.
+
+- `control` names the drawing tool that uses the brush: `pen` or `freehand`.
+- `sequence` is the design canvas that `stroke` lengths and gradient points
+  refer to. Its center is (0, 0).
+- `stroke` follows the Shape stroke schema of the MC engine without `keyframes`.
+  `type` is `solid` or `gradient`, and only the payload with that name is present.
+
+`scripts/pack_brushes.py` rejects any other field, type or value.
 
 ## Endpoints
 
@@ -87,6 +106,12 @@ IDs and package paths stable when editing display names.
   - Thumbnail: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/mattes/packages/<id>/thumbnail.webp`
   - Preview: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/mattes/packages/<id>/preview.webp`
   - Package ZIP: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/mattes/packages/<id>/package.zip`
+- **Brushes manifest (JSON):**
+  https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/brushes/manifest.json
+- **Per-brush files (resolved by convention relative to `assets/brushes/manifest.json`):**
+  - Thumbnail: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/brushes/packages/<id>/thumbnail.webp`
+  - Preview: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/brushes/packages/<id>/preview.webp`
+  - Package ZIP: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/brushes/packages/<id>/package.zip`
 - **Fonts manifest (JSON):**
   https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/fonts/manifest.json
 - **Per-font files (resolved by convention relative to `assets/fonts/manifest.json`):**

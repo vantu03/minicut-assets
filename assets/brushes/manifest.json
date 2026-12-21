@@ -1,0 +1,389 @@
+{
+  "version": "1.0",
+  "brushes": [
+    {
+      "id": "pen",
+      "name": "Pen",
+      "names": {
+        "de": "Stift",
+        "en": "Pen",
+        "es": "Pluma",
+        "fr": "Stylo",
+        "ja": "ペン",
+        "ko": "펜",
+        "pt": "Caneta",
+        "ru": "Перо",
+        "vi": "Bút",
+        "zh": "钢笔"
+      },
+      "version": 1,
+      "score": 10000,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 300,
+        "sha256": "1b1ec919b15abe53161a701e67e04cb57f22e242fd051828c566d650a53c6311"
+      }
+    },
+    {
+      "id": "marker",
+      "name": "Marker",
+      "names": {
+        "de": "Marker",
+        "en": "Marker",
+        "es": "Rotulador",
+        "fr": "Marqueur",
+        "ja": "マーカー",
+        "ko": "마커",
+        "pt": "Marcador",
+        "ru": "Маркер",
+        "vi": "Bút dạ",
+        "zh": "记号笔"
+      },
+      "version": 1,
+      "score": 9800,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 301,
+        "sha256": "cf586150999b7d81c57b49b9d95f6e62ad9ab7e7f634cb42db25143d9089525c"
+      }
+    },
+    {
+      "id": "thin-line",
+      "name": "Thin Line",
+      "names": {
+        "de": "Dünne Linie",
+        "en": "Thin Line",
+        "es": "Línea fina",
+        "fr": "Ligne fine",
+        "ja": "細線",
+        "ko": "얇은 선",
+        "pt": "Linha fina",
+        "ru": "Тонкая линия",
+        "vi": "Nét mảnh",
+        "zh": "细线"
+      },
+      "version": 1,
+      "score": 9600,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 299,
+        "sha256": "51dad5fe924dd222de45d3d1861841aefb5dd1edc458441d0e388a0c08063c03"
+      }
+    },
+    {
+      "id": "fineliner",
+      "name": "Fineliner",
+      "names": {
+        "de": "Fineliner",
+        "en": "Fineliner",
+        "es": "Rotulador fino",
+        "fr": "Feutre fin",
+        "ja": "ファインライナー",
+        "ko": "파인라이너",
+        "pt": "Caneta fina",
+        "ru": "Линер",
+        "vi": "Bút nét nhỏ",
+        "zh": "针管笔"
+      },
+      "version": 1,
+      "score": 9400,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 301,
+        "sha256": "2dead6d23b1b345b1b00390335bf7a1576c5fcf59a11c642e59c66c3e2eea2fb"
+      }
+    },
+    {
+      "id": "bold-line",
+      "name": "Bold Line",
+      "names": {
+        "de": "Dicke Linie",
+        "en": "Bold Line",
+        "es": "Línea gruesa",
+        "fr": "Ligne épaisse",
+        "ja": "太線",
+        "ko": "굵은 선",
+        "pt": "Linha grossa",
+        "ru": "Толстая линия",
+        "vi": "Nét đậm",
+        "zh": "粗线"
+      },
+      "version": 1,
+      "score": 9200,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 299,
+        "sha256": "0457f3de2e2ebffc317e27c362d3a204834683fbbba591ca783c7aa9127757be"
+      }
+    },
+    {
+      "id": "bold-marker",
+      "name": "Bold Marker",
+      "names": {
+        "de": "Dicker Marker",
+        "en": "Bold Marker",
+        "es": "Rotulador grueso",
+        "fr": "Marqueur épais",
+        "ja": "太マーカー",
+        "ko": "굵은 마커",
+        "pt": "Marcador grosso",
+        "ru": "Толстый маркер",
+        "vi": "Bút dạ đậm",
+        "zh": "粗记号笔"
+      },
+      "version": 1,
+      "score": 9000,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 307,
+        "sha256": "f9ae513e40eb93eb6256184fe6e699d567c83dc26eedfed76d062e7e52a9c630"
+      }
+    },
+    {
+      "id": "highlighter",
+      "name": "Highlighter",
+      "names": {
+        "de": "Textmarker",
+        "en": "Highlighter",
+        "es": "Resaltador",
+        "fr": "Surligneur",
+        "ja": "蛍光ペン",
+        "ko": "형광펜",
+        "pt": "Marca-texto",
+        "ru": "Текстовыделитель",
+        "vi": "Bút đánh dấu",
+        "zh": "荧光笔"
+      },
+      "version": 1,
+      "score": 8800,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 312,
+        "sha256": "eb75b75df7b3f73851aa336d540adc2d6872ca811abab1d9789d4a548b6b3a8d"
+      }
+    },
+    {
+      "id": "dashed-line",
+      "name": "Dashed Line",
+      "names": {
+        "de": "Gestrichelte Linie",
+        "en": "Dashed Line",
+        "es": "Línea discontinua",
+        "fr": "Ligne en tirets",
+        "ja": "破線",
+        "ko": "파선",
+        "pt": "Linha tracejada",
+        "ru": "Штриховая линия",
+        "vi": "Nét đứt",
+        "zh": "虚线"
+      },
+      "version": 1,
+      "score": 8600,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 313,
+        "sha256": "4bae4a34cedbe3631f107553fa114a5b7bcf242763ed48bbfdac20ce2dea649f"
+      }
+    },
+    {
+      "id": "dotted-line",
+      "name": "Dotted Line",
+      "names": {
+        "de": "Gepunktete Linie",
+        "en": "Dotted Line",
+        "es": "Línea de puntos",
+        "fr": "Ligne pointillée",
+        "ja": "点線",
+        "ko": "점선",
+        "pt": "Linha pontilhada",
+        "ru": "Пунктирная линия",
+        "vi": "Nét chấm",
+        "zh": "点线"
+      },
+      "version": 1,
+      "score": 8400,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 307,
+        "sha256": "afd9648e7c69aff13703a148174a615d1b9cb539d2233b844ee396bb3221d0a6"
+      }
+    },
+    {
+      "id": "dash-dot-line",
+      "name": "Dash-Dot Line",
+      "names": {
+        "de": "Strichpunktlinie",
+        "en": "Dash-Dot Line",
+        "es": "Línea de raya y punto",
+        "fr": "Ligne tiret-point",
+        "ja": "一点鎖線",
+        "ko": "일점쇄선",
+        "pt": "Linha traço-ponto",
+        "ru": "Штрихпунктирная линия",
+        "vi": "Nét gạch chấm",
+        "zh": "点划线"
+      },
+      "version": 1,
+      "score": 8200,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 314,
+        "sha256": "1c7103bdbd9a7dffd3805197356e225b1f2ee48412d235c6c2b5a878f922d91e"
+      }
+    },
+    {
+      "id": "sharp-line",
+      "name": "Sharp Line",
+      "names": {
+        "de": "Scharfe Linie",
+        "en": "Sharp Line",
+        "es": "Línea angular",
+        "fr": "Ligne anguleuse",
+        "ja": "シャープな線",
+        "ko": "각진 선",
+        "pt": "Linha angular",
+        "ru": "Угловатая линия",
+        "vi": "Nét góc nhọn",
+        "zh": "尖角线"
+      },
+      "version": 1,
+      "score": 8000,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 299,
+        "sha256": "e2310f8eabe582c9cd59520cbd4756c69196a63fa9a6c6c15a08834a8c318400"
+      }
+    },
+    {
+      "id": "dotted-marker",
+      "name": "Dotted Marker",
+      "names": {
+        "de": "Gepunkteter Marker",
+        "en": "Dotted Marker",
+        "es": "Rotulador de puntos",
+        "fr": "Marqueur pointillé",
+        "ja": "ドットマーカー",
+        "ko": "점선 마커",
+        "pt": "Marcador pontilhado",
+        "ru": "Пунктирный маркер",
+        "vi": "Bút dạ chấm",
+        "zh": "点线记号笔"
+      },
+      "version": 1,
+      "score": 7800,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 315,
+        "sha256": "05c48ceda4df08abd597536d3aecf552759055def19dae9dc6401d8a52ec2a15"
+      }
+    },
+    {
+      "id": "rainbow-marker",
+      "name": "Rainbow Marker",
+      "names": {
+        "de": "Regenbogen-Marker",
+        "en": "Rainbow Marker",
+        "es": "Rotulador arcoíris",
+        "fr": "Marqueur arc-en-ciel",
+        "ja": "レインボーマーカー",
+        "ko": "무지개 마커",
+        "pt": "Marcador arco-íris",
+        "ru": "Радужный маркер",
+        "vi": "Bút dạ cầu vồng",
+        "zh": "彩虹记号笔"
+      },
+      "version": 1,
+      "score": 7600,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 416,
+        "sha256": "2657e8da8281c5b00fcf491bdc72a69a5621d366b878d65c21c91b53be35c97e"
+      }
+    },
+    {
+      "id": "sunset-marker",
+      "name": "Sunset Marker",
+      "names": {
+        "de": "Sonnenuntergang-Marker",
+        "en": "Sunset Marker",
+        "es": "Rotulador atardecer",
+        "fr": "Marqueur coucher de soleil",
+        "ja": "サンセットマーカー",
+        "ko": "노을 마커",
+        "pt": "Marcador pôr do sol",
+        "ru": "Маркер «Закат»",
+        "vi": "Bút dạ hoàng hôn",
+        "zh": "日落记号笔"
+      },
+      "version": 1,
+      "score": 7400,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 389,
+        "sha256": "b133d6091489404a885cbfbcef95a94bd2b283e29c62e7a28580c01f017b2c3f"
+      }
+    },
+    {
+      "id": "ocean-line",
+      "name": "Ocean Line",
+      "names": {
+        "de": "Ozean-Linie",
+        "en": "Ocean Line",
+        "es": "Línea océano",
+        "fr": "Ligne océan",
+        "ja": "オーシャンライン",
+        "ko": "오션 라인",
+        "pt": "Linha oceano",
+        "ru": "Линия «Океан»",
+        "vi": "Nét đại dương",
+        "zh": "海洋线"
+      },
+      "version": 1,
+      "score": 7200,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 389,
+        "sha256": "37f5673b5d6aea7e318a6c939567760ecd6af9631dd1af1ec1bec97037273c0c"
+      }
+    },
+    {
+      "id": "aurora-line",
+      "name": "Aurora Line",
+      "names": {
+        "de": "Polarlicht-Linie",
+        "en": "Aurora Line",
+        "es": "Línea aurora",
+        "fr": "Ligne aurore",
+        "ja": "オーロラライン",
+        "ko": "오로라 라인",
+        "pt": "Linha aurora",
+        "ru": "Линия «Аврора»",
+        "vi": "Nét cực quang",
+        "zh": "极光线"
+      },
+      "version": 1,
+      "score": 7000,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 388,
+        "sha256": "ce17552766438319e8e265435778a80a272db9ae33daf05212a471768c760062"
+      }
+    }
+  ]
+}
