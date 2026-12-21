@@ -74,7 +74,7 @@ THUMBNAIL_TIME_OVERRIDES_MS: dict[str, int] = {
     "text-lime-bling": 480,
     "text-fiery-lotus": 440,
     "text-focus-fade-in": 300,
-    "text-gradual-approach": 520,
+    "text-gradual-approach": 260,
     "text-windy-spark": 740,
     "text-fluid-scatter": 860,
     "text-square-eraser": 860,
