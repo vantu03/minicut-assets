@@ -4,6 +4,18 @@
     {
       "id": "rectangle",
       "name": "Rectangle",
+      "names": {
+        "de": "Rechteck",
+        "en": "Rectangle",
+        "es": "Rectángulo",
+        "fr": "Rectangle",
+        "ja": "長方形",
+        "ko": "직사각형",
+        "pt": "Retângulo",
+        "ru": "Прямоугольник",
+        "vi": "Hình chữ nhật",
+        "zh": "矩形"
+      },
       "version": 1,
       "score": 10000,
       "status": "active",
@@ -16,6 +28,18 @@
     {
       "id": "rounded-rect",
       "name": "Rounded",
+      "names": {
+        "de": "Abgerundetes Rechteck",
+        "en": "Rounded",
+        "es": "Rectángulo redondeado",
+        "fr": "Rectangle arrondi",
+        "ja": "角丸長方形",
+        "ko": "모서리가 둥근 직사각형",
+        "pt": "Retângulo arredondado",
+        "ru": "Скруглённый прямоугольник",
+        "vi": "Chữ nhật bo góc",
+        "zh": "圆角矩形"
+      },
       "version": 1,
       "score": 9000,
       "status": "active",
@@ -28,6 +52,18 @@
     {
       "id": "pill",
       "name": "Pill",
+      "names": {
+        "de": "Kapselform",
+        "en": "Pill",
+        "es": "Forma de cápsula",
+        "fr": "Forme de capsule",
+        "ja": "カプセル形",
+        "ko": "캡슐형",
+        "pt": "Forma de cápsula",
+        "ru": "Капсула",
+        "vi": "Hình con nhộng",
+        "zh": "胶囊形"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -40,6 +76,18 @@
     {
       "id": "ellipse",
       "name": "Circle",
+      "names": {
+        "de": "Kreis",
+        "en": "Circle",
+        "es": "Círculo",
+        "fr": "Cercle",
+        "ja": "円形",
+        "ko": "원형",
+        "pt": "Círculo",
+        "ru": "Круг",
+        "vi": "Hình tròn",
+        "zh": "圆形"
+      },
       "version": 1,
       "score": 9800,
       "status": "active",
@@ -52,6 +100,18 @@
     {
       "id": "ring",
       "name": "Ring",
+      "names": {
+        "de": "Ring",
+        "en": "Ring",
+        "es": "Anillo",
+        "fr": "Anneau",
+        "ja": "円環",
+        "ko": "원형 고리",
+        "pt": "Anel",
+        "ru": "Кольцо",
+        "vi": "Vòng tròn rỗng",
+        "zh": "圆环"
+      },
       "version": 1,
       "score": 8200,
       "status": "active",
@@ -64,6 +124,18 @@
     {
       "id": "triangle",
       "name": "Triangle",
+      "names": {
+        "de": "Dreieck",
+        "en": "Triangle",
+        "es": "Triángulo",
+        "fr": "Triangle",
+        "ja": "三角形",
+        "ko": "삼각형",
+        "pt": "Triângulo",
+        "ru": "Треугольник",
+        "vi": "Tam giác",
+        "zh": "三角形"
+      },
       "version": 1,
       "score": 8600,
       "status": "active",
@@ -76,6 +148,18 @@
     {
       "id": "diamond",
       "name": "Diamond",
+      "names": {
+        "de": "Raute",
+        "en": "Diamond",
+        "es": "Rombo",
+        "fr": "Losange",
+        "ja": "ひし形",
+        "ko": "마름모",
+        "pt": "Losango",
+        "ru": "Ромб",
+        "vi": "Hình thoi",
+        "zh": "菱形"
+      },
       "version": 1,
       "score": 7800,
       "status": "active",
@@ -88,6 +172,18 @@
     {
       "id": "pentagon",
       "name": "Pentagon",
+      "names": {
+        "de": "Fünfeck",
+        "en": "Pentagon",
+        "es": "Pentágono",
+        "fr": "Pentagone",
+        "ja": "五角形",
+        "ko": "오각형",
+        "pt": "Pentágono",
+        "ru": "Пятиугольник",
+        "vi": "Ngũ giác",
+        "zh": "五边形"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -100,6 +196,18 @@
     {
       "id": "hexagon",
       "name": "Hexagon",
+      "names": {
+        "de": "Sechseck",
+        "en": "Hexagon",
+        "es": "Hexágono",
+        "fr": "Hexagone",
+        "ja": "六角形",
+        "ko": "육각형",
+        "pt": "Hexágono",
+        "ru": "Шестиугольник",
+        "vi": "Lục giác",
+        "zh": "六边形"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -112,6 +220,18 @@
     {
       "id": "octagon",
       "name": "Octagon",
+      "names": {
+        "de": "Achteck",
+        "en": "Octagon",
+        "es": "Octágono",
+        "fr": "Octogone",
+        "ja": "八角形",
+        "ko": "팔각형",
+        "pt": "Octógono",
+        "ru": "Восьмиугольник",
+        "vi": "Bát giác",
+        "zh": "八边形"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -124,6 +244,18 @@
     {
       "id": "star",
       "name": "Star",
+      "names": {
+        "de": "Stern",
+        "en": "Star",
+        "es": "Estrella",
+        "fr": "Étoile",
+        "ja": "星形",
+        "ko": "별",
+        "pt": "Estrela",
+        "ru": "Звезда",
+        "vi": "Ngôi sao",
+        "zh": "星形"
+      },
       "version": 1,
       "score": 9200,
       "status": "active",
@@ -136,6 +268,18 @@
     {
       "id": "sparkle",
       "name": "Sparkle",
+      "names": {
+        "de": "Funkeln",
+        "en": "Sparkle",
+        "es": "Destello",
+        "fr": "Scintillement",
+        "ja": "きらめき",
+        "ko": "반짝임",
+        "pt": "Brilho",
+        "ru": "Искра",
+        "vi": "Lấp lánh",
+        "zh": "闪光"
+      },
       "version": 1,
       "score": 7400,
       "status": "active",
@@ -148,6 +292,18 @@
     {
       "id": "badge-burst",
       "name": "Starburst",
+      "names": {
+        "de": "Strahlenstern",
+        "en": "Starburst",
+        "es": "Estrella radiante",
+        "fr": "Étoile rayonnante",
+        "ja": "放射状の星",
+        "ko": "방사형 별",
+        "pt": "Estrela radiante",
+        "ru": "Лучистая звезда",
+        "vi": "Ngôi sao tỏa tia",
+        "zh": "放射星形"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -160,6 +316,18 @@
     {
       "id": "heart",
       "name": "Heart",
+      "names": {
+        "de": "Herz",
+        "en": "Heart",
+        "es": "Corazón",
+        "fr": "Cœur",
+        "ja": "ハート",
+        "ko": "하트",
+        "pt": "Coração",
+        "ru": "Сердце",
+        "vi": "Trái tim",
+        "zh": "心形"
+      },
       "version": 1,
       "score": 8400,
       "status": "active",
@@ -172,6 +340,18 @@
     {
       "id": "cloud",
       "name": "Cloud",
+      "names": {
+        "de": "Wolke",
+        "en": "Cloud",
+        "es": "Nube",
+        "fr": "Nuage",
+        "ja": "雲",
+        "ko": "구름",
+        "pt": "Nuvem",
+        "ru": "Облако",
+        "vi": "Đám mây",
+        "zh": "云朵"
+      },
       "version": 1,
       "score": 8000,
       "status": "active",
@@ -184,6 +364,18 @@
     {
       "id": "shield",
       "name": "Shield",
+      "names": {
+        "de": "Schild",
+        "en": "Shield",
+        "es": "Escudo",
+        "fr": "Bouclier",
+        "ja": "盾",
+        "ko": "방패",
+        "pt": "Escudo",
+        "ru": "Щит",
+        "vi": "Khiên",
+        "zh": "盾牌"
+      },
       "version": 1,
       "score": 7000,
       "status": "active",
@@ -196,6 +388,18 @@
     {
       "id": "speech-bubble",
       "name": "Speech Bubble",
+      "names": {
+        "de": "Sprechblase",
+        "en": "Speech Bubble",
+        "es": "Bocadillo",
+        "fr": "Bulle de dialogue",
+        "ja": "吹き出し",
+        "ko": "말풍선",
+        "pt": "Balão de fala",
+        "ru": "Речевой пузырь",
+        "vi": "Bong bóng thoại",
+        "zh": "对话气泡"
+      },
       "version": 1,
       "score": 8800,
       "status": "active",
@@ -208,6 +412,18 @@
     {
       "id": "ribbon-banner",
       "name": "Banner",
+      "names": {
+        "de": "Banner",
+        "en": "Banner",
+        "es": "Pancarta",
+        "fr": "Bannière",
+        "ja": "バナー",
+        "ko": "배너",
+        "pt": "Bandeira",
+        "ru": "Баннер",
+        "vi": "Biểu ngữ",
+        "zh": "横幅"
+      },
       "version": 1,
       "score": 7200,
       "status": "active",
@@ -220,6 +436,18 @@
     {
       "id": "plus-cross",
       "name": "Plus",
+      "names": {
+        "de": "Pluszeichen",
+        "en": "Plus",
+        "es": "Signo más",
+        "fr": "Signe plus",
+        "ja": "プラス記号",
+        "ko": "더하기 기호",
+        "pt": "Sinal de mais",
+        "ru": "Знак плюс",
+        "vi": "Dấu cộng",
+        "zh": "加号"
+      },
       "version": 1,
       "score": 6600,
       "status": "active",
@@ -232,6 +460,18 @@
     {
       "id": "line",
       "name": "Line",
+      "names": {
+        "de": "Linie",
+        "en": "Line",
+        "es": "Línea",
+        "fr": "Ligne",
+        "ja": "直線",
+        "ko": "선",
+        "pt": "Linha",
+        "ru": "Линия",
+        "vi": "Đường thẳng",
+        "zh": "直线"
+      },
       "version": 1,
       "score": 9400,
       "status": "active",
@@ -244,6 +484,18 @@
     {
       "id": "arrow",
       "name": "Arrow",
+      "names": {
+        "de": "Pfeil",
+        "en": "Arrow",
+        "es": "Flecha",
+        "fr": "Flèche",
+        "ja": "矢印",
+        "ko": "화살표",
+        "pt": "Seta",
+        "ru": "Стрелка",
+        "vi": "Mũi tên",
+        "zh": "箭头"
+      },
       "version": 1,
       "score": 9600,
       "status": "active",
@@ -256,6 +508,18 @@
     {
       "id": "arrow-double",
       "name": "Double Arrow",
+      "names": {
+        "de": "Doppelpfeil",
+        "en": "Double Arrow",
+        "es": "Doble flecha",
+        "fr": "Double flèche",
+        "ja": "二重矢印",
+        "ko": "이중 화살표",
+        "pt": "Seta Dupla",
+        "ru": "Двойная стрелка",
+        "vi": "Mũi tên đôi",
+        "zh": "双箭头"
+      },
       "version": 1,
       "score": 6800,
       "status": "active",
@@ -268,6 +532,18 @@
     {
       "id": "arrow-block",
       "name": "Block Arrow",
+      "names": {
+        "de": "Blockpfeil",
+        "en": "Block Arrow",
+        "es": "Flecha de bloque",
+        "fr": "Bloquer la flèche",
+        "ja": "ブロックアロー",
+        "ko": "블록 화살표",
+        "pt": "Seta de bloqueio",
+        "ru": "Блокировать стрелку",
+        "vi": "Chặn mũi tên",
+        "zh": "方块箭头"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -280,6 +556,18 @@
     {
       "id": "frame-corners",
       "name": "Viewfinder",
+      "names": {
+        "de": "Sucher",
+        "en": "Viewfinder",
+        "es": "Visor",
+        "fr": "Viseur",
+        "ja": "ファインダー",
+        "ko": "뷰파인더",
+        "pt": "Visor",
+        "ru": "Видоискатель",
+        "vi": "Kính ngắm",
+        "zh": "取景器"
+      },
       "version": 1,
       "score": 7600,
       "status": "active",
@@ -292,6 +580,18 @@
     {
       "id": "play-badge",
       "name": "Play Button",
+      "names": {
+        "de": "Play-Taste",
+        "en": "Play Button",
+        "es": "Botón de reproducción",
+        "fr": "Bouton de lecture",
+        "ja": "再生ボタン",
+        "ko": "재생 버튼",
+        "pt": "Botão Reproduzir",
+        "ru": "Кнопка воспроизведения",
+        "vi": "Nút phát",
+        "zh": "播放按钮"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -304,6 +604,18 @@
     {
       "id": "doodle-corporate-building",
       "name": "Office Complex",
+      "names": {
+        "de": "Bürokomplex",
+        "en": "Office Complex",
+        "es": "Complejo de oficinas",
+        "fr": "Complexe de bureaux",
+        "ja": "オフィス複合施設",
+        "ko": "사무실 단지",
+        "pt": "Complexo de escritórios",
+        "ru": "Офисный Комплекс",
+        "vi": "Tổ hợp văn phòng",
+        "zh": "办公大楼"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -316,6 +628,18 @@
     {
       "id": "doodle-factory",
       "name": "Factory",
+      "names": {
+        "de": "Fabrik",
+        "en": "Factory",
+        "es": "Fábrica",
+        "fr": "Usine",
+        "ja": "工場",
+        "ko": "공장",
+        "pt": "Fábrica",
+        "ru": "Фабрика",
+        "vi": "Nhà máy",
+        "zh": "工厂"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -328,6 +652,18 @@
     {
       "id": "doodle-storefront",
       "name": "Storefront",
+      "names": {
+        "de": "Schaufenster",
+        "en": "Storefront",
+        "es": "Escaparate",
+        "fr": "Vitrine",
+        "ja": "店頭",
+        "ko": "점포",
+        "pt": "Vitrine",
+        "ru": "Витрина магазина",
+        "vi": "Mặt tiền cửa hàng",
+        "zh": "店面"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -340,6 +676,18 @@
     {
       "id": "doodle-money-stack",
       "name": "Money Stack",
+      "names": {
+        "de": "Geldstapel",
+        "en": "Money Stack",
+        "es": "Pila de dinero",
+        "fr": "Pile d'argent",
+        "ja": "お金の山",
+        "ko": "머니 스택",
+        "pt": "Pilha de dinheiro",
+        "ru": "Денежный стек",
+        "vi": "Chồng tiền",
+        "zh": "钱堆"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -352,6 +700,18 @@
     {
       "id": "doodle-money-bag",
       "name": "Money Bag",
+      "names": {
+        "de": "Geldbeutel",
+        "en": "Money Bag",
+        "es": "Bolsa de dinero",
+        "fr": "Sac d'argent",
+        "ja": "マネーバッグ",
+        "ko": "돈가방",
+        "pt": "Saco de dinheiro",
+        "ru": "Денежный мешок",
+        "vi": "Túi tiền",
+        "zh": "钱袋"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -364,6 +724,18 @@
     {
       "id": "doodle-dollar-fan",
       "name": "Fanned Banknotes",
+      "names": {
+        "de": "Aufgefächerte Banknoten",
+        "en": "Fanned Banknotes",
+        "es": "Billetes abanicados",
+        "fr": "Billets en éventail",
+        "ja": "煽られた紙幣",
+        "ko": "부채꼴 지폐",
+        "pt": "Notas em leque",
+        "ru": "Раздутые банкноты",
+        "vi": "Tiền giấy xòe",
+        "zh": "扇形纸币"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -376,6 +748,18 @@
     {
       "id": "doodle-gold-coin",
       "name": "Gold Coin",
+      "names": {
+        "de": "Goldmünze",
+        "en": "Gold Coin",
+        "es": "Moneda de oro",
+        "fr": "Pièce d'or",
+        "ja": "金貨",
+        "ko": "금화",
+        "pt": "Moeda de ouro",
+        "ru": "Золотая монета",
+        "vi": "Đồng xu vàng",
+        "zh": "金币"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -388,6 +772,18 @@
     {
       "id": "doodle-piggy-bank",
       "name": "Piggy Bank",
+      "names": {
+        "de": "Sparschwein",
+        "en": "Piggy Bank",
+        "es": "Alcancía",
+        "fr": "Tirelire",
+        "ja": "貯金箱",
+        "ko": "돼지 저금통",
+        "pt": "Mealheiro",
+        "ru": "Копилка",
+        "vi": "Heo đất",
+        "zh": "存钱罐"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -400,6 +796,18 @@
     {
       "id": "doodle-stock-screen",
       "name": "Stock Market Monitor",
+      "names": {
+        "de": "Börsenmonitor",
+        "en": "Stock Market Monitor",
+        "es": "Monitor del mercado de valores",
+        "fr": "Moniteur boursier",
+        "ja": "株式市場モニター",
+        "ko": "주식 시장 모니터",
+        "pt": "Monitor do Mercado de Ações",
+        "ru": "Монитор фондового рынка",
+        "vi": "Giám sát thị trường chứng khoán",
+        "zh": "股市监控"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -412,6 +820,18 @@
     {
       "id": "doodle-chart-screen",
       "name": "Color Bar Display",
+      "names": {
+        "de": "Farbbalkenanzeige",
+        "en": "Color Bar Display",
+        "es": "Pantalla de barra de color",
+        "fr": "Affichage de la barre de couleur",
+        "ja": "カラーバー表示",
+        "ko": "컬러바 디스플레이",
+        "pt": "Exibição da barra de cores",
+        "ru": "Цветная полоса дисплея",
+        "vi": "Màn hình thanh màu",
+        "zh": "彩条显示"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -424,6 +844,18 @@
     {
       "id": "doodle-bar-chart-up",
       "name": "Rising Bar Chart",
+      "names": {
+        "de": "Steigendes Säulendiagramm",
+        "en": "Rising Bar Chart",
+        "es": "Gráfico de barras ascendente",
+        "fr": "Graphique à barres croissant",
+        "ja": "上昇する棒グラフ",
+        "ko": "상승 막대 차트",
+        "pt": "Gráfico de barras em alta",
+        "ru": "Восходящая столбчатая диаграмма",
+        "vi": "Biểu đồ cột đi lên",
+        "zh": "上升柱状图"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -436,6 +868,18 @@
     {
       "id": "doodle-bar-chart-down",
       "name": "Falling Bar Chart",
+      "names": {
+        "de": "Fallendes Säulendiagramm",
+        "en": "Falling Bar Chart",
+        "es": "Gráfico de barras descendente",
+        "fr": "Graphique à barres décroissant",
+        "ja": "下降する棒グラフ",
+        "ko": "하락 막대 차트",
+        "pt": "Gráfico de barras em queda",
+        "ru": "Нисходящая столбчатая диаграмма",
+        "vi": "Biểu đồ cột đi xuống",
+        "zh": "下降柱状图"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -448,6 +892,18 @@
     {
       "id": "doodle-whiteboard",
       "name": "Analytics Dashboard",
+      "names": {
+        "de": "Analytics-Dashboard",
+        "en": "Analytics Dashboard",
+        "es": "Panel de análisis",
+        "fr": "Tableau de bord d'analyse",
+        "ja": "分析ダッシュボード",
+        "ko": "분석 대시보드",
+        "pt": "Painel analítico",
+        "ru": "Аналитическая панель",
+        "vi": "Trang tổng quan phân tích",
+        "zh": "分析仪表板"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -460,6 +916,18 @@
     {
       "id": "doodle-shop-phone",
       "name": "Mobile Storefront",
+      "names": {
+        "de": "Mobile Storefront",
+        "en": "Mobile Storefront",
+        "es": "Escaparate móvil",
+        "fr": "Vitrine mobile",
+        "ja": "モバイルストアフロント",
+        "ko": "모바일 매장",
+        "pt": "Vitrine móvel",
+        "ru": "Мобильный магазин",
+        "vi": "Mặt tiền cửa hàng di động",
+        "zh": "移动店面"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -472,6 +940,18 @@
     {
       "id": "doodle-laptop",
       "name": "Laptop",
+      "names": {
+        "de": "Laptop",
+        "en": "Laptop",
+        "es": "Portátil",
+        "fr": "Ordinateur portable",
+        "ja": "ラップトップ",
+        "ko": "노트북",
+        "pt": "Portátil",
+        "ru": "Ноутбук",
+        "vi": "Máy tính xách tay",
+        "zh": "笔记本电脑"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -484,6 +964,18 @@
     {
       "id": "doodle-terminal",
       "name": "Computer Terminal",
+      "names": {
+        "de": "Computerterminal",
+        "en": "Computer Terminal",
+        "es": "Terminal de computadora",
+        "fr": "Terminal informatique",
+        "ja": "コンピュータ端末",
+        "ko": "컴퓨터 터미널",
+        "pt": "Terminal de computador",
+        "ru": "Компьютерный терминал",
+        "vi": "Thiết bị đầu cuối máy tính",
+        "zh": "电脑终端"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -496,6 +988,18 @@
     {
       "id": "doodle-server-rack",
       "name": "Server Rack",
+      "names": {
+        "de": "Server-Rack",
+        "en": "Server Rack",
+        "es": "Bastidor de servidores",
+        "fr": "Support de serveur",
+        "ja": "サーバーラック",
+        "ko": "서버 랙",
+        "pt": "Rack de servidor",
+        "ru": "Серверная стойка",
+        "vi": "Giá đỡ máy chủ",
+        "zh": "服务器机架"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -508,6 +1012,18 @@
     {
       "id": "doodle-ai-brain",
       "name": "Wireframe Brain",
+      "names": {
+        "de": "Wireframe-Gehirn",
+        "en": "Wireframe Brain",
+        "es": "Cerebro de estructura alámbrica",
+        "fr": "Cerveau filaire",
+        "ja": "ワイヤーフレームブレイン",
+        "ko": "와이어프레임 브레인",
+        "pt": "Cérebro Wireframe",
+        "ru": "Каркасный мозг",
+        "vi": "Bộ não khung dây",
+        "zh": "线框大脑"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -520,6 +1036,18 @@
     {
       "id": "doodle-camera",
       "name": "Camera",
+      "names": {
+        "de": "Kamera",
+        "en": "Camera",
+        "es": "Cámara",
+        "fr": "Appareil photo",
+        "ja": "カメラ",
+        "ko": "카메라",
+        "pt": "Câmera",
+        "ru": "Камера",
+        "vi": "Máy ảnh",
+        "zh": "相机"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -532,6 +1060,18 @@
     {
       "id": "doodle-office-desk",
       "name": "Office Desk",
+      "names": {
+        "de": "Schreibtisch",
+        "en": "Office Desk",
+        "es": "Escritorio de oficina",
+        "fr": "Bureau",
+        "ja": "オフィスデスク",
+        "ko": "사무실 책상",
+        "pt": "Mesa de escritório",
+        "ru": "Офисный стол",
+        "vi": "Bàn Văn Phòng",
+        "zh": "办公桌"
+      },
       "version": 3,
       "score": 0,
       "status": "active",
@@ -544,6 +1084,18 @@
     {
       "id": "doodle-report",
       "name": "Chart Report",
+      "names": {
+        "de": "Diagrammbericht",
+        "en": "Chart Report",
+        "es": "Informe gráfico",
+        "fr": "Rapport graphique",
+        "ja": "チャートレポート",
+        "ko": "차트 보고서",
+        "pt": "Relatório gráfico",
+        "ru": "Отчет о диаграмме",
+        "vi": "Báo cáo biểu đồ",
+        "zh": "图表报告"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -556,6 +1108,18 @@
     {
       "id": "doodle-book-stack",
       "name": "Stack of Papers",
+      "names": {
+        "de": "Stapel Papiere",
+        "en": "Stack of Papers",
+        "es": "Pila de papeles",
+        "fr": "Pile de papiers",
+        "ja": "書類の山",
+        "ko": "종이 뭉치",
+        "pt": "Pilha de papéis",
+        "ru": "Стопка бумаг",
+        "vi": "Chồng giấy tờ",
+        "zh": "一叠文件"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -568,6 +1132,18 @@
     {
       "id": "doodle-scroll",
       "name": "Sealed Document",
+      "names": {
+        "de": "Versiegeltes Dokument",
+        "en": "Sealed Document",
+        "es": "Documento sellado",
+        "fr": "Document scellé",
+        "ja": "封印された文書",
+        "ko": "봉인된 문서",
+        "pt": "Documento Selado",
+        "ru": "Запечатанный документ",
+        "vi": "Tài liệu niêm phong",
+        "zh": "密封文件"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -580,6 +1156,18 @@
     {
       "id": "doodle-speech-bubble",
       "name": "White Speech Bubble",
+      "names": {
+        "de": "Weiße Sprechblase",
+        "en": "White Speech Bubble",
+        "es": "Bocadillo de diálogo blanco",
+        "fr": "Bulle blanche",
+        "ja": "白い吹き出し",
+        "ko": "하얀 말풍선",
+        "pt": "Bolha de fala branca",
+        "ru": "Белый речевой пузырь",
+        "vi": "Bong bóng lời nói màu trắng",
+        "zh": "白色语音气泡"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -592,6 +1180,18 @@
     {
       "id": "doodle-chat-bubbles",
       "name": "Chat Bubbles",
+      "names": {
+        "de": "Chat-Blasen",
+        "en": "Chat Bubbles",
+        "es": "Burbujas de chat",
+        "fr": "Bulles de discussion",
+        "ja": "チャットバブル",
+        "ko": "채팅 풍선",
+        "pt": "Bolhas de bate-papo",
+        "ru": "Чат-пузыри",
+        "vi": "Bong bóng trò chuyện",
+        "zh": "聊天泡泡"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -604,6 +1204,18 @@
     {
       "id": "doodle-users-crowd",
       "name": "Group of People",
+      "names": {
+        "de": "Gruppe von Menschen",
+        "en": "Group of People",
+        "es": "Grupo de personas",
+        "fr": "Groupe de personnes",
+        "ja": "人々のグループ",
+        "ko": "사람들의 그룹",
+        "pt": "Grupo de Pessoas",
+        "ru": "Группа людей",
+        "vi": "Nhóm người",
+        "zh": "一群人"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -616,6 +1228,18 @@
     {
       "id": "doodle-handshake",
       "name": "Purple Handshake",
+      "names": {
+        "de": "Lila Händedruck",
+        "en": "Purple Handshake",
+        "es": "Apretón de manos morado",
+        "fr": "Poignée de main violette",
+        "ja": "紫の握手",
+        "ko": "보라색 악수",
+        "pt": "Aperto de mão roxo",
+        "ru": "Фиолетовое рукопожатие",
+        "vi": "Cái bắt tay màu tím",
+        "zh": "紫色握手"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -628,6 +1252,18 @@
     {
       "id": "doodle-gavel",
       "name": "Gavel",
+      "names": {
+        "de": "Hammer",
+        "en": "Gavel",
+        "es": "Mazo",
+        "fr": "Marteau",
+        "ja": "小槌",
+        "ko": "망치",
+        "pt": "Martelo",
+        "ru": "Молоток",
+        "vi": "Cái búa",
+        "zh": "木槌"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -640,6 +1276,18 @@
     {
       "id": "doodle-thumbs-up",
       "name": "Thumbs Up with Cuff",
+      "names": {
+        "de": "Daumen hoch mit Manschette",
+        "en": "Thumbs Up with Cuff",
+        "es": "Pulgares arriba con puño",
+        "fr": "Pouce levé avec brassard",
+        "ja": "カフで親指を立てる",
+        "ko": "커프를 들고 엄지손가락을 치켜세우다",
+        "pt": "Polegar para cima com manguito",
+        "ru": "Большой палец вверх с манжетой",
+        "vi": "Giơ ngón tay cái lên bằng còng",
+        "zh": "袖口竖起大拇指"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -652,6 +1300,18 @@
     {
       "id": "doodle-arrow-hand",
       "name": "Thin Arrow",
+      "names": {
+        "de": "Dünner Pfeil",
+        "en": "Thin Arrow",
+        "es": "Flecha delgada",
+        "fr": "Flèche fine",
+        "ja": "細い矢印",
+        "ko": "얇은 화살",
+        "pt": "Flecha Fina",
+        "ru": "Тонкая стрела",
+        "vi": "Mũi tên mỏng",
+        "zh": "细箭头"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -664,6 +1324,18 @@
     {
       "id": "doodle-arrow-red",
       "name": "Red Arrow",
+      "names": {
+        "de": "Roter Pfeil",
+        "en": "Red Arrow",
+        "es": "Flecha roja",
+        "fr": "Flèche rouge",
+        "ja": "赤い矢印",
+        "ko": "빨간색 화살표",
+        "pt": "Seta Vermelha",
+        "ru": "Красная Стрела",
+        "vi": "Mũi tên đỏ",
+        "zh": "红色箭头"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -676,6 +1348,18 @@
     {
       "id": "doodle-badge-robot",
       "name": "Robot Badge",
+      "names": {
+        "de": "Roboterabzeichen",
+        "en": "Robot Badge",
+        "es": "Insignia de robot",
+        "fr": "Insigne de robot",
+        "ja": "ロボットバッジ",
+        "ko": "로봇배지",
+        "pt": "Distintivo de Robô",
+        "ru": "Значок робота",
+        "vi": "Huy hiệu Robot",
+        "zh": "机器人徽章"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -688,6 +1372,18 @@
     {
       "id": "doodle-ai-chip",
       "name": "AI Chip",
+      "names": {
+        "de": "KI-Chip",
+        "en": "AI Chip",
+        "es": "Chip de IA",
+        "fr": "Puce IA",
+        "ja": "AIチップ",
+        "ko": "AI칩",
+        "pt": "Chip IA",
+        "ru": "AI-чип",
+        "vi": "Chip AI",
+        "zh": "人工智能芯片"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -700,6 +1396,18 @@
     {
       "id": "doodle-badge-shield",
       "name": "Shield Badge",
+      "names": {
+        "de": "Schildabzeichen",
+        "en": "Shield Badge",
+        "es": "Insignia de escudo",
+        "fr": "Insigne de bouclier",
+        "ja": "シールドバッジ",
+        "ko": "방패배지",
+        "pt": "Distintivo de Escudo",
+        "ru": "Значок щита",
+        "vi": "Huy hiệu khiên",
+        "zh": "盾牌徽章"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -712,6 +1420,18 @@
     {
       "id": "doodle-badge-lock",
       "name": "Lock Badge",
+      "names": {
+        "de": "Schlossabzeichen",
+        "en": "Lock Badge",
+        "es": "Insignia de bloqueo",
+        "fr": "Insigne de verrouillage",
+        "ja": "ロックバッジ",
+        "ko": "잠금 배지",
+        "pt": "Crachá de bloqueio",
+        "ru": "Значок блокировки",
+        "vi": "Huy hiệu khóa",
+        "zh": "锁徽章"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -724,6 +1444,18 @@
     {
       "id": "doodle-badge-search",
       "name": "Search Badge",
+      "names": {
+        "de": "Suchabzeichen",
+        "en": "Search Badge",
+        "es": "Insignia de búsqueda",
+        "fr": "Insigne de recherche",
+        "ja": "検索バッジ",
+        "ko": "배지 검색",
+        "pt": "Selo de pesquisa",
+        "ru": "Значок поиска",
+        "vi": "Huy hiệu tìm kiếm",
+        "zh": "搜索徽章"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -736,6 +1468,18 @@
     {
       "id": "doodle-badge-megaphone",
       "name": "Megaphone Badge",
+      "names": {
+        "de": "Megaphon-Abzeichen",
+        "en": "Megaphone Badge",
+        "es": "Insignia de megáfono",
+        "fr": "Insigne de mégaphone",
+        "ja": "メガホンバッジ",
+        "ko": "확성기 배지",
+        "pt": "Distintivo de megafone",
+        "ru": "Значок Мегафона",
+        "vi": "Huy hiệu loa phóng thanh",
+        "zh": "扩音器徽章"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -748,6 +1492,18 @@
     {
       "id": "doodle-badge-clock",
       "name": "Clock Badge",
+      "names": {
+        "de": "Uhrenabzeichen",
+        "en": "Clock Badge",
+        "es": "Insignia del reloj",
+        "fr": "Insigne d'horloge",
+        "ja": "時計バッジ",
+        "ko": "시계배지",
+        "pt": "Distintivo de relógio",
+        "ru": "Значок часов",
+        "vi": "Huy hiệu đồng hồ",
+        "zh": "时钟徽章"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -760,6 +1516,18 @@
     {
       "id": "doodle-badge-gear",
       "name": "Gear Badge",
+      "names": {
+        "de": "Ausrüstungsabzeichen",
+        "en": "Gear Badge",
+        "es": "Insignia de engranaje",
+        "fr": "Insigne d'équipement",
+        "ja": "ギアバッジ",
+        "ko": "기어배지",
+        "pt": "Distintivo de equipamento",
+        "ru": "Значок снаряжения",
+        "vi": "Huy hiệu bánh răng",
+        "zh": "齿轮徽章"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -772,6 +1540,18 @@
     {
       "id": "doodle-badge-code",
       "name": "Code Badge",
+      "names": {
+        "de": "Code-Abzeichen",
+        "en": "Code Badge",
+        "es": "Insignia de código",
+        "fr": "Insigne de code",
+        "ja": "コードバッジ",
+        "ko": "코드배지",
+        "pt": "Selo de código",
+        "ru": "Кодовый значок",
+        "vi": "Huy hiệu mã",
+        "zh": "代码徽章"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -784,6 +1564,18 @@
     {
       "id": "doodle-badge-balance",
       "name": "Scales Badge",
+      "names": {
+        "de": "Waage-Abzeichen",
+        "en": "Scales Badge",
+        "es": "Insignia de escalas",
+        "fr": "Insigne d'écailles",
+        "ja": "スケールバッジ",
+        "ko": "저울 배지",
+        "pt": "Distintivo de Balança",
+        "ru": "Значок весов",
+        "vi": "Huy hiệu cân",
+        "zh": "鳞片徽章"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -796,6 +1588,18 @@
     {
       "id": "doodle-badge-briefcase",
       "name": "Briefcase Badge",
+      "names": {
+        "de": "Aktentaschenabzeichen",
+        "en": "Briefcase Badge",
+        "es": "Insignia de maletín",
+        "fr": "Insigne de porte-documents",
+        "ja": "ブリーフケースバッジ",
+        "ko": "서류 가방 배지",
+        "pt": "Crachá de pasta",
+        "ru": "Значок портфеля",
+        "vi": "Huy hiệu cặp tài liệu",
+        "zh": "公文包徽章"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -808,6 +1612,18 @@
     {
       "id": "doodle-sync-cycle",
       "name": "Sync Arrows",
+      "names": {
+        "de": "Pfeile synchronisieren",
+        "en": "Sync Arrows",
+        "es": "Flechas de sincronización",
+        "fr": "Flèches de synchronisation",
+        "ja": "同期の矢",
+        "ko": "동기화 화살표",
+        "pt": "Setas de sincronização",
+        "ru": "Синхронизировать стрелки",
+        "vi": "Mũi tên đồng bộ",
+        "zh": "同步箭头"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -820,6 +1636,18 @@
     {
       "id": "doodle-question-red",
       "name": "Red Question Mark",
+      "names": {
+        "de": "Rotes Fragezeichen",
+        "en": "Red Question Mark",
+        "es": "Signo de interrogación rojo",
+        "fr": "Point d'interrogation rouge",
+        "ja": "赤い疑問符",
+        "ko": "빨간색 물음표",
+        "pt": "Ponto de interrogação vermelho",
+        "ru": "Красный вопросительный знак",
+        "vi": "Dấu chấm hỏi màu đỏ",
+        "zh": "红色问号"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -832,6 +1660,18 @@
     {
       "id": "doodle-check-green",
       "name": "Green Check Mark",
+      "names": {
+        "de": "Grünes Häkchen",
+        "en": "Green Check Mark",
+        "es": "Marca de verificación verde",
+        "fr": "Coche verte",
+        "ja": "緑色のチェックマーク",
+        "ko": "녹색 확인 표시",
+        "pt": "Marca de verificação verde",
+        "ru": "Зеленая галочка",
+        "vi": "Dấu kiểm màu xanh lá cây",
+        "zh": "绿色复选标记"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -844,6 +1684,18 @@
     {
       "id": "doodle-cross-red",
       "name": "Red X",
+      "names": {
+        "de": "Rotes X",
+        "en": "Red X",
+        "es": "X roja",
+        "fr": "Rouge X",
+        "ja": "レッドX",
+        "ko": "레드×",
+        "pt": "X vermelho",
+        "ru": "Красный Х",
+        "vi": "Đỏ X",
+        "zh": "红X"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -856,6 +1708,18 @@
     {
       "id": "doodle-warning",
       "name": "Warning Triangle",
+      "names": {
+        "de": "Warndreieck",
+        "en": "Warning Triangle",
+        "es": "Triángulo de advertencia",
+        "fr": "Triangle d'avertissement",
+        "ja": "警告三角形",
+        "ko": "경고 삼각형",
+        "pt": "Triângulo de Alerta",
+        "ru": "Предупреждающий треугольник",
+        "vi": "Tam giác cảnh báo",
+        "zh": "警告三角"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -868,6 +1732,18 @@
     {
       "id": "doodle-microphone",
       "name": "Microphone",
+      "names": {
+        "de": "Mikrofon",
+        "en": "Microphone",
+        "es": "Micrófono",
+        "fr": "Micro",
+        "ja": "マイク",
+        "ko": "마이크",
+        "pt": "Microfone",
+        "ru": "Микрофон",
+        "vi": "Micrô",
+        "zh": "麦克风"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -880,6 +1756,18 @@
     {
       "id": "doodle-backpack",
       "name": "Backpack",
+      "names": {
+        "de": "Rucksack",
+        "en": "Backpack",
+        "es": "Mochila",
+        "fr": "Sac à dos",
+        "ja": "バックパック",
+        "ko": "배낭",
+        "pt": "Mochila",
+        "ru": "Рюкзак",
+        "vi": "Ba lô",
+        "zh": "背包"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -892,6 +1780,18 @@
     {
       "id": "doodle-coffee-cup",
       "name": "Takeaway Coffee Cup",
+      "names": {
+        "de": "Kaffeetasse zum Mitnehmen",
+        "en": "Takeaway Coffee Cup",
+        "es": "Taza de café para llevar",
+        "fr": "Tasse à café à emporter",
+        "ja": "テイクアウトのコーヒーカップ",
+        "ko": "테이크아웃 커피 컵",
+        "pt": "Xícara de café para viagem",
+        "ru": "Чашка кофе на вынос",
+        "vi": "Cốc cà phê mang đi",
+        "zh": "外卖咖啡杯"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -904,6 +1804,18 @@
     {
       "id": "doodle-pointer-stick",
       "name": "Pointer Stick",
+      "names": {
+        "de": "Zeigerstab",
+        "en": "Pointer Stick",
+        "es": "Palo de puntero",
+        "fr": "Bâton de pointeur",
+        "ja": "ポインタースティック",
+        "ko": "포인터 스틱",
+        "pt": "Ponteiro",
+        "ru": "Указательная палочка",
+        "vi": "Thanh trỏ",
+        "zh": "指针棒"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -916,6 +1828,18 @@
     {
       "id": "doodle-glasses",
       "name": "Rectangular Glasses",
+      "names": {
+        "de": "Rechteckige Gläser",
+        "en": "Rectangular Glasses",
+        "es": "Gafas rectangulares",
+        "fr": "Lunettes rectangulaires",
+        "ja": "長方形メガネ",
+        "ko": "직사각형 안경",
+        "pt": "Vidros Retangulares",
+        "ru": "Прямоугольные очки",
+        "vi": "Kính hình chữ nhật",
+        "zh": "长方形眼镜"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -928,6 +1852,18 @@
     {
       "id": "doodle-round-glasses",
       "name": "Round Glasses",
+      "names": {
+        "de": "Runde Gläser",
+        "en": "Round Glasses",
+        "es": "Gafas Redondas",
+        "fr": "Lunettes rondes",
+        "ja": "丸メガネ",
+        "ko": "둥근 안경",
+        "pt": "Óculos redondos",
+        "ru": "Круглые очки",
+        "vi": "Kính tròn",
+        "zh": "圆框眼镜"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -940,6 +1876,18 @@
     {
       "id": "doodle-sunglasses",
       "name": "Sunglasses",
+      "names": {
+        "de": "Sonnenbrille",
+        "en": "Sunglasses",
+        "es": "Gafas de sol",
+        "fr": "Lunettes de soleil",
+        "ja": "サングラス",
+        "ko": "선글라스",
+        "pt": "Óculos de sol",
+        "ru": "Солнцезащитные очки",
+        "vi": "Kính râm",
+        "zh": "太阳镜"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -952,6 +1900,18 @@
     {
       "id": "doodle-hard-hat",
       "name": "Hard Hat",
+      "names": {
+        "de": "Schutzhelm",
+        "en": "Hard Hat",
+        "es": "Casco",
+        "fr": "Casque",
+        "ja": "ヘルメット",
+        "ko": "안전모",
+        "pt": "Capacete",
+        "ru": "Каска",
+        "vi": "Mũ cứng",
+        "zh": "安全帽"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -964,6 +1924,18 @@
     {
       "id": "doodle-graduation-cap",
       "name": "Graduation Cap",
+      "names": {
+        "de": "Abschlusskappe",
+        "en": "Graduation Cap",
+        "es": "Gorro de graduación",
+        "fr": "Casquette de remise des diplômes",
+        "ja": "卒業帽",
+        "ko": "졸업 모자",
+        "pt": "Chapéu de formatura",
+        "ru": "Выпускной колпак",
+        "vi": "Mũ tốt nghiệp",
+        "zh": "毕业帽"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -976,6 +1948,18 @@
     {
       "id": "doodle-crown",
       "name": "Crown",
+      "names": {
+        "de": "Krone",
+        "en": "Crown",
+        "es": "Corona",
+        "fr": "Couronne",
+        "ja": "クラウン",
+        "ko": "크라운",
+        "pt": "Coroa",
+        "ru": "Корона",
+        "vi": "Vương miện",
+        "zh": "皇冠"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -988,6 +1972,18 @@
     {
       "id": "doodle-chef-hat",
       "name": "Chef's Hat",
+      "names": {
+        "de": "Kochmütze",
+        "en": "Chef's Hat",
+        "es": "Gorro de cocinero",
+        "fr": "Toque de chef",
+        "ja": "シェフの帽子",
+        "ko": "요리사 모자",
+        "pt": "Chapéu de chef",
+        "ru": "Шляпа шеф-повара",
+        "vi": "Mũ đầu bếp",
+        "zh": "厨师帽"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1000,6 +1996,18 @@
     {
       "id": "doodle-fedora",
       "name": "Fedora",
+      "names": {
+        "de": "Fedora",
+        "en": "Fedora",
+        "es": "Sombrero",
+        "fr": "Fedora",
+        "ja": "フェドーラ",
+        "ko": "페도라",
+        "pt": "Fedora",
+        "ru": "Федора",
+        "vi": "Fedora",
+        "zh": "软呢帽"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1012,6 +2020,18 @@
     {
       "id": "doodle-newsboy-cap",
       "name": "Newsboy Cap",
+      "names": {
+        "de": "Ballonmütze",
+        "en": "Newsboy Cap",
+        "es": "Gorra de vendedor de periódicos",
+        "fr": "Casquette Gavroche",
+        "ja": "キャスケットキャップ",
+        "ko": "뉴스보이 캡",
+        "pt": "Boné de jornaleiro",
+        "ru": "Кепка газетчика",
+        "vi": "Mũ trẻ bán báo",
+        "zh": "报童帽"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1024,6 +2044,18 @@
     {
       "id": "doodle-beanie",
       "name": "Beanie",
+      "names": {
+        "de": "Mütze",
+        "en": "Beanie",
+        "es": "Gorro",
+        "fr": "Bonnet",
+        "ja": "ビーニー帽",
+        "ko": "비니",
+        "pt": "Gorro",
+        "ru": "Шапочка",
+        "vi": "Mũ len",
+        "zh": "毛线帽"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1036,6 +2068,18 @@
     {
       "id": "doodle-office-building",
       "name": "Office Building",
+      "names": {
+        "de": "Bürogebäude",
+        "en": "Office Building",
+        "es": "Edificio de oficinas",
+        "fr": "Immeuble de bureaux",
+        "ja": "オフィスビル",
+        "ko": "오피스 빌딩",
+        "pt": "Prédio de escritórios",
+        "ru": "Офисное здание",
+        "vi": "Tòa nhà văn phòng",
+        "zh": "办公楼"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1048,6 +2092,18 @@
     {
       "id": "doodle-data-center",
       "name": "Data Center",
+      "names": {
+        "de": "Rechenzentrum",
+        "en": "Data Center",
+        "es": "Centro de datos",
+        "fr": "Centre de données",
+        "ja": "データセンター",
+        "ko": "데이터 센터",
+        "pt": "Centro de dados",
+        "ru": "Дата-центр",
+        "vi": "Trung tâm dữ liệu",
+        "zh": "数据中心"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1060,6 +2116,18 @@
     {
       "id": "doodle-warehouse",
       "name": "Warehouse",
+      "names": {
+        "de": "Lager",
+        "en": "Warehouse",
+        "es": "Almacén",
+        "fr": "Entrepôt",
+        "ja": "倉庫",
+        "ko": "창고",
+        "pt": "Armazém",
+        "ru": "Склад",
+        "vi": "Kho",
+        "zh": "仓库"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1072,6 +2140,18 @@
     {
       "id": "doodle-fortress-tower",
       "name": "Tower with Pulley",
+      "names": {
+        "de": "Turm mit Riemenscheibe",
+        "en": "Tower with Pulley",
+        "es": "Torre con polea",
+        "fr": "Tour avec poulie",
+        "ja": "プーリー付きタワー",
+        "ko": "풀리가 있는 타워",
+        "pt": "Torre com Polia",
+        "ru": "Башня со шкивом",
+        "vi": "Tháp có ròng rọc",
+        "zh": "带滑轮塔"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -1084,6 +2164,18 @@
     {
       "id": "doodle-gpu-card",
       "name": "GPU Card",
+      "names": {
+        "de": "Grafikkarte",
+        "en": "GPU Card",
+        "es": "Tarjeta gráfica",
+        "fr": "Carte graphique",
+        "ja": "グラフィックカード",
+        "ko": "그래픽 카드",
+        "pt": "Placa de vídeo",
+        "ru": "Видеокарта",
+        "vi": "Card đồ họa",
+        "zh": "显卡"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1096,6 +2188,18 @@
     {
       "id": "doodle-ram-stick",
       "name": "RAM Module",
+      "names": {
+        "de": "RAM-Modul",
+        "en": "RAM Module",
+        "es": "Módulo de RAM",
+        "fr": "Module RAM",
+        "ja": "RAMモジュール",
+        "ko": "RAM 모듈",
+        "pt": "Módulo RAM",
+        "ru": "Модуль оперативной памяти",
+        "vi": "Mô-đun RAM",
+        "zh": "内存模块"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1108,6 +2212,18 @@
     {
       "id": "doodle-hbm-stack",
       "name": "HBM Stack",
+      "names": {
+        "de": "HBM-Stapel",
+        "en": "HBM Stack",
+        "es": "Pila HBM",
+        "fr": "Pile HBM",
+        "ja": "HBM スタック",
+        "ko": "HBM 스택",
+        "pt": "Pilha HBM",
+        "ru": "Стек HBM",
+        "vi": "Ngăn xếp HBM",
+        "zh": "HBM 堆栈"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1120,6 +2236,18 @@
     {
       "id": "doodle-crt-monitor",
       "name": "CRT Monitor",
+      "names": {
+        "de": "CRT-Monitor",
+        "en": "CRT Monitor",
+        "es": "Monitor CRT",
+        "fr": "Moniteur CRT",
+        "ja": "CRTモニター",
+        "ko": "CRT 모니터",
+        "pt": "Monitor CRT",
+        "ru": "ЭЛТ-монитор",
+        "vi": "Màn hình CRT",
+        "zh": "显像管显示器"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1132,6 +2260,18 @@
     {
       "id": "doodle-bluetooth-speaker",
       "name": "Portable Speaker",
+      "names": {
+        "de": "Tragbarer Lautsprecher",
+        "en": "Portable Speaker",
+        "es": "Altavoz portátil",
+        "fr": "Haut-parleur portable",
+        "ja": "ポータブルスピーカー",
+        "ko": "휴대용 스피커",
+        "pt": "Alto-falante portátil",
+        "ru": "Портативный динамик",
+        "vi": "Loa di động",
+        "zh": "便携式音箱"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1144,6 +2284,18 @@
     {
       "id": "doodle-usb-cable",
       "name": "Coiled Cable",
+      "names": {
+        "de": "Spiralkabel",
+        "en": "Coiled Cable",
+        "es": "Cable en espiral",
+        "fr": "Câble enroulé",
+        "ja": "コイル状ケーブル",
+        "ko": "코일 케이블",
+        "pt": "Cabo enrolado",
+        "ru": "Спиральный кабель",
+        "vi": "Cáp cuộn",
+        "zh": "盘绕电缆"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1156,6 +2308,18 @@
     {
       "id": "doodle-calculator",
       "name": "Calculator",
+      "names": {
+        "de": "Rechner",
+        "en": "Calculator",
+        "es": "Calculadora",
+        "fr": "Calculatrice",
+        "ja": "電卓",
+        "ko": "계산기",
+        "pt": "Calculadora",
+        "ru": "Калькулятор",
+        "vi": "Máy tính",
+        "zh": "计算器"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1168,6 +2332,18 @@
     {
       "id": "doodle-phone-handset",
       "name": "Phone Handset",
+      "names": {
+        "de": "Telefonhörer",
+        "en": "Phone Handset",
+        "es": "Auricular del teléfono",
+        "fr": "Combiné téléphonique",
+        "ja": "電話機の受話器",
+        "ko": "전화 단말기",
+        "pt": "Aparelho de telefone",
+        "ru": "Телефонная трубка",
+        "vi": "Điện thoại cầm tay",
+        "zh": "电话听筒"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1180,6 +2356,18 @@
     {
       "id": "doodle-studio-mic",
       "name": "Studio Microphone",
+      "names": {
+        "de": "Studiomikrofon",
+        "en": "Studio Microphone",
+        "es": "Micrófono de estudio",
+        "fr": "Microphone de studio",
+        "ja": "スタジオマイク",
+        "ko": "스튜디오 마이크",
+        "pt": "Microfone de estúdio",
+        "ru": "Студийный микрофон",
+        "vi": "Micro phòng thu",
+        "zh": "录音室麦克风"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1192,6 +2380,18 @@
     {
       "id": "doodle-money-basket",
       "name": "Money Basket",
+      "names": {
+        "de": "Geldkorb",
+        "en": "Money Basket",
+        "es": "Cesta de dinero",
+        "fr": "Panier d'argent",
+        "ja": "マネーバスケット",
+        "ko": "돈 바구니",
+        "pt": "Cesta de dinheiro",
+        "ru": "Денежная корзина",
+        "vi": "Giỏ tiền",
+        "zh": "钱篮子"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1204,6 +2404,18 @@
     {
       "id": "doodle-bills-fan",
       "name": "Fanned Documents",
+      "names": {
+        "de": "Gefächerte Dokumente",
+        "en": "Fanned Documents",
+        "es": "Documentos ventilados",
+        "fr": "Documents ventilés",
+        "ja": "煽り文書",
+        "ko": "부채꼴 문서",
+        "pt": "Documentos em leque",
+        "ru": "Раздутые документы",
+        "vi": "Tài liệu quạt",
+        "zh": "扇形文件"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1216,6 +2428,18 @@
     {
       "id": "doodle-price-tag",
       "name": "Price Tag",
+      "names": {
+        "de": "Preisschild",
+        "en": "Price Tag",
+        "es": "Etiqueta de precio",
+        "fr": "Étiquette de prix",
+        "ja": "値札",
+        "ko": "가격표",
+        "pt": "Etiqueta de preço",
+        "ru": "Ценник",
+        "vi": "Thẻ giá",
+        "zh": "价格标签"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1228,6 +2452,18 @@
     {
       "id": "doodle-balance-scale",
       "name": "Balance Scale",
+      "names": {
+        "de": "Waage",
+        "en": "Balance Scale",
+        "es": "Balanza",
+        "fr": "Balance Balance",
+        "ja": "バランススケール",
+        "ko": "밸런스 스케일",
+        "pt": "Escala de equilíbrio",
+        "ru": "Балансовая шкала",
+        "vi": "Cân cân",
+        "zh": "天平秤"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1240,6 +2476,18 @@
     {
       "id": "doodle-certificate",
       "name": "Certificate",
+      "names": {
+        "de": "Zertifikat",
+        "en": "Certificate",
+        "es": "Certificado",
+        "fr": "Certificat",
+        "ja": "証明書",
+        "ko": "인증서",
+        "pt": "Certificado",
+        "ru": "Сертификат",
+        "vi": "Giấy chứng nhận",
+        "zh": "证书"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1252,6 +2500,18 @@
     {
       "id": "doodle-contract-sheet",
       "name": "Lined Paper",
+      "names": {
+        "de": "Liniertes Papier",
+        "en": "Lined Paper",
+        "es": "Papel rayado",
+        "fr": "Papier ligné",
+        "ja": "罫線入り用紙",
+        "ko": "줄이 그어진 종이",
+        "pt": "Papel pautado",
+        "ru": "Линованная бумага",
+        "vi": "Giấy lót",
+        "zh": "横格纸"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1264,6 +2524,18 @@
     {
       "id": "doodle-envelope",
       "name": "Envelope",
+      "names": {
+        "de": "Umschlag",
+        "en": "Envelope",
+        "es": "Sobre",
+        "fr": "Enveloppe",
+        "ja": "封筒",
+        "ko": "봉투",
+        "pt": "Envelope",
+        "ru": "Конверт",
+        "vi": "Phong bì",
+        "zh": "信封"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1276,6 +2548,18 @@
     {
       "id": "doodle-newspaper",
       "name": "Newspaper",
+      "names": {
+        "de": "Zeitung",
+        "en": "Newspaper",
+        "es": "Periódico",
+        "fr": "Journal",
+        "ja": "新聞",
+        "ko": "신문",
+        "pt": "Jornal",
+        "ru": "Газета",
+        "vi": "Báo",
+        "zh": "报纸"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1288,6 +2572,18 @@
     {
       "id": "doodle-brand-sign",
       "name": "Red Plaque",
+      "names": {
+        "de": "Rote Plakette",
+        "en": "Red Plaque",
+        "es": "Placa roja",
+        "fr": "Plaque rouge",
+        "ja": "赤いプラーク",
+        "ko": "레드 플라크",
+        "pt": "Placa Vermelha",
+        "ru": "Красная доска",
+        "vi": "Mảng đỏ",
+        "zh": "红色牌匾"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1300,6 +2596,18 @@
     {
       "id": "doodle-protest-banner",
       "name": "Red Banner",
+      "names": {
+        "de": "Rotes Banner",
+        "en": "Red Banner",
+        "es": "Bandera Roja",
+        "fr": "Bannière rouge",
+        "ja": "レッドバナー",
+        "ko": "빨간색 배너",
+        "pt": "Bandeira Vermelha",
+        "ru": "Красное Знамя",
+        "vi": "Biểu ngữ đỏ",
+        "zh": "红旗"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1312,6 +2620,18 @@
     {
       "id": "doodle-open-book",
       "name": "Open Book",
+      "names": {
+        "de": "Offenes Buch",
+        "en": "Open Book",
+        "es": "Libro abierto",
+        "fr": "Livre ouvert",
+        "ja": "開いた本",
+        "ko": "오픈북",
+        "pt": "Livro aberto",
+        "ru": "Открытая книга",
+        "vi": "Mở Sách",
+        "zh": "打开书本"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1324,6 +2644,18 @@
     {
       "id": "doodle-open-book-green",
       "name": "Open Green Book",
+      "names": {
+        "de": "Öffnen Sie das Grüne Buch",
+        "en": "Open Green Book",
+        "es": "Libro verde abierto",
+        "fr": "Livre vert ouvert",
+        "ja": "グリーンブックを開く",
+        "ko": "그린북 열기",
+        "pt": "Abra o Livro Verde",
+        "ru": "Открытая зеленая книга",
+        "vi": "Mở sổ xanh",
+        "zh": "打开绿皮书"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1336,6 +2668,18 @@
     {
       "id": "doodle-hardcover-book",
       "name": "Hardcover Book",
+      "names": {
+        "de": "Hardcover-Buch",
+        "en": "Hardcover Book",
+        "es": "Libro de tapa dura",
+        "fr": "Livre relié",
+        "ja": "ハードカバーの本",
+        "ko": "하드커버 책",
+        "pt": "Livro de capa dura",
+        "ru": "Книга в твердом переплете",
+        "vi": "Sách bìa cứng",
+        "zh": "精装书"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1348,6 +2692,18 @@
     {
       "id": "doodle-magnifying-glass",
       "name": "Magnifying Glass",
+      "names": {
+        "de": "Lupe",
+        "en": "Magnifying Glass",
+        "es": "Lupa",
+        "fr": "Loupe",
+        "ja": "虫眼鏡",
+        "ko": "돋보기",
+        "pt": "Lupa",
+        "ru": "Увеличительное стекло",
+        "vi": "Kính lúp",
+        "zh": "放大镜"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1360,6 +2716,18 @@
     {
       "id": "doodle-wrench",
       "name": "Wrench",
+      "names": {
+        "de": "Schraubenschlüssel",
+        "en": "Wrench",
+        "es": "Llave inglesa",
+        "fr": "Clé",
+        "ja": "レンチ",
+        "ko": "렌치",
+        "pt": "Chave inglesa",
+        "ru": "Гаечный ключ",
+        "vi": "Cờ lê",
+        "zh": "扳手"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1372,6 +2740,18 @@
     {
       "id": "doodle-pencil",
       "name": "Pencil",
+      "names": {
+        "de": "Bleistift",
+        "en": "Pencil",
+        "es": "Lápiz",
+        "fr": "Crayon",
+        "ja": "鉛筆",
+        "ko": "연필",
+        "pt": "Lápis",
+        "ru": "Карандаш",
+        "vi": "Bút chì",
+        "zh": "铅笔"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1384,6 +2764,18 @@
     {
       "id": "doodle-gears-pair",
       "name": "Interlocking Gears",
+      "names": {
+        "de": "Ineinandergreifende Zahnräder",
+        "en": "Interlocking Gears",
+        "es": "Engranajes entrelazados",
+        "fr": "Engrenages imbriqués",
+        "ja": "連動する歯車",
+        "ko": "연동 기어",
+        "pt": "Engrenagens interligadas",
+        "ru": "Блокирующие шестерни",
+        "vi": "Bánh răng lồng vào nhau",
+        "zh": "联锁齿轮"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1396,6 +2788,18 @@
     {
       "id": "doodle-chain-link",
       "name": "Chain Link",
+      "names": {
+        "de": "Kettenglied",
+        "en": "Chain Link",
+        "es": "Eslabón de cadena",
+        "fr": "Lien de chaîne",
+        "ja": "チェーンリンク",
+        "ko": "체인 링크",
+        "pt": "Elo da corrente",
+        "ru": "Звено цепи",
+        "vi": "Liên kết chuỗi",
+        "zh": "链节"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1408,6 +2812,18 @@
     {
       "id": "doodle-atom",
       "name": "Atom",
+      "names": {
+        "de": "Atom",
+        "en": "Atom",
+        "es": "Átomo",
+        "fr": "Atome",
+        "ja": "アトム",
+        "ko": "원자",
+        "pt": "Átomo",
+        "ru": "Атом",
+        "vi": "Nguyên tử",
+        "zh": "原子"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1420,6 +2836,18 @@
     {
       "id": "doodle-pill-capsule",
       "name": "Capsule",
+      "names": {
+        "de": "Kapsel",
+        "en": "Capsule",
+        "es": "Cápsula",
+        "fr": "Capsule",
+        "ja": "カプセル",
+        "ko": "캡슐",
+        "pt": "Cápsula",
+        "ru": "Капсула",
+        "vi": "Viên nang",
+        "zh": "胶囊"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1432,6 +2860,18 @@
     {
       "id": "doodle-thermometer",
       "name": "Thermometer",
+      "names": {
+        "de": "Thermometer",
+        "en": "Thermometer",
+        "es": "Termómetro",
+        "fr": "Thermomètre",
+        "ja": "温度計",
+        "ko": "온도계",
+        "pt": "Termômetro",
+        "ru": "Термометр",
+        "vi": "Nhiệt kế",
+        "zh": "温度计"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1444,6 +2884,18 @@
     {
       "id": "doodle-brain-pink",
       "name": "Pink Brain",
+      "names": {
+        "de": "Rosa Gehirn",
+        "en": "Pink Brain",
+        "es": "Cerebro rosa",
+        "fr": "Cerveau rose",
+        "ja": "ピンクの脳",
+        "ko": "핑크 브레인",
+        "pt": "Cérebro Rosa",
+        "ru": "Розовый мозг",
+        "vi": "Não hồng",
+        "zh": "粉红大脑"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1456,6 +2908,18 @@
     {
       "id": "doodle-globe",
       "name": "Globe",
+      "names": {
+        "de": "Globus",
+        "en": "Globe",
+        "es": "Globo terráqueo",
+        "fr": "Globe terrestre",
+        "ja": "地球儀",
+        "ko": "지구본",
+        "pt": "Globo",
+        "ru": "Глобус",
+        "vi": "Quả địa cầu",
+        "zh": "地球仪"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1468,6 +2932,18 @@
     {
       "id": "doodle-clapperboard",
       "name": "Clapperboard",
+      "names": {
+        "de": "Klappe",
+        "en": "Clapperboard",
+        "es": "Claqueta",
+        "fr": "Clap",
+        "ja": "カチンコ",
+        "ko": "클래퍼보드",
+        "pt": "Claquete",
+        "ru": "Хлопушка",
+        "vi": "Tấm ván nhỏ",
+        "zh": "场记板"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1480,6 +2956,18 @@
     {
       "id": "doodle-film-reel",
       "name": "Film Reel",
+      "names": {
+        "de": "Filmrolle",
+        "en": "Film Reel",
+        "es": "Carrete de película",
+        "fr": "Bobine de film",
+        "ja": "フィルムリール",
+        "ko": "영화 릴",
+        "pt": "Rolo de filme",
+        "ru": "Кинолента",
+        "vi": "Cuộn phim",
+        "zh": "胶片卷轴"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1492,6 +2980,18 @@
     {
       "id": "doodle-filmstrip",
       "name": "Filmstrip",
+      "names": {
+        "de": "Filmstreifen",
+        "en": "Filmstrip",
+        "es": "Tira de película",
+        "fr": "Pellicule",
+        "ja": "フィルムストリップ",
+        "ko": "필름스트립",
+        "pt": "Tira de filme",
+        "ru": "Диафильм",
+        "vi": "Đoạn phim",
+        "zh": "幻灯片"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1504,6 +3004,18 @@
     {
       "id": "doodle-play-tile",
       "name": "Play Icon",
+      "names": {
+        "de": "Play-Symbol",
+        "en": "Play Icon",
+        "es": "Icono de reproducción",
+        "fr": "Icône de lecture",
+        "ja": "再生アイコン",
+        "ko": "재생 아이콘",
+        "pt": "Ícone de jogo",
+        "ru": "Иконка «Играть»",
+        "vi": "Biểu tượng chơi",
+        "zh": "播放图标"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1516,6 +3028,18 @@
     {
       "id": "doodle-calendar",
       "name": "Calendar",
+      "names": {
+        "de": "Kalender",
+        "en": "Calendar",
+        "es": "Calendario",
+        "fr": "Calendrier",
+        "ja": "カレンダー",
+        "ko": "달력",
+        "pt": "Calendário",
+        "ru": "Календарь",
+        "vi": "Lịch",
+        "zh": "日历"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1528,6 +3052,18 @@
     {
       "id": "doodle-clock",
       "name": "Wall Clock",
+      "names": {
+        "de": "Wanduhr",
+        "en": "Wall Clock",
+        "es": "Reloj de pared",
+        "fr": "Horloge murale",
+        "ja": "壁掛け時計",
+        "ko": "벽시계",
+        "pt": "Relógio de parede",
+        "ru": "Настенные часы",
+        "vi": "Đồng hồ treo tường",
+        "zh": "挂钟"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1540,6 +3076,18 @@
     {
       "id": "doodle-trophy",
       "name": "First Place Trophy",
+      "names": {
+        "de": "Trophäe für den ersten Platz",
+        "en": "First Place Trophy",
+        "es": "Trofeo del primer lugar",
+        "fr": "Trophée de la première place",
+        "ja": "優勝トロフィー",
+        "ko": "1위 트로피",
+        "pt": "Troféu Primeiro Lugar",
+        "ru": "Трофей за первое место",
+        "vi": "Cúp hạng nhất",
+        "zh": "第一名奖杯"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1552,6 +3100,18 @@
     {
       "id": "doodle-playing-cards",
       "name": "Playing Cards",
+      "names": {
+        "de": "Spielkarten",
+        "en": "Playing Cards",
+        "es": "Naipes",
+        "fr": "Cartes à jouer",
+        "ja": "トランプ",
+        "ko": "카드 놀이",
+        "pt": "Cartas de jogar",
+        "ru": "Игральные карты",
+        "vi": "Chơi bài",
+        "zh": "扑克牌"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1564,6 +3124,18 @@
     {
       "id": "doodle-oreo-cookie",
       "name": "Sandwich Cookie",
+      "names": {
+        "de": "Sandwich-Keks",
+        "en": "Sandwich Cookie",
+        "es": "Galleta Sándwich",
+        "fr": "Biscuit-sandwich",
+        "ja": "サンドイッチクッキー",
+        "ko": "샌드위치 쿠키",
+        "pt": "Biscoito Sanduíche",
+        "ru": "Сэндвич-печенье",
+        "vi": "Bánh quy sandwich",
+        "zh": "夹心饼干"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1576,6 +3148,18 @@
     {
       "id": "doodle-office-chair",
       "name": "Pink Office Chair",
+      "names": {
+        "de": "Rosa Bürostuhl",
+        "en": "Pink Office Chair",
+        "es": "Silla de oficina rosa",
+        "fr": "Chaise de bureau rose",
+        "ja": "ピンクのオフィスチェア",
+        "ko": "핑크 사무실 의자",
+        "pt": "Cadeira de escritório rosa",
+        "ru": "Розовый офисный стул",
+        "vi": "Ghế văn phòng màu hồng",
+        "zh": "粉色办公椅"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1588,6 +3172,18 @@
     {
       "id": "doodle-bucket",
       "name": "Metal Bucket",
+      "names": {
+        "de": "Metalleimer",
+        "en": "Metal Bucket",
+        "es": "Cubo metálico",
+        "fr": "Seau en métal",
+        "ja": "金属バケツ",
+        "ko": "금속 버킷",
+        "pt": "Balde metálico",
+        "ru": "Металлическое ведро",
+        "vi": "Xô kim loại",
+        "zh": "金属桶"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1600,6 +3196,18 @@
     {
       "id": "doodle-megaphone",
       "name": "Megaphone",
+      "names": {
+        "de": "Megaphon",
+        "en": "Megaphone",
+        "es": "Megáfono",
+        "fr": "Mégaphone",
+        "ja": "メガホン",
+        "ko": "확성기",
+        "pt": "Megafone",
+        "ru": "Мегафон",
+        "vi": "Cái loa",
+        "zh": "扩音器"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1612,6 +3220,18 @@
     {
       "id": "doodle-padlock",
       "name": "Padlock",
+      "names": {
+        "de": "Vorhängeschloss",
+        "en": "Padlock",
+        "es": "Candado",
+        "fr": "Cadenas",
+        "ja": "南京錠",
+        "ko": "자물쇠",
+        "pt": "Cadeado",
+        "ru": "Замок",
+        "vi": "Ổ khóa",
+        "zh": "挂锁"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1624,6 +3244,18 @@
     {
       "id": "doodle-shield-silver",
       "name": "Silver Shield",
+      "names": {
+        "de": "Silberner Schild",
+        "en": "Silver Shield",
+        "es": "Escudo de Plata",
+        "fr": "Bouclier d'argent",
+        "ja": "シルバーシールド",
+        "ko": "은방패",
+        "pt": "Escudo Prateado",
+        "ru": "Серебряный Щит",
+        "vi": "Khiên bạc",
+        "zh": "银盾"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1636,6 +3268,18 @@
     {
       "id": "doodle-user-single",
       "name": "User Icon",
+      "names": {
+        "de": "Benutzersymbol",
+        "en": "User Icon",
+        "es": "Icono de usuario",
+        "fr": "Icône utilisateur",
+        "ja": "ユーザーアイコン",
+        "ko": "사용자 아이콘",
+        "pt": "Ícone do usuário",
+        "ru": "Значок пользователя",
+        "vi": "Biểu tượng người dùng",
+        "zh": "用户图标"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1648,6 +3292,18 @@
     {
       "id": "doodle-heart",
       "name": "Red Heart",
+      "names": {
+        "de": "Rotes Herz",
+        "en": "Red Heart",
+        "es": "Corazon rojo",
+        "fr": "Coeur rouge",
+        "ja": "レッドハート",
+        "ko": "레드 하트",
+        "pt": "Coração Vermelho",
+        "ru": "Красное Сердце",
+        "vi": "Trái tim đỏ",
+        "zh": "红心"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1660,6 +3316,18 @@
     {
       "id": "doodle-lightning-bolt",
       "name": "Lightning Bolt",
+      "names": {
+        "de": "Blitz",
+        "en": "Lightning Bolt",
+        "es": "Rayo",
+        "fr": "Éclair",
+        "ja": "ライトニングボルト",
+        "ko": "라이트닝 볼트",
+        "pt": "Relâmpago",
+        "ru": "Молния",
+        "vi": "Tia sét",
+        "zh": "闪电"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1672,6 +3340,18 @@
     {
       "id": "doodle-pie-chart",
       "name": "Pie Chart",
+      "names": {
+        "de": "Kreisdiagramm",
+        "en": "Pie Chart",
+        "es": "Gráfico circular",
+        "fr": "Graphique circulaire",
+        "ja": "円グラフ",
+        "ko": "원형 차트",
+        "pt": "Gráfico de pizza",
+        "ru": "Круговая диаграмма",
+        "vi": "Biểu đồ hình tròn",
+        "zh": "饼图"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1684,6 +3364,18 @@
     {
       "id": "doodle-red-chart-down",
       "name": "Falling Line Chart",
+      "names": {
+        "de": "Fallendes Liniendiagramm",
+        "en": "Falling Line Chart",
+        "es": "Gráfico de líneas descendentes",
+        "fr": "Graphique en courbes descendantes",
+        "ja": "下降折れ線グラフ",
+        "ko": "하락 선 차트",
+        "pt": "Gráfico de linhas decrescentes",
+        "ru": "Падающая линия графика",
+        "vi": "Biểu đồ đường rơi",
+        "zh": "下降线图"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1696,6 +3388,18 @@
     {
       "id": "doodle-network-nodes",
       "name": "People Network",
+      "names": {
+        "de": "Menschennetzwerk",
+        "en": "People Network",
+        "es": "Red de personas",
+        "fr": "Réseau de personnes",
+        "ja": "人々のネットワーク",
+        "ko": "사람 네트워크",
+        "pt": "Rede de Pessoas",
+        "ru": "Люди Сеть",
+        "vi": "Mạng người",
+        "zh": "人民网"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1708,6 +3412,18 @@
     {
       "id": "doodle-growth-arrow-up",
       "name": "Green Up Arrow",
+      "names": {
+        "de": "Grüner Pfeil nach oben",
+        "en": "Green Up Arrow",
+        "es": "Flecha verde hacia arriba",
+        "fr": "Flèche verte vers le haut",
+        "ja": "緑色の上矢印",
+        "ko": "녹색 위쪽 화살표",
+        "pt": "Seta verde para cima",
+        "ru": "Зеленая стрелка вверх",
+        "vi": "Mũi tên xanh lên",
+        "zh": "绿色向上箭头"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1720,6 +3436,18 @@
     {
       "id": "doodle-growth-arrow-down",
       "name": "Red Down Arrow",
+      "names": {
+        "de": "Roter Pfeil nach unten",
+        "en": "Red Down Arrow",
+        "es": "Flecha roja hacia abajo",
+        "fr": "Flèche rouge vers le bas",
+        "ja": "赤い下矢印",
+        "ko": "빨간색 아래쪽 화살표",
+        "pt": "Seta vermelha para baixo",
+        "ru": "Красная стрелка вниз",
+        "vi": "Mũi tên xuống màu đỏ",
+        "zh": "红色向下箭头"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1732,6 +3460,18 @@
     {
       "id": "doodle-exchange-arrows",
       "name": "Opposing Arrows",
+      "names": {
+        "de": "Gegenläufige Pfeile",
+        "en": "Opposing Arrows",
+        "es": "Flechas opuestas",
+        "fr": "Flèches opposées",
+        "ja": "反対向きの矢印",
+        "ko": "반대 방향 화살표",
+        "pt": "Setas opostas",
+        "ru": "Встречные стрелки",
+        "vi": "Mũi tên ngược chiều",
+        "zh": "反向箭头"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1744,6 +3484,18 @@
     {
       "id": "doodle-prohibition-sign",
       "name": "Prohibition Sign",
+      "names": {
+        "de": "Verbotsschild",
+        "en": "Prohibition Sign",
+        "es": "Señal de prohibición",
+        "fr": "Panneau d'interdiction",
+        "ja": "禁止標識",
+        "ko": "금지 표시",
+        "pt": "Sinal de proibição",
+        "ru": "Запретный знак",
+        "vi": "Biển báo cấm",
+        "zh": "禁止标志"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1756,6 +3508,18 @@
     {
       "id": "doodle-compare-chevron",
       "name": "Right Chevron",
+      "names": {
+        "de": "Richtig Chevron",
+        "en": "Right Chevron",
+        "es": "Cheurón derecho",
+        "fr": "Chevron droit",
+        "ja": "右シェブロン",
+        "ko": "오른쪽 쉐브론",
+        "pt": "Divisa direita",
+        "ru": "Правый шеврон",
+        "vi": "Chevron bên phải",
+        "zh": "右 V 形"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1768,6 +3532,18 @@
     {
       "id": "doodle-not-equal",
       "name": "Not Equal Sign",
+      "names": {
+        "de": "Nicht-Gleichheitszeichen",
+        "en": "Not Equal Sign",
+        "es": "Signo no igual",
+        "fr": "Pas de signe égal",
+        "ja": "不等号",
+        "ko": "같지 않음 기호",
+        "pt": "Sinal diferente",
+        "ru": "Знак не равенства",
+        "vi": "Dấu không bằng",
+        "zh": "不等号"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1780,6 +3556,18 @@
     {
       "id": "doodle-pill-badge",
       "name": "Red Label",
+      "names": {
+        "de": "Rotes Etikett",
+        "en": "Red Label",
+        "es": "Etiqueta roja",
+        "fr": "Étiquette Rouge",
+        "ja": "レッドラベル",
+        "ko": "레드 라벨",
+        "pt": "Etiqueta Vermelha",
+        "ru": "Красная Лейбл",
+        "vi": "Nhãn đỏ",
+        "zh": "红标"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1792,6 +3580,18 @@
     {
       "id": "doodle-code-tag",
       "name": "Code Tag",
+      "names": {
+        "de": "Code-Tag",
+        "en": "Code Tag",
+        "es": "Etiqueta de código",
+        "fr": "Balise de code",
+        "ja": "コードタグ",
+        "ko": "코드 태그",
+        "pt": "Etiqueta de código",
+        "ru": "Кодовый тег",
+        "vi": "Thẻ mã",
+        "zh": "代码标签"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1804,6 +3604,18 @@
     {
       "id": "doodle-exclamation-red",
       "name": "Red Exclamation Mark",
+      "names": {
+        "de": "Rotes Ausrufezeichen",
+        "en": "Red Exclamation Mark",
+        "es": "Signo de exclamación rojo",
+        "fr": "Point d'exclamation rouge",
+        "ja": "赤い感嘆符",
+        "ko": "빨간색 느낌표",
+        "pt": "Ponto de exclamação vermelho",
+        "ru": "Красный восклицательный знак",
+        "vi": "Dấu chấm than màu đỏ",
+        "zh": "红色感叹号"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1816,6 +3628,18 @@
     {
       "id": "doodle-badge-info",
       "name": "Info Badge",
+      "names": {
+        "de": "Info-Abzeichen",
+        "en": "Info Badge",
+        "es": "Insignia de información",
+        "fr": "Insigne d'information",
+        "ja": "情報バッジ",
+        "ko": "정보배지",
+        "pt": "Selo de informações",
+        "ru": "Информационный значок",
+        "vi": "Huy hiệu thông tin",
+        "zh": "信息徽章"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1828,6 +3652,18 @@
     {
       "id": "doodle-swivel-chair",
       "name": "Brown Swivel Chair",
+      "names": {
+        "de": "Brauner Drehstuhl",
+        "en": "Brown Swivel Chair",
+        "es": "Silla giratoria marrón",
+        "fr": "Chaise pivotante marron",
+        "ja": "茶色の回転椅子",
+        "ko": "갈색 회전 의자",
+        "pt": "Cadeira giratória marrom",
+        "ru": "Коричневый вращающийся стул",
+        "vi": "Ghế Xoay Màu Nâu",
+        "zh": "棕色转椅"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1840,6 +3676,18 @@
     {
       "id": "doodle-smartphone",
       "name": "Smartphone",
+      "names": {
+        "de": "Smartphone",
+        "en": "Smartphone",
+        "es": "Teléfono inteligente",
+        "fr": "Smartphone",
+        "ja": "スマートフォン",
+        "ko": "스마트폰",
+        "pt": "Smartphone",
+        "ru": "Смартфон",
+        "vi": "Điện thoại thông minh",
+        "zh": "智能手机"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1852,6 +3700,18 @@
     {
       "id": "doodle-document",
       "name": "Document",
+      "names": {
+        "de": "Dokument",
+        "en": "Document",
+        "es": "Documento",
+        "fr": "Documenter",
+        "ja": "文書",
+        "ko": "문서",
+        "pt": "Documento",
+        "ru": "Документ",
+        "vi": "Tài liệu",
+        "zh": "文件"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1864,6 +3724,18 @@
     {
       "id": "doodle-notebook",
       "name": "Notebook",
+      "names": {
+        "de": "Notizbuch",
+        "en": "Notebook",
+        "es": "Cuaderno",
+        "fr": "Carnet",
+        "ja": "ノート",
+        "ko": "노트북",
+        "pt": "Caderno",
+        "ru": "Блокнот",
+        "vi": "Sổ tay",
+        "zh": "笔记本"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1876,6 +3748,18 @@
     {
       "id": "doodle-gamepad",
       "name": "Gamepad",
+      "names": {
+        "de": "Gamepad",
+        "en": "Gamepad",
+        "es": "Mando de juegos",
+        "fr": "Manette de jeu",
+        "ja": "ゲームパッド",
+        "ko": "게임패드",
+        "pt": "Controle de jogo",
+        "ru": "Геймпад",
+        "vi": "Tay cầm chơi game",
+        "zh": "游戏手柄"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1888,6 +3772,18 @@
     {
       "id": "doodle-circuit-chip",
       "name": "Circuit Chip",
+      "names": {
+        "de": "Schaltungschip",
+        "en": "Circuit Chip",
+        "es": "Chip de circuito",
+        "fr": "Puce de circuit",
+        "ja": "回路チップ",
+        "ko": "회로 칩",
+        "pt": "Chip de Circuito",
+        "ru": "Схема чипа",
+        "vi": "Chip mạch",
+        "zh": "电路芯片"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1900,6 +3796,18 @@
     {
       "id": "doodle-neural-graph",
       "name": "Network Graph",
+      "names": {
+        "de": "Netzwerkdiagramm",
+        "en": "Network Graph",
+        "es": "Gráfico de red",
+        "fr": "Graphique de réseau",
+        "ja": "ネットワークグラフ",
+        "ko": "네트워크 그래프",
+        "pt": "Gráfico de rede",
+        "ru": "Сетевой граф",
+        "vi": "Sơ đồ mạng",
+        "zh": "网络图"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1912,6 +3820,18 @@
     {
       "id": "doodle-medical-cross",
       "name": "Medical Cross",
+      "names": {
+        "de": "Medizinisches Kreuz",
+        "en": "Medical Cross",
+        "es": "Cruz medica",
+        "fr": "Croix Médicale",
+        "ja": "メディカルクロス",
+        "ko": "메디컬 크로스",
+        "pt": "Cruz Médica",
+        "ru": "Медицинский крест",
+        "vi": "Chữ thập y tế",
+        "zh": "医疗十字"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1924,6 +3844,18 @@
     {
       "id": "doodle-dollar-bill",
       "name": "Green Banknote",
+      "names": {
+        "de": "Grüne Banknote",
+        "en": "Green Banknote",
+        "es": "Billete verde",
+        "fr": "Billet vert",
+        "ja": "緑色の紙幣",
+        "ko": "녹색 지폐",
+        "pt": "Nota Verde",
+        "ru": "Зеленая банкнота",
+        "vi": "Tiền giấy xanh",
+        "zh": "绿色钞票"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1936,6 +3868,18 @@
     {
       "id": "doodle-switch-arrows",
       "name": "Bent Exchange Arrows",
+      "names": {
+        "de": "Gebogene Austauschpfeile",
+        "en": "Bent Exchange Arrows",
+        "es": "Flechas de intercambio dobladas",
+        "fr": "Flèches d'échange courbées",
+        "ja": "曲がった交換の矢",
+        "ko": "구부러진 교환 화살",
+        "pt": "Setas de troca dobradas",
+        "ru": "Гнутые обменные стрелы",
+        "vi": "Mũi tên trao đổi uốn cong",
+        "zh": "弯曲交换箭头"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1948,6 +3892,18 @@
     {
       "id": "story-banded-staff",
       "name": "Gold-Banded Staff",
+      "names": {
+        "de": "Stab mit Goldringen",
+        "en": "Gold-Banded Staff",
+        "es": "Bastón con aros dorados",
+        "fr": "Bâton à anneaux dorés",
+        "ja": "金輪の杖",
+        "ko": "금테 지팡이",
+        "pt": "Cajado com anéis dourados",
+        "ru": "Посох с золотыми кольцами",
+        "vi": "Gậy đai vàng",
+        "zh": "金箍长杖"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1960,6 +3916,18 @@
     {
       "id": "story-dark-glass-bottle",
       "name": "Dark Glass Bottle",
+      "names": {
+        "de": "Dunkle Glasflasche",
+        "en": "Dark Glass Bottle",
+        "es": "Botella de vidrio oscuro",
+        "fr": "Bouteille en verre foncé",
+        "ja": "ダークガラスボトル",
+        "ko": "어두운 유리병",
+        "pt": "Garrafa de vidro escuro",
+        "ru": "Темная стеклянная бутылка",
+        "vi": "Chai thủy tinh tối",
+        "zh": "深色玻璃瓶"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1972,6 +3940,18 @@
     {
       "id": "story-hand-thumbs-up",
       "name": "Thumbs Up",
+      "names": {
+        "de": "Daumen hoch",
+        "en": "Thumbs Up",
+        "es": "Pulgar arriba",
+        "fr": "Bravo",
+        "ja": "いいね",
+        "ko": "엄지손가락",
+        "pt": "Polegar para cima",
+        "ru": "Недурно вверх",
+        "vi": "Thích",
+        "zh": "竖起大拇指"
+      },
       "version": 4,
       "score": 0,
       "status": "active",
@@ -1984,6 +3964,18 @@
     {
       "id": "story-hand-point",
       "name": "Pointing Hand",
+      "names": {
+        "de": "Zeigende Hand",
+        "en": "Pointing Hand",
+        "es": "Mano que señala",
+        "fr": "Pointer la main",
+        "ja": "指差し手",
+        "ko": "가리키는 손",
+        "pt": "Mão apontando",
+        "ru": "Указывающая рука",
+        "vi": "Chỉ tay",
+        "zh": "指手"
+      },
       "version": 5,
       "score": 6200,
       "status": "active",
@@ -1996,6 +3988,18 @@
     {
       "id": "story-hand-peace",
       "name": "Peace Sign",
+      "names": {
+        "de": "Friedenszeichen",
+        "en": "Peace Sign",
+        "es": "Signo de la paz",
+        "fr": "Signe de paix",
+        "ja": "ピースサイン",
+        "ko": "평화의 신호",
+        "pt": "Sinal de paz",
+        "ru": "Знак мира",
+        "vi": "Dấu hiệu hòa bình",
+        "zh": "和平标志"
+      },
       "version": 4,
       "score": 0,
       "status": "active",
@@ -2008,6 +4012,18 @@
     {
       "id": "story-hand-open",
       "name": "Open Palm",
+      "names": {
+        "de": "Öffnen Sie die Handfläche",
+        "en": "Open Palm",
+        "es": "Palma abierta",
+        "fr": "Paume ouverte",
+        "ja": "開いた手のひら",
+        "ko": "오픈 팜",
+        "pt": "Palma aberta",
+        "ru": "Открытая ладонь",
+        "vi": "Mở lòng bàn tay",
+        "zh": "张开手掌"
+      },
       "version": 4,
       "score": 0,
       "status": "active",
@@ -2020,6 +4036,18 @@
     {
       "id": "story-hand-flat",
       "name": "Flat Hand",
+      "names": {
+        "de": "Flache Hand",
+        "en": "Flat Hand",
+        "es": "Mano plana",
+        "fr": "Main plate",
+        "ja": "平手",
+        "ko": "플랫 핸드",
+        "pt": "Mão plana",
+        "ru": "Плоская рука",
+        "vi": "Bàn tay phẳng",
+        "zh": "平手"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2032,6 +4060,18 @@
     {
       "id": "story-hand-clasp",
       "name": "Clasped Hands",
+      "names": {
+        "de": "Gefaltete Hände",
+        "en": "Clasped Hands",
+        "es": "Manos entrelazadas",
+        "fr": "Mains jointes",
+        "ja": "握り合った手",
+        "ko": "꽉 쥐는 손",
+        "pt": "Mãos entrelaçadas",
+        "ru": "Сложенные руки",
+        "vi": "Chắp tay",
+        "zh": "紧握双手"
+      },
       "version": 5,
       "score": 0,
       "status": "active",
@@ -2044,6 +4084,18 @@
     {
       "id": "story-hand-shake",
       "name": "Handshake",
+      "names": {
+        "de": "Händedruck",
+        "en": "Handshake",
+        "es": "Apretón de manos",
+        "fr": "Poignée de main",
+        "ja": "握手",
+        "ko": "악수",
+        "pt": "Aperto de mão",
+        "ru": "Рукопожатие",
+        "vi": "Bắt tay",
+        "zh": "握手"
+      },
       "version": 5,
       "score": 0,
       "status": "active",
@@ -2056,6 +4108,18 @@
     {
       "id": "story-hand-bicep",
       "name": "Flexed Biceps",
+      "names": {
+        "de": "Gebeugter Bizeps",
+        "en": "Flexed Biceps",
+        "es": "Bíceps flexionado",
+        "fr": "Biceps fléchis",
+        "ja": "上腕二頭筋の屈曲",
+        "ko": "굴곡된 이두근",
+        "pt": "Bíceps flexionados",
+        "ru": "Согнутый бицепс",
+        "vi": "Bắp tay uốn cong",
+        "zh": "弯曲的二头肌"
+      },
       "version": 4,
       "score": 0,
       "status": "active",
@@ -2068,6 +4132,18 @@
     {
       "id": "story-gold-bangle",
       "name": "Gold Bangle",
+      "names": {
+        "de": "Goldarmreif",
+        "en": "Gold Bangle",
+        "es": "Brazalete de oro",
+        "fr": "Bracelet en or",
+        "ja": "ゴールドバングル",
+        "ko": "골드 팔찌",
+        "pt": "Pulseira de ouro",
+        "ru": "Золотой браслет",
+        "vi": "Vòng Tay Vàng",
+        "zh": "金手镯"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2080,6 +4156,18 @@
     {
       "id": "story-jade-hairpin",
       "name": "Jade Hairpin",
+      "names": {
+        "de": "Jade-Haarnadel",
+        "en": "Jade Hairpin",
+        "es": "Horquilla de jade",
+        "fr": "Épingle à cheveux Jade",
+        "ja": "翡翠の簪",
+        "ko": "옥 머리핀",
+        "pt": "Grampo de Jade",
+        "ru": "Нефритовая шпилька",
+        "vi": "Kẹp tóc ngọc",
+        "zh": "玉簪"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2092,6 +4180,18 @@
     {
       "id": "story-scallion-porridge",
       "name": "Scallion Porridge",
+      "names": {
+        "de": "Frühlingszwiebelbrei",
+        "en": "Scallion Porridge",
+        "es": "Gachas De Cebolleta",
+        "fr": "Bouillie d'oignons verts",
+        "ja": "ネギ粥",
+        "ko": "파죽",
+        "pt": "Mingau de cebolinha",
+        "ru": "Каша с зеленым луком",
+        "vi": "Cháo hành lá",
+        "zh": "葱花粥"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2104,6 +4204,18 @@
     {
       "id": "story-silver-ingot",
       "name": "Silver Ingot",
+      "names": {
+        "de": "Silberbarren",
+        "en": "Silver Ingot",
+        "es": "Lingote de plata",
+        "fr": "Lingot d'argent",
+        "ja": "シルバーインゴット",
+        "ko": "은괴",
+        "pt": "Lingote de prata",
+        "ru": "Серебряный слиток",
+        "vi": "Thỏi bạc",
+        "zh": "银锭"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2116,6 +4228,18 @@
     {
       "id": "story-red-pouch",
       "name": "Red Money Pouch",
+      "names": {
+        "de": "Roter Geldbeutel",
+        "en": "Red Money Pouch",
+        "es": "Bolsa de dinero roja",
+        "fr": "Pochette d'argent rouge",
+        "ja": "レッドマネーポーチ",
+        "ko": "빨간 돈주머니",
+        "pt": "Bolsa de dinheiro vermelha",
+        "ru": "Красный денежный мешочек",
+        "vi": "Túi tiền đỏ",
+        "zh": "红色钱袋"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2128,6 +4252,18 @@
     {
       "id": "story-treasure-chest",
       "name": "Treasure Chest",
+      "names": {
+        "de": "Schatzkiste",
+        "en": "Treasure Chest",
+        "es": "Cofre del tesoro",
+        "fr": "Coffre au trésor",
+        "ja": "宝箱",
+        "ko": "보물상자",
+        "pt": "Baú do Tesouro",
+        "ru": "Сундук с сокровищами",
+        "vi": "Rương kho báu",
+        "zh": "宝箱"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -2140,6 +4276,18 @@
     {
       "id": "story-pipa-lute",
       "name": "Pipa Lute",
+      "names": {
+        "de": "Pipa Laute",
+        "en": "Pipa Lute",
+        "es": "Pipa laúd",
+        "fr": "Pipa Luth",
+        "ja": "ピパ・リュート",
+        "ko": "비파 류트",
+        "pt": "Pipa Alaúde",
+        "ru": "Пипа Лютня",
+        "vi": "Đàn tỳ bà",
+        "zh": "琵琶"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2152,6 +4300,18 @@
     {
       "id": "story-silk-hankie",
       "name": "Embroidered Handkerchief",
+      "names": {
+        "de": "Gesticktes Taschentuch",
+        "en": "Embroidered Handkerchief",
+        "es": "Pañuelo bordado",
+        "fr": "Mouchoir Brodé",
+        "ja": "刺繍ハンカチ",
+        "ko": "수놓은 손수건",
+        "pt": "Lenço Bordado",
+        "ru": "Вышитый платок",
+        "vi": "Khăn tay thêu",
+        "zh": "绣花手帕"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2164,6 +4324,18 @@
     {
       "id": "story-wine-glass",
       "name": "Wine Glass",
+      "names": {
+        "de": "Weinglas",
+        "en": "Wine Glass",
+        "es": "Copa de vino",
+        "fr": "Verre à vin",
+        "ja": "ワイングラス",
+        "ko": "와인잔",
+        "pt": "Copo de vinho",
+        "ru": "Бокал Для Вина",
+        "vi": "Ly rượu",
+        "zh": "酒杯"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2176,6 +4348,18 @@
     {
       "id": "story-hanging-scroll",
       "name": "Landscape Scroll",
+      "names": {
+        "de": "Landschaftsrolle",
+        "en": "Landscape Scroll",
+        "es": "Desplazamiento de paisaje",
+        "fr": "Défilement de paysage",
+        "ja": "風景画巻",
+        "ko": "가로 스크롤",
+        "pt": "Rolagem de paisagem",
+        "ru": "Пейзажный свиток",
+        "vi": "Cuộn phong cảnh",
+        "zh": "风景卷轴"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2188,6 +4372,18 @@
     {
       "id": "story-wedding-rosette",
       "name": "Red Rosette",
+      "names": {
+        "de": "Rote Rosette",
+        "en": "Red Rosette",
+        "es": "Roseta roja",
+        "fr": "Rosace rouge",
+        "ja": "レッドロゼット",
+        "ko": "빨간 장미",
+        "pt": "Roseta Vermelha",
+        "ru": "Красная Розочка",
+        "vi": "Hoa hồng đỏ",
+        "zh": "红色玫瑰花结"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2200,6 +4396,18 @@
     {
       "id": "story-white-horse",
       "name": "White Horse",
+      "names": {
+        "de": "Weißes Pferd",
+        "en": "White Horse",
+        "es": "Caballo blanco",
+        "fr": "Cheval Blanc",
+        "ja": "ホワイトホース",
+        "ko": "백마",
+        "pt": "Cavalo Branco",
+        "ru": "Белая лошадь",
+        "vi": "Bạch Mã",
+        "zh": "白马"
+      },
       "version": 4,
       "score": 0,
       "status": "active",
@@ -2212,6 +4420,18 @@
     {
       "id": "story-brown-horse",
       "name": "Brown Horse",
+      "names": {
+        "de": "Braunes Pferd",
+        "en": "Brown Horse",
+        "es": "Caballo marrón",
+        "fr": "Cheval brun",
+        "ja": "茶色の馬",
+        "ko": "갈색 말",
+        "pt": "Cavalo Marrom",
+        "ru": "Коричневая лошадь",
+        "vi": "Ngựa Nâu",
+        "zh": "棕马"
+      },
       "version": 4,
       "score": 0,
       "status": "active",
@@ -2224,6 +4444,18 @@
     {
       "id": "story-flying-crane",
       "name": "Flying Crane",
+      "names": {
+        "de": "Fliegender Kranich",
+        "en": "Flying Crane",
+        "es": "Grulla voladora",
+        "fr": "Grue volante",
+        "ja": "フライングクレーン",
+        "ko": "플라잉 크레인",
+        "pt": "Guindaste Voador",
+        "ru": "Летающий журавль",
+        "vi": "Cần cẩu bay",
+        "zh": "飞鹤"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2236,6 +4468,18 @@
     {
       "id": "story-butterfly",
       "name": "Butterfly",
+      "names": {
+        "de": "Schmetterling",
+        "en": "Butterfly",
+        "es": "Mariposa",
+        "fr": "Papillon",
+        "ja": "蝶",
+        "ko": "나비",
+        "pt": "Borboleta",
+        "ru": "Бабочка",
+        "vi": "Bướm",
+        "zh": "蝴蝶"
+      },
       "version": 1,
       "score": 6000,
       "status": "active",
@@ -2248,6 +4492,18 @@
     {
       "id": "story-oak-tree",
       "name": "Oak Tree",
+      "names": {
+        "de": "Eiche",
+        "en": "Oak Tree",
+        "es": "Roble",
+        "fr": "Chêne",
+        "ja": "オークの木",
+        "ko": "오크나무",
+        "pt": "Carvalho",
+        "ru": "Дуб",
+        "vi": "Cây Sồi",
+        "zh": "橡树"
+      },
       "version": 1,
       "score": 5800,
       "status": "active",
@@ -2260,6 +4516,18 @@
     {
       "id": "story-willow-tree",
       "name": "Willow Tree",
+      "names": {
+        "de": "Weidenbaum",
+        "en": "Willow Tree",
+        "es": "Sauce",
+        "fr": "Saule",
+        "ja": "ヤナギの木",
+        "ko": "버드나무",
+        "pt": "Salgueiro",
+        "ru": "Ива",
+        "vi": "Cây liễu",
+        "zh": "柳树"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2272,6 +4540,18 @@
     {
       "id": "story-bare-tree",
       "name": "Bare Tree",
+      "names": {
+        "de": "Kahler Baum",
+        "en": "Bare Tree",
+        "es": "Árbol desnudo",
+        "fr": "Arbre nu",
+        "ja": "裸の木",
+        "ko": "벌거벗은 나무",
+        "pt": "Árvore nua",
+        "ru": "Голое дерево",
+        "vi": "Cây trần",
+        "zh": "光秃秃的树"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2284,6 +4564,18 @@
     {
       "id": "story-bonsai-pot",
       "name": "Potted Bonsai",
+      "names": {
+        "de": "Bonsai im Topf",
+        "en": "Potted Bonsai",
+        "es": "Bonsái en maceta",
+        "fr": "Bonsaï en pot",
+        "ja": "鉢植え盆栽",
+        "ko": "화분에 심은 분재",
+        "pt": "Bonsai em vaso",
+        "ru": "Бонсай в горшке",
+        "vi": "Cây cảnh trong chậu",
+        "zh": "盆栽盆景"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2296,6 +4588,18 @@
     {
       "id": "story-flower-vase",
       "name": "Vase of Flowers",
+      "names": {
+        "de": "Vase mit Blumen",
+        "en": "Vase of Flowers",
+        "es": "Jarrón de flores",
+        "fr": "Vase de Fleurs",
+        "ja": "花瓶",
+        "ko": "꽃병",
+        "pt": "Vaso de Flores",
+        "ru": "Ваза с цветами",
+        "vi": "Bình hoa",
+        "zh": "花瓶里的花"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2308,6 +4612,18 @@
     {
       "id": "story-peach-branch",
       "name": "Peach Blossom Branch",
+      "names": {
+        "de": "Pfirsichblütenzweig",
+        "en": "Peach Blossom Branch",
+        "es": "Rama de flor de durazno",
+        "fr": "Branche de fleur de pêcher",
+        "ja": "桃の花の枝",
+        "ko": "복숭아꽃 가지",
+        "pt": "Ramo de flor de pêssego",
+        "ru": "Ветка персикового цвета",
+        "vi": "Cành đào",
+        "zh": "桃花枝"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2320,6 +4636,18 @@
     {
       "id": "story-rose-cluster",
       "name": "Red Roses",
+      "names": {
+        "de": "Rote Rosen",
+        "en": "Red Roses",
+        "es": "Rosas rojas",
+        "fr": "Roses rouges",
+        "ja": "赤いバラ",
+        "ko": "빨간 장미",
+        "pt": "Rosas Vermelhas",
+        "ru": "Красные розы",
+        "vi": "Hoa hồng đỏ",
+        "zh": "红玫瑰"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2332,6 +4660,18 @@
     {
       "id": "story-grave-mound",
       "name": "Grave Mound",
+      "names": {
+        "de": "Grabhügel",
+        "en": "Grave Mound",
+        "es": "Montículo de tumbas",
+        "fr": "Tumulus funéraire",
+        "ja": "墓塚",
+        "ko": "무덤",
+        "pt": "Túmulo",
+        "ru": "Могильный курган",
+        "vi": "Gò Mộ",
+        "zh": "坟丘"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2344,6 +4684,18 @@
     {
       "id": "story-glowing-candle",
       "name": "Glowing Candle",
+      "names": {
+        "de": "Leuchtende Kerze",
+        "en": "Glowing Candle",
+        "es": "Vela resplandeciente",
+        "fr": "Bougie lumineuse",
+        "ja": "光るキャンドル",
+        "ko": "빛나는 촛불",
+        "pt": "Vela brilhante",
+        "ru": "Светящаяся свеча",
+        "vi": "Nến phát sáng",
+        "zh": "发光蜡烛"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2356,6 +4708,18 @@
     {
       "id": "story-red-lantern",
       "name": "Red Lantern",
+      "names": {
+        "de": "Rote Laterne",
+        "en": "Red Lantern",
+        "es": "Linterna roja",
+        "fr": "Lanterne rouge",
+        "ja": "レッドランタン",
+        "ko": "레드 랜턴",
+        "pt": "Lanterna Vermelha",
+        "ru": "Красный Фонарь",
+        "vi": "Đèn lồng đỏ",
+        "zh": "红灯笼"
+      },
       "version": 1,
       "score": 6400,
       "status": "active",
@@ -2368,6 +4732,18 @@
     {
       "id": "story-name-scroll",
       "name": "Blank Scroll",
+      "names": {
+        "de": "Leere Schriftrolle",
+        "en": "Blank Scroll",
+        "es": "Pergamino en blanco",
+        "fr": "Parchemin vierge",
+        "ja": "白紙のスクロール",
+        "ko": "빈 스크롤",
+        "pt": "Pergaminho em branco",
+        "ru": "Пустой свиток",
+        "vi": "Cuộn trống",
+        "zh": "空白卷轴"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2380,6 +4756,18 @@
     {
       "id": "story-name-plaque",
       "name": "Blank Nameplate",
+      "names": {
+        "de": "Leeres Namensschild",
+        "en": "Blank Nameplate",
+        "es": "Placa de identificación en blanco",
+        "fr": "Plaque signalétique vierge",
+        "ja": "空白の銘板",
+        "ko": "빈 명판",
+        "pt": "Placa de identificação em branco",
+        "ru": "Пустая табличка",
+        "vi": "Bảng tên trống",
+        "zh": "空白铭牌"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2392,6 +4780,18 @@
     {
       "id": "story-speech-bubble",
       "name": "Outlined Speech Bubble",
+      "names": {
+        "de": "Umrissene Sprechblase",
+        "en": "Outlined Speech Bubble",
+        "es": "Bocadillo de diálogo contorneado",
+        "fr": "Bulle de dialogue décrite",
+        "ja": "アウトラインの吹き出し",
+        "ko": "설명된 연설 거품",
+        "pt": "Balão de fala delineado",
+        "ru": "Очерченный речевой пузырь",
+        "vi": "Bong bóng lời nói được phác thảo",
+        "zh": "概述的讲话泡泡"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2404,6 +4804,18 @@
     {
       "id": "story-thought-cloud",
       "name": "Thought Bubble",
+      "names": {
+        "de": "Gedankenblase",
+        "en": "Thought Bubble",
+        "es": "Burbuja de pensamiento",
+        "fr": "Bulle de pensée",
+        "ja": "ソートバブル",
+        "ko": "생각 거품",
+        "pt": "Balão de Pensamento",
+        "ru": "Мысль-пузырь",
+        "vi": "Bong bóng suy nghĩ",
+        "zh": "思想泡泡"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2416,6 +4828,18 @@
     {
       "id": "story-flying-cash",
       "name": "Winged Banknotes",
+      "names": {
+        "de": "Geflügelte Banknoten",
+        "en": "Winged Banknotes",
+        "es": "Billetes alados",
+        "fr": "Billets ailés",
+        "ja": "翼のある紙幣",
+        "ko": "날개 달린 지폐",
+        "pt": "Notas aladas",
+        "ru": "Крылатые банкноты",
+        "vi": "Tiền giấy có cánh",
+        "zh": "带翅膀的钞票"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2428,6 +4852,18 @@
     {
       "id": "story-anger-vein",
       "name": "Anger Mark",
+      "names": {
+        "de": "Wut-Mark",
+        "en": "Anger Mark",
+        "es": "Marca de ira",
+        "fr": "Marque de colère",
+        "ja": "怒りのマーク",
+        "ko": "분노의 표식",
+        "pt": "Marca de raiva",
+        "ru": "Гнев Марк",
+        "vi": "Dấu hiệu giận dữ",
+        "zh": "愤怒马克"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2440,6 +4876,18 @@
     {
       "id": "story-frustration-mark",
       "name": "Frustration Mark",
+      "names": {
+        "de": "Frustrationszeichen",
+        "en": "Frustration Mark",
+        "es": "Marca de frustración",
+        "fr": "Marque de frustration",
+        "ja": "イライラマーク",
+        "ko": "좌절의 표시",
+        "pt": "Marca de Frustração",
+        "ru": "Знак разочарования",
+        "vi": "Dấu hiệu thất vọng",
+        "zh": "沮丧标记"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2452,6 +4900,18 @@
     {
       "id": "story-sweat-drop",
       "name": "Sweat Drop",
+      "names": {
+        "de": "Schweißtropfen",
+        "en": "Sweat Drop",
+        "es": "Gota de sudor",
+        "fr": "Goutte de sueur",
+        "ja": "スウェットドロップ",
+        "ko": "땀방울",
+        "pt": "Gota de suor",
+        "ru": "Капля пота",
+        "vi": "Giọt mồ hôi",
+        "zh": "汗滴"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2464,6 +4924,18 @@
     {
       "id": "story-vintage-car",
       "name": "Red Vintage Car",
+      "names": {
+        "de": "Rotes Oldtimer",
+        "en": "Red Vintage Car",
+        "es": "Coche rojo de época",
+        "fr": "Voiture ancienne rouge",
+        "ja": "赤いヴィンテージカー",
+        "ko": "빨간 빈티지 자동차",
+        "pt": "Carro antigo vermelho",
+        "ru": "Красный старинный автомобиль",
+        "vi": "Xe cổ màu đỏ",
+        "zh": "红色老爷车"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2476,6 +4948,18 @@
     {
       "id": "story-tennis-racket",
       "name": "Tennis Racket",
+      "names": {
+        "de": "Tennisschläger",
+        "en": "Tennis Racket",
+        "es": "Raqueta de tenis",
+        "fr": "Raquette de tennis",
+        "ja": "テニスラケット",
+        "ko": "테니스 라켓",
+        "pt": "Raquete de tênis",
+        "ru": "Теннисная ракетка",
+        "vi": "Vợt tennis",
+        "zh": "网球拍"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2488,6 +4972,18 @@
     {
       "id": "story-tennis-ball",
       "name": "Tennis Ball",
+      "names": {
+        "de": "Tennisball",
+        "en": "Tennis Ball",
+        "es": "Pelota de tenis",
+        "fr": "Balle de tennis",
+        "ja": "テニスボール",
+        "ko": "테니스 공",
+        "pt": "Bola de tênis",
+        "ru": "Теннисный мяч",
+        "vi": "Quả bóng tennis",
+        "zh": "网球"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2500,6 +4996,18 @@
     {
       "id": "story-vintage-camera",
       "name": "Vintage Camera",
+      "names": {
+        "de": "Vintage-Kamera",
+        "en": "Vintage Camera",
+        "es": "Cámara antigua",
+        "fr": "Appareil photo vintage",
+        "ja": "ビンテージカメラ",
+        "ko": "빈티지 카메라",
+        "pt": "Câmera vintage",
+        "ru": "Винтажная камера",
+        "vi": "Máy ảnh cổ điển",
+        "zh": "老式相机"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2512,6 +5020,18 @@
     {
       "id": "story-tailor-scissors",
       "name": "Tailor's Scissors",
+      "names": {
+        "de": "Schneiderschere",
+        "en": "Tailor's Scissors",
+        "es": "Tijeras de sastre",
+        "fr": "Ciseaux de tailleur",
+        "ja": "仕立て屋のはさみ",
+        "ko": "재단사의 가위",
+        "pt": "Tesoura de alfaiate",
+        "ru": "Портновские ножницы",
+        "vi": "Kéo thợ may",
+        "zh": "裁缝剪刀"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2524,6 +5044,18 @@
     {
       "id": "story-wood-ladder",
       "name": "Wooden Ladder",
+      "names": {
+        "de": "Holzleiter",
+        "en": "Wooden Ladder",
+        "es": "Escalera de madera",
+        "fr": "Échelle en bois",
+        "ja": "木製はしご",
+        "ko": "나무 사다리",
+        "pt": "Escada de madeira",
+        "ru": "Деревянная лестница",
+        "vi": "Thang gỗ",
+        "zh": "木梯"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2536,6 +5068,18 @@
     {
       "id": "story-woven-basket",
       "name": "Woven Basket",
+      "names": {
+        "de": "Gewebter Korb",
+        "en": "Woven Basket",
+        "es": "Cesta tejida",
+        "fr": "Panier tissé",
+        "ja": "編まれたバスケット",
+        "ko": "짠 바구니",
+        "pt": "Cesta tecida",
+        "ru": "Тканая корзина",
+        "vi": "Giỏ dệt",
+        "zh": "编织篮"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2548,6 +5092,18 @@
     {
       "id": "story-clay-jar",
       "name": "Clay Jar",
+      "names": {
+        "de": "Tonglas",
+        "en": "Clay Jar",
+        "es": "Jarra de barro",
+        "fr": "Pot d'argile",
+        "ja": "粘土の瓶",
+        "ko": "점토 항아리",
+        "pt": "Jarra de barro",
+        "ru": "Глиняная банка",
+        "vi": "Lọ đất sét",
+        "zh": "粘土罐"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2560,6 +5116,18 @@
     {
       "id": "story-bamboo-mat",
       "name": "Bamboo Floor Mat",
+      "names": {
+        "de": "Bambus-Bodenmatte",
+        "en": "Bamboo Floor Mat",
+        "es": "Alfombra de bambú",
+        "fr": "Tapis de sol en bambou",
+        "ja": "竹フロアマット",
+        "ko": "대나무 바닥 매트",
+        "pt": "Tapete de bambu",
+        "ru": "Бамбуковый напольный коврик",
+        "vi": "Thảm sàn tre",
+        "zh": "竹地垫"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2572,6 +5140,18 @@
     {
       "id": "story-rocking-chair",
       "name": "Rocking Chair",
+      "names": {
+        "de": "Schaukelstuhl",
+        "en": "Rocking Chair",
+        "es": "Mecedora",
+        "fr": "Chaise à bascule",
+        "ja": "ロッキングチェア",
+        "ko": "흔들의자",
+        "pt": "Cadeira de balanço",
+        "ru": "Кресло-качалка",
+        "vi": "Ghế bập bênh",
+        "zh": "摇椅"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2584,6 +5164,18 @@
     {
       "id": "story-gilded-armchair",
       "name": "Gilded Armchair",
+      "names": {
+        "de": "Vergoldeter Sessel",
+        "en": "Gilded Armchair",
+        "es": "Sillón dorado",
+        "fr": "Fauteuil doré",
+        "ja": "金色のアームチェア",
+        "ko": "도금한 안락의자",
+        "pt": "Poltrona Dourada",
+        "ru": "Позолоченное кресло",
+        "vi": "Ghế bành mạ vàng",
+        "zh": "镀金扶手椅"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2596,6 +5188,18 @@
     {
       "id": "story-rotary-phone",
       "name": "Rotary Phone",
+      "names": {
+        "de": "Wählscheibentelefon",
+        "en": "Rotary Phone",
+        "es": "Teléfono de disco",
+        "fr": "Téléphone à cadran",
+        "ja": "ダイヤル式電話",
+        "ko": "다이얼 전화기",
+        "pt": "Telefone de disco",
+        "ru": "Дисковый телефон",
+        "vi": "Điện thoại quay số",
+        "zh": "转盘电话"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2608,6 +5212,18 @@
     {
       "id": "story-microscope",
       "name": "Microscope",
+      "names": {
+        "de": "Mikroskop",
+        "en": "Microscope",
+        "es": "Microscopio",
+        "fr": "Microscope",
+        "ja": "顕微鏡",
+        "ko": "현미경",
+        "pt": "Microscópio",
+        "ru": "Микроскоп",
+        "vi": "Kính hiển vi",
+        "zh": "显微镜"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2620,6 +5236,18 @@
     {
       "id": "story-lab-flask",
       "name": "Conical Flask",
+      "names": {
+        "de": "Erlenmeyerkolben",
+        "en": "Conical Flask",
+        "es": "Matraz cónico",
+        "fr": "Fiole conique",
+        "ja": "三角フラスコ",
+        "ko": "원뿔 플라스크",
+        "pt": "Frasco Cônico",
+        "ru": "Коническая колба",
+        "vi": "Bình nón",
+        "zh": "锥形烧瓶"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2632,6 +5260,18 @@
     {
       "id": "story-spear",
       "name": "Spear",
+      "names": {
+        "de": "Speer",
+        "en": "Spear",
+        "es": "Lanza",
+        "fr": "Lance",
+        "ja": "槍",
+        "ko": "창",
+        "pt": "Lança",
+        "ru": "Копье",
+        "vi": "Giáo",
+        "zh": "矛"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2644,6 +5284,18 @@
     {
       "id": "story-incense-burner",
       "name": "Incense Burner",
+      "names": {
+        "de": "Weihrauchbrenner",
+        "en": "Incense Burner",
+        "es": "Quemador de incienso",
+        "fr": "Brûleur d'encens",
+        "ja": "香炉",
+        "ko": "향로",
+        "pt": "Queimador de Incenso",
+        "ru": "Курильница",
+        "vi": "Lư Hương",
+        "zh": "香炉"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2656,6 +5308,18 @@
     {
       "id": "story-tea-table",
       "name": "Low Tea Table",
+      "names": {
+        "de": "Niedriger Teetisch",
+        "en": "Low Tea Table",
+        "es": "Mesa baja de té",
+        "fr": "Table basse à thé",
+        "ja": "ローティーテーブル",
+        "ko": "로우 티 테이블",
+        "pt": "Mesa de chá baixa",
+        "ru": "Низкий чайный столик",
+        "vi": "Bàn trà thấp",
+        "zh": "矮茶几"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2668,6 +5332,18 @@
     {
       "id": "story-teapot",
       "name": "Terracotta Teapot",
+      "names": {
+        "de": "Terrakotta-Teekanne",
+        "en": "Terracotta Teapot",
+        "es": "Tetera de terracota",
+        "fr": "Théière en terre cuite",
+        "ja": "テラコッタのティーポット",
+        "ko": "테라코타 찻주전자",
+        "pt": "Bule de terracota",
+        "ru": "Терракотовый Чайник",
+        "vi": "Ấm trà đất nung",
+        "zh": "赤土茶壶"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2680,6 +5356,18 @@
     {
       "id": "story-round-table",
       "name": "Round Table with Cloth",
+      "names": {
+        "de": "Runder Tisch mit Tuch",
+        "en": "Round Table with Cloth",
+        "es": "Mesa Redonda con Tela",
+        "fr": "Table ronde avec tissu",
+        "ja": "布付き丸テーブル",
+        "ko": "천으로 만든 원탁",
+        "pt": "Mesa Redonda com Pano",
+        "ru": "Круглый стол с тканью",
+        "vi": "Bàn tròn vải",
+        "zh": "布圆桌"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2692,6 +5380,18 @@
     {
       "id": "story-blackboard",
       "name": "Blackboard",
+      "names": {
+        "de": "Tafel",
+        "en": "Blackboard",
+        "es": "Pizarra",
+        "fr": "Tableau noir",
+        "ja": "黒板",
+        "ko": "칠판",
+        "pt": "Quadro negro",
+        "ru": "Доска",
+        "vi": "Bảng đen",
+        "zh": "黑板"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -2704,6 +5404,18 @@
     {
       "id": "story-vintage-books",
       "name": "Stack of Vintage Books",
+      "names": {
+        "de": "Stapel Vintage-Bücher",
+        "en": "Stack of Vintage Books",
+        "es": "Pila de libros antiguos",
+        "fr": "Pile de livres vintage",
+        "ja": "ヴィンテージ本のスタック",
+        "ko": "빈티지 책 더미",
+        "pt": "Pilha de livros antigos",
+        "ru": "Стопка старинных книг",
+        "vi": "Chồng sách cổ điển",
+        "zh": "一摞古董书"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2716,6 +5428,18 @@
     {
       "id": "story-book-red",
       "name": "Red Hardcover Book",
+      "names": {
+        "de": "Rotes Hardcover-Buch",
+        "en": "Red Hardcover Book",
+        "es": "Libro de tapa dura rojo",
+        "fr": "Livre relié rouge",
+        "ja": "赤いハードカバーの本",
+        "ko": "빨간색 하드커버 책",
+        "pt": "Livro de capa dura vermelho",
+        "ru": "Красная книга в твердом переплете",
+        "vi": "Sách bìa cứng màu đỏ",
+        "zh": "红色精装书"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2728,6 +5452,18 @@
     {
       "id": "story-candelabrum",
       "name": "Four-Branch Candelabrum",
+      "names": {
+        "de": "Vierarmiger Kandelaber",
+        "en": "Four-Branch Candelabrum",
+        "es": "Candelabro de cuatro brazos",
+        "fr": "Chandelier à quatre branches",
+        "ja": "四枝燭台",
+        "ko": "네 가지 촛대",
+        "pt": "Candelabro de quatro ramos",
+        "ru": "Канделябр с четырьмя ветвями",
+        "vi": "Đèn nến bốn nhánh",
+        "zh": "四枝烛台"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2740,6 +5476,18 @@
     {
       "id": "story-folding-fan",
       "name": "Gold Folding Fan",
+      "names": {
+        "de": "Goldfarbener Faltfächer",
+        "en": "Gold Folding Fan",
+        "es": "Abanico plegable dorado",
+        "fr": "Éventail pliant doré",
+        "ja": "ゴールド扇子",
+        "ko": "금 부채",
+        "pt": "Ventilador dobrável dourado",
+        "ru": "Золотой складной веер",
+        "vi": "Quạt gấp vàng",
+        "zh": "金色折扇"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2752,6 +5500,18 @@
     {
       "id": "story-knife",
       "name": "Short Knife",
+      "names": {
+        "de": "Kurzes Messer",
+        "en": "Short Knife",
+        "es": "Cuchillo corto",
+        "fr": "Couteau court",
+        "ja": "ショートナイフ",
+        "ko": "짧은 칼",
+        "pt": "Faca Curta",
+        "ru": "Короткий нож",
+        "vi": "Dao ngắn",
+        "zh": "短刀"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2764,6 +5524,18 @@
     {
       "id": "story-letter-sheet",
       "name": "Curled Sheet of Paper",
+      "names": {
+        "de": "Gewelltes Blatt Papier",
+        "en": "Curled Sheet of Paper",
+        "es": "Hoja de papel rizada",
+        "fr": "Feuille de papier gondolé",
+        "ja": "丸まった紙",
+        "ko": "말린 종이",
+        "pt": "Folha de papel enrolada",
+        "ru": "Скрученный лист бумаги",
+        "vi": "Tờ giấy cuộn tròn",
+        "zh": "卷曲的纸"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2776,6 +5548,18 @@
     {
       "id": "story-lotus",
       "name": "Yellow Lotus",
+      "names": {
+        "de": "Gelber Lotus",
+        "en": "Yellow Lotus",
+        "es": "Loto amarillo",
+        "fr": "Lotus jaune",
+        "ja": "イエローロータス",
+        "ko": "노란 연꽃",
+        "pt": "Lótus Amarelo",
+        "ru": "Желтый лотос",
+        "vi": "Sen vàng",
+        "zh": "黄莲花"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2788,6 +5572,18 @@
     {
       "id": "story-medicine-bottle",
       "name": "Glass Bottle",
+      "names": {
+        "de": "Glasflasche",
+        "en": "Glass Bottle",
+        "es": "Botella de vidrio",
+        "fr": "Bouteille en verre",
+        "ja": "ガラス瓶",
+        "ko": "유리병",
+        "pt": "Garrafa de vidro",
+        "ru": "Стеклянная бутылка",
+        "vi": "Chai thủy tinh",
+        "zh": "玻璃瓶"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2800,6 +5596,18 @@
     {
       "id": "story-roast-drumstick",
       "name": "Chicken Drumstick",
+      "names": {
+        "de": "Hähnchenschenkel",
+        "en": "Chicken Drumstick",
+        "es": "Muslo De Pollo",
+        "fr": "Pilon De Poulet",
+        "ja": "チキンドラムスティック",
+        "ko": "치킨 드럼스틱",
+        "pt": "Coxinha de Frango",
+        "ru": "Куриная голень",
+        "vi": "Đùi gà",
+        "zh": "鸡腿"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2812,6 +5620,18 @@
     {
       "id": "story-sealed-wine-jar",
       "name": "Sealed Wine Jar",
+      "names": {
+        "de": "Versiegeltes Weinglas",
+        "en": "Sealed Wine Jar",
+        "es": "Tarro de vino sellado",
+        "fr": "Pot à vin scellé",
+        "ja": "密封されたワイン瓶",
+        "ko": "봉인된 와인병",
+        "pt": "Jarra de vinho selada",
+        "ru": "Запечатанная винная банка",
+        "vi": "Bình rượu kín",
+        "zh": "密封酒罐"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2824,6 +5644,18 @@
     {
       "id": "story-silk-roll",
       "name": "Red Silk Roll",
+      "names": {
+        "de": "Rote Seidenrolle",
+        "en": "Red Silk Roll",
+        "es": "Rollo de seda roja",
+        "fr": "Rouleau de soie rouge",
+        "ja": "赤いシルクロール",
+        "ko": "붉은 실크 롤",
+        "pt": "Rolo de seda vermelho",
+        "ru": "Красный шелковый рулон",
+        "vi": "Cuộn lụa đỏ",
+        "zh": "红丝卷"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2836,6 +5668,18 @@
     {
       "id": "story-steamed-bun",
       "name": "Steamed Bun",
+      "names": {
+        "de": "Gedämpftes Brötchen",
+        "en": "Steamed Bun",
+        "es": "Bollo al vapor",
+        "fr": "Pain cuit à la vapeur",
+        "ja": "まんじゅう",
+        "ko": "찐빵",
+        "pt": "Pão Cozido no Vapor",
+        "ru": "Паровая булочка",
+        "vi": "Bún hấp",
+        "zh": "包子"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2848,6 +5692,18 @@
     {
       "id": "story-stoneware-bowl",
       "name": "Dark Stoneware Bowl",
+      "names": {
+        "de": "Dunkle Steinzeugschale",
+        "en": "Dark Stoneware Bowl",
+        "es": "Cuenco de gres oscuro",
+        "fr": "Bol en grès foncé",
+        "ja": "ダークストーンウェアボウル",
+        "ko": "어두운 석기 그릇",
+        "pt": "Tigela de grés escuro",
+        "ru": "Темная керамическая чаша",
+        "vi": "Bát đá tối màu",
+        "zh": "深色陶器碗"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -2860,6 +5716,18 @@
     {
       "id": "story-vegetables",
       "name": "Leafy Greens",
+      "names": {
+        "de": "Blattgemüse",
+        "en": "Leafy Greens",
+        "es": "Verduras de hoja verde",
+        "fr": "Légumes-feuilles",
+        "ja": "葉物野菜",
+        "ko": "잎이 많은 채소",
+        "pt": "Folhas verdes",
+        "ru": "Листовая зелень",
+        "vi": "Rau lá xanh",
+        "zh": "绿叶蔬菜"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2872,6 +5740,18 @@
     {
       "id": "story-wine-bowl",
       "name": "Porcelain Bowl",
+      "names": {
+        "de": "Porzellanschale",
+        "en": "Porcelain Bowl",
+        "es": "Tazón de porcelana",
+        "fr": "Bol en porcelaine",
+        "ja": "磁器ボウル",
+        "ko": "도자기 그릇",
+        "pt": "Tigela de porcelana",
+        "ru": "Фарфоровая Чаша",
+        "vi": "Bát sứ",
+        "zh": "瓷碗"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2884,6 +5764,18 @@
     {
       "id": "story-hand-curled-fist",
       "name": "Curled Fist",
+      "names": {
+        "de": "Gekräuselte Faust",
+        "en": "Curled Fist",
+        "es": "Puño curvado",
+        "fr": "Poing enroulé",
+        "ja": "丸まった拳",
+        "ko": "웅크린 주먹",
+        "pt": "Punho Enrolado",
+        "ru": "Свернутый кулак",
+        "vi": "Nắm đấm cong",
+        "zh": "卷曲的拳头"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2896,6 +5788,18 @@
     {
       "id": "story-hand-knuckles",
       "name": "Front View Fist",
+      "names": {
+        "de": "Vorderansicht-Faust",
+        "en": "Front View Fist",
+        "es": "Puño de vista frontal",
+        "fr": "Poing vue de face",
+        "ja": "正面図の拳",
+        "ko": "정면도 주먹",
+        "pt": "Punho de vista frontal",
+        "ru": "Кулак, вид спереди",
+        "vi": "Mặt trước nắm tay",
+        "zh": "前视图拳头"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -2908,6 +5812,18 @@
     {
       "id": "story-hand-hooked-fingers",
       "name": "Hooked Fingers",
+      "names": {
+        "de": "Hakenfinger",
+        "en": "Hooked Fingers",
+        "es": "Dedos enganchados",
+        "fr": "Doigts crochus",
+        "ja": "フックド・フィンガーズ",
+        "ko": "구부러진 손가락",
+        "pt": "Dedos em gancho",
+        "ru": "Скрюченные пальцы",
+        "vi": "Móc ngón tay",
+        "zh": "钩状手指"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2920,6 +5836,18 @@
     {
       "id": "story-hand-chin-rest",
       "name": "Chin Rest Hand",
+      "names": {
+        "de": "Kinnstützenhand",
+        "en": "Chin Rest Hand",
+        "es": "Mano de apoyo para la barbilla",
+        "fr": "Main de mentonnière",
+        "ja": "チンレストハンド",
+        "ko": "턱 받침대 손",
+        "pt": "Mão de apoio de queixo",
+        "ru": "Подставка для подбородка",
+        "vi": "Tay tựa cằm",
+        "zh": "下巴托手"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2932,6 +5860,18 @@
     {
       "id": "story-hand-splayed",
       "name": "Splayed Hand",
+      "names": {
+        "de": "Gespreizte Hand",
+        "en": "Splayed Hand",
+        "es": "Mano extendida",
+        "fr": "Main écartée",
+        "ja": "広げた手",
+        "ko": "펼쳐진 손",
+        "pt": "Mão aberta",
+        "ru": "Растопыренная рука",
+        "vi": "Xòe tay",
+        "zh": "张开的手"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2944,6 +5884,18 @@
     {
       "id": "story-hand-index-back",
       "name": "Raised Index Finger",
+      "names": {
+        "de": "Erhöhter Zeigefinger",
+        "en": "Raised Index Finger",
+        "es": "Dedo índice levantado",
+        "fr": "Index levé",
+        "ja": "上げた人差し指",
+        "ko": "제기된 검지 손가락",
+        "pt": "Dedo indicador levantado",
+        "ru": "Поднятый указательный палец",
+        "vi": "Ngón trỏ giơ lên",
+        "zh": "举起食指"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2956,6 +5908,18 @@
     {
       "id": "story-hand-index-curled",
       "name": "Side Pointing Hand",
+      "names": {
+        "de": "Seitlich zeigende Hand",
+        "en": "Side Pointing Hand",
+        "es": "Mano apuntando hacia el lado",
+        "fr": "Main pointée sur le côté",
+        "ja": "横向きの手",
+        "ko": "측면 가리키는 손",
+        "pt": "Mão apontando lateralmente",
+        "ru": "Боковая указывающая рука",
+        "vi": "Tay chỉ bên",
+        "zh": "侧指手"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2968,6 +5932,18 @@
     {
       "id": "story-hand-thumb-index",
       "name": "Pointing Hand with Raised Thumb",
+      "names": {
+        "de": "Zeigende Hand mit erhobenem Daumen",
+        "en": "Pointing Hand with Raised Thumb",
+        "es": "Mano que señala con el pulgar levantado",
+        "fr": "Pointer la main avec le pouce levé",
+        "ja": "親指を立てて指を指す手",
+        "ko": "엄지손가락을 치켜들고 가리키는 손",
+        "pt": "Apontando a mão com o polegar levantado",
+        "ru": "Указывая рукой с поднятым большим пальцем",
+        "vi": "Chỉ tay bằng ngón tay cái giơ lên",
+        "zh": "举起拇指的手"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2980,6 +5956,18 @@
     {
       "id": "story-hand-three",
       "name": "Three Fingers",
+      "names": {
+        "de": "Drei Finger",
+        "en": "Three Fingers",
+        "es": "Tres dedos",
+        "fr": "Trois doigts",
+        "ja": "スリーフィンガー",
+        "ko": "세 손가락",
+        "pt": "Três Dedos",
+        "ru": "Три пальца",
+        "vi": "Ba ngón tay",
+        "zh": "三指"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -2992,6 +5980,18 @@
     {
       "id": "story-hand-sign-ily",
       "name": "I Love You Hand Sign",
+      "names": {
+        "de": "Ich liebe dich, Handzeichen",
+        "en": "I Love You Hand Sign",
+        "es": "Te amo signo de mano",
+        "fr": "Je t'aime signe de la main",
+        "ja": "愛していますハンドサイン",
+        "ko": "나는 당신을 사랑합니다 손 사인",
+        "pt": "Eu te amo sinal de mão",
+        "ru": "Я люблю тебя, знак руки",
+        "vi": "Dấu hiệu tay tôi yêu bạn",
+        "zh": "我爱你手势"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3004,6 +6004,18 @@
     {
       "id": "story-hand-finger-ring",
       "name": "Finger Circle",
+      "names": {
+        "de": "Fingerkreis",
+        "en": "Finger Circle",
+        "es": "Círculo de dedo",
+        "fr": "Cercle de doigt",
+        "ja": "フィンガーサークル",
+        "ko": "핑거 서클",
+        "pt": "Círculo de Dedo",
+        "ru": "Круг пальцев",
+        "vi": "Vòng tròn ngón tay",
+        "zh": "手指圈"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3016,6 +6028,18 @@
     {
       "id": "story-hand-raised-middle",
       "name": "Raised Middle Finger",
+      "names": {
+        "de": "Erhöhter Mittelfinger",
+        "en": "Raised Middle Finger",
+        "es": "Dedo medio levantado",
+        "fr": "Doigt du milieu levé",
+        "ja": "上げた中指",
+        "ko": "제기된 가운데 손가락",
+        "pt": "Dedo médio levantado",
+        "ru": "Поднятый средний палец",
+        "vi": "Ngón giữa giơ lên",
+        "zh": "竖起中指"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3028,6 +6052,18 @@
     {
       "id": "story-hand-heart-half",
       "name": "Half Heart Hand",
+      "names": {
+        "de": "Halbe Herzhand",
+        "en": "Half Heart Hand",
+        "es": "Mano de medio corazón",
+        "fr": "Main demi-cœur",
+        "ja": "ハーフハートハンド",
+        "ko": "하프 하트 손",
+        "pt": "Mão de meio coração",
+        "ru": "Рука с половиной сердца",
+        "vi": "Bàn tay nửa trái tim",
+        "zh": "半心形手"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3040,6 +6076,18 @@
     {
       "id": "story-hand-round-grip",
       "name": "Round Grip",
+      "names": {
+        "de": "Runder Griff",
+        "en": "Round Grip",
+        "es": "Agarre redondo",
+        "fr": "Poignée ronde",
+        "ja": "ラウンドグリップ",
+        "ko": "라운드 그립",
+        "pt": "Punho redondo",
+        "ru": "Круглая ручка",
+        "vi": "Tay nắm tròn",
+        "zh": "圆形握把"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3052,6 +6100,18 @@
     {
       "id": "story-hand-support",
       "name": "Supporting Palm",
+      "names": {
+        "de": "Unterstützende Palme",
+        "en": "Supporting Palm",
+        "es": "Palma de apoyo",
+        "fr": "Paume de soutien",
+        "ja": "手のひらをサポート",
+        "ko": "팜을 지원",
+        "pt": "Palma de apoio",
+        "ru": "Поддержка Palm",
+        "vi": "Cọ đỡ",
+        "zh": "支撑掌"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -3064,6 +6124,18 @@
     {
       "id": "story-hand-brush-grip",
       "name": "Brush Grip",
+      "names": {
+        "de": "Bürstengriff",
+        "en": "Brush Grip",
+        "es": "Agarre del cepillo",
+        "fr": "Poignée de brosse",
+        "ja": "ブラシグリップ",
+        "ko": "브러시 그립",
+        "pt": "Aperto da escova",
+        "ru": "Ручка кисти",
+        "vi": "Tay cầm bàn chải",
+        "zh": "刷握"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3076,6 +6148,18 @@
     {
       "id": "story-hand-grip-bar",
       "name": "Bar Grip",
+      "names": {
+        "de": "Lenkergriff",
+        "en": "Bar Grip",
+        "es": "Agarre de barra",
+        "fr": "Poignée de barre",
+        "ja": "バーグリップ",
+        "ko": "바 그립",
+        "pt": "Aperto da barra",
+        "ru": "Барная ручка",
+        "vi": "Tay cầm thanh",
+        "zh": "握把"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3088,6 +6172,18 @@
     {
       "id": "story-hand-pinch-pair",
       "name": "Two-Finger Pinch",
+      "names": {
+        "de": "Zwei-Finger-Prise",
+        "en": "Two-Finger Pinch",
+        "es": "Pellizco con dos dedos",
+        "fr": "Pincement à deux doigts",
+        "ja": "2 本指ピンチ",
+        "ko": "두 손가락 핀치",
+        "pt": "Beliscar com dois dedos",
+        "ru": "Сведение двумя пальцами",
+        "vi": "Chụm hai ngón tay",
+        "zh": "两指捏合"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -3100,6 +6196,18 @@
     {
       "id": "story-hand-cup-side",
       "name": "Cupped Hand",
+      "names": {
+        "de": "Gewölbte Hand",
+        "en": "Cupped Hand",
+        "es": "Mano ahuecada",
+        "fr": "Main en coupe",
+        "ja": "カップ状の手",
+        "ko": "컵 모양의 손",
+        "pt": "Mão em concha",
+        "ru": "Сложенная рука",
+        "vi": "Bàn tay khum",
+        "zh": "杯状手"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3112,6 +6220,18 @@
     {
       "id": "story-stone-garden-lantern",
       "name": "Stone Garden Lantern",
+      "names": {
+        "de": "Gartenlaterne aus Stein",
+        "en": "Stone Garden Lantern",
+        "es": "Linterna de jardín de piedra",
+        "fr": "Lanterne de jardin en pierre",
+        "ja": "石灯籠",
+        "ko": "스톤 가든 랜턴",
+        "pt": "Lanterna de jardim de pedra",
+        "ru": "Каменный садовый фонарь",
+        "vi": "Đèn lồng vườn đá",
+        "zh": "石灯笼"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3124,6 +6244,18 @@
     {
       "id": "story-silk-floor-lantern",
       "name": "Silk Floor Lantern",
+      "names": {
+        "de": "Bodenlaterne aus Seide",
+        "en": "Silk Floor Lantern",
+        "es": "Linterna de suelo de seda",
+        "fr": "Lanterne de sol en soie",
+        "ja": "シルクフロアランタン",
+        "ko": "실크 바닥 랜턴",
+        "pt": "Lanterna de chão de seda",
+        "ru": "Шелковый напольный фонарь",
+        "vi": "Đèn lồng sàn lụa",
+        "zh": "丝绸地灯"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3136,6 +6268,18 @@
     {
       "id": "story-hanging-paper-lantern",
       "name": "Hanging Paper Lantern",
+      "names": {
+        "de": "Hängende Papierlaterne",
+        "en": "Hanging Paper Lantern",
+        "es": "Linterna de papel colgante",
+        "fr": "Lanterne en papier suspendue",
+        "ja": "吊り提灯",
+        "ko": "매달린 종이 랜턴",
+        "pt": "Lanterna de papel suspensa",
+        "ru": "Подвесной бумажный фонарь",
+        "vi": "Đèn lồng giấy treo",
+        "zh": "悬挂纸灯笼"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3148,6 +6292,18 @@
     {
       "id": "story-old-shade-tree",
       "name": "Old Shade Tree",
+      "names": {
+        "de": "Alter Schattenbaum",
+        "en": "Old Shade Tree",
+        "es": "Viejo árbol de sombra",
+        "fr": "Vieil arbre d'ombrage",
+        "ja": "オールド シェード ツリー",
+        "ko": "오래된 그늘나무",
+        "pt": "Árvore de sombra velha",
+        "ru": "Старое тенистое дерево",
+        "vi": "Cây Bóng Mát Cũ",
+        "zh": "老树荫"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3160,6 +6316,18 @@
     {
       "id": "story-bamboo-cluster",
       "name": "Bamboo Cluster",
+      "names": {
+        "de": "Bambus-Cluster",
+        "en": "Bamboo Cluster",
+        "es": "Racimo de bambú",
+        "fr": "Grappe de bambou",
+        "ja": "竹クラスター",
+        "ko": "대나무 클러스터",
+        "pt": "Aglomerado de bambu",
+        "ru": "Бамбуковый кластер",
+        "vi": "Cụm tre",
+        "zh": "竹丛"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3172,6 +6340,18 @@
     {
       "id": "story-flowering-peach-tree",
       "name": "Flowering Peach Tree",
+      "names": {
+        "de": "Blühender Pfirsichbaum",
+        "en": "Flowering Peach Tree",
+        "es": "Melocotonero en flor",
+        "fr": "Pêcher en fleurs",
+        "ja": "花が咲く桃の木",
+        "ko": "꽃피는 복숭아나무",
+        "pt": "Pessegueiro em flor",
+        "ru": "Цветущее персиковое дерево",
+        "vi": "Cây đào đang nở hoa",
+        "zh": "开花的桃树"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3184,6 +6364,18 @@
     {
       "id": "story-garden-stones",
       "name": "Garden Stones",
+      "names": {
+        "de": "Gartensteine",
+        "en": "Garden Stones",
+        "es": "Piedras de jardín",
+        "fr": "Pierres de jardin",
+        "ja": "庭石",
+        "ko": "정원석",
+        "pt": "Pedras de jardim",
+        "ru": "Садовые камни",
+        "vi": "Đá sân vườn",
+        "zh": "花园石头"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3196,6 +6388,18 @@
     {
       "id": "story-leafy-shrub",
       "name": "Leafy Shrub",
+      "names": {
+        "de": "Blattstrauch",
+        "en": "Leafy Shrub",
+        "es": "Arbusto frondoso",
+        "fr": "Arbuste feuillu",
+        "ja": "緑豊かな低木",
+        "ko": "잎이 많은 관목",
+        "pt": "Arbusto frondoso",
+        "ru": "Листовой кустарник",
+        "vi": "Cây bụi lá",
+        "zh": "绿叶灌木"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3208,6 +6412,18 @@
     {
       "id": "story-thatched-cottage",
       "name": "Thatched Cottage",
+      "names": {
+        "de": "Reetgedecktes Häuschen",
+        "en": "Thatched Cottage",
+        "es": "Cabaña con techo de paja",
+        "fr": "Chaumière",
+        "ja": "茅葺きのコテージ",
+        "ko": "초가집",
+        "pt": "Casa de campo com telhado de palha",
+        "ru": "Коттедж с соломенной крышей",
+        "vi": "Nhà tranh",
+        "zh": "草堂"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3220,6 +6436,18 @@
     {
       "id": "story-woven-bamboo-fence",
       "name": "Woven Bamboo Fence",
+      "names": {
+        "de": "Geflochtener Bambuszaun",
+        "en": "Woven Bamboo Fence",
+        "es": "Valla de bambú tejida",
+        "fr": "Clôture en bambou tissé",
+        "ja": "編まれた竹のフェンス",
+        "ko": "짠 대나무 울타리",
+        "pt": "Cerca de bambu tecida",
+        "ru": "Тканый бамбуковый забор",
+        "vi": "Hàng rào tre đan",
+        "zh": "编织竹篱笆"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3232,6 +6460,18 @@
     {
       "id": "story-lattice-double-door",
       "name": "Lattice Double Door",
+      "names": {
+        "de": "Gitter-Doppeltür",
+        "en": "Lattice Double Door",
+        "es": "Puerta doble de celosía",
+        "fr": "Porte double en treillis",
+        "ja": "格子二重扉",
+        "ko": "격자 이중 문",
+        "pt": "Porta Dupla Treliçada",
+        "ru": "Решетка Двойная Дверь",
+        "vi": "Cửa đôi lưới",
+        "zh": "格子双门"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3244,6 +6484,18 @@
     {
       "id": "story-moonlit-round-window",
       "name": "Moonlit Round Window",
+      "names": {
+        "de": "Mondbeschienenes rundes Fenster",
+        "en": "Moonlit Round Window",
+        "es": "Ventana redonda iluminada por la luna",
+        "fr": "Fenêtre ronde au clair de lune",
+        "ja": "月明かりに照らされた丸窓",
+        "ko": "달빛이 비치는 둥근 창문",
+        "pt": "Janela Redonda Enluarada",
+        "ru": "Лунное круглое окно",
+        "vi": "Cửa sổ tròn ánh trăng",
+        "zh": "月光圆窗"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3256,6 +6508,18 @@
     {
       "id": "story-bamboo-window",
       "name": "Bamboo Window",
+      "names": {
+        "de": "Bambusfenster",
+        "en": "Bamboo Window",
+        "es": "Ventana de bambú",
+        "fr": "Fenêtre en bambou",
+        "ja": "竹窓",
+        "ko": "대나무 창",
+        "pt": "Janela de bambu",
+        "ru": "Бамбуковое окно",
+        "vi": "Cửa sổ tre",
+        "zh": "竹窗"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3268,6 +6532,18 @@
     {
       "id": "story-wooden-writing-table",
       "name": "Wooden Writing Table",
+      "names": {
+        "de": "Schreibtisch aus Holz",
+        "en": "Wooden Writing Table",
+        "es": "Mesa de escritura de madera",
+        "fr": "Table d'écriture en bois",
+        "ja": "木製ライティングテーブル",
+        "ko": "나무 책상",
+        "pt": "Mesa de escrita de madeira",
+        "ru": "Деревянный письменный стол",
+        "vi": "Bàn viết bằng gỗ",
+        "zh": "木制写字台"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3280,6 +6556,18 @@
     {
       "id": "story-bamboo-cot",
       "name": "Bamboo Cot",
+      "names": {
+        "de": "Bambusbett",
+        "en": "Bamboo Cot",
+        "es": "Cuna de bambú",
+        "fr": "Lit bébé en bambou",
+        "ja": "バンブーコット",
+        "ko": "대나무 침대",
+        "pt": "Berço de bambu",
+        "ru": "Бамбуковая кроватка",
+        "vi": "Cót tre",
+        "zh": "竹床"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3292,6 +6580,18 @@
     {
       "id": "story-woven-bolster",
       "name": "Woven Bolster",
+      "names": {
+        "de": "Gewebte Nackenrolle",
+        "en": "Woven Bolster",
+        "es": "Refuerzo tejido",
+        "fr": "Traversin tissé",
+        "ja": "ウーブンボルスター",
+        "ko": "우븐 볼스터",
+        "pt": "Reforço tecido",
+        "ru": "Тканая подушка",
+        "vi": "Tấm đệm dệt",
+        "zh": "编织枕垫"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3304,6 +6604,18 @@
     {
       "id": "story-canopy-bed",
       "name": "Canopy Bed",
+      "names": {
+        "de": "Himmelbett",
+        "en": "Canopy Bed",
+        "es": "Cama con dosel",
+        "fr": "Lit à baldaquin",
+        "ja": "天蓋付きベッド",
+        "ko": "캐노피 침대",
+        "pt": "Cama de dossel",
+        "ru": "Кровать с балдахином",
+        "vi": "Giường tán",
+        "zh": "四柱床"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3316,6 +6628,18 @@
     {
       "id": "story-framed-hills",
       "name": "Framed Hills",
+      "names": {
+        "de": "Gerahmte Hügel",
+        "en": "Framed Hills",
+        "es": "Colinas enmarcadas",
+        "fr": "Collines encadrées",
+        "ja": "額縁の丘",
+        "ko": "프레임드 힐스",
+        "pt": "Colinas emolduradas",
+        "ru": "Рамочные холмы",
+        "vi": "Đồi có khung",
+        "zh": "框架山"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3328,6 +6652,18 @@
     {
       "id": "story-wooden-bookcase",
       "name": "Wooden Bookcase",
+      "names": {
+        "de": "Bücherregal aus Holz",
+        "en": "Wooden Bookcase",
+        "es": "Librería de madera",
+        "fr": "Bibliothèque en bois",
+        "ja": "木製本棚",
+        "ko": "나무 책장",
+        "pt": "Estante de madeira",
+        "ru": "Деревянный книжный шкаф",
+        "vi": "Tủ sách gỗ",
+        "zh": "木制书柜"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3340,6 +6676,18 @@
     {
       "id": "story-tied-silk-curtain",
       "name": "Tied Silk Curtain",
+      "names": {
+        "de": "Gebundener Seidenvorhang",
+        "en": "Tied Silk Curtain",
+        "es": "Cortina de seda atada",
+        "fr": "Rideau en soie noué",
+        "ja": "結ばれた絹のカーテン",
+        "ko": "묶인 실크 커튼",
+        "pt": "Cortina de seda amarrada",
+        "ru": "Завязанный шелковый занавес",
+        "vi": "Rèm lụa buộc",
+        "zh": "绑丝帘"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3352,6 +6700,18 @@
     {
       "id": "story-timber-post",
       "name": "Timber Post",
+      "names": {
+        "de": "Holzpfosten",
+        "en": "Timber Post",
+        "es": "Poste de madera",
+        "fr": "Poteau en bois",
+        "ja": "木材ポスト",
+        "ko": "목재 기둥",
+        "pt": "Posto de madeira",
+        "ru": "Деревянный пост",
+        "vi": "Trụ gỗ",
+        "zh": "木柱"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3364,6 +6724,18 @@
     {
       "id": "story-sun-screen",
       "name": "Sun Motif Panel",
+      "names": {
+        "de": "Panel mit Sonnenmotiv",
+        "en": "Sun Motif Panel",
+        "es": "Panel con motivo de sol",
+        "fr": "Panneau à motif soleil",
+        "ja": "太陽モチーフパネル",
+        "ko": "태양 모티브 패널",
+        "pt": "Painel com motivo solar",
+        "ru": "Панель с мотивом Солнца",
+        "vi": "Bảng họa tiết mặt trời",
+        "zh": "太阳图案面板"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3376,6 +6748,18 @@
     {
       "id": "story-stone-dais",
       "name": "Stone Dais",
+      "names": {
+        "de": "Steinpodest",
+        "en": "Stone Dais",
+        "es": "Estrado de piedra",
+        "fr": "Estrade en pierre",
+        "ja": "石台",
+        "ko": "스톤 데이지",
+        "pt": "Plataforma de pedra",
+        "ru": "Каменный помост",
+        "vi": "Đài đá",
+        "zh": "石台"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3388,6 +6772,18 @@
     {
       "id": "story-magistrate-desk",
       "name": "Magistrate Desk",
+      "names": {
+        "de": "Magistratsschreibtisch",
+        "en": "Magistrate Desk",
+        "es": "Escritorio del magistrado",
+        "fr": "Bureau du magistrat",
+        "ja": "治安判事デスク",
+        "ko": "치안판사 데스크",
+        "pt": "Mesa do Magistrado",
+        "ru": "Стол магистрата",
+        "vi": "Bàn Thẩm phán",
+        "zh": "法官办公桌"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3400,6 +6796,18 @@
     {
       "id": "story-timber-balustrade",
       "name": "Timber Balustrade",
+      "names": {
+        "de": "Holzbalustrade",
+        "en": "Timber Balustrade",
+        "es": "Balaustrada de madera",
+        "fr": "Balustrade en bois",
+        "ja": "木製欄干",
+        "ko": "목재 난간",
+        "pt": "Balaustrada de madeira",
+        "ru": "Деревянная балюстрада",
+        "vi": "Lan can gỗ",
+        "zh": "木栏杆"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3412,6 +6820,18 @@
     {
       "id": "story-gold-trimmed-column",
       "name": "Gold-Trimmed Column",
+      "names": {
+        "de": "Säule mit Goldbesatz",
+        "en": "Gold-Trimmed Column",
+        "es": "Columna adornada en oro",
+        "fr": "Colonne garnie d'or",
+        "ja": "ゴールドトリムコラム",
+        "ko": "금테 장식 기둥",
+        "pt": "Coluna com acabamento dourado",
+        "ru": "Колонна с золотой отделкой",
+        "vi": "Cột Viền Vàng",
+        "zh": "金边柱"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3424,6 +6844,18 @@
     {
       "id": "story-plum-curtain",
       "name": "Plum Curtain",
+      "names": {
+        "de": "Pflaumenvorhang",
+        "en": "Plum Curtain",
+        "es": "Cortina de ciruela",
+        "fr": "Rideau Prune",
+        "ja": "梅のカーテン",
+        "ko": "매화 커튼",
+        "pt": "Cortina de ameixa",
+        "ru": "Сливовый занавес",
+        "vi": "Rèm mận",
+        "zh": "梅花帘"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3436,6 +6868,18 @@
     {
       "id": "story-moon-gate-wall",
       "name": "Moon Gate Wall",
+      "names": {
+        "de": "Mondtormauer",
+        "en": "Moon Gate Wall",
+        "es": "Muro de la puerta de la luna",
+        "fr": "Mur de la porte de la Lune",
+        "ja": "ムーンゲートウォール",
+        "ko": "문 게이트 월",
+        "pt": "Parede do Portão da Lua",
+        "ru": "Стена Лунных ворот",
+        "vi": "Tường cổng mặt trăng",
+        "zh": "月门墙"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3448,6 +6892,18 @@
     {
       "id": "story-tennis-net",
       "name": "Tennis Net",
+      "names": {
+        "de": "Tennisnetz",
+        "en": "Tennis Net",
+        "es": "Red de tenis",
+        "fr": "Filet de Tennis",
+        "ja": "テニスネット",
+        "ko": "테니스 네트",
+        "pt": "Rede de tênis",
+        "ru": "Теннисная сетка",
+        "vi": "Lưới tennis",
+        "zh": "网球网"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3460,6 +6916,18 @@
     {
       "id": "story-timber-mansion",
       "name": "Two-Story Timber Mansion",
+      "names": {
+        "de": "Zweistöckiges Holzhaus",
+        "en": "Two-Story Timber Mansion",
+        "es": "Mansión de madera de dos pisos",
+        "fr": "Manoir en bois à deux étages",
+        "ja": "木造二階建て邸宅",
+        "ko": "2층 목재 맨션",
+        "pt": "Mansão de madeira de dois andares",
+        "ru": "Двухэтажный деревянный особняк",
+        "vi": "Biệt thự gỗ hai tầng",
+        "zh": "两层木屋"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3472,6 +6940,18 @@
     {
       "id": "story-terracotta-townhouse",
       "name": "Terracotta Townhouse",
+      "names": {
+        "de": "Stadthaus aus Terrakotta",
+        "en": "Terracotta Townhouse",
+        "es": "Casa adosada de terracota",
+        "fr": "Maison de ville en terre cuite",
+        "ja": "テラコッタ タウンハウス",
+        "ko": "테라코타 타운하우스",
+        "pt": "Moradia em terracota",
+        "ru": "Терракотовый таунхаус",
+        "vi": "Nhà phố đất nung",
+        "zh": "赤土联排别墅"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3484,6 +6964,18 @@
     {
       "id": "story-ochre-townhouse",
       "name": "Ochre Townhouse",
+      "names": {
+        "de": "Ockerfarbenes Stadthaus",
+        "en": "Ochre Townhouse",
+        "es": "Casa Adosada Ocre",
+        "fr": "Maison de ville ocre",
+        "ja": "オークルタウンハウス",
+        "ko": "오커 타운하우스",
+        "pt": "Moradia Ocre",
+        "ru": "Охра Таунхаус",
+        "vi": "Nhà phố màu son",
+        "zh": "赭色联排别墅"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3496,6 +6988,18 @@
     {
       "id": "story-peach-townhouse",
       "name": "Peach Townhouse",
+      "names": {
+        "de": "Pfirsichfarbenes Stadthaus",
+        "en": "Peach Townhouse",
+        "es": "Casa adosada de melocotón",
+        "fr": "Maison de ville pêche",
+        "ja": "ピーチ タウンハウス",
+        "ko": "피치 타운하우스",
+        "pt": "Moradia Pêssego",
+        "ru": "Персиковый таунхаус",
+        "vi": "Nhà phố đào",
+        "zh": "桃子联排别墅"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3508,6 +7012,18 @@
     {
       "id": "story-sage-townhouse",
       "name": "Sage Townhouse",
+      "names": {
+        "de": "Salbei-Stadthaus",
+        "en": "Sage Townhouse",
+        "es": "Casa adosada de salvia",
+        "fr": "Maison de ville Sauge",
+        "ja": "セージ タウンハウス",
+        "ko": "세이지 타운하우스",
+        "pt": "Moradia Sábia",
+        "ru": "Сейдж Таунхаус",
+        "vi": "Nhà phố hiền",
+        "zh": "鼠尾草联排别墅"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3520,6 +7036,18 @@
     {
       "id": "story-wooden-desk-front",
       "name": "Wooden Desk Front",
+      "names": {
+        "de": "Schreibtischfront aus Holz",
+        "en": "Wooden Desk Front",
+        "es": "Frente de escritorio de madera",
+        "fr": "Façade de bureau en bois",
+        "ja": "木製デスク前部",
+        "ko": "나무 책상 앞",
+        "pt": "Frente de mesa de madeira",
+        "ru": "Деревянный стол спереди",
+        "vi": "Mặt bàn gỗ",
+        "zh": "木质办公桌正面"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -3532,6 +7060,18 @@
     {
       "id": "story-vermilion-pillar",
       "name": "Vermilion Pillar",
+      "names": {
+        "de": "Zinnoberrote Säule",
+        "en": "Vermilion Pillar",
+        "es": "Pilar bermellón",
+        "fr": "Pilier vermillon",
+        "ja": "朱の柱",
+        "ko": "주홍색 기둥",
+        "pt": "Pilar Escarlate",
+        "ru": "Алый столб",
+        "vi": "Trụ cột đỏ son",
+        "zh": "朱红柱"
+      },
       "version": 1,
       "score": 0,
       "status": "active",

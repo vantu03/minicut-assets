@@ -4,6 +4,18 @@
     {
       "id": "amatic-sc",
       "name": "Amatic SC",
+      "names": {
+        "de": "Amatic SC",
+        "en": "Amatic SC",
+        "es": "Amatic SC",
+        "fr": "Amatic SC",
+        "ja": "Amatic SC",
+        "ko": "Amatic SC",
+        "pt": "Amatic SC",
+        "ru": "Amatic SC",
+        "vi": "Amatic SC",
+        "zh": "Amatic SC"
+      },
       "family": "Amatic SC",
       "version": 1,
       "score": 0,
@@ -17,6 +29,18 @@
     {
       "id": "anton",
       "name": "Anton",
+      "names": {
+        "de": "Anton",
+        "en": "Anton",
+        "es": "Anton",
+        "fr": "Anton",
+        "ja": "Anton",
+        "ko": "Anton",
+        "pt": "Anton",
+        "ru": "Anton",
+        "vi": "Anton",
+        "zh": "Anton"
+      },
       "family": "Anton",
       "version": 1,
       "score": 8000,
@@ -30,6 +54,18 @@
     {
       "id": "bangers",
       "name": "Bangers",
+      "names": {
+        "de": "Bangers",
+        "en": "Bangers",
+        "es": "Bangers",
+        "fr": "Bangers",
+        "ja": "Bangers",
+        "ko": "Bangers",
+        "pt": "Bangers",
+        "ru": "Bangers",
+        "vi": "Bangers",
+        "zh": "Bangers"
+      },
       "family": "Bangers",
       "version": 1,
       "score": 0,
@@ -43,6 +79,18 @@
     {
       "id": "barlow-condensed",
       "name": "Barlow Condensed",
+      "names": {
+        "de": "Barlow Condensed",
+        "en": "Barlow Condensed",
+        "es": "Barlow Condensed",
+        "fr": "Barlow Condensed",
+        "ja": "Barlow Condensed",
+        "ko": "Barlow Condensed",
+        "pt": "Barlow Condensed",
+        "ru": "Barlow Condensed",
+        "vi": "Barlow Condensed",
+        "zh": "Barlow Condensed"
+      },
       "family": "Barlow Condensed",
       "version": 1,
       "score": 0,
@@ -56,6 +104,18 @@
     {
       "id": "be-vietnam-pro",
       "name": "Be Vietnam Pro",
+      "names": {
+        "de": "Be Vietnam Pro",
+        "en": "Be Vietnam Pro",
+        "es": "Be Vietnam Pro",
+        "fr": "Be Vietnam Pro",
+        "ja": "Be Vietnam Pro",
+        "ko": "Be Vietnam Pro",
+        "pt": "Be Vietnam Pro",
+        "ru": "Be Vietnam Pro",
+        "vi": "Be Vietnam Pro",
+        "zh": "Be Vietnam Pro"
+      },
       "family": "Be Vietnam Pro",
       "version": 1,
       "score": 10000,
@@ -69,6 +129,18 @@
     {
       "id": "cardo",
       "name": "Cardo",
+      "names": {
+        "de": "Cardo",
+        "en": "Cardo",
+        "es": "Cardo",
+        "fr": "Cardo",
+        "ja": "Cardo",
+        "ko": "Cardo",
+        "pt": "Cardo",
+        "ru": "Cardo",
+        "vi": "Cardo",
+        "zh": "Cardo"
+      },
       "family": "Cardo",
       "version": 1,
       "score": 0,
@@ -82,6 +154,18 @@
     {
       "id": "coiny",
       "name": "Coiny",
+      "names": {
+        "de": "Coiny",
+        "en": "Coiny",
+        "es": "Coiny",
+        "fr": "Coiny",
+        "ja": "Coiny",
+        "ko": "Coiny",
+        "pt": "Coiny",
+        "ru": "Coiny",
+        "vi": "Coiny",
+        "zh": "Coiny"
+      },
       "family": "Coiny",
       "version": 1,
       "score": 0,
@@ -95,6 +179,18 @@
     {
       "id": "corben",
       "name": "Corben",
+      "names": {
+        "de": "Corben",
+        "en": "Corben",
+        "es": "Corben",
+        "fr": "Corben",
+        "ja": "Corben",
+        "ko": "Corben",
+        "pt": "Corben",
+        "ru": "Corben",
+        "vi": "Corben",
+        "zh": "Corben"
+      },
       "family": "Corben",
       "version": 1,
       "score": 0,
@@ -108,6 +204,18 @@
     {
       "id": "crimson-pro",
       "name": "Crimson Pro",
+      "names": {
+        "de": "Crimson Pro",
+        "en": "Crimson Pro",
+        "es": "Crimson Pro",
+        "fr": "Crimson Pro",
+        "ja": "Crimson Pro",
+        "ko": "Crimson Pro",
+        "pt": "Crimson Pro",
+        "ru": "Crimson Pro",
+        "vi": "Crimson Pro",
+        "zh": "Crimson Pro"
+      },
       "family": "Crimson Pro",
       "version": 1,
       "score": 0,
@@ -121,6 +229,18 @@
     {
       "id": "dancing-script",
       "name": "Dancing Script",
+      "names": {
+        "de": "Dancing Script",
+        "en": "Dancing Script",
+        "es": "Dancing Script",
+        "fr": "Dancing Script",
+        "ja": "Dancing Script",
+        "ko": "Dancing Script",
+        "pt": "Dancing Script",
+        "ru": "Dancing Script",
+        "vi": "Dancing Script",
+        "zh": "Dancing Script"
+      },
       "family": "Dancing Script",
       "version": 1,
       "score": 7000,
@@ -134,6 +254,18 @@
     {
       "id": "do-hyeon",
       "name": "Do Hyeon",
+      "names": {
+        "de": "Do Hyeon",
+        "en": "Do Hyeon",
+        "es": "Do Hyeon",
+        "fr": "Do Hyeon",
+        "ja": "Do Hyeon",
+        "ko": "Do Hyeon",
+        "pt": "Do Hyeon",
+        "ru": "Do Hyeon",
+        "vi": "Do Hyeon",
+        "zh": "Do Hyeon"
+      },
       "family": "Do Hyeon",
       "version": 1,
       "score": 0,
@@ -147,6 +279,18 @@
     {
       "id": "dynapuff",
       "name": "DynaPuff",
+      "names": {
+        "de": "DynaPuff",
+        "en": "DynaPuff",
+        "es": "DynaPuff",
+        "fr": "DynaPuff",
+        "ja": "DynaPuff",
+        "ko": "DynaPuff",
+        "pt": "DynaPuff",
+        "ru": "DynaPuff",
+        "vi": "DynaPuff",
+        "zh": "DynaPuff"
+      },
       "family": "DynaPuff",
       "version": 1,
       "score": 0,
@@ -160,6 +304,18 @@
     {
       "id": "fredoka",
       "name": "Fredoka",
+      "names": {
+        "de": "Fredoka",
+        "en": "Fredoka",
+        "es": "Fredoka",
+        "fr": "Fredoka",
+        "ja": "Fredoka",
+        "ko": "Fredoka",
+        "pt": "Fredoka",
+        "ru": "Fredoka",
+        "vi": "Fredoka",
+        "zh": "Fredoka"
+      },
       "family": "Fredoka",
       "version": 1,
       "score": 7800,
@@ -173,6 +329,18 @@
     {
       "id": "google-sans",
       "name": "Google Sans",
+      "names": {
+        "de": "Google Sans",
+        "en": "Google Sans",
+        "es": "Google Sans",
+        "fr": "Google Sans",
+        "ja": "Google Sans",
+        "ko": "Google Sans",
+        "pt": "Google Sans",
+        "ru": "Google Sans",
+        "vi": "Google Sans",
+        "zh": "Google Sans"
+      },
       "family": "Google Sans",
       "version": 1,
       "score": 0,
@@ -186,6 +354,18 @@
     {
       "id": "inter",
       "name": "Inter",
+      "names": {
+        "de": "Inter",
+        "en": "Inter",
+        "es": "Inter",
+        "fr": "Inter",
+        "ja": "Inter",
+        "ko": "Inter",
+        "pt": "Inter",
+        "ru": "Inter",
+        "vi": "Inter",
+        "zh": "Inter"
+      },
       "family": "Inter",
       "version": 1,
       "score": 9800,
@@ -199,6 +379,18 @@
     {
       "id": "jetbrains-mono",
       "name": "JetBrains Mono",
+      "names": {
+        "de": "JetBrains Mono",
+        "en": "JetBrains Mono",
+        "es": "JetBrains Mono",
+        "fr": "JetBrains Mono",
+        "ja": "JetBrains Mono",
+        "ko": "JetBrains Mono",
+        "pt": "JetBrains Mono",
+        "ru": "JetBrains Mono",
+        "vi": "JetBrains Mono",
+        "zh": "JetBrains Mono"
+      },
       "family": "JetBrains Mono",
       "version": 1,
       "score": 7600,
@@ -212,6 +404,18 @@
     {
       "id": "lexend",
       "name": "Lexend",
+      "names": {
+        "de": "Lexend",
+        "en": "Lexend",
+        "es": "Lexend",
+        "fr": "Lexend",
+        "ja": "Lexend",
+        "ko": "Lexend",
+        "pt": "Lexend",
+        "ru": "Lexend",
+        "vi": "Lexend",
+        "zh": "Lexend"
+      },
       "family": "Lexend",
       "version": 1,
       "score": 7200,
@@ -225,6 +429,18 @@
     {
       "id": "lora",
       "name": "Lora",
+      "names": {
+        "de": "Lora",
+        "en": "Lora",
+        "es": "Lora",
+        "fr": "Lora",
+        "ja": "Lora",
+        "ko": "Lora",
+        "pt": "Lora",
+        "ru": "Lora",
+        "vi": "Lora",
+        "zh": "Lora"
+      },
       "family": "Lora",
       "version": 1,
       "score": 7400,
@@ -238,6 +454,18 @@
     {
       "id": "montserrat",
       "name": "Montserrat",
+      "names": {
+        "de": "Montserrat",
+        "en": "Montserrat",
+        "es": "Montserrat",
+        "fr": "Montserrat",
+        "ja": "Montserrat",
+        "ko": "Montserrat",
+        "pt": "Montserrat",
+        "ru": "Montserrat",
+        "vi": "Montserrat",
+        "zh": "Montserrat"
+      },
       "family": "Montserrat",
       "version": 1,
       "score": 9200,
@@ -251,6 +479,18 @@
     {
       "id": "noto-sans",
       "name": "Noto Sans",
+      "names": {
+        "de": "Noto Sans",
+        "en": "Noto Sans",
+        "es": "Noto Sans",
+        "fr": "Noto Sans",
+        "ja": "Noto Sans",
+        "ko": "Noto Sans",
+        "pt": "Noto Sans",
+        "ru": "Noto Sans",
+        "vi": "Noto Sans",
+        "zh": "Noto Sans"
+      },
       "family": "Noto Sans",
       "version": 1,
       "score": 9600,
@@ -264,6 +504,18 @@
     {
       "id": "nunito",
       "name": "Nunito",
+      "names": {
+        "de": "Nunito",
+        "en": "Nunito",
+        "es": "Nunito",
+        "fr": "Nunito",
+        "ja": "Nunito",
+        "ko": "Nunito",
+        "pt": "Nunito",
+        "ru": "Nunito",
+        "vi": "Nunito",
+        "zh": "Nunito"
+      },
       "family": "Nunito",
       "version": 1,
       "score": 8600,
@@ -277,6 +529,18 @@
     {
       "id": "open-sans",
       "name": "Open Sans",
+      "names": {
+        "de": "Open Sans",
+        "en": "Open Sans",
+        "es": "Open Sans",
+        "fr": "Open Sans",
+        "ja": "Open Sans",
+        "ko": "Open Sans",
+        "pt": "Open Sans",
+        "ru": "Open Sans",
+        "vi": "Open Sans",
+        "zh": "Open Sans"
+      },
       "family": "Open Sans",
       "version": 1,
       "score": 8800,
@@ -290,6 +554,18 @@
     {
       "id": "oswald",
       "name": "Oswald",
+      "names": {
+        "de": "Oswald",
+        "en": "Oswald",
+        "es": "Oswald",
+        "fr": "Oswald",
+        "ja": "Oswald",
+        "ko": "Oswald",
+        "pt": "Oswald",
+        "ru": "Oswald",
+        "vi": "Oswald",
+        "zh": "Oswald"
+      },
       "family": "Oswald",
       "version": 1,
       "score": 8400,
@@ -303,6 +579,18 @@
     {
       "id": "pacifico",
       "name": "Pacifico",
+      "names": {
+        "de": "Pacifico",
+        "en": "Pacifico",
+        "es": "Pacifico",
+        "fr": "Pacifico",
+        "ja": "Pacifico",
+        "ko": "Pacifico",
+        "pt": "Pacifico",
+        "ru": "Pacifico",
+        "vi": "Pacifico",
+        "zh": "Pacifico"
+      },
       "family": "Pacifico",
       "version": 1,
       "score": 0,
@@ -316,6 +604,18 @@
     {
       "id": "paytone-one",
       "name": "Paytone One",
+      "names": {
+        "de": "Paytone One",
+        "en": "Paytone One",
+        "es": "Paytone One",
+        "fr": "Paytone One",
+        "ja": "Paytone One",
+        "ko": "Paytone One",
+        "pt": "Paytone One",
+        "ru": "Paytone One",
+        "vi": "Paytone One",
+        "zh": "Paytone One"
+      },
       "family": "Paytone One",
       "version": 1,
       "score": 0,
@@ -329,6 +629,18 @@
     {
       "id": "playfair-display",
       "name": "Playfair Display",
+      "names": {
+        "de": "Playfair Display",
+        "en": "Playfair Display",
+        "es": "Playfair Display",
+        "fr": "Playfair Display",
+        "ja": "Playfair Display",
+        "ko": "Playfair Display",
+        "pt": "Playfair Display",
+        "ru": "Playfair Display",
+        "vi": "Playfair Display",
+        "zh": "Playfair Display"
+      },
       "family": "Playfair Display",
       "version": 1,
       "score": 8200,
@@ -342,6 +654,18 @@
     {
       "id": "plus-jakarta-sans",
       "name": "Plus Jakarta Sans",
+      "names": {
+        "de": "Plus Jakarta Sans",
+        "en": "Plus Jakarta Sans",
+        "es": "Plus Jakarta Sans",
+        "fr": "Plus Jakarta Sans",
+        "ja": "Plus Jakarta Sans",
+        "ko": "Plus Jakarta Sans",
+        "pt": "Plus Jakarta Sans",
+        "ru": "Plus Jakarta Sans",
+        "vi": "Plus Jakarta Sans",
+        "zh": "Plus Jakarta Sans"
+      },
       "family": "Plus Jakarta Sans",
       "version": 1,
       "score": 9400,
@@ -355,6 +679,18 @@
     {
       "id": "quicksand",
       "name": "Quicksand",
+      "names": {
+        "de": "Quicksand",
+        "en": "Quicksand",
+        "es": "Quicksand",
+        "fr": "Quicksand",
+        "ja": "Quicksand",
+        "ko": "Quicksand",
+        "pt": "Quicksand",
+        "ru": "Quicksand",
+        "vi": "Quicksand",
+        "zh": "Quicksand"
+      },
       "family": "Quicksand",
       "version": 1,
       "score": 0,
@@ -368,6 +704,18 @@
     {
       "id": "roboto",
       "name": "Roboto",
+      "names": {
+        "de": "Roboto",
+        "en": "Roboto",
+        "es": "Roboto",
+        "fr": "Roboto",
+        "ja": "Roboto",
+        "ko": "Roboto",
+        "pt": "Roboto",
+        "ru": "Roboto",
+        "vi": "Roboto",
+        "zh": "Roboto"
+      },
       "family": "Roboto",
       "version": 1,
       "score": 9000,
@@ -381,6 +729,18 @@
     {
       "id": "sigmar-one",
       "name": "Sigmar One",
+      "names": {
+        "de": "Sigmar One",
+        "en": "Sigmar One",
+        "es": "Sigmar One",
+        "fr": "Sigmar One",
+        "ja": "Sigmar One",
+        "ko": "Sigmar One",
+        "pt": "Sigmar One",
+        "ru": "Sigmar One",
+        "vi": "Sigmar One",
+        "zh": "Sigmar One"
+      },
       "family": "Sigmar One",
       "version": 1,
       "score": 0,
@@ -394,6 +754,18 @@
     {
       "id": "stilu",
       "name": "Stilu",
+      "names": {
+        "de": "Stilu",
+        "en": "Stilu",
+        "es": "Stilu",
+        "fr": "Stilu",
+        "ja": "Stilu",
+        "ko": "Stilu",
+        "pt": "Stilu",
+        "ru": "Stilu",
+        "vi": "Stilu",
+        "zh": "Stilu"
+      },
       "family": "Stilu",
       "version": 1,
       "score": 0,

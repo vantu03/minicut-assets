@@ -4,6 +4,18 @@
     {
       "id": "audio-spectrum-v3",
       "name": "AUDIO SPECTRUM V3",
+      "names": {
+        "de": "AUDIOSPEKTRUM V3",
+        "en": "AUDIO SPECTRUM V3",
+        "es": "ESPECTRO DE AUDIO V3",
+        "fr": "SPECTRE AUDIO V3",
+        "ja": "オーディオスペクトラムV3",
+        "ko": "오디오 스펙트럼 V3",
+        "pt": "ESPECTRO DE ÁUDIO V3",
+        "ru": "АУДИО СПЕКТР V3",
+        "vi": "PHỔ ÂM THANH V3",
+        "zh": "音频频谱 V3"
+      },
       "version": 2,
       "score": 9400,
       "status": "active",
@@ -16,6 +28,18 @@
     {
       "id": "awesome-face-svg",
       "name": "Awesome_Face.svg",
+      "names": {
+        "de": "Tolles Gesicht",
+        "en": "Awesome_Face.svg",
+        "es": "Cara impresionante",
+        "fr": "Visage génial",
+        "ja": "すごい顔",
+        "ko": "멋진 얼굴",
+        "pt": "Cara incrível",
+        "ru": "Потрясающее лицо",
+        "vi": "Khuôn mặt tuyệt vời",
+        "zh": "真棒脸"
+      },
       "version": 1,
       "score": 10000,
       "status": "active",
@@ -28,6 +52,18 @@
     {
       "id": "black-friday",
       "name": "Black Friday",
+      "names": {
+        "de": "Schwarzer Freitag",
+        "en": "Black Friday",
+        "es": "Viernes negro",
+        "fr": "Vendredi noir",
+        "ja": "ブラックフライデー",
+        "ko": "블랙 프라이데이",
+        "pt": "Sexta-feira Negra",
+        "ru": "Черная пятница",
+        "vi": "Thứ Sáu Đen",
+        "zh": "黑色星期五"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -40,6 +76,18 @@
     {
       "id": "blur",
       "name": "Blur",
+      "names": {
+        "de": "Unschärfe",
+        "en": "Blur",
+        "es": "Desenfoque",
+        "fr": "Flou",
+        "ja": "ぼかし",
+        "ko": "흐림",
+        "pt": "Desfoque",
+        "ru": "Размытие",
+        "vi": "Làm mờ",
+        "zh": "模糊"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -52,6 +100,18 @@
     {
       "id": "blur-censored-en-dark-censored",
       "name": "Blur censored EN dark censored",
+      "names": {
+        "de": "Unschärfe zensiert EN dunkel zensiert",
+        "en": "Blur censored EN dark censored",
+        "es": "Desenfoque censurado ES oscuro censurado",
+        "fr": "Flou censuré FR sombre censuré",
+        "ja": "ブラー検閲あり、EN ダーク検閲あり",
+        "ko": "흐림 검열 EN 어두운 검열",
+        "pt": "Desfoque censurado PT escuro censurado",
+        "ru": "Размытие с цензурой EN тёмная цензура",
+        "vi": "Kiểm duyệt mờ EN kiểm duyệt tối",
+        "zh": "模糊审查 EN 黑暗审查"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -64,6 +124,18 @@
     {
       "id": "blur-censored-stickers-en",
       "name": "Blur & Censored Stickers EN",
+      "names": {
+        "de": "Blur & Censored Sticker DE",
+        "en": "Blur & Censored Stickers EN",
+        "es": "Pegatinas borrosas y censuradas ES",
+        "fr": "Autocollants flous et censurés FR",
+        "ja": "ぼかし＆検閲ステッカー JP",
+        "ko": "블러 및 검열된 스티커 EN",
+        "pt": "Adesivos desfocados e censurados PT",
+        "ru": "Стикеры с размытием и цензурой RU",
+        "vi": "Hình dán mờ và bị kiểm duyệt EN",
+        "zh": "模糊和审查贴纸 EN"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -76,6 +148,18 @@
     {
       "id": "cambodia-flower-en-sticker-icon",
       "name": "Cambodia Flower EN Sticker Icon",
+      "names": {
+        "de": "Aufkleber-Symbol „Kambodscha-Blume“.",
+        "en": "Cambodia Flower EN Sticker Icon",
+        "es": "Icono de pegatina ES de flor de Camboya",
+        "fr": "Cambodge Fleur FR Autocollant Icône",
+        "ja": "カンボジアの花ENステッカーアイコン",
+        "ko": "캄보디아 꽃 EN 스티커 아이콘",
+        "pt": "Ícone de adesivo da flor do Camboja EN",
+        "ru": "Значок наклейки «Цветок Камбоджи EN»",
+        "vi": "Biểu tượng Nhãn dán Hoa Campuchia EN",
+        "zh": "柬埔寨花 EN 贴纸图标"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -88,6 +172,18 @@
     {
       "id": "cat",
       "name": "猫",
+      "names": {
+        "de": "Katze",
+        "en": "cat",
+        "es": "Gato",
+        "fr": "Chat",
+        "ja": "猫",
+        "ko": "고양이",
+        "pt": "Gato",
+        "ru": "Кот",
+        "vi": "Mèo",
+        "zh": "猫"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -100,6 +196,18 @@
     {
       "id": "censor-en-censored",
       "name": "Censor EN - Censored",
+      "names": {
+        "de": "Censor EN – Zensiert",
+        "en": "Censor EN - Censored",
+        "es": "Censor ES - Censurado",
+        "fr": "Censor FR - Censuré",
+        "ja": "検閲EN - 検閲あり",
+        "ko": "검열 EN - 검열됨",
+        "pt": "Censor PT - Censurado",
+        "ru": "Цензор RU - Цензура",
+        "vi": "Kiểm duyệt EN - Kiểm duyệt",
+        "zh": "审查 EN - 审查"
+      },
       "version": 2,
       "score": 7200,
       "status": "active",
@@ -112,6 +220,18 @@
     {
       "id": "cherry-blossom-season-en-flower",
       "name": "Cherry Blossom Season EN Flower",
+      "names": {
+        "de": "Kirschblütensaison DE Blume",
+        "en": "Cherry Blossom Season EN Flower",
+        "es": "Temporada de flor de cerezo ES Flor",
+        "fr": "Saison des fleurs de cerisier FR Fleur",
+        "ja": "桜の季節 EN Flower",
+        "ko": "벚꽃 시즌 EN 꽃",
+        "pt": "Temporada de Flor de Cerejeira PT Flor",
+        "ru": "Сезон цветения вишни RU Цветок",
+        "vi": "Mùa Hoa Anh Đào EN Hoa",
+        "zh": "樱花季 EN 花"
+      },
       "version": 1,
       "score": 8400,
       "status": "active",
@@ -124,6 +244,18 @@
     {
       "id": "christmas-cartoon-emoji-snowman-gift-box",
       "name": "Christmas_cartoon emoji_Snowman Gift Box",
+      "names": {
+        "de": "Weihnachts-Cartoon-Emoji-Schneemann-Geschenkbox",
+        "en": "Christmas_cartoon emoji_Snowman Gift Box",
+        "es": "Caja De Regalo De Muñeco De Nieve Emoji De Dibujos Animados De Navidad",
+        "fr": "Coffret Cadeau Bonhomme de neige emoji de dessin animé de Noël",
+        "ja": "クリスマス漫画絵文字雪だるまギフト ボックス",
+        "ko": "크리스마스 만화 이모티콘 눈사람 선물 상자",
+        "pt": "Caixa de presente de boneco de neve emoji de desenho animado de Natal",
+        "ru": "Рождественский мультяшный смайлик Снеговик Подарочная коробка",
+        "vi": "Biểu tượng cảm xúc hoạt hình Giáng sinh Hộp quà Người tuyết",
+        "zh": "圣诞卡通表情雪人礼盒"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -136,6 +268,18 @@
     {
       "id": "christmas-snowman-2",
       "name": "Christmas_snowman-2",
+      "names": {
+        "de": "Weihnachtsschneemann-2",
+        "en": "Christmas_snowman-2",
+        "es": "Muñeco de nieve navideño-2",
+        "fr": "Bonhomme de neige de Noël-2",
+        "ja": "クリスマス雪だるま-2",
+        "ko": "크리스마스 눈사람-2",
+        "pt": "Boneco de neve de Natal-2",
+        "ru": "Рождественский снеговик-2",
+        "vi": "Người tuyết Giáng sinh-2",
+        "zh": "圣诞雪人2"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -148,6 +292,18 @@
     {
       "id": "cubic-out",
       "name": "Cubic Out",
+      "names": {
+        "de": "Kubischer Ausgang",
+        "en": "Cubic Out",
+        "es": "Salida cúbica",
+        "fr": "Sortie cubique",
+        "ja": "キュービックアウト",
+        "ko": "큐빅 아웃",
+        "pt": "Saída Cúbica",
+        "ru": "Кубический выход",
+        "vi": "Ra khối",
+        "zh": "立方输出"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -160,6 +316,18 @@
     {
       "id": "cute-music-mood-en",
       "name": "Cute Music Mood EN",
+      "names": {
+        "de": "Cute Music Mood DE",
+        "en": "Cute Music Mood EN",
+        "es": "Lindo ambiente musical ES",
+        "fr": "Ambiance musicale mignonne FR",
+        "ja": "キュートな音楽ムード JP",
+        "ko": "귀여운 음악 분위기 EN",
+        "pt": "Humor musical fofo PT",
+        "ru": "Симпатичное музыкальное настроение RU",
+        "vi": "Tâm trạng âm nhạc dễ thương EN",
+        "zh": "可爱的音乐心情 CN"
+      },
       "version": 2,
       "score": 7400,
       "status": "active",
@@ -172,6 +340,18 @@
     {
       "id": "doodle-en-emphasis",
       "name": "Doodle EN Emphasis",
+      "names": {
+        "de": "Doodle DE Schwerpunkt",
+        "en": "Doodle EN Emphasis",
+        "es": "Doodle ES Énfasis",
+        "fr": "Doodle EN Accentuation",
+        "ja": "Doodle JP 強調",
+        "ko": "낙서 EN 강조",
+        "pt": "Doodle EN Ênfase",
+        "ru": "Дудл RU Акцент",
+        "vi": "Nhấn mạnh vào Doodle EN",
+        "zh": "涂鸦 EN 重点"
+      },
       "version": 2,
       "score": 9000,
       "status": "active",
@@ -184,6 +364,18 @@
     {
       "id": "dynamic-smug-cat-money",
       "name": "Dynamic-Smug Cat Money",
+      "names": {
+        "de": "Angeberkatze mit Geld",
+        "en": "Dynamic-Smug Cat Money",
+        "es": "Gato presumido con dinero",
+        "fr": "Chat fanfaron avec de l'argent",
+        "ja": "お金を見せびらかす猫",
+        "ko": "돈 자랑하는 고양이",
+        "pt": "Gato exibindo dinheiro",
+        "ru": "Кот хвастается деньгами",
+        "vi": "Mèo khoe tiền",
+        "zh": "得意猫晒钱"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -196,6 +388,18 @@
     {
       "id": "emoji-en-sassy",
       "name": "EMOJI EN Sassy",
+      "names": {
+        "de": "EMOJI DE Frech",
+        "en": "EMOJI EN Sassy",
+        "es": "EMOJI ES Descarado",
+        "fr": "EMOJI FR Impertinent",
+        "ja": "絵文字EN Sassy",
+        "ko": "이모티콘 EN Sassy",
+        "pt": "EMOJI EN atrevido",
+        "ru": "EMOJI EN Нахальный",
+        "vi": "EMOJI EN Ngổ ngáo",
+        "zh": "EMOJI EN 时髦"
+      },
       "version": 2,
       "score": 6800,
       "status": "active",
@@ -208,6 +412,18 @@
     {
       "id": "emphasized-en-pointing-arrow",
       "name": "Emphasized EN Pointing Arrow",
+      "names": {
+        "de": "Hervorgehobener EN-Zeigepfeil",
+        "en": "Emphasized EN Pointing Arrow",
+        "es": "Enfatizado EN Flecha que apunta",
+        "fr": "Flèche pointant EN accentuée",
+        "ja": "強調されたEN方向の矢印",
+        "ko": "강조된 EN 가리키는 화살표",
+        "pt": "Seta apontadora EN enfatizada",
+        "ru": "Подчеркнутая стрелка, указывающая EN",
+        "vi": "Nhấn mạnh EN Mũi tên trỏ",
+        "zh": "强调的 EN 指向箭头"
+      },
       "version": 2,
       "score": 9800,
       "status": "active",
@@ -220,6 +436,18 @@
     {
       "id": "face-blocking-en-emoji-peace",
       "name": "Face-blocking EN - Emoji Peace",
+      "names": {
+        "de": "Gesichtsblockierung DE – Emoji Peace",
+        "en": "Face-blocking EN - Emoji Peace",
+        "es": "Bloqueo facial ES - Emoji Paz",
+        "fr": "Face-blocking FR - Emoji Paix",
+        "ja": "フェイスブロッキング JP - Emoji Peace",
+        "ko": "얼굴 차단 EN - 이모티콘 평화",
+        "pt": "Bloqueio facial PT - Emoji Peace",
+        "ru": "Блокировка лица RU – Emoji Peace",
+        "vi": "Chặn khuôn mặt EN - Emoji Peace",
+        "zh": "脸部遮挡 CN - 表情符号和平"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -232,6 +460,18 @@
     {
       "id": "football-vibes-paper-cut-collage",
       "name": "Football Vibes Paper-cut Collage",
+      "names": {
+        "de": "Football Vibes Papiergeschnittene Collage",
+        "en": "Football Vibes Paper-cut Collage",
+        "es": "Collage cortado en papel de vibraciones de fútbol",
+        "fr": "Collage découpé en papier Football Vibes",
+        "ja": "Football Vibes 切り絵コラージュ",
+        "ko": "축구 분위기 종이 컷 콜라주",
+        "pt": "Colagem de corte de papel Football Vibes",
+        "ru": "Футбольный коллаж, вырезанный из бумаги",
+        "vi": "Ảnh ghép cắt giấy Football Vibes",
+        "zh": "足球氛围剪纸拼贴"
+      },
       "version": 1,
       "score": 7000,
       "status": "active",
@@ -244,6 +484,18 @@
     {
       "id": "funny-cat-stickers-an",
       "name": "Funny Cat Stickers AN",
+      "names": {
+        "de": "Lustige Katzenaufkleber AN",
+        "en": "Funny Cat Stickers AN",
+        "es": "Pegatinas Divertidas De Gatos AN",
+        "fr": "Autocollants chat drôles AN",
+        "ja": "面白い猫のステッカーAN",
+        "ko": "웃긴 고양이 스티커 AN",
+        "pt": "Adesivos engraçados de gatos AN",
+        "ru": "Смешные наклейки с котами AN",
+        "vi": "Hình dán mèo ngộ nghĩnh AN",
+        "zh": "有趣的猫贴纸 AN"
+      },
       "version": 2,
       "score": 7800,
       "status": "active",
@@ -256,6 +508,18 @@
     {
       "id": "goth-archive-m2-compact-disk",
       "name": "Goth Archive M2 Compact Disk",
+      "names": {
+        "de": "Goth Archive M2 Compact Disk",
+        "en": "Goth Archive M2 Compact Disk",
+        "es": "Disco compacto M2 de archivo gótico",
+        "fr": "Disque compact Goth Archive M2",
+        "ja": "ゴス アーカイブ M2 コンパクト ディスク",
+        "ko": "고스 아카이브 M2 컴팩트 디스크",
+        "pt": "Disco compacto M2 do arquivo gótico",
+        "ru": "Компакт-диск Goth Archive M2",
+        "vi": "Đĩa compact M2 của Goth Archive",
+        "zh": "Goth Archive M2 光盘"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -268,6 +532,18 @@
     {
       "id": "greenscren-vfx-en-money-falling",
       "name": "Greenscren VFX EN Money Falling",
+      "names": {
+        "de": "Greenscren VFX DE Geld fällt",
+        "en": "Greenscren VFX EN Money Falling",
+        "es": "Greenscren VFX ES Dinero cayendo",
+        "fr": "Greenscren VFX FR Chute d'argent",
+        "ja": "グリーンスクリーン VFX JP お金が落ちる",
+        "ko": "Greenscren VFX EN 돈이 떨어지는",
+        "pt": "Greenscren VFX PT Dinheiro caindo",
+        "ru": "Greenscren VFX RU Деньги падают",
+        "vi": "Greenscren VFX EN Tiền rơi",
+        "zh": "Greenscren VFX EN 金钱掉落"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -280,6 +556,18 @@
     {
       "id": "haha-laughing-cat",
       "name": "HaHa Laughing Cat",
+      "names": {
+        "de": "HaHa Lachende Katze",
+        "en": "HaHa Laughing Cat",
+        "es": "Jaja gato riendo",
+        "fr": "HaHa chat qui rit",
+        "ja": "ハハ、笑う猫",
+        "ko": "하하 웃는 고양이",
+        "pt": "HaHa Gato Rindo",
+        "ru": "Хаха смеющийся кот",
+        "vi": "HaHa Con Mèo Cười",
+        "zh": "哈哈笑猫"
+      },
       "version": 1,
       "score": 9600,
       "status": "active",
@@ -292,6 +580,18 @@
     {
       "id": "hand-drawn-en-colorful-water-gun-toy",
       "name": "Hand-drawn EN Colorful Water Gun Toy",
+      "names": {
+        "de": "Handgezeichnetes farbenfrohes Wasserpistolenspielzeug",
+        "en": "Hand-drawn EN Colorful Water Gun Toy",
+        "es": "Juguete de pistola de agua colorido ES dibujado a mano",
+        "fr": "Jouet de pistolet à eau coloré EN dessiné à la main",
+        "ja": "手描きのENカラフルな水鉄砲のおもちゃ",
+        "ko": "손으로 그린 EN 다채로운 물총 장난감",
+        "pt": "Brinquedo de pistola de água colorido EN desenhado à mão",
+        "ru": "Нарисованная от руки красочная игрушка с водяным пистолетом EN",
+        "vi": "Đồ chơi súng nước đầy màu sắc EN vẽ tay",
+        "zh": "手绘EN彩色水枪玩具"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -304,6 +604,18 @@
     {
       "id": "happy-birthday",
       "name": "ぷくぷく_文字_HAPPY_BIRTHDAY_レインボー",
+      "names": {
+        "de": "Regenbogen-Geburtstagsgruß",
+        "en": "Rainbow Puffed Happy Birthday",
+        "es": "Feliz cumpleaños en arcoíris",
+        "fr": "Joyeux anniversaire arc-en-ciel",
+        "ja": "ぷくぷく_文字_HAPPY_BIRTHDAY_レインボー",
+        "ko": "무지개 생일 축하",
+        "pt": "Feliz aniversário arco-íris",
+        "ru": "Радужное поздравление с днём рождения",
+        "vi": "Chúc mừng sinh nhật cầu vồng",
+        "zh": "彩虹立体生日快乐"
+      },
       "version": 1,
       "score": 8200,
       "status": "active",
@@ -316,6 +628,18 @@
     {
       "id": "highlight-en-guidance",
       "name": "Highlight EN - Guidance",
+      "names": {
+        "de": "Markieren Sie EN – Anleitung",
+        "en": "Highlight EN - Guidance",
+        "es": "Highlight ES - Orientación",
+        "fr": "Highlight FR - Conseils",
+        "ja": "ハイライト JP - ガイダンス",
+        "ko": "하이라이트 EN - 지침",
+        "pt": "Destaque PT - Orientação",
+        "ru": "Выделите RU – Руководство",
+        "vi": "Đánh dấu EN - Hướng dẫn",
+        "zh": "突出显示 EN - 指导"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -328,6 +652,18 @@
     {
       "id": "highlight-en-highlight-box",
       "name": "HIGHLIGHT EN - Highlight Box",
+      "names": {
+        "de": "HIGHLIGHT DE – Markierungsfeld",
+        "en": "HIGHLIGHT EN - Highlight Box",
+        "es": "HIGHLIGHT ES - Cuadro destacado",
+        "fr": "HIGHLIGHT FR - Boîte de surbrillance",
+        "ja": "HIGHLIGHT EN - ハイライトボックス",
+        "ko": "하이라이트 EN - 하이라이트 상자",
+        "pt": "DESTAQUE PT - Caixa de destaque",
+        "ru": "HIGHLIGHT RU – Поле выделения",
+        "vi": "HIGHLIGHT EN - Hộp đánh dấu",
+        "zh": "HIGHLIGHT EN - 高亮框"
+      },
       "version": 2,
       "score": 8800,
       "status": "active",
@@ -340,6 +676,18 @@
     {
       "id": "interface-stickers-socmed-en",
       "name": "Interface Stickers Socmed EN",
+      "names": {
+        "de": "Schnittstellenaufkleber Socmed DE",
+        "en": "Interface Stickers Socmed EN",
+        "es": "Pegatinas de interfaz Socmed ES",
+        "fr": "Autocollants d'interface Socmed FR",
+        "ja": "インターフェースステッカー Socmed JP",
+        "ko": "인터페이스 스티커 Socmed EN",
+        "pt": "Adesivos de Interface Socmed PT",
+        "ru": "Интерфейсные наклейки Socmed RU",
+        "vi": "Nhãn dán giao diện Socmed EN",
+        "zh": "界面贴纸 Socmed CN"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -352,6 +700,18 @@
     {
       "id": "jp-dots-series-en-starlight",
       "name": "JP-Dots Series EN Starlight",
+      "names": {
+        "de": "JP-Dots Series DE Starlight",
+        "en": "JP-Dots Series EN Starlight",
+        "es": "Serie JP-Dots ES Starlight",
+        "fr": "Série JP-Dots FR Starlight",
+        "ja": "JP-Dotsシリーズ ENスターライト",
+        "ko": "JP-Dots 시리즈 EN Starlight",
+        "pt": "Série JP-Dots EN Starlight",
+        "ru": "Серия JP-Dots EN Starlight",
+        "vi": "Dòng JP-Dots EN Starlight",
+        "zh": "JP-Dots系列EN星光"
+      },
       "version": 1,
       "score": 8000,
       "status": "active",
@@ -364,6 +724,18 @@
     {
       "id": "maltese-lunar-new-year-dance",
       "name": "Maltese_Lunar New Year Dance",
+      "names": {
+        "de": "Malteser-Tanz zum Mondneujahr",
+        "en": "Maltese_Lunar New Year Dance",
+        "es": "Baile de año nuevo lunar del perro maltés",
+        "fr": "Danse du bichon maltais pour le Nouvel An lunaire",
+        "ja": "マルチーズの旧正月ダンス",
+        "ko": "말티즈 설날 춤",
+        "pt": "Dança de ano-novo lunar do maltês",
+        "ru": "Танец мальтезе к лунному Новому году",
+        "vi": "Chó Maltese múa mừng Tết",
+        "zh": "马尔济斯犬新春舞"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -376,6 +748,18 @@
     {
       "id": "money-en-money",
       "name": "Money EN - Money",
+      "names": {
+        "de": "Geld DE – Geld",
+        "en": "Money EN - Money",
+        "es": "Dinero ES - Dinero",
+        "fr": "Argent FR - Argent",
+        "ja": "お金 JP - お金",
+        "ko": "돈 EN - 돈",
+        "pt": "Dinheiro PT - Dinheiro",
+        "ru": "Деньги RU - Деньги",
+        "vi": "Tiền VN - Tiền",
+        "zh": "金钱 CN - 金钱"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -388,6 +772,18 @@
     {
       "id": "money-rolling-in-en-05",
       "name": "Money Rolling In EN 05",
+      "names": {
+        "de": "Geld rollt herein DE 05",
+        "en": "Money Rolling In EN 05",
+        "es": "Dinero rodando EN 05",
+        "fr": "L'argent roule FR 05",
+        "ja": "お金が転がり込んでくる JP 05",
+        "ko": "EN 05에서 돈이 굴러다니는 중",
+        "pt": "Dinheiro rolando na PT 05",
+        "ru": "Деньги катятся в EN 05",
+        "vi": "Tiền lăn vào EN 05",
+        "zh": "滚滚金钱 EN 05"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -400,6 +796,18 @@
     {
       "id": "money-rolling-in-en-06",
       "name": "Money Rolling In EN 06",
+      "names": {
+        "de": "Geld rollt herein DE 06",
+        "en": "Money Rolling In EN 06",
+        "es": "Dinero rodando EN 06",
+        "fr": "L'argent roule dans FR 06",
+        "ja": "お金が転がり込んでくる JP 06",
+        "ko": "EN 06에서 돈이 굴러다니는 중",
+        "pt": "Dinheiro rolando EN 06",
+        "ru": "Деньги катятся в EN 06",
+        "vi": "Tiền lăn vào EN 06",
+        "zh": "滚滚金钱 EN 06"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -412,6 +820,18 @@
     {
       "id": "mustache-en",
       "name": "Mustache EN",
+      "names": {
+        "de": "Moustache DE",
+        "en": "Mustache EN",
+        "es": "Bigote ES",
+        "fr": "Moustache FR",
+        "ja": "ヒゲ JP",
+        "ko": "콧수염 EN",
+        "pt": "Bigode PT",
+        "ru": "Усы RU",
+        "vi": "Ria mép VN",
+        "zh": "小胡子 CN"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -424,6 +844,18 @@
     {
       "id": "pet-en-pet-meme",
       "name": "Pet EN - Pet Meme",
+      "names": {
+        "de": "Pet DE - Pet Meme",
+        "en": "Pet EN - Pet Meme",
+        "es": "Pet ES - Pet Meme",
+        "fr": "Pet FR - Pet Meme",
+        "ja": "ペット EN - ペット ミーム",
+        "ko": "Pet EN - 애완동물 밈",
+        "pt": "Pet PT - Pet Meme",
+        "ru": "Домашнее животное RU - Pet Meme",
+        "vi": "Thú Cưng EN - Pet Meme",
+        "zh": "宠物 CN - 宠物模因"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -436,6 +868,18 @@
     {
       "id": "pet-en-pet-meme-5305992",
       "name": "Pet EN - Pet Meme",
+      "names": {
+        "de": "Pet DE - Pet Meme",
+        "en": "Pet EN - Pet Meme",
+        "es": "Pet ES - Pet Meme",
+        "fr": "Pet FR - Pet Meme",
+        "ja": "ペット EN - ペット ミーム",
+        "ko": "Pet EN - 애완동물 밈",
+        "pt": "Pet PT - Pet Meme",
+        "ru": "Домашнее животное RU - Pet Meme",
+        "vi": "Thú Cưng EN - Pet Meme",
+        "zh": "宠物 CN - 宠物模因"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -448,6 +892,18 @@
     {
       "id": "pet-en-pet-meme-9067922",
       "name": "Pet EN - Pet Meme",
+      "names": {
+        "de": "Pet DE - Pet Meme",
+        "en": "Pet EN - Pet Meme",
+        "es": "Pet ES - Pet Meme",
+        "fr": "Pet FR - Pet Meme",
+        "ja": "ペット EN - ペット ミーム",
+        "ko": "Pet EN - 애완동물 밈",
+        "pt": "Pet PT - Pet Meme",
+        "ru": "Домашнее животное RU - Pet Meme",
+        "vi": "Thú Cưng EN - Pet Meme",
+        "zh": "宠物 CN - 宠物模因"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -460,6 +916,18 @@
     {
       "id": "pet-en-pet-meme-9665928",
       "name": "Pet EN - Pet Meme",
+      "names": {
+        "de": "Pet DE - Pet Meme",
+        "en": "Pet EN - Pet Meme",
+        "es": "Pet ES - Pet Meme",
+        "fr": "Pet FR - Pet Meme",
+        "ja": "ペット EN - ペット ミーム",
+        "ko": "Pet EN - 애완동물 밈",
+        "pt": "Pet PT - Pet Meme",
+        "ru": "Домашнее животное RU - Pet Meme",
+        "vi": "Thú Cưng EN - Pet Meme",
+        "zh": "宠物 CN - 宠物模因"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -472,6 +940,18 @@
     {
       "id": "pet-meme-en",
       "name": "Pet Meme - EN",
+      "names": {
+        "de": "Pet Meme - DE",
+        "en": "Pet Meme - EN",
+        "es": "Meme de mascota - ES",
+        "fr": "Pet Meme - FR",
+        "ja": "ペットミーム - JP",
+        "ko": "애완동물 밈 - KO",
+        "pt": "Pet Meme - PT",
+        "ru": "Мем о домашних животных - RU",
+        "vi": "Meme thú cưng - VN",
+        "zh": "宠物模因 - CN"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -484,6 +964,18 @@
     {
       "id": "pet-meme-en-cute-inloce-pussy",
       "name": "Pet Meme EN Cute Inloce Pussy",
+      "names": {
+        "de": "Süßes Katzenmeme",
+        "en": "Pet Meme EN Cute Inloce Pussy",
+        "es": "Meme de gatito adorable",
+        "fr": "Mème de chaton mignon",
+        "ja": "かわいい子猫ミーム",
+        "ko": "귀여운 고양이 밈",
+        "pt": "Meme de gatinho fofo",
+        "ru": "Мем с милым котёнком",
+        "vi": "Meme mèo dễ thương",
+        "zh": "可爱小猫表情包"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -496,6 +988,18 @@
     {
       "id": "pet-meme-en-white-cat-shocked-surprised",
       "name": "Pet Meme EN white cat shocked surprised",
+      "names": {
+        "de": "Pet Meme DE weiße Katze schockiert überrascht",
+        "en": "Pet Meme EN white cat shocked surprised",
+        "es": "Pet Meme ES gato blanco sorprendido sorprendido",
+        "fr": "Pet Meme FR chat blanc choqué surpris",
+        "ja": "Pet Meme JP ショックを受ける白猫",
+        "ko": "Pet Meme EN 흰 고양이 충격 놀라",
+        "pt": "Pet Meme PT gato branco chocado surpreso",
+        "ru": "Pet Meme RU белый кот в шоке и удивлении",
+        "vi": "Pet Meme EN mèo trắng sốc và ngạc nhiên",
+        "zh": "Pet Meme CN 白猫震惊惊讶"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -508,6 +1012,18 @@
     {
       "id": "pets-en-pet-meme",
       "name": "Pets EN - Pet Meme",
+      "names": {
+        "de": "Haustiere DE - Pet Meme",
+        "en": "Pets EN - Pet Meme",
+        "es": "Mascotas ES - Pet Meme",
+        "fr": "Animaux FR - Pet Meme",
+        "ja": "ペット JP - ペット ミーム",
+        "ko": "애완동물 EN - 애완동물 밈",
+        "pt": "Pets PT - Pet Meme",
+        "ru": "Домашние животные RU - Pet Meme",
+        "vi": "Thú Cưng VN - Pet Meme",
+        "zh": "宠物 CN - 宠物模因"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -520,6 +1036,18 @@
     {
       "id": "pets-en-pet-meme-0094773",
       "name": "Pets EN - Pet Meme",
+      "names": {
+        "de": "Haustiere DE - Pet Meme",
+        "en": "Pets EN - Pet Meme",
+        "es": "Mascotas ES - Pet Meme",
+        "fr": "Animaux FR - Pet Meme",
+        "ja": "ペット JP - ペット ミーム",
+        "ko": "애완동물 EN - 애완동물 밈",
+        "pt": "Pets PT - Pet Meme",
+        "ru": "Домашние животные RU - Pet Meme",
+        "vi": "Thú Cưng VN - Pet Meme",
+        "zh": "宠物 CN - 宠物模因"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -532,6 +1060,18 @@
     {
       "id": "pets-en-pet-meme-0460936",
       "name": "Pets EN - Pet Meme",
+      "names": {
+        "de": "Haustiere DE - Pet Meme",
+        "en": "Pets EN - Pet Meme",
+        "es": "Mascotas ES - Pet Meme",
+        "fr": "Animaux FR - Pet Meme",
+        "ja": "ペット JP - ペット ミーム",
+        "ko": "애완동물 EN - 애완동물 밈",
+        "pt": "Pets PT - Pet Meme",
+        "ru": "Домашние животные RU - Pet Meme",
+        "vi": "Thú Cưng VN - Pet Meme",
+        "zh": "宠物 CN - 宠物模因"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -544,6 +1084,18 @@
     {
       "id": "pets-en-pet-meme-2292485",
       "name": "Pets EN - Pet Meme",
+      "names": {
+        "de": "Haustiere DE - Pet Meme",
+        "en": "Pets EN - Pet Meme",
+        "es": "Mascotas ES - Pet Meme",
+        "fr": "Animaux FR - Pet Meme",
+        "ja": "ペット JP - ペット ミーム",
+        "ko": "애완동물 EN - 애완동물 밈",
+        "pt": "Pets PT - Pet Meme",
+        "ru": "Домашние животные RU - Pet Meme",
+        "vi": "Thú Cưng VN - Pet Meme",
+        "zh": "宠物 CN - 宠物模因"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -556,6 +1108,18 @@
     {
       "id": "pixel-en-pet-blur",
       "name": "Pixel EN - Pet Blur",
+      "names": {
+        "de": "Pixel DE – Haustierunschärfe",
+        "en": "Pixel EN - Pet Blur",
+        "es": "Pixel ES - Desenfoque de mascotas",
+        "fr": "Pixel FR – Flou animalier",
+        "ja": "Pixel EN - ペットブラー",
+        "ko": "Pixel EN - 애완동물 블러",
+        "pt": "Pixel PT - Desfoque de animal de estimação",
+        "ru": "Pixel RU – Размытие домашних животных",
+        "vi": "Pixel EN - Làm mờ thú cưng",
+        "zh": "Pixel EN - 宠物模糊"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -568,6 +1132,18 @@
     {
       "id": "plumeria-flower-sticker",
       "name": "Plumeria Flower Sticker",
+      "names": {
+        "de": "Plumeria-Blumenaufkleber",
+        "en": "Plumeria Flower Sticker",
+        "es": "Flor de plumeria Pegatina",
+        "fr": "Autocollant de fleur de Plumeria",
+        "ja": "プルメリアの花のステッカー",
+        "ko": "플루메리아 꽃 스티커",
+        "pt": "Autocolante Flor Plumeria",
+        "ru": "Наклейка с цветком плюмерии",
+        "vi": "Nhãn dán hoa Plumeria",
+        "zh": "鸡蛋花贴纸"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -580,6 +1156,18 @@
     {
       "id": "qingrenjie-hudan",
       "name": "qingrenjie-hudan",
+      "names": {
+        "de": "Qingrenjie-hudan",
+        "en": "qingrenjie-hudan",
+        "es": "Qingrenjie-hudan",
+        "fr": "Qingrenjie-hudan",
+        "ja": "チンレンジェ・フダン",
+        "ko": "칭렌지에후단",
+        "pt": "Qingrenjie-hudan",
+        "ru": "Цинжэньцзе-Худань",
+        "vi": "Qingrenjie-hudan",
+        "zh": "情人街虎胆"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -592,6 +1180,18 @@
     {
       "id": "retro-en-money",
       "name": "Retro EN Money",
+      "names": {
+        "de": "Retro EN Geld",
+        "en": "Retro EN Money",
+        "es": "Retro ES Dinero",
+        "fr": "Rétro FR Argent",
+        "ja": "レトロなENマネー",
+        "ko": "레트로 EN 돈",
+        "pt": "Dinheiro retrô EN",
+        "ru": "Ретро EN Деньги",
+        "vi": "Tiền EN cổ điển",
+        "zh": "复古 EN 钱"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -604,6 +1204,18 @@
     {
       "id": "ribbon-bow-en-pink-ribbon",
       "name": "Ribbon Bow EN Pink Ribbon",
+      "names": {
+        "de": "Ribbon Bow EN Pink Ribbon",
+        "en": "Ribbon Bow EN Pink Ribbon",
+        "es": "Ribbon Bow ES Cinta Rosa",
+        "fr": "Noeud De Ruban FR Ruban Rose",
+        "ja": "リボンボウEN ピンクリボン",
+        "ko": "리본보우 EN 핑크리본",
+        "pt": "Laço de Fita PT Fita Rosa",
+        "ru": "Лента Лук RU Розовая лента",
+        "vi": "Nơ Ruy Băng EN Ruy Băng Màu Hồng",
+        "zh": "丝带蝴蝶结 EN 粉红丝带"
+      },
       "version": 2,
       "score": 8600,
       "status": "active",
@@ -616,6 +1228,18 @@
     {
       "id": "ribbon-bow-stickers-en-simple",
       "name": "Ribbon Bow Stickers EN Simple",
+      "names": {
+        "de": "Band-Bogen-Aufkleber DE Einfach",
+        "en": "Ribbon Bow Stickers EN Simple",
+        "es": "Pegatinas Lazo Cinta ES Simple",
+        "fr": "Autocollants Noeud De Ruban FR Simple",
+        "ja": "リボンリボンステッカー JP シンプル",
+        "ko": "리본 활 스티커 EN Simple",
+        "pt": "Adesivos Laço de Fita PT Simples",
+        "ru": "Наклейки с лентами и бантиками RU Simple",
+        "vi": "Nhãn dán nơ ruy băng EN Đơn giản",
+        "zh": "丝带蝴蝶结贴纸 CN 简单"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -628,6 +1252,18 @@
     {
       "id": "sakura-blossom",
       "name": "Sakura Blossom",
+      "names": {
+        "de": "Sakura-Blüte",
+        "en": "Sakura Blossom",
+        "es": "Flor de sakura",
+        "fr": "Fleur de Sakura",
+        "ja": "桜の花",
+        "ko": "사쿠라 블로섬",
+        "pt": "Flor de Sakura",
+        "ru": "Сакура Цветение",
+        "vi": "Hoa anh đào",
+        "zh": "樱花盛开"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -640,6 +1276,18 @@
     {
       "id": "shock-orange-cat-meme",
       "name": "shock orange cat meme",
+      "names": {
+        "de": "Schockoranges Katzenmem",
+        "en": "shock orange cat meme",
+        "es": "Shock gato naranja meme",
+        "fr": "Meme chat orange choc",
+        "ja": "ショックオレンジ猫のミーム",
+        "ko": "충격 오렌지 고양이 밈",
+        "pt": "Meme de gato laranja choque",
+        "ru": "Шок оранжевый кот мем",
+        "vi": "Meme mèo màu cam gây sốc",
+        "zh": "震惊橙猫表情包"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -652,6 +1300,18 @@
     {
       "id": "sigma-emoji-en-sticker-icon",
       "name": "Sigma Emoji EN Sticker Icon",
+      "names": {
+        "de": "Sigma Emoji EN Aufkleber-Symbol",
+        "en": "Sigma Emoji EN Sticker Icon",
+        "es": "Icono de pegatina Sigma Emoji ES",
+        "fr": "Sigma Emoji FR Autocollant Icône",
+        "ja": "シグマ絵文字ENステッカーアイコン",
+        "ko": "시그마 이모티콘 EN 스티커 아이콘",
+        "pt": "Ícone de adesivo Sigma Emoji PT",
+        "ru": "Значок стикера Sigma Emoji EN",
+        "vi": "Biểu tượng nhãn dán Sigma Emoji EN",
+        "zh": "西格玛表情符号 EN 贴纸图标"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -664,6 +1324,18 @@
     {
       "id": "socialmedia-3d-subscribe-follow-like-cta",
       "name": "socialmedia 3d subscribe follow like cta",
+      "names": {
+        "de": "3D-Abonnieren, Folgen und Liken",
+        "en": "socialmedia 3d subscribe follow like cta",
+        "es": "Suscribirse, seguir y dar me gusta 3D",
+        "fr": "S'abonner, suivre et aimer en 3D",
+        "ja": "3D 登録・フォロー・いいね",
+        "ko": "3D 구독·팔로우·좋아요",
+        "pt": "Inscrever-se, seguir e curtir em 3D",
+        "ru": "3D подписка, отслеживание и лайк",
+        "vi": "Đăng ký, theo dõi, thích 3D",
+        "zh": "3D 订阅、关注、点赞"
+      },
       "version": 2,
       "score": 9200,
       "status": "active",
@@ -676,6 +1348,18 @@
     {
       "id": "star-en-white-blurry-aesthetic",
       "name": "Star EN White Blurry Aesthetic",
+      "names": {
+        "de": "Star DE Weiße, verschwommene Ästhetik",
+        "en": "Star EN White Blurry Aesthetic",
+        "es": "Estrella ES Blanco Borroso Estética",
+        "fr": "Star FR Blanc Flou Esthétique",
+        "ja": "スターEN 白ぼかし美学",
+        "ko": "스타 EN 화이트 블러리 미학",
+        "pt": "Estética Star EN Branca Desfocada",
+        "ru": "Star EN White Blurry Эстетика",
+        "vi": "Star EN Trắng Mờ Thẩm Mỹ",
+        "zh": "明星 EN 白色模糊美学"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -688,6 +1372,18 @@
     {
       "id": "star-polkadot-dots",
       "name": "Star Polkadot Dots",
+      "names": {
+        "de": "Stern-Polkadot-Punkte",
+        "en": "Star Polkadot Dots",
+        "es": "Lunares Estrellas",
+        "fr": "Étoiles à pois",
+        "ja": "スターポルカドットドット",
+        "ko": "별 물방울 무늬",
+        "pt": "Estrelas de bolinhas",
+        "ru": "Звездный горошек",
+        "vi": "Ngôi Sao Chấm Bi",
+        "zh": "星星圆点"
+      },
       "version": 2,
       "score": 7600,
       "status": "active",
@@ -700,6 +1396,18 @@
     {
       "id": "sticker-7233666055439158534",
       "name": "Sticker 7233666055439158534",
+      "names": {
+        "de": "Aufkleber 7233666055439158534",
+        "en": "Sticker 7233666055439158534",
+        "es": "Pegatina 7233666055439158534",
+        "fr": "Autocollant 7233666055439158534",
+        "ja": "ステッカー 7233666055439158534",
+        "ko": "스티커 7233666055439158534",
+        "pt": "Adesivo 7233666055439158534",
+        "ru": "Наклейка 7233666055439158534",
+        "vi": "Nhãn dán 7233666055439158534",
+        "zh": "贴纸7233666055439158534"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -712,6 +1420,18 @@
     {
       "id": "sticker-7233684615003720965",
       "name": "Sticker 7233684615003720965",
+      "names": {
+        "de": "Aufkleber 7233684615003720965",
+        "en": "Sticker 7233684615003720965",
+        "es": "Pegatina 7233684615003720965",
+        "fr": "Autocollant 7233684615003720965",
+        "ja": "ステッカー 7233684615003720965",
+        "ko": "스티커 7233684615003720965",
+        "pt": "Adesivo 7233684615003720965",
+        "ru": "Наклейка 7233684615003720965",
+        "vi": "Nhãn dán 7233684615003720965",
+        "zh": "贴纸7233684615003720965"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -724,6 +1444,18 @@
     {
       "id": "sticker-7233684620229807366",
       "name": "Sticker 7233684620229807366",
+      "names": {
+        "de": "Aufkleber 7233684620229807366",
+        "en": "Sticker 7233684620229807366",
+        "es": "Pegatina 7233684620229807366",
+        "fr": "Autocollant 7233684620229807366",
+        "ja": "ステッカー 7233684620229807366",
+        "ko": "스티커 7233684620229807366",
+        "pt": "Adesivo 7233684620229807366",
+        "ru": "Наклейка 7233684620229807366",
+        "vi": "Nhãn dán 7233684620229807366",
+        "zh": "贴纸7233684620229807366"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -736,6 +1468,18 @@
     {
       "id": "sticker-7233684624705129734",
       "name": "Sticker 7233684624705129734",
+      "names": {
+        "de": "Aufkleber 7233684624705129734",
+        "en": "Sticker 7233684624705129734",
+        "es": "Pegatina 7233684624705129734",
+        "fr": "Autocollant 7233684624705129734",
+        "ja": "ステッカー 7233684624705129734",
+        "ko": "스티커 7233684624705129734",
+        "pt": "Adesivo 7233684624705129734",
+        "ru": "Наклейка 7233684624705129734",
+        "vi": "Nhãn dán 7233684624705129734",
+        "zh": "贴纸7233684624705129734"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -748,6 +1492,18 @@
     {
       "id": "sticker-7233769175058042118",
       "name": "Sticker 7233769175058042118",
+      "names": {
+        "de": "Aufkleber 7233769175058042118",
+        "en": "Sticker 7233769175058042118",
+        "es": "Pegatina 7233769175058042118",
+        "fr": "Autocollant 7233769175058042118",
+        "ja": "ステッカー 7233769175058042118",
+        "ko": "스티커 7233769175058042118",
+        "pt": "Adesivo 7233769175058042118",
+        "ru": "Наклейка 7233769175058042118",
+        "vi": "Nhãn dán 7233769175058042118",
+        "zh": "贴纸7233769175058042118"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -760,6 +1516,18 @@
     {
       "id": "sticker-7233769820687191301",
       "name": "Sticker 7233769820687191301",
+      "names": {
+        "de": "Aufkleber 7233769820687191301",
+        "en": "Sticker 7233769820687191301",
+        "es": "Pegatina 7233769820687191301",
+        "fr": "Autocollant 7233769820687191301",
+        "ja": "ステッカー 7233769820687191301",
+        "ko": "스티커 7233769820687191301",
+        "pt": "Adesivo 7233769820687191301",
+        "ru": "Наклейка 7233769820687191301",
+        "vi": "Nhãn dán 7233769820687191301",
+        "zh": "贴纸7233769820687191301"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -772,6 +1540,18 @@
     {
       "id": "sticker-7233770811994279174",
       "name": "Sticker 7233770811994279174",
+      "names": {
+        "de": "Aufkleber 7233770811994279174",
+        "en": "Sticker 7233770811994279174",
+        "es": "Pegatina 7233770811994279174",
+        "fr": "Autocollant 7233770811994279174",
+        "ja": "ステッカー 7233770811994279174",
+        "ko": "스티커 7233770811994279174",
+        "pt": "Adesivo 7233770811994279174",
+        "ru": "Наклейка 7233770811994279174",
+        "vi": "Nhãn dán 7233770811994279174",
+        "zh": "贴纸7233770811994279174"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -784,6 +1564,18 @@
     {
       "id": "sticker-7233770882706033925",
       "name": "Sticker 7233770882706033925",
+      "names": {
+        "de": "Aufkleber 7233770882706033925",
+        "en": "Sticker 7233770882706033925",
+        "es": "Pegatina 7233770882706033925",
+        "fr": "Autocollant 7233770882706033925",
+        "ja": "ステッカー 7233770882706033925",
+        "ko": "스티커 7233770882706033925",
+        "pt": "Adesivo 7233770882706033925",
+        "ru": "Наклейка 7233770882706033925",
+        "vi": "Nhãn dán 7233770882706033925",
+        "zh": "贴纸7233770882706033925"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -796,6 +1588,18 @@
     {
       "id": "sticker-7233771076956769541",
       "name": "Sticker 7233771076956769541",
+      "names": {
+        "de": "Aufkleber 7233771076956769541",
+        "en": "Sticker 7233771076956769541",
+        "es": "Pegatina 7233771076956769541",
+        "fr": "Autocollant 7233771076956769541",
+        "ja": "ステッカー 7233771076956769541",
+        "ko": "스티커 7233771076956769541",
+        "pt": "Adesivo 7233771076956769541",
+        "ru": "Наклейка 7233771076956769541",
+        "vi": "Nhãn dán 7233771076956769541",
+        "zh": "贴纸7233771076956769541"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -808,6 +1612,18 @@
     {
       "id": "sticker-7322862667658710278",
       "name": "Sticker 7322862667658710278",
+      "names": {
+        "de": "Aufkleber 7322862667658710278",
+        "en": "Sticker 7322862667658710278",
+        "es": "Pegatina 7322862667658710278",
+        "fr": "Autocollant 7322862667658710278",
+        "ja": "ステッカー 7322862667658710278",
+        "ko": "스티커 7322862667658710278",
+        "pt": "Adesivo 7322862667658710278",
+        "ru": "Наклейка 7322862667658710278",
+        "vi": "Nhãn dán 7322862667658710278",
+        "zh": "贴纸7322862667658710278"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -820,6 +1636,18 @@
     {
       "id": "sticker-7498237973062798653",
       "name": "Sticker 7498237973062798653",
+      "names": {
+        "de": "Aufkleber 7498237973062798653",
+        "en": "Sticker 7498237973062798653",
+        "es": "Pegatina 7498237973062798653",
+        "fr": "Autocollant 7498237973062798653",
+        "ja": "ステッカー 7498237973062798653",
+        "ko": "스티커 7498237973062798653",
+        "pt": "Adesivo 7498237973062798653",
+        "ru": "Наклейка 7498237973062798653",
+        "vi": "Nhãn dán 7498237973062798653",
+        "zh": "贴纸7498237973062798653"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -832,6 +1660,18 @@
     {
       "id": "sticker-7513601084653423933",
       "name": "Sticker 7513601084653423933",
+      "names": {
+        "de": "Aufkleber 7513601084653423933",
+        "en": "Sticker 7513601084653423933",
+        "es": "Pegatina 7513601084653423933",
+        "fr": "Autocollant 7513601084653423933",
+        "ja": "ステッカー 7513601084653423933",
+        "ko": "스티커 7513601084653423933",
+        "pt": "Adesivo 7513601084653423933",
+        "ru": "Наклейка 7513601084653423933",
+        "vi": "Nhãn dán 7513601084653423933",
+        "zh": "贴纸7513601084653423933"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -844,6 +1684,18 @@
     {
       "id": "sticker-7526043191385050421",
       "name": "Sticker 7526043191385050421",
+      "names": {
+        "de": "Aufkleber 7526043191385050421",
+        "en": "Sticker 7526043191385050421",
+        "es": "Pegatina 7526043191385050421",
+        "fr": "Autocollant 7526043191385050421",
+        "ja": "ステッカー 7526043191385050421",
+        "ko": "스티커 7526043191385050421",
+        "pt": "Adesivo 7526043191385050421",
+        "ru": "Наклейка 7526043191385050421",
+        "vi": "Nhãn dán 7526043191385050421",
+        "zh": "贴纸7526043191385050421"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -856,6 +1708,18 @@
     {
       "id": "sticker-7529752453542071613",
       "name": "Sticker 7529752453542071613",
+      "names": {
+        "de": "Aufkleber 7529752453542071613",
+        "en": "Sticker 7529752453542071613",
+        "es": "Pegatina 7529752453542071613",
+        "fr": "Autocollant 7529752453542071613",
+        "ja": "ステッカー 7529752453542071613",
+        "ko": "스티커 7529752453542071613",
+        "pt": "Adesivo 7529752453542071613",
+        "ru": "Наклейка 7529752453542071613",
+        "vi": "Nhãn dán 7529752453542071613",
+        "zh": "贴纸7529752453542071613"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -868,6 +1732,18 @@
     {
       "id": "sticker-7530007103302421813",
       "name": "Sticker 7530007103302421813",
+      "names": {
+        "de": "Aufkleber 7530007103302421813",
+        "en": "Sticker 7530007103302421813",
+        "es": "Pegatina 7530007103302421813",
+        "fr": "Autocollant 7530007103302421813",
+        "ja": "ステッカー 7530007103302421813",
+        "ko": "스티커 7530007103302421813",
+        "pt": "Adesivo 7530007103302421813",
+        "ru": "Наклейка 7530007103302421813",
+        "vi": "Nhãn dán 7530007103302421813",
+        "zh": "贴纸7530007103302421813"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -880,6 +1756,18 @@
     {
       "id": "sticker-7531373788542405941",
       "name": "Sticker 7531373788542405941",
+      "names": {
+        "de": "Aufkleber 7531373788542405941",
+        "en": "Sticker 7531373788542405941",
+        "es": "Pegatina 7531373788542405941",
+        "fr": "Autocollant 7531373788542405941",
+        "ja": "ステッカー 7531373788542405941",
+        "ko": "스티커 7531373788542405941",
+        "pt": "Adesivo 7531373788542405941",
+        "ru": "Наклейка 7531373788542405941",
+        "vi": "Nhãn dán 7531373788542405941",
+        "zh": "贴纸7531373788542405941"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -892,6 +1780,18 @@
     {
       "id": "sticker-7532899407260290357",
       "name": "Sticker 7532899407260290357",
+      "names": {
+        "de": "Aufkleber 7532899407260290357",
+        "en": "Sticker 7532899407260290357",
+        "es": "Pegatina 7532899407260290357",
+        "fr": "Autocollant 7532899407260290357",
+        "ja": "ステッカー 7532899407260290357",
+        "ko": "스티커 7532899407260290357",
+        "pt": "Adesivo 7532899407260290357",
+        "ru": "Наклейка 7532899407260290357",
+        "vi": "Nhãn dán 7532899407260290357",
+        "zh": "贴纸7532899407260290357"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -904,6 +1804,18 @@
     {
       "id": "sticker-7533192122304843069",
       "name": "Sticker 7533192122304843069",
+      "names": {
+        "de": "Aufkleber 7533192122304843069",
+        "en": "Sticker 7533192122304843069",
+        "es": "Pegatina 7533192122304843069",
+        "fr": "Autocollant 7533192122304843069",
+        "ja": "ステッカー 7533192122304843069",
+        "ko": "스티커 7533192122304843069",
+        "pt": "Adesivo 7533192122304843069",
+        "ru": "Наклейка 7533192122304843069",
+        "vi": "Nhãn dán 7533192122304843069",
+        "zh": "贴纸7533192122304843069"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -916,6 +1828,18 @@
     {
       "id": "sticker-7563553012770163973",
       "name": "Sticker 7563553012770163973",
+      "names": {
+        "de": "Aufkleber 7563553012770163973",
+        "en": "Sticker 7563553012770163973",
+        "es": "Pegatina 7563553012770163973",
+        "fr": "Autocollant 7563553012770163973",
+        "ja": "ステッカー 7563553012770163973",
+        "ko": "스티커 7563553012770163973",
+        "pt": "Adesivo 7563553012770163973",
+        "ru": "Наклейка 7563553012770163973",
+        "vi": "Nhãn dán 7563553012770163973",
+        "zh": "贴纸7563553012770163973"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -928,6 +1852,18 @@
     {
       "id": "sticker-7572596776948108549",
       "name": "Sticker 7572596776948108549",
+      "names": {
+        "de": "Aufkleber 7572596776948108549",
+        "en": "Sticker 7572596776948108549",
+        "es": "Pegatina 7572596776948108549",
+        "fr": "Autocollant 7572596776948108549",
+        "ja": "ステッカー 7572596776948108549",
+        "ko": "스티커 7572596776948108549",
+        "pt": "Adesivo 7572596776948108549",
+        "ru": "Наклейка 7572596776948108549",
+        "vi": "Nhãn dán 7572596776948108549",
+        "zh": "贴纸7572596776948108549"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -940,6 +1876,18 @@
     {
       "id": "sticker-7580318930628283653",
       "name": "Sticker 7580318930628283653",
+      "names": {
+        "de": "Aufkleber 7580318930628283653",
+        "en": "Sticker 7580318930628283653",
+        "es": "Pegatina 7580318930628283653",
+        "fr": "Autocollant 7580318930628283653",
+        "ja": "ステッカー 7580318930628283653",
+        "ko": "스티커 7580318930628283653",
+        "pt": "Adesivo 7580318930628283653",
+        "ru": "Наклейка 7580318930628283653",
+        "vi": "Nhãn dán 7580318930628283653",
+        "zh": "贴纸7580318930628283653"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -952,6 +1900,18 @@
     {
       "id": "sticker-7611747608226286856",
       "name": "Sticker 7611747608226286856",
+      "names": {
+        "de": "Aufkleber 7611747608226286856",
+        "en": "Sticker 7611747608226286856",
+        "es": "Pegatina 7611747608226286856",
+        "fr": "Autocollant 7611747608226286856",
+        "ja": "ステッカー 7611747608226286856",
+        "ko": "스티커 7611747608226286856",
+        "pt": "Adesivo 7611747608226286856",
+        "ru": "Наклейка 7611747608226286856",
+        "vi": "Nhãn dán 7611747608226286856",
+        "zh": "贴纸7611747608226286856"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -964,6 +1924,18 @@
     {
       "id": "sticker-7627326793162165524",
       "name": "Sticker 7627326793162165524",
+      "names": {
+        "de": "Aufkleber 7627326793162165524",
+        "en": "Sticker 7627326793162165524",
+        "es": "Pegatina 7627326793162165524",
+        "fr": "Autocollant 7627326793162165524",
+        "ja": "ステッカー 7627326793162165524",
+        "ko": "스티커 7627326793162165524",
+        "pt": "Adesivo 7627326793162165524",
+        "ru": "Наклейка 7627326793162165524",
+        "vi": "Nhãn dán 7627326793162165524",
+        "zh": "贴纸7627326793162165524"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -976,6 +1948,18 @@
     {
       "id": "sticker-7655159699544739073",
       "name": "Sticker 7655159699544739073",
+      "names": {
+        "de": "Aufkleber 7655159699544739073",
+        "en": "Sticker 7655159699544739073",
+        "es": "Pegatina 7655159699544739073",
+        "fr": "Autocollant 7655159699544739073",
+        "ja": "ステッカー 7655159699544739073",
+        "ko": "스티커 7655159699544739073",
+        "pt": "Adesivo 7655159699544739073",
+        "ru": "Наклейка 7655159699544739073",
+        "vi": "Nhãn dán 7655159699544739073",
+        "zh": "贴纸7655159699544739073"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -988,6 +1972,18 @@
     {
       "id": "sticker-7661977567158701328",
       "name": "Sticker 7661977567158701328",
+      "names": {
+        "de": "Aufkleber 7661977567158701328",
+        "en": "Sticker 7661977567158701328",
+        "es": "Pegatina 7661977567158701328",
+        "fr": "Autocollant 7661977567158701328",
+        "ja": "ステッカー 7661977567158701328",
+        "ko": "스티커 7661977567158701328",
+        "pt": "Adesivo 7661977567158701328",
+        "ru": "Наклейка 7661977567158701328",
+        "vi": "Nhãn dán 7661977567158701328",
+        "zh": "贴纸7661977567158701328"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -1000,6 +1996,18 @@
     {
       "id": "sticker-7662966636508466433",
       "name": "Sticker 7662966636508466433",
+      "names": {
+        "de": "Aufkleber 7662966636508466433",
+        "en": "Sticker 7662966636508466433",
+        "es": "Pegatina 7662966636508466433",
+        "fr": "Autocollant 7662966636508466433",
+        "ja": "ステッカー 7662966636508466433",
+        "ko": "스티커 7662966636508466433",
+        "pt": "Adesivo 7662966636508466433",
+        "ru": "Наклейка 7662966636508466433",
+        "vi": "Nhãn dán 7662966636508466433",
+        "zh": "贴纸7662966636508466433"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1012,6 +2020,18 @@
     {
       "id": "sticker-7680773295054195988",
       "name": "Sticker 7680773295054195988",
+      "names": {
+        "de": "Aufkleber 7680773295054195988",
+        "en": "Sticker 7680773295054195988",
+        "es": "Pegatina 7680773295054195988",
+        "fr": "Autocollant 7680773295054195988",
+        "ja": "ステッカー 7680773295054195988",
+        "ko": "스티커 7680773295054195988",
+        "pt": "Adesivo 7680773295054195988",
+        "ru": "Наклейка 7680773295054195988",
+        "vi": "Nhãn dán 7680773295054195988",
+        "zh": "贴纸7680773295054195988"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1024,6 +2044,18 @@
     {
       "id": "sticker-7688574601974025489",
       "name": "Sticker 7688574601974025489",
+      "names": {
+        "de": "Aufkleber 7688574601974025489",
+        "en": "Sticker 7688574601974025489",
+        "es": "Pegatina 7688574601974025489",
+        "fr": "Autocollant 7688574601974025489",
+        "ja": "ステッカー 7688574601974025489",
+        "ko": "스티커 7688574601974025489",
+        "pt": "Adesivo 7688574601974025489",
+        "ru": "Наклейка 7688574601974025489",
+        "vi": "Nhãn dán 7688574601974025489",
+        "zh": "贴纸7688574601974025489"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -1036,6 +2068,18 @@
     {
       "id": "valentines-en-cat-shy",
       "name": "Valentines EN cat shy",
+      "names": {
+        "de": "Valentines DE katzenscheu",
+        "en": "Valentines EN cat shy",
+        "es": "Valentines ES gato tímido",
+        "fr": "Valentines FR chat timide",
+        "ja": "バレンタイン JP 猫シャイ",
+        "ko": "발렌타인 EN 고양이 수줍음",
+        "pt": "Dia dos Namorados PT gato tímido",
+        "ru": "Валентина RU кошка стесняется",
+        "vi": "Valentine EN mèo nhút nhát",
+        "zh": "情人节 CN 害羞的猫"
+      },
       "version": 2,
       "score": 0,
       "status": "active",
@@ -1048,6 +2092,18 @@
     {
       "id": "yellow-emoji-en-humor-style-sticker-icon",
       "name": "Yellow Emoji EN Humor Style Sticker Icon",
+      "names": {
+        "de": "Gelbes Emoji-EN-Humor-Stil-Aufkleber-Symbol",
+        "en": "Yellow Emoji EN Humor Style Sticker Icon",
+        "es": "Icono de etiqueta de estilo humor Emoji amarillo",
+        "fr": "Icône d'autocollant de style humour jaune Emoji FR",
+        "ja": "黄色の絵文字ENユーモアスタイルステッカーアイコン",
+        "ko": "노란색 이모티콘 EN 유머 스타일 스티커 아이콘",
+        "pt": "Ícone de adesivo de estilo de humor amarelo Emoji EN",
+        "ru": "Желтый значок Emoji EN в стиле юмора",
+        "vi": "Biểu tượng nhãn dán phong cách hài hước EN Emoji màu vàng",
+        "zh": "黄色表情符号 EN 幽默风格贴纸图标"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1060,6 +2116,18 @@
     {
       "id": "yellow-emoji-en-humor-style-sticker-icon-8354196",
       "name": "Yellow Emoji EN Humor Style Sticker Icon",
+      "names": {
+        "de": "Gelbes Emoji-EN-Humor-Stil-Aufkleber-Symbol",
+        "en": "Yellow Emoji EN Humor Style Sticker Icon",
+        "es": "Icono de etiqueta de estilo humor Emoji amarillo",
+        "fr": "Icône d'autocollant de style humour jaune Emoji FR",
+        "ja": "黄色の絵文字ENユーモアスタイルステッカーアイコン",
+        "ko": "노란색 이모티콘 EN 유머 스타일 스티커 아이콘",
+        "pt": "Ícone de adesivo de estilo de humor amarelo Emoji EN",
+        "ru": "Желтый значок Emoji EN в стиле юмора",
+        "vi": "Biểu tượng nhãn dán phong cách hài hước EN Emoji màu vàng",
+        "zh": "黄色表情符号 EN 幽默风格贴纸图标"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -1072,6 +2140,18 @@
     {
       "id": "yellow-meme-emoji-en-humor-sticker-icon",
       "name": "Yellow Meme Emoji EN Humor Sticker Icon",
+      "names": {
+        "de": "Gelbes Meme Emoji EN Humor-Aufkleber-Symbol",
+        "en": "Yellow Meme Emoji EN Humor Sticker Icon",
+        "es": "Amarillo Meme Emoji ES Humor Icono de pegatina",
+        "fr": "Icône d'autocollant d'humour jaune Meme Emoji FR",
+        "ja": "黄色のミーム絵文字ENユーモアステッカーアイコン",
+        "ko": "노란색 Meme Emoji EN 유머 스티커 아이콘",
+        "pt": "Ícone de adesivo de humor amarelo Meme Emoji EN",
+        "ru": "Желтый мем Emoji EN значок стикера юмора",
+        "vi": "Biểu tượng nhãn dán hài hước Biểu tượng cảm xúc Meme EN màu vàng",
+        "zh": "黄色 Meme 表情符号 EN 幽默贴纸图标"
+      },
       "version": 1,
       "score": 0,
       "status": "active",

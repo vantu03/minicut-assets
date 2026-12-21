@@ -45,6 +45,13 @@ Manifests intentionally omit `thumbnail`, `preview`, and `package.path` fields;
 clients resolve all three files directly by convention under `packages/<id>/`
 and use the numeric `version` field for cache invalidation.
 
+### Localized names
+
+Every catalogue entry has a `names` map keyed by MiniCut's supported locale codes
+`en`, `de`, `es`, `fr`, `ja`, `ko`, `pt`, `ru`, `vi`, and `zh`. The original
+`name` remains the fallback and a searchable alias. Use the official family name
+for font entries across locales.
+
 ### Shape names
 
 Use a short English object name in title case for the public `name` field.

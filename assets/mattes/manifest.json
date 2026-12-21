@@ -4,6 +4,18 @@
     {
       "id": "split",
       "name": "Split",
+      "names": {
+        "de": "Teilung",
+        "en": "Split",
+        "es": "División",
+        "fr": "Division",
+        "ja": "分割",
+        "ko": "분할",
+        "pt": "Divisão",
+        "ru": "Разделение",
+        "vi": "Chia đôi",
+        "zh": "分割"
+      },
       "version": 1,
       "score": 9600,
       "status": "active",
@@ -16,6 +28,18 @@
     {
       "id": "filmstrip",
       "name": "Filmstrip",
+      "names": {
+        "de": "Filmstreifen",
+        "en": "Filmstrip",
+        "es": "Tira de película",
+        "fr": "Bande de film",
+        "ja": "フィルムストリップ",
+        "ko": "필름 스트립",
+        "pt": "Tira de filme",
+        "ru": "Кинолента",
+        "vi": "Dải phim",
+        "zh": "胶片"
+      },
       "version": 1,
       "score": 9400,
       "status": "active",
@@ -28,6 +52,18 @@
     {
       "id": "circle",
       "name": "Circle",
+      "names": {
+        "de": "Kreis",
+        "en": "Circle",
+        "es": "Círculo",
+        "fr": "Cercle",
+        "ja": "円形",
+        "ko": "원형",
+        "pt": "Círculo",
+        "ru": "Круг",
+        "vi": "Hình tròn",
+        "zh": "圆形"
+      },
       "version": 1,
       "score": 9800,
       "status": "active",
@@ -40,6 +76,18 @@
     {
       "id": "rectangle",
       "name": "Rectangle",
+      "names": {
+        "de": "Rechteck",
+        "en": "Rectangle",
+        "es": "Rectángulo",
+        "fr": "Rectangle",
+        "ja": "長方形",
+        "ko": "직사각형",
+        "pt": "Retângulo",
+        "ru": "Прямоугольник",
+        "vi": "Hình chữ nhật",
+        "zh": "矩形"
+      },
       "version": 1,
       "score": 10000,
       "status": "active",
@@ -52,6 +100,18 @@
     {
       "id": "heart",
       "name": "Heart",
+      "names": {
+        "de": "Herz",
+        "en": "Heart",
+        "es": "Corazón",
+        "fr": "Cœur",
+        "ja": "ハート",
+        "ko": "하트",
+        "pt": "Coração",
+        "ru": "Сердце",
+        "vi": "Trái tim",
+        "zh": "心形"
+      },
       "version": 1,
       "score": 9200,
       "status": "active",
@@ -64,6 +124,18 @@
     {
       "id": "star",
       "name": "Star",
+      "names": {
+        "de": "Stern",
+        "en": "Star",
+        "es": "Estrella",
+        "fr": "Étoile",
+        "ja": "星形",
+        "ko": "별",
+        "pt": "Estrela",
+        "ru": "Звезда",
+        "vi": "Ngôi sao",
+        "zh": "星形"
+      },
       "version": 1,
       "score": 9000,
       "status": "active",
@@ -76,6 +148,18 @@
     {
       "id": "split-vertical",
       "name": "Split Vertical",
+      "names": {
+        "de": "Vertikale Teilung",
+        "en": "Split Vertical",
+        "es": "División vertical",
+        "fr": "Division verticale",
+        "ja": "縦分割",
+        "ko": "세로 분할",
+        "pt": "Divisão vertical",
+        "ru": "Вертикальное разделение",
+        "vi": "Chia dọc",
+        "zh": "垂直分割"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -88,6 +172,18 @@
     {
       "id": "letterbox-wide",
       "name": "Letterbox",
+      "names": {
+        "de": "Kinobalken",
+        "en": "Letterbox",
+        "es": "Barras horizontales",
+        "fr": "Bandes horizontales",
+        "ja": "レターボックス",
+        "ko": "레터박스",
+        "pt": "Barras horizontais",
+        "ru": "Леттербокс",
+        "vi": "Viền đen trên dưới",
+        "zh": "上下黑边"
+      },
       "version": 1,
       "score": 8800,
       "status": "active",
@@ -100,6 +196,18 @@
     {
       "id": "split-diagonal",
       "name": "Split Diagonal",
+      "names": {
+        "de": "Diagonale Teilung",
+        "en": "Split Diagonal",
+        "es": "División diagonal",
+        "fr": "Division diagonale",
+        "ja": "斜め分割",
+        "ko": "대각선 분할",
+        "pt": "Divisão diagonal",
+        "ru": "Диагональное разделение",
+        "vi": "Chia chéo",
+        "zh": "对角线分割"
+      },
       "version": 1,
       "score": 7200,
       "status": "active",
@@ -112,6 +220,18 @@
     {
       "id": "strip-vertical",
       "name": "Vertical Strip",
+      "names": {
+        "de": "Vertikaler Streifen",
+        "en": "Vertical Strip",
+        "es": "Franja vertical",
+        "fr": "Bande verticale",
+        "ja": "縦帯",
+        "ko": "세로 띠",
+        "pt": "Faixa vertical",
+        "ru": "Вертикальная полоса",
+        "vi": "Dải dọc",
+        "zh": "竖条"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -124,6 +244,18 @@
     {
       "id": "square",
       "name": "Square",
+      "names": {
+        "de": "Quadrat",
+        "en": "Square",
+        "es": "Cuadrado",
+        "fr": "Carré",
+        "ja": "正方形",
+        "ko": "정사각형",
+        "pt": "Quadrado",
+        "ru": "Квадрат",
+        "vi": "Hình vuông",
+        "zh": "正方形"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -136,6 +268,18 @@
     {
       "id": "portrait-frame",
       "name": "Portrait",
+      "names": {
+        "de": "Hochformatrahmen",
+        "en": "Portrait",
+        "es": "Marco vertical",
+        "fr": "Cadre vertical",
+        "ja": "縦長フレーム",
+        "ko": "세로 프레임",
+        "pt": "Moldura vertical",
+        "ru": "Вертикальная рамка",
+        "vi": "Khung dọc",
+        "zh": "竖版画框"
+      },
       "version": 1,
       "score": 8600,
       "status": "active",
@@ -148,6 +292,18 @@
     {
       "id": "landscape-frame",
       "name": "Landscape",
+      "names": {
+        "de": "Querformatrahmen",
+        "en": "Landscape",
+        "es": "Marco horizontal",
+        "fr": "Cadre horizontal",
+        "ja": "横長フレーム",
+        "ko": "가로 프레임",
+        "pt": "Moldura horizontal",
+        "ru": "Горизонтальная рамка",
+        "vi": "Khung ngang",
+        "zh": "横版画框"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -160,6 +316,18 @@
     {
       "id": "pill",
       "name": "Pill",
+      "names": {
+        "de": "Kapselform",
+        "en": "Pill",
+        "es": "Forma de cápsula",
+        "fr": "Forme de capsule",
+        "ja": "カプセル形",
+        "ko": "캡슐형",
+        "pt": "Forma de cápsula",
+        "ru": "Капсула",
+        "vi": "Hình con nhộng",
+        "zh": "胶囊形"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -172,6 +340,18 @@
     {
       "id": "arch",
       "name": "Arch",
+      "names": {
+        "de": "Bogen",
+        "en": "Arch",
+        "es": "Arco",
+        "fr": "Arche",
+        "ja": "アーチ",
+        "ko": "아치",
+        "pt": "Arco",
+        "ru": "Арка",
+        "vi": "Vòm",
+        "zh": "拱形"
+      },
       "version": 1,
       "score": 7800,
       "status": "active",
@@ -184,6 +364,18 @@
     {
       "id": "speech-bubble",
       "name": "Speech Bubble",
+      "names": {
+        "de": "Sprechblase",
+        "en": "Speech Bubble",
+        "es": "Bocadillo",
+        "fr": "Bulle de dialogue",
+        "ja": "吹き出し",
+        "ko": "말풍선",
+        "pt": "Balão de fala",
+        "ru": "Речевой пузырь",
+        "vi": "Bong bóng thoại",
+        "zh": "对话气泡"
+      },
       "version": 1,
       "score": 7400,
       "status": "active",
@@ -196,6 +388,18 @@
     {
       "id": "cloud",
       "name": "Cloud",
+      "names": {
+        "de": "Wolke",
+        "en": "Cloud",
+        "es": "Nube",
+        "fr": "Nuage",
+        "ja": "雲",
+        "ko": "구름",
+        "pt": "Nuvem",
+        "ru": "Облако",
+        "vi": "Đám mây",
+        "zh": "云朵"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -208,6 +412,18 @@
     {
       "id": "frame-rect",
       "name": "Frame",
+      "names": {
+        "de": "Rechteckiger Rahmen",
+        "en": "Frame",
+        "es": "Marco rectangular",
+        "fr": "Cadre rectangulaire",
+        "ja": "長方形フレーム",
+        "ko": "직사각형 프레임",
+        "pt": "Moldura retangular",
+        "ru": "Прямоугольная рамка",
+        "vi": "Khung chữ nhật",
+        "zh": "矩形画框"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -220,6 +436,18 @@
     {
       "id": "quad-grid",
       "name": "Quad Grid",
+      "names": {
+        "de": "Viererraster",
+        "en": "Quad Grid",
+        "es": "Cuadrícula de 4 celdas",
+        "fr": "Grille à 4 cases",
+        "ja": "4分割グリッド",
+        "ko": "4칸 격자",
+        "pt": "Grade de 4 células",
+        "ru": "Сетка из 4 ячеек",
+        "vi": "Lưới bốn ô",
+        "zh": "四宫格"
+      },
       "version": 1,
       "score": 8400,
       "status": "active",
@@ -232,6 +460,18 @@
     {
       "id": "torn-paper",
       "name": "Torn Paper",
+      "names": {
+        "de": "Gerissenes Papier",
+        "en": "Torn Paper",
+        "es": "Papel rasgado",
+        "fr": "Papier déchiré",
+        "ja": "破れた紙",
+        "ko": "찢어진 종이",
+        "pt": "Papel rasgado",
+        "ru": "Рваная бумага",
+        "vi": "Giấy rách",
+        "zh": "撕纸"
+      },
       "version": 1,
       "score": 8200,
       "status": "active",
@@ -244,6 +484,18 @@
     {
       "id": "triangle",
       "name": "Triangle",
+      "names": {
+        "de": "Dreieck",
+        "en": "Triangle",
+        "es": "Triángulo",
+        "fr": "Triangle",
+        "ja": "三角形",
+        "ko": "삼각형",
+        "pt": "Triângulo",
+        "ru": "Треугольник",
+        "vi": "Tam giác",
+        "zh": "三角形"
+      },
       "version": 1,
       "score": 8000,
       "status": "active",
@@ -256,6 +508,18 @@
     {
       "id": "diamond",
       "name": "Diamond",
+      "names": {
+        "de": "Raute",
+        "en": "Diamond",
+        "es": "Rombo",
+        "fr": "Losange",
+        "ja": "ひし形",
+        "ko": "마름모",
+        "pt": "Losango",
+        "ru": "Ромб",
+        "vi": "Hình thoi",
+        "zh": "菱形"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -268,6 +532,18 @@
     {
       "id": "pentagon",
       "name": "Pentagon",
+      "names": {
+        "de": "Fünfeck",
+        "en": "Pentagon",
+        "es": "Pentágono",
+        "fr": "Pentagone",
+        "ja": "五角形",
+        "ko": "오각형",
+        "pt": "Pentágono",
+        "ru": "Пятиугольник",
+        "vi": "Ngũ giác",
+        "zh": "五边形"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -280,6 +556,18 @@
     {
       "id": "hexagon",
       "name": "Hexagon",
+      "names": {
+        "de": "Sechseck",
+        "en": "Hexagon",
+        "es": "Hexágono",
+        "fr": "Hexagone",
+        "ja": "六角形",
+        "ko": "육각형",
+        "pt": "Hexágono",
+        "ru": "Шестиугольник",
+        "vi": "Lục giác",
+        "zh": "六边形"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -292,6 +580,18 @@
     {
       "id": "octagon",
       "name": "Octagon",
+      "names": {
+        "de": "Achteck",
+        "en": "Octagon",
+        "es": "Octágono",
+        "fr": "Octogone",
+        "ja": "八角形",
+        "ko": "팔각형",
+        "pt": "Octógono",
+        "ru": "Восьмиугольник",
+        "vi": "Bát giác",
+        "zh": "八边形"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -304,6 +604,18 @@
     {
       "id": "star-4",
       "name": "4-Point Star",
+      "names": {
+        "de": "Vierzackiger Stern",
+        "en": "4-Point Star",
+        "es": "Estrella de 4 puntas",
+        "fr": "Étoile à 4 branches",
+        "ja": "四芒星",
+        "ko": "네 꼭짓점 별",
+        "pt": "Estrela de 4 pontas",
+        "ru": "Четырёхлучевая звезда",
+        "vi": "Sao bốn cánh",
+        "zh": "四角星"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -316,6 +628,18 @@
     {
       "id": "star-8",
       "name": "8-Point Star",
+      "names": {
+        "de": "Achtzackiger Stern",
+        "en": "8-Point Star",
+        "es": "Estrella de 8 puntas",
+        "fr": "Étoile à 8 branches",
+        "ja": "八芒星",
+        "ko": "여덟 꼭짓점 별",
+        "pt": "Estrela de 8 pontas",
+        "ru": "Восьмилучевая звезда",
+        "vi": "Sao tám cánh",
+        "zh": "八角星"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -328,6 +652,18 @@
     {
       "id": "ring",
       "name": "Ring",
+      "names": {
+        "de": "Ring",
+        "en": "Ring",
+        "es": "Anillo",
+        "fr": "Anneau",
+        "ja": "円環",
+        "ko": "원형 고리",
+        "pt": "Anel",
+        "ru": "Кольцо",
+        "vi": "Vòng tròn rỗng",
+        "zh": "圆环"
+      },
       "version": 1,
       "score": 7600,
       "status": "active",
@@ -340,6 +676,18 @@
     {
       "id": "crescent",
       "name": "Crescent",
+      "names": {
+        "de": "Sichelmond",
+        "en": "Crescent",
+        "es": "Luna creciente",
+        "fr": "Croissant de lune",
+        "ja": "三日月",
+        "ko": "초승달",
+        "pt": "Lua crescente",
+        "ru": "Полумесяц",
+        "vi": "Trăng lưỡi liềm",
+        "zh": "新月"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -352,6 +700,18 @@
     {
       "id": "keyhole",
       "name": "Keyhole",
+      "names": {
+        "de": "Schlüsselloch",
+        "en": "Keyhole",
+        "es": "Ojo de cerradura",
+        "fr": "Trou de serrure",
+        "ja": "鍵穴",
+        "ko": "열쇠 구멍",
+        "pt": "Buraco de fechadura",
+        "ru": "Замочная скважина",
+        "vi": "Lỗ khóa",
+        "zh": "钥匙孔"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -364,6 +724,18 @@
     {
       "id": "shield",
       "name": "Shield",
+      "names": {
+        "de": "Schild",
+        "en": "Shield",
+        "es": "Escudo",
+        "fr": "Bouclier",
+        "ja": "盾",
+        "ko": "방패",
+        "pt": "Escudo",
+        "ru": "Щит",
+        "vi": "Khiên",
+        "zh": "盾牌"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -376,6 +748,18 @@
     {
       "id": "arrow-right",
       "name": "Arrow",
+      "names": {
+        "de": "Pfeil",
+        "en": "Arrow",
+        "es": "Flecha",
+        "fr": "Flèche",
+        "ja": "矢印",
+        "ko": "화살표",
+        "pt": "Seta",
+        "ru": "Стрелка",
+        "vi": "Mũi tên",
+        "zh": "箭头"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -388,6 +772,18 @@
     {
       "id": "cross-plus",
       "name": "Cross",
+      "names": {
+        "de": "Pluszeichen",
+        "en": "Cross",
+        "es": "Signo más",
+        "fr": "Signe plus",
+        "ja": "プラス記号",
+        "ko": "더하기 기호",
+        "pt": "Sinal de mais",
+        "ru": "Знак плюс",
+        "vi": "Dấu cộng",
+        "zh": "加号"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -400,6 +796,18 @@
     {
       "id": "clover",
       "name": "Clover",
+      "names": {
+        "de": "Kleeblatt",
+        "en": "Clover",
+        "es": "Trébol",
+        "fr": "Trèfle",
+        "ja": "クローバー",
+        "ko": "클로버",
+        "pt": "Trevo",
+        "ru": "Клевер",
+        "vi": "Cỏ ba lá",
+        "zh": "三叶草"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
@@ -412,6 +820,18 @@
     {
       "id": "burst",
       "name": "Burst",
+      "names": {
+        "de": "Explosionsform",
+        "en": "Burst",
+        "es": "Forma de explosión",
+        "fr": "Forme d'explosion",
+        "ja": "爆発形",
+        "ko": "폭발 모양",
+        "pt": "Forma de explosão",
+        "ru": "Форма взрыва",
+        "vi": "Hình bùng nổ",
+        "zh": "爆炸形"
+      },
       "version": 1,
       "score": 0,
       "status": "active",
