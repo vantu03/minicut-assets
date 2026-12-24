@@ -82,7 +82,7 @@ IDs and package paths stable when editing display names.
 
 - **Effects manifest (JSON):**
   https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/effects/manifest.json
-  - Supported `type` values: `effect`, `filter`, `motion-in`, `motion-out`, `motion-combo`, `transition`, `stroke`, `blend`, `background`, `voice-changer`, `caption`.
+  - Supported `type` values: `effect`, `filter`, `motion-in`, `motion-out`, `motion-combo`, `transition`, `motion-text`, `stroke`, `blend`, `background`, `voice-changer`, `caption`.
   - Every effect entry includes a required `"scope"`: `"video"` (default — video, image, compound, project clips, filters, general effects, transitions, blends, strokes, backgrounds, voice changers), `"text"` (text clips and captions), or `"shape"` (shared for shape and sticker clips).
 - **Per-effect files (resolved by convention relative to `assets/effects/manifest.json`):**
   - Thumbnail: `https://raw.githubusercontent.com/vantu03/minicut-assets/main/assets/effects/packages/<id>/thumbnail.webp`

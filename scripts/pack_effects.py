@@ -13,11 +13,13 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import math
 import os
 import shutil
 import sys
 import zipfile
 from pathlib import Path
+from typing import NoReturn
 
 from catalogue_metadata import localized_name_fields
 from webp_media import (
@@ -60,6 +62,358 @@ STORED_EXTENSIONS = {
 }
 
 FIXED_ZIP_TIME = (2026, 1, 1, 0, 0, 0)
+
+ASSET_ALLOWED_FIELDS: dict[str, set[str]] = {
+    "image": {
+        "id",
+        "type",
+        "path",
+        "assetId",
+        "colorPolicy",
+        "alphaImport",
+        "colorImport",
+    },
+    "video": {"id", "type", "path", "assetId", "colorPolicy"},
+    "atlas": {
+        "id",
+        "type",
+        "path",
+        "assetId",
+        "colorPolicy",
+        "colorImport",
+        "atlasPages",
+        "atlasFrames",
+        "frameDuration",
+    },
+    "color-lut": {"id", "type", "path", "assetId", "table"},
+    "mesh-data": {"id", "type", "mesh"},
+    "binary-data": {"id", "type", "path", "assetId", "modelId", "binaryData"},
+    "audio": {"id", "type", "path", "assetId", "binaryData"},
+}
+VALID_PARAM_TYPES = {"scalar", "boolean", "string", "vector"}
+VALID_KEYFRAME_CLOCKS = {"clip-local", "intrinsic"}
+VALID_INTERPOLATIONS = {"hold", "linear", "bezier"}
+VALID_OUT_OF_RANGE = {"hold", "loop", "transparent"}
+VALID_COLOR_POLICIES = {"sdr", "hdr-pq"}
+VALID_ALPHA_IMPORTS = {"display", "byte-premultiply"}
+VALID_COLOR_IMPORTS = {"display", "preserve-encoded"}
+VALID_PLAYBACK_MODES = {"stretch", "once", "hold", "loop", "ping-pong"}
+
+
+def _is_finite_num(value: object) -> bool:
+    return (
+        isinstance(value, (int, float))
+        and not isinstance(value, bool)
+        and math.isfinite(value)
+    )
+
+
+def validate_effects_json(
+    effects_json_bytes: bytes,
+    effect_id: str,
+    archive_names: set[str] | None = None,
+) -> None:
+    """Validate effects.json against MC 1.2.0 EffectProgramWire closed schema."""
+
+    def fail(msg: str) -> NoReturn:
+        raise RuntimeError(f"effects.json for {effect_id}: {msg}")
+
+    def closed_dict(
+        val: object,
+        subject: str,
+        allowed: set[str],
+        required: set[str] = set(),
+    ) -> dict:
+        if not isinstance(val, dict):
+            fail(f"{subject} must be a JSON object")
+        unknown = set(val.keys()) - allowed
+        if unknown:
+            fail(f"{subject} has unsupported fields: {sorted(unknown)}")
+        missing = required - set(val.keys())
+        if missing:
+            fail(f"{subject} is missing required fields: {sorted(missing)}")
+        return val
+
+    def check_clock(val: object, subject: str) -> None:
+        row = closed_dict(val, subject, {"value", "timescale"}, {"value", "timescale"})
+        v, ts = row["value"], row["timescale"]
+        if (
+            not isinstance(v, int)
+            or isinstance(v, bool)
+            or not isinstance(ts, int)
+            or isinstance(ts, bool)
+            or ts <= 0
+        ):
+            fail(f"{subject} requires integer value and positive integer timescale")
+
+    def check_port(val: object, subject: str) -> None:
+        row = closed_dict(val, subject, {"node", "port"}, {"node"})
+        if not isinstance(row["node"], str) or not row["node"]:
+            fail(f"{subject}.node must be a non-empty string")
+        if "port" in row and not isinstance(row["port"], str):
+            fail(f"{subject}.port must be a string")
+
+    payload = json.loads(effects_json_bytes.decode("utf-8"))
+    root = closed_dict(
+        payload,
+        "Effect definition",
+        {"id", "graph", "playback", "controls"},
+        {"graph"},
+    )
+    if "id" in root and root["id"] != effect_id:
+        fail(f"id {root['id']!r} does not match package id {effect_id!r}")
+
+    graph = closed_dict(
+        root["graph"],
+        "Effect graph",
+        {"output", "nodes", "parameters", "assets", "seed"},
+        {"output"},
+    )
+    check_port(graph["output"], "graph.output")
+
+    if "seed" in graph:
+        seed = graph["seed"]
+        if isinstance(seed, str):
+            if not seed.isdigit() or int(seed) >= (1 << 64):
+                fail(f"invalid graph.seed string: {seed!r}")
+        elif (
+            not isinstance(seed, int)
+            or isinstance(seed, bool)
+            or not (0 <= seed < (1 << 64))
+        ):
+            fail(f"invalid graph.seed integer: {seed!r}")
+
+    if "parameters" in graph:
+        params = graph["parameters"]
+        if not isinstance(params, list):
+            fail("graph.parameters must be a list")
+        for idx, param in enumerate(params):
+            prow = closed_dict(
+                param,
+                f"Effect parameter[{idx}]",
+                {
+                    "id",
+                    "type",
+                    "defaultValue",
+                    "minimum",
+                    "maximum",
+                    "choices",
+                    "unit",
+                    "animatable",
+                    "step",
+                    "initialValue",
+                    "keyframes",
+                    "keyframeClock",
+                },
+                {"id", "type", "defaultValue"},
+            )
+            if not isinstance(prow["id"], str) or not prow["id"]:
+                fail(f"Effect parameter[{idx}].id must be a non-empty string")
+            if prow["type"] not in VALID_PARAM_TYPES:
+                fail(f"Effect parameter[{idx}].type unsupported: {prow['type']!r}")
+            if "keyframeClock" in prow and prow["keyframeClock"] not in VALID_KEYFRAME_CLOCKS:
+                fail(
+                    f"Effect parameter[{idx}].keyframeClock unsupported: {prow['keyframeClock']!r}"
+                )
+            if "keyframes" in prow:
+                if not isinstance(prow["keyframes"], list):
+                    fail(f"Effect parameter[{idx}].keyframes must be a list")
+                for ki, kf in enumerate(prow["keyframes"]):
+                    krow = closed_dict(
+                        kf,
+                        f"Effect parameter[{idx}].keyframes[{ki}]",
+                        {"id", "offset", "value", "interpolation", "cubicBezier"},
+                        {"id", "offset", "value"},
+                    )
+                    if not isinstance(krow["id"], str) or not krow["id"]:
+                        fail(f"Effect parameter[{idx}].keyframes[{ki}].id invalid")
+                    check_clock(krow["offset"], f"Effect parameter[{idx}].keyframes[{ki}].offset")
+                    if not _is_finite_num(krow["value"]):
+                        fail(f"Effect parameter[{idx}].keyframes[{ki}].value must be finite")
+                    if (
+                        "interpolation" in krow
+                        and krow["interpolation"] not in VALID_INTERPOLATIONS
+                    ):
+                        fail(
+                            f"Effect parameter[{idx}].keyframes[{ki}].interpolation invalid: {krow['interpolation']!r}"
+                        )
+
+    if "nodes" in graph:
+        nodes = graph["nodes"]
+        if not isinstance(nodes, list):
+            fail("graph.nodes must be a list")
+        for idx, node in enumerate(nodes):
+            nrow = closed_dict(
+                node,
+                f"Effect node[{idx}]",
+                {
+                    "id",
+                    "operation",
+                    "inputs",
+                    "parameters",
+                    "bindings",
+                    "times",
+                    "sampling",
+                    "bindingTransforms",
+                    "bindingCurves",
+                    "bindingInitialValues",
+                },
+                {"id", "operation"},
+            )
+            if not isinstance(nrow["id"], str) or not nrow["id"]:
+                fail(f"Effect node[{idx}].id must be a non-empty string")
+            if not isinstance(nrow["operation"], str) or not nrow["operation"]:
+                fail(f"Effect node[{idx}].operation must be a non-empty string")
+            if "inputs" in nrow:
+                if not isinstance(nrow["inputs"], dict):
+                    fail(f"Effect node[{idx}].inputs must be an object")
+                for ik, iv in nrow["inputs"].items():
+                    check_port(iv, f"Effect node[{idx}].inputs.{ik}")
+            if "times" in nrow:
+                if not isinstance(nrow["times"], dict):
+                    fail(f"Effect node[{idx}].times must be an object")
+                for tk, tv in nrow["times"].items():
+                    check_clock(tv, f"Effect node[{idx}].times.{tk}")
+            if "sampling" in nrow:
+                srow = closed_dict(
+                    nrow["sampling"],
+                    f"Effect node[{idx}].sampling",
+                    {"offset", "rate", "outOfRange"},
+                )
+                if "offset" in srow:
+                    check_clock(srow["offset"], f"Effect node[{idx}].sampling.offset")
+                if "rate" in srow:
+                    rrow = closed_dict(
+                        srow["rate"],
+                        f"Effect node[{idx}].sampling.rate",
+                        {"num", "den"},
+                        {"num", "den"},
+                    )
+                    if (
+                        not isinstance(rrow["num"], int)
+                        or isinstance(rrow["num"], bool)
+                        or rrow["num"] <= 0
+                        or not isinstance(rrow["den"], int)
+                        or isinstance(rrow["den"], bool)
+                        or rrow["den"] <= 0
+                    ):
+                        fail(f"Effect node[{idx}].sampling.rate must be positive rationals")
+                if "outOfRange" in srow and srow["outOfRange"] not in VALID_OUT_OF_RANGE:
+                    fail(f"Effect node[{idx}].sampling.outOfRange invalid")
+
+    if "assets" in graph:
+        assets = graph["assets"]
+        if not isinstance(assets, list):
+            fail("graph.assets must be a list")
+        for idx, asset in enumerate(assets):
+            if not isinstance(asset, dict):
+                fail(f"Effect asset[{idx}] must be an object")
+            atype = asset.get("type")
+            if not isinstance(atype, str) or atype not in ASSET_ALLOWED_FIELDS:
+                fail(f"Effect asset[{idx}] unsupported type: {atype!r}")
+            arow = closed_dict(
+                asset,
+                f"{atype} asset[{idx}]",
+                ASSET_ALLOWED_FIELDS[atype],
+                {"id", "type"},
+            )
+            if not isinstance(arow["id"], str) or not arow["id"]:
+                fail(f"Effect asset[{idx}].id must be a non-empty string")
+            if atype == "atlas" and "path" in arow and "atlasPages" in arow:
+                fail(f"Atlas asset[{idx}] takes path or atlasPages, not both")
+            if "colorPolicy" in arow and arow["colorPolicy"] not in VALID_COLOR_POLICIES:
+                fail(f"Effect asset[{idx}].colorPolicy invalid: {arow['colorPolicy']!r}")
+            if "alphaImport" in arow and arow["alphaImport"] not in VALID_ALPHA_IMPORTS:
+                fail(f"Effect asset[{idx}].alphaImport invalid: {arow['alphaImport']!r}")
+            if "colorImport" in arow and arow["colorImport"] not in VALID_COLOR_IMPORTS:
+                fail(f"Effect asset[{idx}].colorImport invalid: {arow['colorImport']!r}")
+            if "frameDuration" in arow:
+                check_clock(arow["frameDuration"], f"Atlas asset[{idx}].frameDuration")
+            if "path" in arow:
+                rel = arow["path"]
+                if not isinstance(rel, str):
+                    fail(f"Effect asset[{idx}].path must be a string")
+                if rel and archive_names is not None and rel not in archive_names:
+                    fail(f"Effect asset[{idx}].path {rel!r} missing from package.zip")
+            if "atlasFrames" in arow:
+                if not isinstance(arow["atlasFrames"], list):
+                    fail(f"Atlas asset[{idx}].atlasFrames must be a list")
+                for fi, fr in enumerate(arow["atlasFrames"]):
+                    closed_dict(
+                        fr,
+                        f"Atlas asset[{idx}].atlasFrames[{fi}]",
+                        {"x", "y", "width", "height", "pageIndex"},
+                        {"x", "y", "width", "height"},
+                    )
+            if "atlasPages" in arow:
+                if not isinstance(arow["atlasPages"], list):
+                    fail(f"Atlas asset[{idx}].atlasPages must be a list")
+                for pi, pg in enumerate(arow["atlasPages"]):
+                    pgrow = closed_dict(
+                        pg,
+                        f"Atlas asset[{idx}].atlasPages[{pi}]",
+                        {"path", "assetId", "alphaImport", "colorImport"},
+                    )
+                    if "path" in pgrow:
+                        prel = pgrow["path"]
+                        if not isinstance(prel, str):
+                            fail(f"Atlas page[{pi}].path must be a string")
+                        if prel and archive_names is not None and prel not in archive_names:
+                            fail(f"Atlas page[{pi}].path {prel!r} missing from package.zip")
+            if "table" in arow:
+                closed_dict(
+                    arow["table"],
+                    f"LUT asset[{idx}].table",
+                    {"size", "domainMin", "domainMax", "data"},
+                    {"size", "domainMin", "domainMax", "data"},
+                )
+            if "mesh" in arow:
+                mrow = closed_dict(
+                    arow["mesh"],
+                    f"Mesh asset[{idx}].mesh",
+                    {"vertices", "pieces"},
+                )
+                for vi, vert in enumerate(mrow.get("vertices", [])):
+                    closed_dict(
+                        vert,
+                        f"Mesh asset[{idx}].vertices[{vi}]",
+                        {"x", "y", "z", "u", "v"},
+                        {"x", "y", "z", "u", "v"},
+                    )
+                for pi, piece in enumerate(mrow.get("pieces", [])):
+                    closed_dict(
+                        piece,
+                        f"Mesh asset[{idx}].pieces[{pi}]",
+                        {"ordinal", "indices", "pivot"},
+                        {"ordinal"},
+                    )
+
+    if "playback" in root:
+        pb = closed_dict(
+            root["playback"],
+            "Effect playback",
+            {"duration", "mode", "loopStart"},
+            {"duration"},
+        )
+        check_clock(pb["duration"], "playback.duration")
+        if "mode" in pb and pb["mode"] not in VALID_PLAYBACK_MODES:
+            fail(f"playback.mode unsupported: {pb['mode']!r}")
+        if "loopStart" in pb:
+            check_clock(pb["loopStart"], "playback.loopStart")
+
+    if "controls" in root:
+        ctrls = root["controls"]
+        if not isinstance(ctrls, list):
+            fail("controls must be a list")
+        for idx, ctrl in enumerate(ctrls):
+            crow = closed_dict(
+                ctrl,
+                f"Effect control[{idx}]",
+                {"parameter", "label"},
+                {"parameter", "label"},
+            )
+            if not isinstance(crow["parameter"], str) or not isinstance(crow["label"], str):
+                fail(f"Effect control[{idx}] parameter and label must be strings")
 
 
 def sha256_file(path: Path) -> str:
@@ -200,6 +554,7 @@ def main() -> int:
             names = zf.namelist()
             if "effects.json" not in names:
                 raise RuntimeError(f"Missing effects.json in {zip_path}")
+            validate_effects_json(zf.read("effects.json"), effect_id, set(names))
             for ui_name in UI_ROOT_FILES:
                 if ui_name in names:
                     raise RuntimeError(f"UI file {ui_name} leaked into {zip_path}")
