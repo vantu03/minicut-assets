@@ -7,7 +7,7 @@ Output per effect under assets/effects/packages/<id>/:
   - thumbnail.webp  (384x216, transparent RGBA, lossless/high-quality static WebP)
   - preview.webp    (384x216, transparent RGBA, 24 fps animated WebP via MC WebP exporter)
 
-Requires MC C ABI 4. The manifest is left untouched: clients resolve both files
+Requires MC C ABI 5. The manifest is left untouched: clients resolve both files
 by convention under packages/<id>/ and invalidate caches by the entry version.
 """
 
@@ -152,7 +152,7 @@ def encode_mc_wire(value) -> bytes:
     return bytes(out)
 
 
-MC_C_ABI_VERSION = 4
+MC_C_ABI_VERSION = 5
 MC_VIDEO_PRESET_BALANCED = 1
 
 
