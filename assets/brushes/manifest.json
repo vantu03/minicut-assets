@@ -16,7 +16,7 @@
         "vi": "Bút",
         "zh": "钢笔"
       },
-      "version": 1,
+      "version": 2,
       "score": 10000,
       "status": "active",
       "listed": true,
@@ -40,7 +40,7 @@
         "vi": "Bút dạ",
         "zh": "记号笔"
       },
-      "version": 1,
+      "version": 2,
       "score": 9800,
       "status": "active",
       "listed": true,
@@ -64,7 +64,7 @@
         "vi": "Nét mảnh",
         "zh": "细线"
       },
-      "version": 1,
+      "version": 2,
       "score": 9600,
       "status": "active",
       "listed": true,
@@ -88,7 +88,7 @@
         "vi": "Bút nét nhỏ",
         "zh": "针管笔"
       },
-      "version": 1,
+      "version": 2,
       "score": 9400,
       "status": "active",
       "listed": true,
@@ -112,7 +112,7 @@
         "vi": "Nét đậm",
         "zh": "粗线"
       },
-      "version": 1,
+      "version": 2,
       "score": 9200,
       "status": "active",
       "listed": true,
@@ -136,7 +136,7 @@
         "vi": "Bút dạ đậm",
         "zh": "粗记号笔"
       },
-      "version": 1,
+      "version": 2,
       "score": 9000,
       "status": "active",
       "listed": true,
@@ -160,7 +160,7 @@
         "vi": "Bút đánh dấu",
         "zh": "荧光笔"
       },
-      "version": 1,
+      "version": 2,
       "score": 8800,
       "status": "active",
       "listed": true,
@@ -184,7 +184,7 @@
         "vi": "Nét đứt",
         "zh": "虚线"
       },
-      "version": 1,
+      "version": 2,
       "score": 8600,
       "status": "active",
       "listed": true,
@@ -208,7 +208,7 @@
         "vi": "Nét chấm",
         "zh": "点线"
       },
-      "version": 1,
+      "version": 2,
       "score": 8400,
       "status": "active",
       "listed": true,
@@ -232,7 +232,7 @@
         "vi": "Nét gạch chấm",
         "zh": "点划线"
       },
-      "version": 1,
+      "version": 2,
       "score": 8200,
       "status": "active",
       "listed": true,
@@ -256,7 +256,7 @@
         "vi": "Nét góc nhọn",
         "zh": "尖角线"
       },
-      "version": 1,
+      "version": 2,
       "score": 8000,
       "status": "active",
       "listed": true,
@@ -280,7 +280,7 @@
         "vi": "Bút dạ chấm",
         "zh": "点线记号笔"
       },
-      "version": 1,
+      "version": 2,
       "score": 7800,
       "status": "active",
       "listed": true,
@@ -304,7 +304,7 @@
         "vi": "Bút dạ cầu vồng",
         "zh": "彩虹记号笔"
       },
-      "version": 1,
+      "version": 2,
       "score": 7600,
       "status": "active",
       "listed": true,
@@ -328,7 +328,7 @@
         "vi": "Bút dạ hoàng hôn",
         "zh": "日落记号笔"
       },
-      "version": 1,
+      "version": 2,
       "score": 7400,
       "status": "active",
       "listed": true,
@@ -352,7 +352,7 @@
         "vi": "Nét đại dương",
         "zh": "海洋线"
       },
-      "version": 1,
+      "version": 2,
       "score": 7200,
       "status": "active",
       "listed": true,
@@ -376,7 +376,7 @@
         "vi": "Nét cực quang",
         "zh": "极光线"
       },
-      "version": 1,
+      "version": 2,
       "score": 7000,
       "status": "active",
       "listed": true,
