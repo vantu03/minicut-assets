@@ -173,40 +173,39 @@ def _build_mc_project(brush_json: dict) -> dict:
 
 
 def _badge_svg(control: str) -> str:
-    """Clean frameless top-left tool icon SVG in 384x216 coordinates (no box/border).
+    """Pure black-and-white frameless top-left tool icon SVG in 384x216 (no box/border).
 
-    Pure vector geometry with `fill-rule="evenodd"` cutouts (no SVG masks) so
-    the icon floats crisply on the card with zero background fill or border.
+    Pure `#FFFFFF` vector shapes with transparent cutouts (`fill-rule="evenodd"`)
+    so the icon renders strictly black-and-white over the card background.
     """
     if control == "pen":
-        # Classic vector Pen Nib pointing up-left, with real hollow slit + pinhole
-        # drawn cleanly via evenodd subpath + nib collar at bottom-right.
+        # Pure monochrome white vector Pen Nib pointing up-left with hollow slit & pinhole
         return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{OUT_W}" height="{OUT_H}" viewBox="0 0 {OUT_W} {OUT_H}">
-  <g transform="translate(46, 46)">
+  <g transform="translate(46, 46)" fill="#FFFFFF">
     <!-- Nib collar at bottom-right -->
-    <path d="M 7 21 L 21 7 L 27 13 L 13 27 Z" fill="#94A3B8" fill-opacity="0.92"/>
-    <!-- Vector nib body with clean slit from tip (-24,-24) to center pinhole (0,0) -->
-    <path fill="#E2E8F0" fill-opacity="0.95" fill-rule="evenodd" d="
+    <path d="M 7 21 L 21 7 L 27 13 L 13 27 Z"/>
+    <!-- Vector nib body with hollow slit from tip (-24,-24) to center pinhole (0,0) -->
+    <path fill-rule="evenodd" d="
       M -24 -21 L -5 -2 A 5.5 5.5 0 1 0 -2 -5 L -21 -24
       L 13 -11 L 19 4 L 4 19 L -11 13 Z
     "/>
   </g>
 </svg>"""
     else:
-        # Clean minimalist Freehand Pencil + flowing squiggle underneath (no box/border)
+        # Pure monochrome white Freehand Pencil + flowing squiggle underneath
         return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{OUT_W}" height="{OUT_H}" viewBox="0 0 {OUT_W} {OUT_H}">
-  <g>
+  <g fill="#FFFFFF">
     <!-- Flowing freehand curve underneath -->
     <path d="M 18 66 C 28 54, 39 73, 51 63 C 59 56, 65 61, 71 58"
-          fill="none" stroke="#94A3B8" stroke-opacity="0.92" stroke-width="4.6" stroke-linecap="round"/>
-    <!-- Angled pencil/brush body pointing down-left toward start of curve -->
+          fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linecap="round"/>
+    <!-- Angled pencil body pointing down-left toward start of curve -->
     <g transform="translate(48, 37) rotate(-45)">
-      <!-- Eraser / end cap (separated cleanly by 3px gap) -->
-      <rect x="11" y="-7.2" width="8.5" height="14.4" rx="2.6" fill="#94A3B8" fill-opacity="0.92"/>
+      <!-- End cap separated cleanly by transparent gap -->
+      <rect x="11" y="-7.2" width="8.5" height="14.4" rx="2.6"/>
       <!-- Main barrel -->
-      <rect x="-13" y="-7.2" width="21" height="14.4" rx="1.5" fill="#E2E8F0" fill-opacity="0.95"/>
-      <!-- Tapered tip with clean hollow lead collar -->
-      <polygon points="-15.5,-7.0 -26.5,0 -15.5,7.0" fill="#E2E8F0" fill-opacity="0.95"/>
+      <rect x="-13" y="-7.2" width="21" height="14.4" rx="1.5"/>
+      <!-- Tapered tip -->
+      <polygon points="-15.5,-7.0 -26.5,0 -15.5,7.0"/>
     </g>
   </g>
 </svg>"""
