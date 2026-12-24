@@ -173,36 +173,40 @@ def _build_mc_project(brush_json: dict) -> dict:
 
 
 def _badge_svg(control: str) -> str:
-    """Crisp top-left tool badge SVG in 384x216 coordinates (rendered at 2x).
+    """Clean frameless top-left tool icon SVG in 384x216 coordinates (no box/border).
 
-    - `pen`: Cool slate-blue pill + unmistakable vector Pen Nib icon.
-    - `freehand`: Warm dark-amber pill + unmistakable Freehand Pencil/Brush
-      icon drawing a small flowing curve.
+    Pure vector geometry with `fill-rule="evenodd"` cutouts (no SVG masks) so
+    the icon floats crisply on the card with zero background fill or border.
     """
     if control == "pen":
+        # Classic vector Pen Nib pointing up-left, with real hollow slit + pinhole
+        # drawn cleanly via evenodd subpath + nib collar at bottom-right.
         return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{OUT_W}" height="{OUT_H}" viewBox="0 0 {OUT_W} {OUT_H}">
-  <g>
-    <rect x="12" y="12" width="66" height="66" rx="16" fill="#132238" fill-opacity="0.92" stroke="#60A5FA" stroke-opacity="0.78" stroke-width="2.4"/>
-    <g transform="translate(45, 45)">
-      <path d="M 5 17 L 17 5 L 21 9 L 9 21 Z" fill="#93C5FD"/>
-      <path d="M -18 -18 L 10 -8 L 15 4 L 4 15 L -8 10 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/>
-      <line x1="-18" y1="-18" x2="-2" y2="-2" stroke="#132238" stroke-width="3.2" stroke-linecap="round"/>
-      <circle cx="-1" cy="-1" r="4.6" fill="#132238"/>
-    </g>
+  <g transform="translate(46, 46)">
+    <!-- Nib collar at bottom-right -->
+    <path d="M 7 21 L 21 7 L 27 13 L 13 27 Z" fill="#94A3B8" fill-opacity="0.92"/>
+    <!-- Vector nib body with clean slit from tip (-24,-24) to center pinhole (0,0) -->
+    <path fill="#E2E8F0" fill-opacity="0.95" fill-rule="evenodd" d="
+      M -24 -21 L -5 -2 A 5.5 5.5 0 1 0 -2 -5 L -21 -24
+      L 13 -11 L 19 4 L 4 19 L -11 13 Z
+    "/>
   </g>
 </svg>"""
     else:
+        # Clean minimalist Freehand Pencil + flowing squiggle underneath (no box/border)
         return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{OUT_W}" height="{OUT_H}" viewBox="0 0 {OUT_W} {OUT_H}">
   <g>
-    <rect x="12" y="12" width="66" height="66" rx="16" fill="#2A1E10" fill-opacity="0.92" stroke="#FBBF24" stroke-opacity="0.78" stroke-width="2.4"/>
-    <g transform="translate(45, 45)">
-      <path d="M -19 16 C -11 7, -3 22, 5 14 C 11 9, 15 13, 19 11" fill="none" stroke="#FBBF24" stroke-width="3.6" stroke-linecap="round"/>
-      <g transform="translate(2, -4) rotate(-45)">
-        <rect x="-12" y="-6.2" width="24" height="12.4" rx="2.8" fill="#FFFFFF"/>
-        <rect x="6.5" y="-6.2" width="6.5" height="12.4" rx="2.2" fill="#FDE68A"/>
-        <polygon points="-12,-6.2 -22,0 -12,6.2" fill="#FFFFFF"/>
-        <polygon points="-18,-2.3 -22,0 -18,2.3" fill="#2A1E10"/>
-      </g>
+    <!-- Flowing freehand curve underneath -->
+    <path d="M 18 66 C 28 54, 39 73, 51 63 C 59 56, 65 61, 71 58"
+          fill="none" stroke="#94A3B8" stroke-opacity="0.92" stroke-width="4.6" stroke-linecap="round"/>
+    <!-- Angled pencil/brush body pointing down-left toward start of curve -->
+    <g transform="translate(48, 37) rotate(-45)">
+      <!-- Eraser / end cap (separated cleanly by 3px gap) -->
+      <rect x="11" y="-7.2" width="8.5" height="14.4" rx="2.6" fill="#94A3B8" fill-opacity="0.92"/>
+      <!-- Main barrel -->
+      <rect x="-13" y="-7.2" width="21" height="14.4" rx="1.5" fill="#E2E8F0" fill-opacity="0.95"/>
+      <!-- Tapered tip with clean hollow lead collar -->
+      <polygon points="-15.5,-7.0 -26.5,0 -15.5,7.0" fill="#E2E8F0" fill-opacity="0.95"/>
     </g>
   </g>
 </svg>"""
