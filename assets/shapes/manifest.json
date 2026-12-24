@@ -16,13 +16,13 @@
         "vi": "Hình chữ nhật",
         "zh": "矩形"
       },
-      "version": 1,
+      "version": 2,
       "score": 10000,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 560,
-        "sha256": "937e4843e18dcfaf016d99a1b001ecedb7234c8a57ff940d137993ebe21c9c88"
+        "size": 549,
+        "sha256": "f8849ea6be3833199cc8c9951a12832c7f5c39b5268ad648bec064717b50863e"
       }
     },
     {
@@ -40,13 +40,13 @@
         "vi": "Chữ nhật bo góc",
         "zh": "圆角矩形"
       },
-      "version": 1,
+      "version": 2,
       "score": 9000,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 670,
-        "sha256": "c4d3d488dae411e3103535fcae3798c6c459a37567d745fb17104e3f36229fb0"
+        "size": 658,
+        "sha256": "38338a7bf28d42b87ff2a9a32287e5af3eae6df8c4c38c3bfec6fa6e9f8182ec"
       }
     },
     {
@@ -64,13 +64,13 @@
         "vi": "Hình con nhộng",
         "zh": "胶囊形"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 652,
-        "sha256": "a3cc32eb8822909a329e74aebaccf659cf1c13acb6b793e942fefbf513df9c7c"
+        "size": 638,
+        "sha256": "d469295519083f0def8018d6c93b7be57a4a82c42d29ba1224aa2ac5ec4cadec"
       }
     },
     {
@@ -88,13 +88,13 @@
         "vi": "Hình tròn",
         "zh": "圆形"
       },
-      "version": 1,
+      "version": 2,
       "score": 9800,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 636,
-        "sha256": "95b9d76abaeaef5166871571e5cb3d392106d8624ef112f41e5de8db08754b1a"
+        "size": 622,
+        "sha256": "178dfd21c3d760871079827507ed5a4dba22e228b967e2985f46a9e8143db977"
       }
     },
     {
@@ -112,13 +112,13 @@
         "vi": "Vòng tròn rỗng",
         "zh": "圆环"
       },
-      "version": 1,
+      "version": 2,
       "score": 8200,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 618,
-        "sha256": "444089e6fdc20083d87bacdd00ada669996ec9d5c1eeb8cf6844d4be5321cf59"
+        "size": 616,
+        "sha256": "3c9152801d7ed065f82bcbe1da0773e96131956e015cc3bef5fa48483579f0f7"
       }
     },
     {
@@ -136,13 +136,13 @@
         "vi": "Tam giác",
         "zh": "三角形"
       },
-      "version": 1,
+      "version": 2,
       "score": 8600,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 561,
-        "sha256": "f471cb9c33e736770036fa2355e621920d42c5b5998e5a8136ecb9538bf02eaa"
+        "size": 547,
+        "sha256": "b57ab25cf4309e8afdadbe4497697347b06bc6e60f28adcbfb5bad5cf538a4d4"
       }
     },
     {
@@ -160,13 +160,13 @@
         "vi": "Hình thoi",
         "zh": "菱形"
       },
-      "version": 1,
+      "version": 2,
       "score": 7800,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 557,
-        "sha256": "d979b1c5acbd34daea273cb2640ec56c7f1a4c11e7f65a04b940e5b85a70f2b4"
+        "size": 545,
+        "sha256": "e6f8a3031878937798d44ea4b79ccc32147c7fd082d62171467d0f9b48da9c0a"
       }
     },
     {
@@ -184,13 +184,13 @@
         "vi": "Ngũ giác",
         "zh": "五边形"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 589,
-        "sha256": "d209f0133df304160c7cb80cf67ac0720d49e6e1224be8c6cfedb529965bc431"
+        "size": 577,
+        "sha256": "c698de61678d06a3c0e4cf5695a98ebba056631bc4805ec89bc57ea73633c99b"
       }
     },
     {
@@ -208,13 +208,13 @@
         "vi": "Lục giác",
         "zh": "六边形"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 579,
-        "sha256": "e72a7d544db43dd825314c73e59cc36bdc755b4067602b161b6c994af7aa400f"
+        "size": 567,
+        "sha256": "a5247bb15d583d04e8286e402433e75032a4a06eb95d7728b9872174fb42a535"
       }
     },
     {
@@ -232,13 +232,13 @@
         "vi": "Bát giác",
         "zh": "八边形"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 599,
-        "sha256": "a38b52a94a37e7bf6d7bf53e4c2737d66f88ae7c1ad6a673fe394584f1c133b3"
+        "size": 587,
+        "sha256": "9f69c3f2bed6812881d9b725f15a18136bde05a6349b1eed9a19fe9be283004d"
       }
     },
     {
@@ -256,13 +256,13 @@
         "vi": "Ngôi sao",
         "zh": "星形"
       },
-      "version": 1,
+      "version": 2,
       "score": 9200,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 636,
-        "sha256": "83a029973043b60a8adbebb5269cd0d72eb4e3cbe07b457b448170031616f9b8"
+        "size": 626,
+        "sha256": "cf47c739a8468245b661e78be8c8b59d24fb7450fb319d944eadf3251070574e"
       }
     },
     {
@@ -280,13 +280,13 @@
         "vi": "Lấp lánh",
         "zh": "闪光"
       },
-      "version": 1,
+      "version": 2,
       "score": 7400,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 625,
-        "sha256": "d22739260f622ce0bc6c03f3e853af723afc7481fee12db91a2774ed40962cd3"
+        "size": 610,
+        "sha256": "d04162ec9fbbc5cf21e3b02c5717415ae818aea351254b90dad0a91403a3a116"
       }
     },
     {
@@ -304,13 +304,13 @@
         "vi": "Ngôi sao tỏa tia",
         "zh": "放射星形"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 760,
-        "sha256": "6ca8ad8a190818a3feceeee52509947f7c2a2b5b9651e7eed5df6fd6d752f706"
+        "size": 747,
+        "sha256": "891f75d16d870ed837bb8ed1568d33682f3c4d22a34f7b2891e7633d57eebe19"
       }
     },
     {
@@ -328,13 +328,13 @@
         "vi": "Trái tim",
         "zh": "心形"
       },
-      "version": 1,
+      "version": 2,
       "score": 8400,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 682,
-        "sha256": "cd1b83d048c30e5dbd68c4ffe91f31d49acd0ab5b4c45aca29f442fefe50bbaf"
+        "size": 667,
+        "sha256": "e0c68fa50bb4d39dc6f657b0d251030a0f1d89278d1e027c06c697955782c6f7"
       }
     },
     {
@@ -352,13 +352,13 @@
         "vi": "Đám mây",
         "zh": "云朵"
       },
-      "version": 1,
+      "version": 2,
       "score": 8000,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 702,
-        "sha256": "a2fb6fa81b01a13468ea23db93b6afdc3a5cbe2f99ff6851dd463d05873dcc50"
+        "size": 688,
+        "sha256": "092a79462032e78aabb7650cf83317f90d59b815c135545d2c4d46df32ec3eb6"
       }
     },
     {
@@ -376,13 +376,13 @@
         "vi": "Khiên",
         "zh": "盾牌"
       },
-      "version": 1,
+      "version": 2,
       "score": 7000,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 670,
-        "sha256": "aa7502e4e795dbd1f0efd4602928edb84b19197f851612f0a37405ea573213cc"
+        "size": 656,
+        "sha256": "166908756cc3ef1eb9e61f4bf32317d830509fdfd92fdb7982387648aa7bc9a0"
       }
     },
     {
@@ -400,13 +400,13 @@
         "vi": "Bong bóng thoại",
         "zh": "对话气泡"
       },
-      "version": 1,
+      "version": 2,
       "score": 8800,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 742,
-        "sha256": "6c5636d7df2e3c512849b9b01b6e47cc011786f24c1233a3c7407134432f2116"
+        "size": 729,
+        "sha256": "d84d37e20801739b81c0773072de3dff1071f97777870b7aa2a0bed9d3537db6"
       }
     },
     {
@@ -424,13 +424,13 @@
         "vi": "Biểu ngữ",
         "zh": "横幅"
       },
-      "version": 1,
+      "version": 2,
       "score": 7200,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 581,
-        "sha256": "0dca661324ac218a84b7f40eb44c37490bd2d651dd2e4f5dd9e1b2cef630642c"
+        "size": 566,
+        "sha256": "8be6ca3a1086e2f76b1d09eb347d79700858badd2b7dfeca538564e77e8a3b8d"
       }
     },
     {
@@ -448,13 +448,13 @@
         "vi": "Dấu cộng",
         "zh": "加号"
       },
-      "version": 1,
+      "version": 2,
       "score": 6600,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 622,
-        "sha256": "aa368f4a3b76915a996dcab778fc6c3397f0126ab5ba2381b440f98d4c38e486"
+        "size": 604,
+        "sha256": "6f0bdd54c047d5739144eeea7ec24cf920b05d518f9866f574c6e2124c8a4eca"
       }
     },
     {
@@ -472,13 +472,13 @@
         "vi": "Đường thẳng",
         "zh": "直线"
       },
-      "version": 1,
+      "version": 2,
       "score": 9400,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 517,
-        "sha256": "2ad482568e6c154cc6bd988759812751f98756f5f3587c667c32588731fae480"
+        "size": 514,
+        "sha256": "391e3143fd47dbb2119e635a1d51802d3e65fec9ba750d3b2a65af761d8cc3c7"
       }
     },
     {
@@ -496,13 +496,13 @@
         "vi": "Mũi tên",
         "zh": "箭头"
       },
-      "version": 1,
+      "version": 2,
       "score": 9600,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 564,
-        "sha256": "aa6fc58dcd56232d4b5a5a393c89b6ac5f70d6e77eca99e84b1b14afa9f144b7"
+        "size": 561,
+        "sha256": "beaeb3f12c49e8bb2fcadd2ce45ac8d479b9e7c3987ddb080d8e602ffda88e43"
       }
     },
     {
@@ -520,13 +520,13 @@
         "vi": "Mũi tên đôi",
         "zh": "双箭头"
       },
-      "version": 1,
+      "version": 2,
       "score": 6800,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 600,
-        "sha256": "6d61c85d9e8d52fa720809ab9c027d3c2e492ee2eed87fbae5b7f6fb16cf434b"
+        "size": 596,
+        "sha256": "a46271a0bee879de101094c43b00aefad4074ebfcd8b283c13bf109dcccf20e9"
       }
     },
     {
@@ -544,13 +544,13 @@
         "vi": "Chặn mũi tên",
         "zh": "方块箭头"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 588,
-        "sha256": "e36b6646ce96e45c41728ff1bf741ddd90491cd95c2b5999e3e802556d9389fa"
+        "size": 576,
+        "sha256": "ee31df8fa0342116145a06d93ab54106d2c2afd18a2eddedbd534b03605e85d7"
       }
     },
     {
@@ -568,13 +568,13 @@
         "vi": "Kính ngắm",
         "zh": "取景器"
       },
-      "version": 1,
+      "version": 2,
       "score": 7600,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 636,
-        "sha256": "1de3ddcfacd4c6f5086f309c2b5f4a6cda79c6387007170147fddc76b1916165"
+        "size": 634,
+        "sha256": "8dcf5927c57708bc5c18ff22fa4bd928a384d051faed4e1a7a77b4ce5e160dec"
       }
     },
     {
@@ -592,13 +592,13 @@
         "vi": "Nút phát",
         "zh": "播放按钮"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 728,
-        "sha256": "ec1d1f510cea33a255bc624292d2257bc4471ceb7b45888dcce62d3e7ed01c1e"
+        "size": 717,
+        "sha256": "9f99c2590c7a392112a8ece4d6c7330638637f08ab1237569ab4e2220ffcf14c"
       }
     },
     {
@@ -616,13 +616,13 @@
         "vi": "Tổ hợp văn phòng",
         "zh": "办公大楼"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 7240,
-        "sha256": "05cbfe85a9762e9f4dc96c39f82700355e89121581c2c6d1c557c6db53e8071a"
+        "size": 7200,
+        "sha256": "96c53907970c2719b74060f69348b16bfafdbb016a6a10471a6888ffad9cdd26"
       }
     },
     {
@@ -640,13 +640,13 @@
         "vi": "Nhà máy",
         "zh": "工厂"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 4538,
-        "sha256": "873e8dcefb90ffc1859f4bfc53f52116f0a3369cd5f23464d1dbcf457b38a718"
+        "size": 4527,
+        "sha256": "88e37eee49a4903d9e2f7c0bac003676f3bbf88e787adfddad736925c7cf6f33"
       }
     },
     {
@@ -664,13 +664,13 @@
         "vi": "Mặt tiền cửa hàng",
         "zh": "店面"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2156,
-        "sha256": "cac25377c88ad2f5cb4f559e8b24957c360658b0bb2165fe3b203ec21a555e62"
+        "size": 2151,
+        "sha256": "dd7e552e37e455dc6558c7a6b4d317e866b88340fdbcee29e82bf6fb8cf7c9fd"
       }
     },
     {
@@ -688,13 +688,13 @@
         "vi": "Chồng tiền",
         "zh": "钱堆"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2455,
-        "sha256": "3cb51ccd8345d54288f0e0713ea2db49b30e3ca472600fe6a35ff6a0ee5af228"
+        "size": 2447,
+        "sha256": "fdc2728dc6eca5c12b194a7d373043697f37d66aa4d70408c2f136d4c03fe2c4"
       }
     },
     {
@@ -712,13 +712,13 @@
         "vi": "Túi tiền",
         "zh": "钱袋"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3797,
-        "sha256": "a2e7622fb8c01994ed15d2cadaa1fa8e26227068ebe65fd94b9ac360da75152f"
+        "size": 4663,
+        "sha256": "2b843e935cf8f2a378c3ee9ec102aec61da08f6e4962bb528707ef8137dcfaa1"
       }
     },
     {
@@ -736,13 +736,13 @@
         "vi": "Tiền giấy xòe",
         "zh": "扇形纸币"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1865,
-        "sha256": "ae60f603c9bc5def5c9a28c61f11451ba3067505d82e015ba426ece256bd5388"
+        "size": 1856,
+        "sha256": "e1edf4f27f83d104da62ff4128bce7e9760985dfdf2bc06c66660bca44b9bf8c"
       }
     },
     {
@@ -760,13 +760,13 @@
         "vi": "Đồng xu vàng",
         "zh": "金币"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 922,
-        "sha256": "0d6b15de7a8661caa7cfa347d4828bec606e9f1469ac03ce2473158b043ee1ed"
+        "size": 909,
+        "sha256": "6fdca4793c9d01c547fb1cc331a7ad6ade64af34b517f985a5a75e9eedf8ceae"
       }
     },
     {
@@ -784,13 +784,13 @@
         "vi": "Heo đất",
         "zh": "存钱罐"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1952,
-        "sha256": "ec415a4c64df1eacb16ba6c923a1bc26e2d6d6ba541a64bb078026a299ceda23"
+        "size": 1938,
+        "sha256": "b3409cb5c6c7d10cd195f1cafc14e56a5039ca0e8e0cafa20bc41744dd8a9645"
       }
     },
     {
@@ -808,13 +808,13 @@
         "vi": "Giám sát thị trường chứng khoán",
         "zh": "股市监控"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 7527,
-        "sha256": "9b7503574af55408d37894a7230eedeff0cb89a4b887d46361a8334917bf2bfd"
+        "size": 7508,
+        "sha256": "bf084a9f12ea6bbd98094aab6cd9de16623003b39dcde613eba764d8491af46e"
       }
     },
     {
@@ -832,13 +832,13 @@
         "vi": "Màn hình thanh màu",
         "zh": "彩条显示"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1806,
-        "sha256": "e463f36887d074d23e45f280f04efef71293aee060b238234049776007d4919f"
+        "size": 1804,
+        "sha256": "debc8832d82dedffd6e58c90528b41408b0c79da67c02667358ea8d7d5286558"
       }
     },
     {
@@ -856,13 +856,13 @@
         "vi": "Biểu đồ cột đi lên",
         "zh": "上升柱状图"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1548,
-        "sha256": "ca93456ffa016425d5c5814404d35d892f72b2e51250de74c2014adb1aabc8a9"
+        "size": 1528,
+        "sha256": "dad656177b589e31ee07316c1a33f99a221a1dc9e54466d2ce500e73975547e3"
       }
     },
     {
@@ -880,13 +880,13 @@
         "vi": "Biểu đồ cột đi xuống",
         "zh": "下降柱状图"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1386,
-        "sha256": "f6f588842510830110cb707f433dba5024e9bbff68bf8f3cf9c81ac958d4af21"
+        "size": 1360,
+        "sha256": "571dd23eeeb2b403ce19d4b52ba08409bba964fdb79ef1d2d78addc38be17240"
       }
     },
     {
@@ -904,13 +904,13 @@
         "vi": "Trang tổng quan phân tích",
         "zh": "分析仪表板"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2350,
-        "sha256": "aed60e7d11516d99289402d6ae403d492cb5379dfd6d9b625298908e7f4b9370"
+        "size": 2330,
+        "sha256": "1f7c754e704dc9e5cb7a2ec93578cfafbcb27c358315828bed5673b3de09b08e"
       }
     },
     {
@@ -928,13 +928,13 @@
         "vi": "Mặt tiền cửa hàng di động",
         "zh": "移动店面"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 5556,
-        "sha256": "c0e688362f1c0bc51c3f59c64762e814e23212ad0a6508b0d53c28d4e324da48"
+        "size": 5570,
+        "sha256": "53eb7c2eed6d9f0db44a6635f36ba38c8a976b2d93d67453128bb5034cd8228c"
       }
     },
     {
@@ -952,13 +952,13 @@
         "vi": "Máy tính xách tay",
         "zh": "笔记本电脑"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 5050,
-        "sha256": "c0b9b117a5782b6315f55694d384c85fe2246bf01349081e585a7c857d7f770e"
+        "size": 6421,
+        "sha256": "72e68c4c2b2733713e30d2b0f0810e186faa24e41c742fb5202b6e94bf71a027"
       }
     },
     {
@@ -976,13 +976,13 @@
         "vi": "Thiết bị đầu cuối máy tính",
         "zh": "电脑终端"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2277,
-        "sha256": "38b7cf2c1ea9dc27bea3f421135c8de3ad6bb28d309796fbb3f037d5c434235e"
+        "size": 2819,
+        "sha256": "6ee61f3189e169643c0cbbb40e7c96954be65b59dec574ff32229cf9e3a76220"
       }
     },
     {
@@ -1000,13 +1000,13 @@
         "vi": "Giá đỡ máy chủ",
         "zh": "服务器机架"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2084,
-        "sha256": "76a64a9a7390a77504fe19c4df167eec09773e69f754dc196d501ba1b464390e"
+        "size": 2582,
+        "sha256": "7a6ffce25be073387b838ffbfdabf4552dc62ced4326e3b2595201cb04e0f765"
       }
     },
     {
@@ -1024,13 +1024,13 @@
         "vi": "Bộ não khung dây",
         "zh": "线框大脑"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 4106,
-        "sha256": "75077e7e0c97aa8c1b8cce2ff60a6cca86763827fdb38a1d880663f78455bf0b"
+        "size": 4085,
+        "sha256": "945be57687989a51fc8f5229e887b875ed9ffedb795ddc6893ea5d0f974d8058"
       }
     },
     {
@@ -1048,13 +1048,13 @@
         "vi": "Máy ảnh",
         "zh": "相机"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1808,
-        "sha256": "88e744a68d019c436080b1a686a207da48119025ae9202ed990d66d039c357cd"
+        "size": 1798,
+        "sha256": "bcf60cf887d00612a66e13d12c7d5bf80445b64b2d02e925e5c9712277adea3c"
       }
     },
     {
@@ -1072,13 +1072,13 @@
         "vi": "Bàn Văn Phòng",
         "zh": "办公桌"
       },
-      "version": 3,
+      "version": 4,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2888,
-        "sha256": "97a57ef19f6c8200079ce032e5d0e4ec9082fddccb43336c408509511e5fce0c"
+        "size": 3573,
+        "sha256": "6424e5d1b55f130b734a0a3b32bf17c7e398e4a3b08c144fe493b037d0863f29"
       }
     },
     {
@@ -1096,13 +1096,13 @@
         "vi": "Báo cáo biểu đồ",
         "zh": "图表报告"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3582,
-        "sha256": "77007da08cadf941288dd6a926cc2e84d043d2eee5e30f4f1e876c8c4f5f5d24"
+        "size": 3590,
+        "sha256": "5b10d601b54ac0d6293833ef0ccb54ed5431bfab198e1f5d436af3c0b3751c89"
       }
     },
     {
@@ -1120,13 +1120,13 @@
         "vi": "Chồng giấy tờ",
         "zh": "一叠文件"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3146,
-        "sha256": "84df895ce6438f2961923ddcc87afba2c30f9c826ff2ef88f44b48f8c4fe1d87"
+        "size": 3875,
+        "sha256": "007168f2817b486a1587a26da0caeefdbd3e68c3afbfe9e56d1857df83957e44"
       }
     },
     {
@@ -1144,13 +1144,13 @@
         "vi": "Tài liệu niêm phong",
         "zh": "密封文件"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2560,
-        "sha256": "1c75188596c4dc005f39450744eee91cb8517dc82e69d6ad7dbf95d97e16ba24"
+        "size": 3151,
+        "sha256": "13c0a1d8f5be64c90801f1a0fe08fe0606b97bd2c21f9ad34240b2575879946a"
       }
     },
     {
@@ -1168,13 +1168,13 @@
         "vi": "Bong bóng lời nói màu trắng",
         "zh": "白色语音气泡"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1532,
-        "sha256": "ac1526043a1e16b2ea816b60a04005cd1d76a0e8086535c60461f85068d9e6fe"
+        "size": 1514,
+        "sha256": "c28a740dbb3795106b2fd5d334da064fc45ea7f229287770656f3295c259c00c"
       }
     },
     {
@@ -1192,13 +1192,13 @@
         "vi": "Bong bóng trò chuyện",
         "zh": "聊天泡泡"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 942,
-        "sha256": "060099b32b32f4f04aa3f041f08195d917cba450350f33ff2eb2cb4345e9e165"
+        "size": 927,
+        "sha256": "82e199e4317ff95f22ad76b286e61de312b87077b36a679613c8fe59f50c0181"
       }
     },
     {
@@ -1216,13 +1216,13 @@
         "vi": "Nhóm người",
         "zh": "一群人"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1241,
-        "sha256": "7bdd800099cb571e84f10e197729cc5d28447f142d525e370437f21f3e10d3ec"
+        "size": 1221,
+        "sha256": "5a48881d31388c99d298af4d49171a97ee574578072ab3022f271728eb7075a0"
       }
     },
     {
@@ -1240,13 +1240,13 @@
         "vi": "Cái bắt tay màu tím",
         "zh": "紫色握手"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3554,
-        "sha256": "bb5d634006c40f4664ee31065e08a3875d022ea29090f5ab7988f2c85aa0752b"
+        "size": 4463,
+        "sha256": "0aa0cbe1e3bd8ea9ffe208eedb558dc6b1de9826930a0c0bbec41faaf0dc517a"
       }
     },
     {
@@ -1264,13 +1264,13 @@
         "vi": "Cái búa",
         "zh": "木槌"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2110,
-        "sha256": "6e594536d4397ee289ef1fdf9c1f5a60ec325d7237f2882b2dd43e8b1724614a"
+        "size": 2580,
+        "sha256": "66d5424379fd789853eabcc9dca83332a3c1312e88e1a9ce245a69c46d89869c"
       }
     },
     {
@@ -1288,13 +1288,13 @@
         "vi": "Giơ ngón tay cái lên bằng còng",
         "zh": "袖口竖起大拇指"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2546,
-        "sha256": "483143de78536b4a8f029de91f4d43a8a5fccc218e6ad6c78ffcec967511cfa9"
+        "size": 3099,
+        "sha256": "a4fe3ac88ee36e21ffb7d896094e8ca3c517bcb860ad43a05e1ac39553656e21"
       }
     },
     {
@@ -1312,13 +1312,13 @@
         "vi": "Mũi tên mỏng",
         "zh": "细箭头"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 769,
-        "sha256": "92ea11e74e2415e83f7a37306dcf68d1e9b4720e3f7c240b56919ddd8e25fe3e"
+        "size": 764,
+        "sha256": "36d74b14b04115e4add69512e14f5f4287bf19ded89706edde702f411c35aa5e"
       }
     },
     {
@@ -1336,13 +1336,13 @@
         "vi": "Mũi tên đỏ",
         "zh": "红色箭头"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 810,
-        "sha256": "fa3434caa3c067c4638b2e067c3c0f5e930fdf4ef209a614a84847207fa05025"
+        "size": 973,
+        "sha256": "16464ca288a3cc3764bc2e69acf82e90beecfd88254c1e62b88d88abeec75f23"
       }
     },
     {
@@ -1360,13 +1360,13 @@
         "vi": "Huy hiệu Robot",
         "zh": "机器人徽章"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2098,
-        "sha256": "e30a3099f3ed90e7590516d6bfa95e59c0b581e6090346e241c4ac0c22adf77a"
+        "size": 2093,
+        "sha256": "bad87762c0ca45a5ef305c7e8c4e8997cae8915474cd538cefb9b20a395427f6"
       }
     },
     {
@@ -1384,13 +1384,13 @@
         "vi": "Chip AI",
         "zh": "人工智能芯片"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 7949,
-        "sha256": "157d19b3caf1574fbb00d0252ac755b3818c0a7c53a7d4c9f454654a140d0bab"
+        "size": 9674,
+        "sha256": "cbf6f40df8c164cc78bf53ba7a457f531bcb2396ffb954ff1a897a9bd6fc4e68"
       }
     },
     {
@@ -1408,13 +1408,13 @@
         "vi": "Huy hiệu khiên",
         "zh": "盾牌徽章"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1117,
-        "sha256": "865f526dde37eb8ec42ddc0596a10b65c43e58ba0de2f32eb1eaf83e344b2b5a"
+        "size": 1103,
+        "sha256": "e42bdb5708b618dd6b368caec2f8aa379f33ffa32dc2fbeca550b4ce127c3246"
       }
     },
     {
@@ -1432,13 +1432,13 @@
         "vi": "Huy hiệu khóa",
         "zh": "锁徽章"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1368,
-        "sha256": "246b42de122d107e97a4363bb38000e9844b9c6c93e3e1c992986537766131a8"
+        "size": 1353,
+        "sha256": "d4daa43380e6e6c0b07a0a4abe9dd7ef4432d5c3c3a3cc12a85928bb3ed76fbd"
       }
     },
     {
@@ -1456,13 +1456,13 @@
         "vi": "Huy hiệu tìm kiếm",
         "zh": "搜索徽章"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1114,
-        "sha256": "46ca209c9b141dca2d1205bb5fed86b15c57633dd740bc0a5b7cbb9050d06680"
+        "size": 1097,
+        "sha256": "aa6947d55f5fa3c601cdfa1831c5fda74513f6f3c6765a64812d97a6f6d7cd78"
       }
     },
     {
@@ -1480,13 +1480,13 @@
         "vi": "Huy hiệu loa phóng thanh",
         "zh": "扩音器徽章"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1726,
-        "sha256": "55f5db2dd8fb521c8e1637ebc3789312567b3ac670257591874678a03cf975e2"
+        "size": 2117,
+        "sha256": "6889c94eaaa32c8b5cc662c497f8320ea3429154fc6cfd6217d3a93eaef20ced"
       }
     },
     {
@@ -1504,13 +1504,13 @@
         "vi": "Huy hiệu đồng hồ",
         "zh": "时钟徽章"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1342,
-        "sha256": "b074ef30c139a52987f08bc595c88dcd60c664f57916764a2e8b0c9c9c5d8818"
+        "size": 1337,
+        "sha256": "949ee857c65117fab38045e6ed335df511d68d5f00f3efb06265ab56864f7688"
       }
     },
     {
@@ -1528,13 +1528,13 @@
         "vi": "Huy hiệu bánh răng",
         "zh": "齿轮徽章"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1867,
-        "sha256": "ffdd8893c6c4f141005c6b823d90c2058869aced63e1c015d62cb43d1d0ac35f"
+        "size": 1858,
+        "sha256": "d55b6805196416bad558a8e1dac955dbd257d7543575d51cc9eb036329992d08"
       }
     },
     {
@@ -1552,13 +1552,13 @@
         "vi": "Huy hiệu mã",
         "zh": "代码徽章"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1088,
-        "sha256": "1682c1209c70cdaddf202919e94af06de2843804ea8209363a1e0084a29b4509"
+        "size": 1075,
+        "sha256": "48131266b19458ce3d726c5756a555754a996fd0cf6c54b189cdcf0e049bee58"
       }
     },
     {
@@ -1576,13 +1576,13 @@
         "vi": "Huy hiệu cân",
         "zh": "鳞片徽章"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1474,
-        "sha256": "818bb3ebe8913dbf922d54c8e0c7dd39b9eb46e10355ccef63c631bd96787172"
+        "size": 1465,
+        "sha256": "921ebfd38ba5bafbd27b23fb6563799b053c31e6ec9127c62a50e7aa5bb88589"
       }
     },
     {
@@ -1600,13 +1600,13 @@
         "vi": "Huy hiệu cặp tài liệu",
         "zh": "公文包徽章"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1349,
-        "sha256": "b648aa2f1fbe161cdf305b6e0a350562370cdd690e480888c420bfcbc16a77ef"
+        "size": 1340,
+        "sha256": "4e4d0c584ce0433b21f9917248fcba6d08a7c1291fa7b7328369042070148b82"
       }
     },
     {
@@ -1624,13 +1624,13 @@
         "vi": "Mũi tên đồng bộ",
         "zh": "同步箭头"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1017,
-        "sha256": "473856622b146d9907299ace3549751aa0bd8fc69d3a4d48c2711df277f5e0f8"
+        "size": 1001,
+        "sha256": "060193562769c71985bf40229d4b438eec98f312cc0ee4c3b8a8ebddc7272abb"
       }
     },
     {
@@ -1648,13 +1648,13 @@
         "vi": "Dấu chấm hỏi màu đỏ",
         "zh": "红色问号"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1827,
-        "sha256": "dbb9b5ef8c8ab3974255578006c2255180beb51ee3e48cd7b40042f98e5c1d4f"
+        "size": 2216,
+        "sha256": "fbdc47f4c26ac2368c3b10df6f88ffb1d2b7760711202d32a63f505fcdb1f025"
       }
     },
     {
@@ -1672,13 +1672,13 @@
         "vi": "Dấu kiểm màu xanh lá cây",
         "zh": "绿色复选标记"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 708,
-        "sha256": "6bd531c90ae6bebdb7dc21ac725aee4d7f981bb8efc517af55f5f78c1b3f80cc"
+        "size": 849,
+        "sha256": "08e295c8cc71756dd92af6b1b20ecce566798fb6b2f9743d21b8a6e55f7f8fab"
       }
     },
     {
@@ -1696,13 +1696,13 @@
         "vi": "Đỏ X",
         "zh": "红X"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 935,
-        "sha256": "773c774f90191574ec82007da93cc498fe678a5717412a5338762ef552ca5a23"
+        "size": 1135,
+        "sha256": "1cb0674bfa24cd3391cdc2ef8902659a1a5544a8bb8f679bbac702609fd035a2"
       }
     },
     {
@@ -1720,13 +1720,13 @@
         "vi": "Tam giác cảnh báo",
         "zh": "警告三角"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1769,
-        "sha256": "1cdafd99243b4a2995e2d2eaab0036a29b982706be57a86bfbf717477298e6bb"
+        "size": 2161,
+        "sha256": "bad1e29d9c0857d4a59d951b07416f5f5aee8af962524163d2407fe14d2f96aa"
       }
     },
     {
@@ -1744,13 +1744,13 @@
         "vi": "Micrô",
         "zh": "麦克风"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1454,
-        "sha256": "1ccf5c9f788da5956df6956763377bd0347ad3c632bdca4f1785cebbd5a1df3a"
+        "size": 1448,
+        "sha256": "97d856a95c5588dbb036d3ba0fcc053c7a7ffdf39113b5c57355a52098f1f196"
       }
     },
     {
@@ -1768,13 +1768,13 @@
         "vi": "Ba lô",
         "zh": "背包"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1453,
-        "sha256": "35bd36686f0ce5d7bd6f8845f02b0f76184200c056c3b2baebfb1e4521453b58"
+        "size": 1461,
+        "sha256": "244883d7003c9eeda5c4f6c185ca37d22a132796820a4570938abd1e390f2881"
       }
     },
     {
@@ -1792,13 +1792,13 @@
         "vi": "Cốc cà phê mang đi",
         "zh": "外卖咖啡杯"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 968,
-        "sha256": "e7758feb92e5d4188457bb36bc7981da5b8091dad97393d8eb59ededdf344800"
+        "size": 951,
+        "sha256": "580f55e57ee91274397792d0e774a1194f5a831b657ad05f1e87908e1ff0ca52"
       }
     },
     {
@@ -1816,13 +1816,13 @@
         "vi": "Thanh trỏ",
         "zh": "指针棒"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 679,
-        "sha256": "ea656de77c8634c19052ebbacbbddf116a9af61ecec9a832b70e574297d5e1d5"
+        "size": 674,
+        "sha256": "2e52ecf6acb73f991f53d83e7f53de01ebac7b010b7a6c0cdcf12cdabf01fba1"
       }
     },
     {
@@ -1840,13 +1840,13 @@
         "vi": "Kính hình chữ nhật",
         "zh": "长方形眼镜"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 957,
-        "sha256": "f9397f84128ed807915775cf07dd2ea355add32b9912c540c95376bea4e23e5d"
+        "size": 943,
+        "sha256": "901fe505dbbd6c0e25cc39271b1e77a5318711d1a44adce02ae2c6dbaee32a14"
       }
     },
     {
@@ -1864,13 +1864,13 @@
         "vi": "Kính tròn",
         "zh": "圆框眼镜"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 886,
-        "sha256": "5769fd816cd2ac2627a73cac43a6b31bafaa46d6e182588879356b71d74977b0"
+        "size": 873,
+        "sha256": "328cfb0561800fb7eca192af96a60701a4f7697a5c90c69bea6c2af5a96db081"
       }
     },
     {
@@ -1888,13 +1888,13 @@
         "vi": "Kính râm",
         "zh": "太阳镜"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 939,
-        "sha256": "c0c9b9c6e0ce889341c32f13c61e6f2d5ea236b99a911016265dc062b64d768b"
+        "size": 930,
+        "sha256": "2a1551c6c17d2b62317588966ec1366c469c803611334fcdc77362109f7f5188"
       }
     },
     {
@@ -1912,13 +1912,13 @@
         "vi": "Mũ cứng",
         "zh": "安全帽"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 832,
-        "sha256": "55d1565437957d797f45a591c65e0171cc6ab098391f84045c9bdf110de16ca0"
+        "size": 820,
+        "sha256": "65c58ccaeedf1987b0cdd48664c0c51bd5e9e1365c87df7a97482f8cf85f2118"
       }
     },
     {
@@ -1936,13 +1936,13 @@
         "vi": "Mũ tốt nghiệp",
         "zh": "毕业帽"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 860,
-        "sha256": "bb7d4c25452afac8757e46fdc726cc6c9c28e5b34564e1b16ef206c6c3773811"
+        "size": 845,
+        "sha256": "b42ab7f098c64cb5a487e7ffcf9ed930e5a0328ad4d34287c68f123cefc276f5"
       }
     },
     {
@@ -1960,13 +1960,13 @@
         "vi": "Vương miện",
         "zh": "皇冠"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 687,
-        "sha256": "5af74cf9c82b22e040d268d3c5b7d7a2e1d45609f2131d547bcdb0b2a4d4194c"
+        "size": 673,
+        "sha256": "532bce1c026383391eb9ec182eadfeb70bf746646d077fe62153d88fa1656278"
       }
     },
     {
@@ -1984,13 +1984,13 @@
         "vi": "Mũ đầu bếp",
         "zh": "厨师帽"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 927,
-        "sha256": "fd9deaceefc4d3fa2720795b054d10a4e7f1bf6a5754176909dc1535161498e9"
+        "size": 913,
+        "sha256": "eacdd396b4cc346bb791e45ab375190584de71432edf8c51ce64c66f09f162d1"
       }
     },
     {
@@ -2008,13 +2008,13 @@
         "vi": "Fedora",
         "zh": "软呢帽"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 897,
-        "sha256": "9f3d59642a881e92cebe7db1ef516dc19dbe6b03c6637528ebb60af93a45f1e4"
+        "size": 879,
+        "sha256": "ddcde5d8113d2a4f9b120ed16bfcf55d8c688f165fb06bc72f159a3cc18c61d9"
       }
     },
     {
@@ -2032,13 +2032,13 @@
         "vi": "Mũ trẻ bán báo",
         "zh": "报童帽"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1031,
-        "sha256": "99d1b461f8563bde7dbaa1a45c6912838afe29ccc91fb83670f465e577b7174b"
+        "size": 1011,
+        "sha256": "395cf970cbb5c4aabf22dd3044f5530a1f9e13a1816613ecd71a5b25fae239fa"
       }
     },
     {
@@ -2056,13 +2056,13 @@
         "vi": "Mũ len",
         "zh": "毛线帽"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 867,
-        "sha256": "63f832c715f10f49c7814997f690488454799382d9acfdb96ccde0bd9ef365d6"
+        "size": 852,
+        "sha256": "c6e943a917536bf32dbf1f0bb2cec6568efc73510e37160b64d3ea99a47cbe54"
       }
     },
     {
@@ -2080,13 +2080,13 @@
         "vi": "Tòa nhà văn phòng",
         "zh": "办公楼"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 4033,
-        "sha256": "bf2835797d60dd69a3098090d40d4f6792fa249e47ff144ff6b96bd6da8b065a"
+        "size": 5205,
+        "sha256": "5316178b1fd021468d7c7542f7009cb8bacbb02fa04792348ca38e0375e7310c"
       }
     },
     {
@@ -2104,13 +2104,13 @@
         "vi": "Trung tâm dữ liệu",
         "zh": "数据中心"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2287,
-        "sha256": "ade5f4e2a6911ed66a6eb3e223facbe5039399a9ff2b4b89e1755c7d613c5ee8"
+        "size": 2850,
+        "sha256": "b7e9a1b4bc0c8a50d5a879847f1852a6b3e177a2ac9d4a1a24a2bef9d69ddf11"
       }
     },
     {
@@ -2128,13 +2128,13 @@
         "vi": "Kho",
         "zh": "仓库"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2971,
-        "sha256": "6eaf2c355a76b8a2643631d92ab8e27d93853751aa3df85a9e6817776ae09c3e"
+        "size": 3685,
+        "sha256": "3e409407321a0af6bf5b42e39737f96d660f4a949d74c7f85238af0c4a4b0a61"
       }
     },
     {
@@ -2152,13 +2152,13 @@
         "vi": "Tháp có ròng rọc",
         "zh": "带滑轮塔"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1852,
-        "sha256": "1518bfc5f8a28ef5c7698e264180cf4dd439202f6c485e1f9e85e27f3bebc318"
+        "size": 2318,
+        "sha256": "5f9ce778c40cb4d484c7ae0acb3e0652dca90a5eeaea3b7f74da6b57358b92f3"
       }
     },
     {
@@ -2176,13 +2176,13 @@
         "vi": "Card đồ họa",
         "zh": "显卡"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3246,
-        "sha256": "8e3675cb31cf43dd833445dd49e19fe956e7be6ae3e65f1d4275093e443f7bd2"
+        "size": 4005,
+        "sha256": "a0c36859d59314c70f7f2f5da5db9a5a1907048cf28cb969516930899713d280"
       }
     },
     {
@@ -2200,13 +2200,13 @@
         "vi": "Mô-đun RAM",
         "zh": "内存模块"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 4049,
-        "sha256": "e4914f7d615c3dd7594c98578ed75ca2a2a946f3b0004bfb65d8eac570994e21"
+        "size": 5361,
+        "sha256": "3d8383a369fe99b28d169c2c9a7264f130fb3b9761bdca34e52e92b7a62da2cb"
       }
     },
     {
@@ -2224,13 +2224,13 @@
         "vi": "Ngăn xếp HBM",
         "zh": "HBM 堆栈"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 4413,
-        "sha256": "83e3b8b7e79995d477f93b8785aee20a5653a3be785544411b877296ab4bdbd6"
+        "size": 5383,
+        "sha256": "b8e1f5749e1c7eaf9384dbeef561a864bca840c9ab4f8368d9db0996eb784f52"
       }
     },
     {
@@ -2248,13 +2248,13 @@
         "vi": "Màn hình CRT",
         "zh": "显像管显示器"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2154,
-        "sha256": "9a66e41bc6316f376b978870ca864ddc022b49342422275cd7fe31e4b8017775"
+        "size": 2665,
+        "sha256": "2e633a6560eabcdeac1542ba184f1edc262d0bcdb6e6e378be208154bf2daecf"
       }
     },
     {
@@ -2272,13 +2272,13 @@
         "vi": "Loa di động",
         "zh": "便携式音箱"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2938,
-        "sha256": "7de491d97516087925d74b2cfd7f083e0486d06bd83d75986d2d905da3f207f0"
+        "size": 3625,
+        "sha256": "9734859e57041f7f4b3e03489e8f0e83c11c47d4cb77622ad162231ce0c2aee3"
       }
     },
     {
@@ -2296,13 +2296,13 @@
         "vi": "Cáp cuộn",
         "zh": "盘绕电缆"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2326,
-        "sha256": "20043b5f8c1e27a9854b36adb5818c19456096a2b8b807eec3d9fd0e59111640"
+        "size": 2840,
+        "sha256": "29dfea6a7ec99095aa9fa29da65a9c74adac4e3d08aa293ab6c9b84e5f9321cf"
       }
     },
     {
@@ -2320,13 +2320,13 @@
         "vi": "Máy tính",
         "zh": "计算器"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 7118,
-        "sha256": "cea760eda1fdd04ebf16dd38dbcf4e34b4ebaf63071bbc010b1141996186d37b"
+        "size": 8829,
+        "sha256": "29a0a060e816ef8e095b40695dbc4f909cbc7bb68a3121ede5c2670020357ef5"
       }
     },
     {
@@ -2344,13 +2344,13 @@
         "vi": "Điện thoại cầm tay",
         "zh": "电话听筒"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1259,
-        "sha256": "5c7c75ad139cb60d5f69c24ce6b3186e98ccfa6fb9a730fcee35a30b5a612578"
+        "size": 1528,
+        "sha256": "f4b293e4d1c1b0979c76df6db84b2f691248993b0f53a76fc308620aff7aea30"
       }
     },
     {
@@ -2368,13 +2368,13 @@
         "vi": "Micro phòng thu",
         "zh": "录音室麦克风"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1158,
-        "sha256": "80b549f324b004724f53aa608a2cd91a55c9a9b6303e4e857f68d20e48f9ed01"
+        "size": 1427,
+        "sha256": "aa53579abec4b78c3f8efd815b130dd378855f94893cfe808b9b4f17773aa09f"
       }
     },
     {
@@ -2392,13 +2392,13 @@
         "vi": "Giỏ tiền",
         "zh": "钱篮子"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3338,
-        "sha256": "c36f1fee1c1aa05c8195fcd7468d8ac5e01bd1ce4ed5040ceb2176056f79166a"
+        "size": 4060,
+        "sha256": "89726dd81ee4216d8f9c598cc92d2f4e1f8952ee80b78c8903d7c723018aa2d7"
       }
     },
     {
@@ -2416,13 +2416,13 @@
         "vi": "Tài liệu quạt",
         "zh": "扇形文件"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2971,
-        "sha256": "15a808864acea834774d7805c8a33c4b7bd7ac1c9510435dff5070d2e06e81de"
+        "size": 3615,
+        "sha256": "f15dbfcc569730714f14616f2799090a730330559198dd32b10f8d0403cd5d9f"
       }
     },
     {
@@ -2440,13 +2440,13 @@
         "vi": "Thẻ giá",
         "zh": "价格标签"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1068,
-        "sha256": "92db2f3fedd7ee2b3735efc2ec2f9741097bb88a11100a8eda3fab23461c7fe7"
+        "size": 1301,
+        "sha256": "ca4391847717ba14ecfbedb0ea408e219ee1ef2f929ac5d6b3fd08e14a4682e9"
       }
     },
     {
@@ -2464,13 +2464,13 @@
         "vi": "Cân cân",
         "zh": "天平秤"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2049,
-        "sha256": "06cc4b455f0ac5ad3f14c40fc6baf5a63611b35692c7623f677ba34bce34082e"
+        "size": 2532,
+        "sha256": "db723d5339cab7b099064fbbe631c803e9c6f41c904a054010a863bf31c56c26"
       }
     },
     {
@@ -2488,13 +2488,13 @@
         "vi": "Giấy chứng nhận",
         "zh": "证书"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2881,
-        "sha256": "906e293fdb828276cfd7dcddaffa231bc3ca2e7107c327937f4db3ed38064067"
+        "size": 3602,
+        "sha256": "8de3d999c51e37be6ea23c4c7dfe6f0c740878132ce89d3c4ae1dc852aba7ddc"
       }
     },
     {
@@ -2512,13 +2512,13 @@
         "vi": "Giấy lót",
         "zh": "横格纸"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1459,
-        "sha256": "cc9f8cc572f9995069172361fd7420f29ad21eaeb6fca20f60b688dc800c132d"
+        "size": 1776,
+        "sha256": "0584319ce573c5f3a0beb5c84f60fe258a67daa181fc657a817c1c93b93c91f3"
       }
     },
     {
@@ -2536,13 +2536,13 @@
         "vi": "Phong bì",
         "zh": "信封"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 990,
-        "sha256": "7eafe15069948b9c02324a89f1c58900c01103f8e53dd9135e97b8fefd24bb4f"
+        "size": 1196,
+        "sha256": "1b661e8e0dc3d691b712486842ab2a872fe281d06623063557eadeb1d639a4ba"
       }
     },
     {
@@ -2560,13 +2560,13 @@
         "vi": "Báo",
         "zh": "报纸"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2212,
-        "sha256": "4ab354a754902334239f2b58604c54298ec0d03c2c2cdc9449727b113bee7bbf"
+        "size": 2751,
+        "sha256": "1c68f9b9b6a10d261bdb7853988746eaec8b903e0434fc9ddd8cb0ced6a07943"
       }
     },
     {
@@ -2584,13 +2584,13 @@
         "vi": "Mảng đỏ",
         "zh": "红色牌匾"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3220,
-        "sha256": "7f84f2b01dfbe06c4948a5dd3197095923d8a5f1835148c161621591cbec07d9"
+        "size": 4152,
+        "sha256": "728c94c6caf35569b276d810887d08b20a876503d503e8750f153c88a5417f48"
       }
     },
     {
@@ -2608,13 +2608,13 @@
         "vi": "Biểu ngữ đỏ",
         "zh": "红旗"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1428,
-        "sha256": "499760338b8a320b07c09f3cc248291e0d1284b4f190b4bdf5f5f8114ecfaaca"
+        "size": 1744,
+        "sha256": "71cd752201b6105ae614267e16c31d42c3ceec4702f1e98da78a9776411b8574"
       }
     },
     {
@@ -2632,13 +2632,13 @@
         "vi": "Mở Sách",
         "zh": "打开书本"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2337,
-        "sha256": "88f35043f15478beb6a8529d60f29deea89d63d70692821641b1cd6b83a0e429"
+        "size": 2874,
+        "sha256": "7823451ade138ef79599462eda71061320fa01621efbf88af005f4db1102d3b1"
       }
     },
     {
@@ -2656,13 +2656,13 @@
         "vi": "Mở sổ xanh",
         "zh": "打开绿皮书"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1216,
-        "sha256": "e9538b93c52f4a6e970839e33d4577e12218c4df524f838a389b5f827dab734c"
+        "size": 1486,
+        "sha256": "c9b5c3eebd0a5a669fbec9453b94edb77a98e686fcc17b992a787c0b4449c16b"
       }
     },
     {
@@ -2680,13 +2680,13 @@
         "vi": "Sách bìa cứng",
         "zh": "精装书"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1595,
-        "sha256": "0fa14411c197b63bacd9106d06dc146292ccc8e8e48e6c52bc2a909f52302949"
+        "size": 1978,
+        "sha256": "f28eb7f05b79e5daf4308a5684c9d13917c2ac509c85c62d74c97076b467372b"
       }
     },
     {
@@ -2704,13 +2704,13 @@
         "vi": "Kính lúp",
         "zh": "放大镜"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1679,
-        "sha256": "aa85dace08ec9517bb578d55197d272a721054275157bbc82f5a74c953002a75"
+        "size": 2055,
+        "sha256": "ded685218a9e335b6dce0d39bff058b86300b6c1a783235f97e3580c3925de16"
       }
     },
     {
@@ -2728,13 +2728,13 @@
         "vi": "Cờ lê",
         "zh": "扳手"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1286,
-        "sha256": "d81121b2cce4e3b40203d50b56ee456b2c4f37aa390991b96374cf00a9998873"
+        "size": 1556,
+        "sha256": "44086aac89bc845c7052867314ef826e80975e7fbd33f35aa3fd33d5edbb541b"
       }
     },
     {
@@ -2752,13 +2752,13 @@
         "vi": "Bút chì",
         "zh": "铅笔"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1802,
-        "sha256": "263bc83c208f06aa6c2904dc936e295b508cb00ef14e79167986792d918b855b"
+        "size": 2200,
+        "sha256": "c8f2d8d78b37fc034609ada900d202c21038512b7ce6200cd256d4a2717ba4ec"
       }
     },
     {
@@ -2776,13 +2776,13 @@
         "vi": "Bánh răng lồng vào nhau",
         "zh": "联锁齿轮"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2399,
-        "sha256": "8ad490b3a42e0c8a7e05ff7b2030c7b6f5928d519262c2cb0be2bb4623c3f97b"
+        "size": 2941,
+        "sha256": "200fec3d53b8cb61ccb8d5a2fc48002feaa53edcb83d93791149ca8841735efa"
       }
     },
     {
@@ -2800,13 +2800,13 @@
         "vi": "Liên kết chuỗi",
         "zh": "链节"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2281,
-        "sha256": "2fb471d89520276bba698188a8bdf7259f5049189f4d6189b063a3b024e917d9"
+        "size": 2703,
+        "sha256": "1e669fa1faf9c048c20386a0d1a6c76cbbfc0b8dd202dee1493196937c76409d"
       }
     },
     {
@@ -2824,13 +2824,13 @@
         "vi": "Nguyên tử",
         "zh": "原子"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 5485,
-        "sha256": "b398e5e8d714a357f3a9dc75866fe4a160aef7049a1f68c1d344880a28e9f0cc"
+        "size": 6574,
+        "sha256": "b03793b664a1555821199033c6ce087594bb415a9e2ccab65455414111c7f289"
       }
     },
     {
@@ -2848,13 +2848,13 @@
         "vi": "Viên nang",
         "zh": "胶囊"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2423,
-        "sha256": "76450db570e78cd8768d019f314442f75cd7131d4091065cdea21225e3c5867d"
+        "size": 2978,
+        "sha256": "e709834dbb073b1b9ef8e137e301660827732c3dd4c092ecf08fcd42b52cb741"
       }
     },
     {
@@ -2872,13 +2872,13 @@
         "vi": "Nhiệt kế",
         "zh": "温度计"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2398,
-        "sha256": "411f6cd2f83c749280942653b2d0b6115faff2002c27ee61df48ecec5903d67f"
+        "size": 2969,
+        "sha256": "92c7d537b9feaf5419ea87d4b0cf73d8e49bc25cfe01c0bb2b5d66da790817e0"
       }
     },
     {
@@ -2896,13 +2896,13 @@
         "vi": "Não hồng",
         "zh": "粉红大脑"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2881,
-        "sha256": "4c4b564a102c8058faee6ba7bc97d58281b7bb52dbd22b754a8535bb28ccbb8a"
+        "size": 3493,
+        "sha256": "e5688fbf951d609890568fd0e7aec4887c44e0b5380f9b687db78c2c3a87d80d"
       }
     },
     {
@@ -2920,13 +2920,13 @@
         "vi": "Quả địa cầu",
         "zh": "地球仪"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2060,
-        "sha256": "cc99a77f9549cbc94039a900943a4f3d1ab26f81c7d42db4e13706199516dc77"
+        "size": 2509,
+        "sha256": "47c0b0e0b4026278b0a4ad0f582201c8bedf8ff96ac99285e4620ec7cf9ebaab"
       }
     },
     {
@@ -2944,13 +2944,13 @@
         "vi": "Tấm ván nhỏ",
         "zh": "场记板"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2530,
-        "sha256": "b8372303777a5783687408ac778e0fec09cb21fe1ecc874b5461b30c612ad123"
+        "size": 3102,
+        "sha256": "49b72210f7b320486f294cf5a50f1badf08fc304ba08ebc203bb9618bd73b330"
       }
     },
     {
@@ -2968,13 +2968,13 @@
         "vi": "Cuộn phim",
         "zh": "胶片卷轴"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1355,
-        "sha256": "1e1ef2d403e1b037772f08e85ffa8173cfb8e11a7fb24f44972bb1783d39bedd"
+        "size": 1654,
+        "sha256": "68753a8f7049168421e354e06c80e9e5fc71fbbe3b95d7893d9edf2402a4898f"
       }
     },
     {
@@ -2992,13 +2992,13 @@
         "vi": "Đoạn phim",
         "zh": "幻灯片"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 5097,
-        "sha256": "ea55db64c2b04584eb6696fba16a39d4f07879da1bdffc0db776c63f2d155d93"
+        "size": 6461,
+        "sha256": "8d678e6ee60cb09402571bc4d0bd65ff153acade5445d63f2b22d044e4a44dfe"
       }
     },
     {
@@ -3016,13 +3016,13 @@
         "vi": "Biểu tượng chơi",
         "zh": "播放图标"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1291,
-        "sha256": "9c946b4f37f773acfe122238240ece70247b1ff763da3a6b948677fda1d0a827"
+        "size": 1593,
+        "sha256": "ca5e00a748206bce0834a9ec00553a152837c810f6bd078b6fdab3c93c66c1cb"
       }
     },
     {
@@ -3040,13 +3040,13 @@
         "vi": "Lịch",
         "zh": "日历"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3893,
-        "sha256": "d3e681d3c1454fd8b29e4dad765b4fdb588202025184f78167f9579a0702a938"
+        "size": 4902,
+        "sha256": "128c3b177cad06a73900f1399c27b71d0a749cdce8e725226a47692089b6038f"
       }
     },
     {
@@ -3064,13 +3064,13 @@
         "vi": "Đồng hồ treo tường",
         "zh": "挂钟"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1534,
-        "sha256": "a8c5a97641372c94bfc2608ad73a457664680108ffa4e915f960ebbaa3ae97cf"
+        "size": 1873,
+        "sha256": "eb797930bdc1d79d9cca77443aa2bb255b7e4bb547c2d4a309929b02d493568b"
       }
     },
     {
@@ -3088,13 +3088,13 @@
         "vi": "Cúp hạng nhất",
         "zh": "第一名奖杯"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1905,
-        "sha256": "a90f28dcce93084f7d2dc627879cc7dc98b6fe09e3b56ce1b694e4a38b7133f7"
+        "size": 2370,
+        "sha256": "258f24e337303ae32d139c065c902373898a861388e641e4b2e6dfbd83ba2011"
       }
     },
     {
@@ -3112,13 +3112,13 @@
         "vi": "Chơi bài",
         "zh": "扑克牌"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3110,
-        "sha256": "c3c3083b1dd1de4ec22eccc0100e41ae36609574428a147328bde58929e8b6f5"
+        "size": 3819,
+        "sha256": "5d678126dd35a45544205a84e26c50c2ff3a20abec49db18fd35a8895d81af45"
       }
     },
     {
@@ -3136,13 +3136,13 @@
         "vi": "Bánh quy sandwich",
         "zh": "夹心饼干"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 4130,
-        "sha256": "23e28115bb607296ae4a4f1445f6f42fb11861807defe9603fa9bef3481f170f"
+        "size": 5016,
+        "sha256": "7f90d72e1b6d3c0471a2ebb5ee81e14f1af855af4299310fbc168da2bd9080a3"
       }
     },
     {
@@ -3160,13 +3160,13 @@
         "vi": "Ghế văn phòng màu hồng",
         "zh": "粉色办公椅"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3252,
-        "sha256": "1c9b8bbc013e153769fe16c0cd1be4d08e03b5d93a98dccf339d5435d0f8c3d1"
+        "size": 4037,
+        "sha256": "2e47425b8635c3a30fcc31522fe2e0712db935ca61216faa23f77878f8f3cc7a"
       }
     },
     {
@@ -3184,13 +3184,13 @@
         "vi": "Xô kim loại",
         "zh": "金属桶"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2318,
-        "sha256": "7da3ccab7fc1fa2db6546787a8acb8ab5e3b79bfb048adfe1e7e6980aa81f5f9"
+        "size": 2848,
+        "sha256": "0ad2bb07e809e779cb56e0da5fce3101ce95826c6fd3129a8b1db61321973335"
       }
     },
     {
@@ -3208,13 +3208,13 @@
         "vi": "Cái loa",
         "zh": "扩音器"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1676,
-        "sha256": "ad45abcc408e4a125060da1024fd964e090b7e9a9337ca5f12fd2bd3f42727b0"
+        "size": 2054,
+        "sha256": "8ed7f0a6a677718bd893e7278715d7440945dd668e3dcc68b2ca00af1a116e1f"
       }
     },
     {
@@ -3232,13 +3232,13 @@
         "vi": "Ổ khóa",
         "zh": "挂锁"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3021,
-        "sha256": "5824a2fe30934253555c17f5afe2725c39caa44d222ee17ac2aafe69be7bb4a6"
+        "size": 3730,
+        "sha256": "36fc7e4c9f414437c317d9fd2297f38086ae50b2075558f4c6799ef66ae6b05d"
       }
     },
     {
@@ -3256,13 +3256,13 @@
         "vi": "Khiên bạc",
         "zh": "银盾"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1628,
-        "sha256": "9919b96844d4ed01d78eff73d2d2ce3d124cb039c5c21b7228050fb7646b1874"
+        "size": 1998,
+        "sha256": "2f1af27203ce36a26d7e623b6f381ff4f0d0f4f5433391bb4aa6634a6ded2b65"
       }
     },
     {
@@ -3280,13 +3280,13 @@
         "vi": "Biểu tượng người dùng",
         "zh": "用户图标"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1258,
-        "sha256": "f3febdf9f6758b544a1779237bcabb001f6d3fdff9830ef31d48eb4d732472ae"
+        "size": 1532,
+        "sha256": "7138e31bd4de06bc360236b661642225daa171f9ef866a5c8fb7870d7cc527b5"
       }
     },
     {
@@ -3304,13 +3304,13 @@
         "vi": "Trái tim đỏ",
         "zh": "红心"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1475,
-        "sha256": "b4cea9583a124c346c34c988ae1bb7ca14c82d46760144a4c765574081f57964"
+        "size": 1785,
+        "sha256": "4ae921f4642095fb83105e10e0c0618bcdc755730ed9cb59d5828b276d34432b"
       }
     },
     {
@@ -3328,13 +3328,13 @@
         "vi": "Tia sét",
         "zh": "闪电"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 743,
-        "sha256": "39fc819e63baf03234e92fa6c79aaf4ff85b77cbe12b77f83b7259ca59bb0297"
+        "size": 891,
+        "sha256": "a2d158440db605827da3d6c1d8bebd26573a286b46097c8afd0af900e2473b89"
       }
     },
     {
@@ -3352,13 +3352,13 @@
         "vi": "Biểu đồ hình tròn",
         "zh": "饼图"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1074,
-        "sha256": "84c6618c90e6720d3d28ae194a3c76b5d6db79deef3983fb95bd083054bd606e"
+        "size": 1306,
+        "sha256": "4b52877e70bda68893e55d4edba963f40705fc1a0cd232ef82bd1f2e38856f6f"
       }
     },
     {
@@ -3376,13 +3376,13 @@
         "vi": "Biểu đồ đường rơi",
         "zh": "下降线图"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1245,
-        "sha256": "eb3c816f81beeb8caa5a316e12e786d5cf4ad0282aa660d18c3f2777898aef3f"
+        "size": 1509,
+        "sha256": "6ce1a9f20e6ee0af429326db12599a0e0b6ba74a7f6cb25fe3d415d6b360b8cf"
       }
     },
     {
@@ -3400,13 +3400,13 @@
         "vi": "Mạng người",
         "zh": "人民网"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2399,
-        "sha256": "9e5f3363b011d67e7590b08d02faf734bcbccca3c9971fe5b6813a13c7d50944"
+        "size": 2927,
+        "sha256": "bcb048d8a0b7abcb81e97daba428b43281de89e52f1fd4ed21bf8a6d10e0d16c"
       }
     },
     {
@@ -3424,13 +3424,13 @@
         "vi": "Mũi tên xanh lên",
         "zh": "绿色向上箭头"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 815,
-        "sha256": "df277fe71f140cd93c491c11188fd3041d775ea3312138757adfc50ed3434a88"
+        "size": 970,
+        "sha256": "e0acea794c374b5fd66ef6bcdf0f790acdb878de3ce878625a500e806a563c41"
       }
     },
     {
@@ -3448,13 +3448,13 @@
         "vi": "Mũi tên xuống màu đỏ",
         "zh": "红色向下箭头"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 807,
-        "sha256": "c9210126728b29887ff2d31214bb49abf32a0f0e1b2f1c8c5d3889aeb1b24922"
+        "size": 959,
+        "sha256": "c8507d4a120e42e708ef45565bbbf8796bc7a4cff8e86d8937fb0983ea3704e1"
       }
     },
     {
@@ -3472,13 +3472,13 @@
         "vi": "Mũi tên ngược chiều",
         "zh": "反向箭头"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1036,
-        "sha256": "e88ecbc1d638d7d8dafae110a0e55995fc995d76d37e04c0a6f55ffd8c7df22f"
+        "size": 1254,
+        "sha256": "7d4ce6d56f115e32bcf4fa19e50d5385c27fb68c8ca12e951a5cafe2cb6b5515"
       }
     },
     {
@@ -3496,13 +3496,13 @@
         "vi": "Biển báo cấm",
         "zh": "禁止标志"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1585,
-        "sha256": "856d39d76ad3bd88f74d56fc5e2f3817f248f7afad420822781103c90eba6d5d"
+        "size": 1936,
+        "sha256": "d55320461200704c3ac71daf75ffd43e4205bc2195ecdd0eca71fef8e6a92431"
       }
     },
     {
@@ -3520,13 +3520,13 @@
         "vi": "Chevron bên phải",
         "zh": "右 V 形"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 706,
-        "sha256": "45eb3df22b2cff6beb2273886ae247db2c0f2698d50a73b3f355d9c370cc744c"
+        "size": 835,
+        "sha256": "f120f03a7eee44202c45cddc53fa212546c3918bde50537859453471d8912d99"
       }
     },
     {
@@ -3544,13 +3544,13 @@
         "vi": "Dấu không bằng",
         "zh": "不等号"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2008,
-        "sha256": "7c114a66f0ef9f307313f5ecb21fb6f893ad023e490acdcef98627a7a52c9db8"
+        "size": 2500,
+        "sha256": "3af3c349fe6bacca56082946120957295222b20041ab7c662c61da266fab351a"
       }
     },
     {
@@ -3568,13 +3568,13 @@
         "vi": "Nhãn đỏ",
         "zh": "红标"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 838,
-        "sha256": "cd31965066cfbfd29a428c953cc0f2914944631583e497dacc40239c0d05ee1f"
+        "size": 1001,
+        "sha256": "946b3d9896fca0f9f3849af328cd4132115d23cb66ce92b570dc914c8ea738a1"
       }
     },
     {
@@ -3592,13 +3592,13 @@
         "vi": "Thẻ mã",
         "zh": "代码标签"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1462,
-        "sha256": "5e89e66e0a0a88f4dfe938f43e1e0a8d6a931029d44d86de0b56ff7c209e9407"
+        "size": 1774,
+        "sha256": "e8a32db0ee0e1948de1566d43a2aa3b4d75514a7649179122094febc1f1395ea"
       }
     },
     {
@@ -3616,13 +3616,13 @@
         "vi": "Dấu chấm than màu đỏ",
         "zh": "红色感叹号"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 766,
-        "sha256": "d2c9a7bbdd3bbd51c1f81139213865401efe32b137e5cbca361b3dfdbf11eddf"
+        "size": 920,
+        "sha256": "5c03dfbf01d4f758bc2c4fdb9c683c52ed96b9a0cdc4da24e56ad6d1164d0b3a"
       }
     },
     {
@@ -3640,13 +3640,13 @@
         "vi": "Huy hiệu thông tin",
         "zh": "信息徽章"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1072,
-        "sha256": "8b7c022b11b193568be273a0886c448621496303fcef9127e793ed5d3f711fb8"
+        "size": 1294,
+        "sha256": "458a0e786594aaf24f0fe8e49c3d32679329d44788099b89401174e91e7711e1"
       }
     },
     {
@@ -3664,13 +3664,13 @@
         "vi": "Ghế Xoay Màu Nâu",
         "zh": "棕色转椅"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3067,
-        "sha256": "b2636067aa3c8bc4961c324f87bec00e6080a142acf8a7ac0ddc09e39cb63881"
+        "size": 3792,
+        "sha256": "2cb6593f2f764f640c19e9bcd2a91031a06c9d0d1fa23a46e0816c14b69adfe9"
       }
     },
     {
@@ -3688,13 +3688,13 @@
         "vi": "Điện thoại thông minh",
         "zh": "智能手机"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2341,
-        "sha256": "4b63f9338002da115e49796d761b6f13f810ce0e4b7b67fda762f0a65f0ce43b"
+        "size": 2929,
+        "sha256": "9943a6443120c24880ae868c2e348ff8aa5032a6184a80badec76d10f7273779"
       }
     },
     {
@@ -3712,13 +3712,13 @@
         "vi": "Tài liệu",
         "zh": "文件"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1247,
-        "sha256": "66e15b109676a8f9b079c597c98ebe4f1c998c7e6bedaede26d119b37eed25b4"
+        "size": 1516,
+        "sha256": "5d1e27dad067a73c55ea857d565b16067d0b58c4421eeb1fc20d65570f16f8f7"
       }
     },
     {
@@ -3736,13 +3736,13 @@
         "vi": "Sổ tay",
         "zh": "笔记本"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1490,
-        "sha256": "f495c98b299dba8c2cdb5b56b478e1e2edb212de2c4f7f10716aefe2faadceab"
+        "size": 1852,
+        "sha256": "4f8c1cc63f42c5070c4ad437347a78571f90d3164d468c6ea7e6e5d682b56755"
       }
     },
     {
@@ -3760,13 +3760,13 @@
         "vi": "Tay cầm chơi game",
         "zh": "游戏手柄"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2460,
-        "sha256": "4366fb19a49d7484a96f34ca3470b2bfe586cf1fa99c5e1cd0a58f774d3d5d95"
+        "size": 3018,
+        "sha256": "13df6b540dc33592e0f83f56296cf47e5b2b8dd7ceb9918227400081b52b7b16"
       }
     },
     {
@@ -3784,13 +3784,13 @@
         "vi": "Chip mạch",
         "zh": "电路芯片"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3253,
-        "sha256": "b74bf7bfe211c39d2fcf4a84bf742af84c3afdf18fb4884daefc5b66229208fa"
+        "size": 4023,
+        "sha256": "ffb6ab754e80f101cc87b64b63f9a0895ccb579934a759a46bc2c8d486125320"
       }
     },
     {
@@ -3808,13 +3808,13 @@
         "vi": "Sơ đồ mạng",
         "zh": "网络图"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1475,
-        "sha256": "c15733cba810652a94d1d947042f7dec04bcbf9c6f62b1009f75a27c89228451"
+        "size": 1781,
+        "sha256": "330d1bee2684712ac3623062bed0ecb0323b62a8b58a84fa6b0bcbef3cdf8c88"
       }
     },
     {
@@ -3832,13 +3832,13 @@
         "vi": "Chữ thập y tế",
         "zh": "医疗十字"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1014,
-        "sha256": "94385d7b22802b30ac1ec929f5836fa0769e671fa38ef686512e8bb7af081a70"
+        "size": 1242,
+        "sha256": "5db7ca7d6e0e6c11f2c47d52a37018f8c54e40133b01fd4fa0e8908804010e35"
       }
     },
     {
@@ -3856,13 +3856,13 @@
         "vi": "Tiền giấy xanh",
         "zh": "绿色钞票"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1713,
-        "sha256": "804c83f92ca35e485fdac33601e3cb81e28c104dcc6a557ad22e822db9cb7a2c"
+        "size": 2109,
+        "sha256": "27586f246231ff48929ca0c0e532d6436d507828e833784fd27f4d8fe3c028cb"
       }
     },
     {
@@ -3880,13 +3880,13 @@
         "vi": "Mũi tên trao đổi uốn cong",
         "zh": "弯曲交换箭头"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1262,
-        "sha256": "82a6e722b45022c76f97d6159b9055b6da251a26b4b58e13c36306ce9494f8c8"
+        "size": 1547,
+        "sha256": "2d0ca6ce79aaa8438075d873e8a8b2986ba05f3280b735cce66d9da99a18af78"
       }
     },
     {
@@ -3904,13 +3904,13 @@
         "vi": "Gậy đai vàng",
         "zh": "金箍长杖"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1184,
-        "sha256": "aa54d7c6bc2f7f431207c9185e94038384c60d0044a5b807f59966479da2bfd0"
+        "size": 1431,
+        "sha256": "1bd16c2d6c3c29f00b0f1a285afbaf50f2785ad2427042b3ecdcc5967f204f3d"
       }
     },
     {
@@ -3928,13 +3928,13 @@
         "vi": "Chai thủy tinh tối",
         "zh": "深色玻璃瓶"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 947,
-        "sha256": "801fc388f6687bddf61e2ebb9b6131e678ce9ecc9638e23b216870aec288bb3c"
+        "size": 1133,
+        "sha256": "9ac5e99906ae5d310f47b076d4db2585e467a8ceee48066c2b4944eb83211c3a"
       }
     },
     {
@@ -3952,13 +3952,13 @@
         "vi": "Thích",
         "zh": "竖起大拇指"
       },
-      "version": 4,
+      "version": 5,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1460,
-        "sha256": "fe29d0261c3fa5714597e20cf84edc55f159901ed8edd3947b5c8719a3b519b5"
+        "size": 1756,
+        "sha256": "a677df127a07b5dad120bd04674a81acd6ddf34b1bd577ca0a7716611a0410a4"
       }
     },
     {
@@ -3976,13 +3976,13 @@
         "vi": "Chỉ tay",
         "zh": "指手"
       },
-      "version": 5,
+      "version": 6,
       "score": 6200,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1279,
-        "sha256": "5477dd7d83e6b4891891454c896dac3f44663dce99b14bbdcd1bfc71a43cdf7a"
+        "size": 1520,
+        "sha256": "e22a2b590e269d709947c6c811fcf81813ca9bbdab7d521e51b31d162ca940bb"
       }
     },
     {
@@ -4000,13 +4000,13 @@
         "vi": "Dấu hiệu hòa bình",
         "zh": "和平标志"
       },
-      "version": 4,
+      "version": 5,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1371,
-        "sha256": "2af83c6489812f5009dd3bfc3efaeb0cca182b020377a85218e2f696ccd5f2aa"
+        "size": 1634,
+        "sha256": "1777ebf771065ffb001e5adbbfb8bcad353e58bb3461f36646588d22e5ea0a98"
       }
     },
     {
@@ -4024,13 +4024,13 @@
         "vi": "Mở lòng bàn tay",
         "zh": "张开手掌"
       },
-      "version": 4,
+      "version": 5,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1516,
-        "sha256": "88132135beab21e94b043e85c6bdfab0d55562b10e00e2f93932f36b950c7592"
+        "size": 1789,
+        "sha256": "41c90689829a3ecc55b5f540750c467a0382618058bdb430f2203d2e5a671a68"
       }
     },
     {
@@ -4048,13 +4048,13 @@
         "vi": "Bàn tay phẳng",
         "zh": "平手"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1091,
-        "sha256": "7f6c80cfbd3fed3a3d71f59dacdd79a41f0791ace520f42cf9ef0cddd7eecbd6"
+        "size": 1301,
+        "sha256": "e3db95ee8a572cff365725f3e8752990a086ce9616d54df2e04074cf6086c26d"
       }
     },
     {
@@ -4072,13 +4072,13 @@
         "vi": "Chắp tay",
         "zh": "紧握双手"
       },
-      "version": 5,
+      "version": 6,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1490,
-        "sha256": "78136b105c47cd71234f94ee9d2623c443a6be46265d2105683f6539ecc6dab1"
+        "size": 1787,
+        "sha256": "f6f0d2aaaede45f6f0aa8d7030ddcde2983ad6d9022e0819770f4efd05bc154d"
       }
     },
     {
@@ -4096,13 +4096,13 @@
         "vi": "Bắt tay",
         "zh": "握手"
       },
-      "version": 5,
+      "version": 6,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1849,
-        "sha256": "a3d36e75e5b1179af75b536aaf01e998aa45eee7b4fc15e63b498f26818f0b67"
+        "size": 2245,
+        "sha256": "a060b4d64bd6f7df9a978975e6d1c3900cdf497810718187c41f5c4ed56e41af"
       }
     },
     {
@@ -4120,13 +4120,13 @@
         "vi": "Bắp tay uốn cong",
         "zh": "弯曲的二头肌"
       },
-      "version": 4,
+      "version": 5,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1338,
-        "sha256": "d264df2e31b3fecbcac8512b61f3a99369d56aa9131d410b97a17dc67dde9aed"
+        "size": 1584,
+        "sha256": "73d5290150424e688f36c7b9db0315741e489ba75f750af8a58fc4e694cf57f2"
       }
     },
     {
@@ -4144,13 +4144,13 @@
         "vi": "Vòng Tay Vàng",
         "zh": "金手镯"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1439,
-        "sha256": "b86bf3793b532e53984fc10b7ea5cc8ef2fda4af225e7e87508e6ee4738ee3c6"
+        "size": 1743,
+        "sha256": "1e4cd4947036398058dbeb360c0dde447b98736e67491910e0f70b20a85eb19b"
       }
     },
     {
@@ -4168,13 +4168,13 @@
         "vi": "Kẹp tóc ngọc",
         "zh": "玉簪"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1014,
-        "sha256": "63fe2309813ab5df8fc73fb9e65e99060b63ff57d405a293981fd4ce62e19400"
+        "size": 1197,
+        "sha256": "1952fe0baca9833f06da981240fe2ffdcd6bc01eb3a2932c7fb345c98179a067"
       }
     },
     {
@@ -4192,13 +4192,13 @@
         "vi": "Cháo hành lá",
         "zh": "葱花粥"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1126,
-        "sha256": "bcad602f9039a9bbab9d36d68e6599b6b868f121e3154e2d74343ed99dec0df2"
+        "size": 1351,
+        "sha256": "20c0ebea9e3a034153032157a02d1c52dca5a156846340f92befe6e0efc8bf43"
       }
     },
     {
@@ -4216,13 +4216,13 @@
         "vi": "Thỏi bạc",
         "zh": "银锭"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1240,
-        "sha256": "3edf2c3bb31722d736d28c238f1757ce3f48da06593777f4b071917140e97755"
+        "size": 1485,
+        "sha256": "b71fe3755e71449d787a144c7d3999d836167a1fc74ec0f4f19fb1666cb61be7"
       }
     },
     {
@@ -4240,13 +4240,13 @@
         "vi": "Túi tiền đỏ",
         "zh": "红色钱袋"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1828,
-        "sha256": "d876895b310265eb237f25434378da8dc9f4403d96d8dbf5b411453661d1e8d6"
+        "size": 2211,
+        "sha256": "f4bf1fe00b5d20ede9ae61cb0eacde6ce7ce258f2f0324c9b816107d7a56f1b7"
       }
     },
     {
@@ -4264,13 +4264,13 @@
         "vi": "Rương kho báu",
         "zh": "宝箱"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1759,
-        "sha256": "596e753cec1213358374a204d9e56ae64607e34e28acaaa1296e73d501cadb34"
+        "size": 2111,
+        "sha256": "2131c78009060ae58b31b4b792ff02ab575f5bf7f11d94fd5d22d080134f7032"
       }
     },
     {
@@ -4288,13 +4288,13 @@
         "vi": "Đàn tỳ bà",
         "zh": "琵琶"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2118,
-        "sha256": "b914f2e5996b71b058c08623a1ffa22116554273397b26f3d1f66ee02d6e465e"
+        "size": 2556,
+        "sha256": "55c8688dca8ed4092b92374cdfd25aff426a5ca38d0aaa09c7fc73c7da13a6c7"
       }
     },
     {
@@ -4312,13 +4312,13 @@
         "vi": "Khăn tay thêu",
         "zh": "绣花手帕"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 4904,
-        "sha256": "6ab830fd2e6c7335c95ec07da15b0937becb01de33c043340eb9dfbf751c02ce"
+        "size": 6291,
+        "sha256": "bb7943060b2fa00a3c65d1560bbba67ac1e257ac015d2935a28965d8113416ab"
       }
     },
     {
@@ -4336,13 +4336,13 @@
         "vi": "Ly rượu",
         "zh": "酒杯"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1538,
-        "sha256": "222fd5017d004ae2646378be5e56eb5afa2e86139f4e60b595505b39bdb47808"
+        "size": 1887,
+        "sha256": "09022aab7265540c62cbe563e691c075cc1bb89ee5f834ee330e264179698e17"
       }
     },
     {
@@ -4360,13 +4360,13 @@
         "vi": "Cuộn phong cảnh",
         "zh": "风景卷轴"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2129,
-        "sha256": "872446f0f88c1e350c787150d543a0098dae32ffd26fb1c841a2de2b6f74e91c"
+        "size": 2601,
+        "sha256": "3be88c9301c8e79aa53acd7e651a5bd0071de6aeb6effdb75a8ea51389f893fa"
       }
     },
     {
@@ -4384,13 +4384,13 @@
         "vi": "Hoa hồng đỏ",
         "zh": "红色玫瑰花结"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2314,
-        "sha256": "6a00e31e1f89a3e1267cc3750e99f521ce03c0815675ac3a56650d3d822c44e1"
+        "size": 2767,
+        "sha256": "d5bed69fff3faf0ffe6a5eaa64c1bfd75b23cec92617b96026ad8f036f693e0b"
       }
     },
     {
@@ -4408,13 +4408,13 @@
         "vi": "Bạch Mã",
         "zh": "白马"
       },
-      "version": 4,
+      "version": 5,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 6355,
-        "sha256": "09133fad20cb7731c4b38c0d3d18df9da5491a55d4ecb426dd81421916c09c5a"
+        "size": 7866,
+        "sha256": "0a99b548fe1b2b647cfd6cfda97ccb628a653b806cf9d77b7a702d7af1e7d9f8"
       }
     },
     {
@@ -4432,13 +4432,13 @@
         "vi": "Ngựa Nâu",
         "zh": "棕马"
       },
-      "version": 4,
+      "version": 5,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 5640,
-        "sha256": "3fabab8f8539dbe943f73f481548aab16370aa987ee6f6772967df32c62d6434"
+        "size": 6939,
+        "sha256": "c0beca774aa8eea96cea6546269db76e7613615b7ef5d3a8598da155fb2db0bd"
       }
     },
     {
@@ -4456,13 +4456,13 @@
         "vi": "Cần cẩu bay",
         "zh": "飞鹤"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1962,
-        "sha256": "9eea1d032004a62db2beea3d291c7ccd83a498efb6f71d85d09f9d8297049eee"
+        "size": 2364,
+        "sha256": "267e4627813bff4af392205f7b4ba4e0e6fef65ba594ad590f34b972140c161b"
       }
     },
     {
@@ -4480,13 +4480,13 @@
         "vi": "Bướm",
         "zh": "蝴蝶"
       },
-      "version": 1,
+      "version": 2,
       "score": 6000,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2726,
-        "sha256": "df4c91fae8e6f73db2d454aaee9f8858181e18fdf2cbfc9fe2aca9969cd54954"
+        "size": 3211,
+        "sha256": "addfce7acaf862e32db0e2550fa06d898dbe561b0eef1f1e3691910c1e0d79aa"
       }
     },
     {
@@ -4504,13 +4504,13 @@
         "vi": "Cây Sồi",
         "zh": "橡树"
       },
-      "version": 1,
+      "version": 2,
       "score": 5800,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2135,
-        "sha256": "fc521e911d1c13af4309e7aea5bcae5cf30048400aa4a6ac3f869b32fce29496"
+        "size": 2534,
+        "sha256": "25e335da64c6fc3305e24f32b876c60998b951f0ac803bc5674990843eb1ce05"
       }
     },
     {
@@ -4528,13 +4528,13 @@
         "vi": "Cây liễu",
         "zh": "柳树"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1831,
-        "sha256": "1bcabf22bd8928937257e68b52037b566f739531dff0551eca1dd3e0f13f9ea9"
+        "size": 2142,
+        "sha256": "4d962bb6b47cb74fa086869e031416028229012f9fa22cc76edc4f0f3d731002"
       }
     },
     {
@@ -4552,13 +4552,13 @@
         "vi": "Cây trần",
         "zh": "光秃秃的树"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 909,
-        "sha256": "c997a0623f68bf584b78301371777d2e1acce744601d59b9396e99a0b0d05944"
+        "size": 1072,
+        "sha256": "7529fda8392b7ecf25e3f724011de5e455052b44ef52dd6966791d910c7a42c8"
       }
     },
     {
@@ -4576,13 +4576,13 @@
         "vi": "Cây cảnh trong chậu",
         "zh": "盆栽盆景"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2059,
-        "sha256": "cc71d0680a837710dfd2b2114ee216e6492655463c53719f1aa3c1c9799cfdb9"
+        "size": 2504,
+        "sha256": "2728fdbb01f78c210ed2042ecf07c2ea4cda41c9570f00b848793c7939b019ef"
       }
     },
     {
@@ -4600,13 +4600,13 @@
         "vi": "Bình hoa",
         "zh": "花瓶里的花"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3910,
-        "sha256": "ef015892d2854b81d652243ea64d0f5d91e896da600ebecf290261ffdb6919ae"
+        "size": 4780,
+        "sha256": "7ac6695a7a3d571e461672f861db20ee79acde4d4af403aebf39efcb5577c4f5"
       }
     },
     {
@@ -4624,13 +4624,13 @@
         "vi": "Cành đào",
         "zh": "桃花枝"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 5046,
-        "sha256": "fe1d8b1a72e7059e328cb93b11a52c6c9bcf9213bfa7f1e70e9c219eb62dd2e7"
+        "size": 6165,
+        "sha256": "9270c1e090c68b809127475e57c850e78fac77221bfead1026b01dc6795c0370"
       }
     },
     {
@@ -4648,13 +4648,13 @@
         "vi": "Hoa hồng đỏ",
         "zh": "红玫瑰"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 5584,
-        "sha256": "1cd80da13e2e357244db03fcc787286a0a87187129ed82a3f98fa1ca0619746e"
+        "size": 6774,
+        "sha256": "bd61b6bfff60a6a48bb6bf30d2a33897e7aeb7b13bbccc52a9c9bc0a4bef55f3"
       }
     },
     {
@@ -4672,13 +4672,13 @@
         "vi": "Gò Mộ",
         "zh": "坟丘"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1742,
-        "sha256": "e77a139ff877efe0db79b99d009593b30c33d0c3999f401805bdc0c83e7e1fcc"
+        "size": 2103,
+        "sha256": "f73b9ad8da7578b1ce94fe2bbb8c214fa938cee580eb8878959842ee2cb4c88f"
       }
     },
     {
@@ -4696,13 +4696,13 @@
         "vi": "Nến phát sáng",
         "zh": "发光蜡烛"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1889,
-        "sha256": "3accd82be467030b420a1d474522e1a6c420c7d3348fdd16ad2ed701b2ae1bae"
+        "size": 2312,
+        "sha256": "f7d514ba3934b6311ab83334678ee0324492c0fdd12da12b299a2a73a34cf22b"
       }
     },
     {
@@ -4720,13 +4720,13 @@
         "vi": "Đèn lồng đỏ",
         "zh": "红灯笼"
       },
-      "version": 1,
+      "version": 2,
       "score": 6400,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1724,
-        "sha256": "ce3a62691b196f3c403f0417eef1e5eba0c7361f772b5cb78f44c1b10d7aca16"
+        "size": 2114,
+        "sha256": "58ec33322ad87ebebed4fa9e73add707fd1648e738faac7c3fa2da70af2b9313"
       }
     },
     {
@@ -4744,13 +4744,13 @@
         "vi": "Cuộn trống",
         "zh": "空白卷轴"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1451,
-        "sha256": "612206c1c8f2e304d73528aab837917f46521847843b4d12705bc736bb458301"
+        "size": 1749,
+        "sha256": "44b58e41a28a5cebbc2c3dfad823011625e90d73eff9288cdc145024ebb09475"
       }
     },
     {
@@ -4768,13 +4768,13 @@
         "vi": "Bảng tên trống",
         "zh": "空白铭牌"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 625,
-        "sha256": "e77aebcc012575e5ad397dab5b25bc6d6ba89a3ad99a46fe9d54f387cc8882ab"
+        "size": 745,
+        "sha256": "4c1285f018b0b2be55edfe2377a46136b85bf8d1dddcf685655e517f23c64ba5"
       }
     },
     {
@@ -4792,13 +4792,13 @@
         "vi": "Bong bóng lời nói được phác thảo",
         "zh": "概述的讲话泡泡"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1289,
-        "sha256": "578fe4e3a8f9bda1c8105b172137fe892f0f029728c4d9e2abc6aa1394ef64e7"
+        "size": 1516,
+        "sha256": "3fdf3f7297e941c44e7b2f06ed45e5442e897c0891a2d39df0fb4936aa16e360"
       }
     },
     {
@@ -4816,13 +4816,13 @@
         "vi": "Bong bóng suy nghĩ",
         "zh": "思想泡泡"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1330,
-        "sha256": "97499f4366ec02369549f7e1145cee5853d17ddd38f46228e8c86632d16508ef"
+        "size": 1601,
+        "sha256": "58f80cef9384c4746ada45679f4d24c54fca3a9220ebfa17018b17f3f776dc9a"
       }
     },
     {
@@ -4840,13 +4840,13 @@
         "vi": "Tiền giấy có cánh",
         "zh": "带翅膀的钞票"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1591,
-        "sha256": "e2f5cad800999693d1b22866606d5bc51eb98c2dce2fa4a369508974def739c3"
+        "size": 1912,
+        "sha256": "7911b3481d2ef33f6ebfb9d4c539a3651d59249b086b1f09fb316a7fb875317b"
       }
     },
     {
@@ -4864,13 +4864,13 @@
         "vi": "Dấu hiệu giận dữ",
         "zh": "愤怒马克"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 859,
-        "sha256": "28639b2ad0bf26f34349a353b13ddfdedd243fcfd68873b39f4551c1acf8c0fe"
+        "size": 1043,
+        "sha256": "95494b7f7b7c7e6c622d6a83e0ef7f9863effc989ec89e25a5269fe51937bb9c"
       }
     },
     {
@@ -4888,13 +4888,13 @@
         "vi": "Dấu hiệu thất vọng",
         "zh": "沮丧标记"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 758,
-        "sha256": "dec858b30c110c500693310eb6c4544118c6a2034e3ac127834ff5eeb0235fa4"
+        "size": 901,
+        "sha256": "01dfe6202bcd13f378c097daec13142b93c409d21f8f61eedf8e9574c3eb5c86"
       }
     },
     {
@@ -4912,13 +4912,13 @@
         "vi": "Giọt mồ hôi",
         "zh": "汗滴"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 936,
-        "sha256": "f5bc2d901ffadec659beae5700e3c6b2300bc6e087152bffdbddf83170fd5435"
+        "size": 1114,
+        "sha256": "b7bd9abbfee676bc05354f2a207409b83d3932a19b34c00a32b81010dc75fd01"
       }
     },
     {
@@ -4936,13 +4936,13 @@
         "vi": "Xe cổ màu đỏ",
         "zh": "红色老爷车"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2449,
-        "sha256": "bf914b83368f7db97e00a16ad94b7af3eb5e40c58f02d4147d3e1e78e9062b46"
+        "size": 2999,
+        "sha256": "d81037d32010c90e29d41dd5aad891175d9ac43e14677511379ac0efddf78996"
       }
     },
     {
@@ -4960,13 +4960,13 @@
         "vi": "Vợt tennis",
         "zh": "网球拍"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3139,
-        "sha256": "836876861cb4172afb7e06446a3dd677e95121ed83ead577f25885ad2e390adf"
+        "size": 3785,
+        "sha256": "41574ca845536e3d15ba66acb9bd150c5cef7c15067715aee612f416455f3cf6"
       }
     },
     {
@@ -4984,13 +4984,13 @@
         "vi": "Quả bóng tennis",
         "zh": "网球"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 814,
-        "sha256": "c52abf83823c8e1c31fdfbcf5287bf0f5e34368cd8f0a2a3ff0bed0f3c39601d"
+        "size": 977,
+        "sha256": "dd7cdc8f7dadae8755668c5189f87b84b0455782b02672a4c85ff08a0ce4b73d"
       }
     },
     {
@@ -5008,13 +5008,13 @@
         "vi": "Máy ảnh cổ điển",
         "zh": "老式相机"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1939,
-        "sha256": "bf18bda34b3f83a10a9b09fae84b2a630c6772162456560902eed80c69802793"
+        "size": 2458,
+        "sha256": "458748c1f7cedcc6c5db2c4084353e6ac0a0c6074bd69b0ef8fea8377baacd78"
       }
     },
     {
@@ -5032,13 +5032,13 @@
         "vi": "Kéo thợ may",
         "zh": "裁缝剪刀"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1346,
-        "sha256": "29f33ea2d237d208b0199cea9e4bc56c2e6be954fbbb9433cf22487458120de3"
+        "size": 1650,
+        "sha256": "0520ac2090a101c836f1f3c408c57ef3e765cf83d0fd68dc0de0a6c5d9cf9201"
       }
     },
     {
@@ -5056,13 +5056,13 @@
         "vi": "Thang gỗ",
         "zh": "木梯"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2472,
-        "sha256": "113c5861726620ef145ff0d3ccfc74fc5db2a5d464ab162258a3b4a1999fea50"
+        "size": 2938,
+        "sha256": "0203ad11fccbbc1aae82498f841d3277d4f2ed65aae919d9e01208fee6737ec8"
       }
     },
     {
@@ -5080,13 +5080,13 @@
         "vi": "Giỏ dệt",
         "zh": "编织篮"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1387,
-        "sha256": "f0bf7ddd771de927fb65d6ce932845445cce1d232a1f5bffe7ed3d1157ce5760"
+        "size": 1669,
+        "sha256": "679f3765ceb256bb4e15baaef524efb37cd923b9b6a1d251b27f25e9ff406b76"
       }
     },
     {
@@ -5104,13 +5104,13 @@
         "vi": "Lọ đất sét",
         "zh": "粘土罐"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1510,
-        "sha256": "3eb61e8b90f311a4752734ae394ca97426341f919912a02c2acd067bee953a9d"
+        "size": 1862,
+        "sha256": "b983583be9f77bc39383f283aeade5cb8296325582f6358b32e620e1b2717caf"
       }
     },
     {
@@ -5128,13 +5128,13 @@
         "vi": "Thảm sàn tre",
         "zh": "竹地垫"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 902,
-        "sha256": "b6b42f1c504c60c3318f9d704eb26bc0ce24eb1603b78e61eb05d09a6224a62d"
+        "size": 1067,
+        "sha256": "d70f12170e556e3311ea48f3b2574a9e393c1ef1309a088fd443009a20107aab"
       }
     },
     {
@@ -5152,13 +5152,13 @@
         "vi": "Ghế bập bênh",
         "zh": "摇椅"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1644,
-        "sha256": "80fe578cc09f7cb70412d8c69b96ff1197b4c2919162661320004d54346aea02"
+        "size": 2011,
+        "sha256": "49ae4d2eb56bff98a3952a5ee8cac7044da3e204e51f76605092341df3dab0cb"
       }
     },
     {
@@ -5176,13 +5176,13 @@
         "vi": "Ghế bành mạ vàng",
         "zh": "镀金扶手椅"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2213,
-        "sha256": "32269c497b99ae8170a97001dc80cc7e7dd2f63ef9cd4dffa41bdbad5703bb0b"
+        "size": 2716,
+        "sha256": "52e341043264fd9af13844d07323590096670c56590e517f271448b68de3268d"
       }
     },
     {
@@ -5200,13 +5200,13 @@
         "vi": "Điện thoại quay số",
         "zh": "转盘电话"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2268,
-        "sha256": "71c93979421357458fe3956e47efeb1024e6b3d2abe6aa9628b3d5f06db6ddd5"
+        "size": 2791,
+        "sha256": "3b115467a00109aca1ba4810ddad1c609b9f4cc4f9e6eb0c179eff55e5a34310"
       }
     },
     {
@@ -5224,13 +5224,13 @@
         "vi": "Kính hiển vi",
         "zh": "显微镜"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2175,
-        "sha256": "ae09ead6acd4a9e91dfc6dd342a9109ccdb27125082ce7f640d8f6cce8d9f443"
+        "size": 2618,
+        "sha256": "ccbae8b5d0706b3ecc75b73d255a2821ec6bb9ce21aaa90756a987f332a06442"
       }
     },
     {
@@ -5248,13 +5248,13 @@
         "vi": "Bình nón",
         "zh": "锥形烧瓶"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1775,
-        "sha256": "2ab46de47c93cf65847161b1489e003e0fee023e4475d200c93017f08ade32c8"
+        "size": 2165,
+        "sha256": "daa00df3413a78dc3c804a2a8241e4374f6d7ce66ce1f9a07344bf600ac626b0"
       }
     },
     {
@@ -5272,13 +5272,13 @@
         "vi": "Giáo",
         "zh": "矛"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1173,
-        "sha256": "a42e1e89c6ed65edbe7e852975e1e41d5a4abc4fa3f9490d21b8d5d024b4c549"
+        "size": 1389,
+        "sha256": "cc1db47f2a3c76f54382201eda443dfeac4f8f793b499131648638f22594244d"
       }
     },
     {
@@ -5296,13 +5296,13 @@
         "vi": "Lư Hương",
         "zh": "香炉"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2368,
-        "sha256": "2764d5fa736f0317d935e1faf13bf40b9bb57d537ae1bf9fb2ad262588cd8ce9"
+        "size": 2906,
+        "sha256": "c1833f4340e76c4e63bc9b10c7838b4da20ee602e9f642cad9336379282354a9"
       }
     },
     {
@@ -5320,13 +5320,13 @@
         "vi": "Bàn trà thấp",
         "zh": "矮茶几"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 942,
-        "sha256": "1c7342a8372251be65674da7c808fd294ef5f065acdc118864c65b3c8f2075ca"
+        "size": 1146,
+        "sha256": "091f3871d7b45f9f1aea9494e6eaf7b314066ff9b593ba16f0c5e8908afb1fa4"
       }
     },
     {
@@ -5344,13 +5344,13 @@
         "vi": "Ấm trà đất nung",
         "zh": "赤土茶壶"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1613,
-        "sha256": "ca2423bf98fd41a23a14e1106dcdc8e7871122050efe2a7b0ce98704ed57427e"
+        "size": 1988,
+        "sha256": "3cf94dc49e6effec571ea70989222f878a9b8c0c600f94bf2a7fa31617bf2c4b"
       }
     },
     {
@@ -5368,13 +5368,13 @@
         "vi": "Bàn tròn vải",
         "zh": "布圆桌"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1147,
-        "sha256": "530cb487d25cf50a32ca6e6b4d6d579d78febbfff33a1ad621c2b39c26aa0242"
+        "size": 1389,
+        "sha256": "7a679e83f88721adb0cecffa82acf703f9789eb9b96a6ebce4ca22c3b0bda41d"
       }
     },
     {
@@ -5392,13 +5392,13 @@
         "vi": "Bảng đen",
         "zh": "黑板"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1162,
-        "sha256": "e69d205f2999f4993555d5c05108dc13ca1ebbba350a6c260eeaa09a205d8742"
+        "size": 1457,
+        "sha256": "94dd4adb0a96a0c72f095e40a4b505bb96f118cbb5289e2ffbada09490b53195"
       }
     },
     {
@@ -5416,13 +5416,13 @@
         "vi": "Chồng sách cổ điển",
         "zh": "一摞古董书"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1865,
-        "sha256": "f2a8f884c61e38c6d7a379a44b4ab182bd4f163e205d68b98c5d4cfddf7e9144"
+        "size": 2338,
+        "sha256": "112da084a1cd58f26644a0496440be8d498cfe43e71a22f118ad4f719754dd40"
       }
     },
     {
@@ -5440,13 +5440,13 @@
         "vi": "Sách bìa cứng màu đỏ",
         "zh": "红色精装书"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 985,
-        "sha256": "75906271d65d10b213e194f14266e285f225ccb3dab95477963e1a35375e4266"
+        "size": 1162,
+        "sha256": "31ed25df8250b6e7aeef281327a0e0829ad4d8b155cc6b155608f31e9957a5bf"
       }
     },
     {
@@ -5464,13 +5464,13 @@
         "vi": "Đèn nến bốn nhánh",
         "zh": "四枝烛台"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1963,
-        "sha256": "5d89c62c7336cc46d70a3c460d1121eb78779e24b7e7154c32318344f0b7d1fa"
+        "size": 2452,
+        "sha256": "7f3ab10ae3f397055f102074438eb3eb721934d03fa839695eab43313e92d85a"
       }
     },
     {
@@ -5488,13 +5488,13 @@
         "vi": "Quạt gấp vàng",
         "zh": "金色折扇"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3839,
-        "sha256": "8fb09dc021aa38f809862400355484789f8436ff89a558a14ddee07391438e4b"
+        "size": 5424,
+        "sha256": "84210858699f202ceba6037b1a13ca54eeedf9108897215efe61fb4ab03534a7"
       }
     },
     {
@@ -5512,13 +5512,13 @@
         "vi": "Dao ngắn",
         "zh": "短刀"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1324,
-        "sha256": "691cdbbbdd4f374d8ee203fe28cedf340063ef4ddc13d1a109e4c020f9774936"
+        "size": 1606,
+        "sha256": "8e35039f35950685df495eee5fd56fb885981eeabdf050db3d1fdf323be92d52"
       }
     },
     {
@@ -5536,13 +5536,13 @@
         "vi": "Tờ giấy cuộn tròn",
         "zh": "卷曲的纸"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 764,
-        "sha256": "47ca9fc175dc0565d08a89fc7a678a3b75fbd2da4b693d97675ea038beea3c33"
+        "size": 900,
+        "sha256": "154778eac9543ff8e52ca4bebbfca5cc714d342edfee57055851b901c5c94029"
       }
     },
     {
@@ -5560,13 +5560,13 @@
         "vi": "Sen vàng",
         "zh": "黄莲花"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1600,
-        "sha256": "3f51038b373b14ca6e39834e926d9f98195d8190a32229ea1fbb93bb333351a6"
+        "size": 1902,
+        "sha256": "9da07b6f9ce1538524485d3546e56d95dadf6c58ad846e7f3d6864bba8f24bc7"
       }
     },
     {
@@ -5584,13 +5584,13 @@
         "vi": "Chai thủy tinh",
         "zh": "玻璃瓶"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1312,
-        "sha256": "f1d7720746decd330c4c35ae3ebd7a0fb03e2f1712f2fc7a0399138a03725f45"
+        "size": 1598,
+        "sha256": "a83fe333f173b5ab2b07a3adaf3bbf83a7d4f4a21a3e9dbfec3a4abc994fb82d"
       }
     },
     {
@@ -5608,13 +5608,13 @@
         "vi": "Đùi gà",
         "zh": "鸡腿"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1597,
-        "sha256": "5b71f6efeba44ae4f42bf15d911daeb1c86957906cc3ec4e601272a59534dd9c"
+        "size": 1902,
+        "sha256": "5d130967ef9cff7885461c2fc58743a2641e44da86ddcdb40a124dadd0a7c5c9"
       }
     },
     {
@@ -5632,13 +5632,13 @@
         "vi": "Bình rượu kín",
         "zh": "密封酒罐"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1963,
-        "sha256": "74ad4e91bafb8536d18f3a70cbfd6915dfdad1c870262699928c28d0679f0e5c"
+        "size": 2399,
+        "sha256": "ffe4be637f6211b2983a55a7f410b6f42304870a1e26d5badbf50b23ec69d8a0"
       }
     },
     {
@@ -5656,13 +5656,13 @@
         "vi": "Cuộn lụa đỏ",
         "zh": "红丝卷"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1315,
-        "sha256": "3420b8aae3e50cbd69614737080c4f32fe85138f9594bc16ebd581cc31440f04"
+        "size": 1564,
+        "sha256": "8b053669a8185a215718474d984661807138132a352ed3d2b40bf32763074083"
       }
     },
     {
@@ -5680,13 +5680,13 @@
         "vi": "Bún hấp",
         "zh": "包子"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1126,
-        "sha256": "a39568c84c3df6d62cdc1e14dd99dbb28068a6d43dbf706b48abd4e6b91cb778"
+        "size": 1334,
+        "sha256": "7c1bbbeac267c2c6ca8272c7e1336a6224d876c6015a13d0ae27d8a9841a9e47"
       }
     },
     {
@@ -5704,13 +5704,13 @@
         "vi": "Bát đá tối màu",
         "zh": "深色陶器碗"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1042,
-        "sha256": "497104f80c143aaf4e6ed9241bafcdee5ad3efb3e1cb49862bc335d66584aab1"
+        "size": 1255,
+        "sha256": "15d2de7d74007f8da575bd1e7cff07c41de3640816209a0c5602ab6c1cdddcc2"
       }
     },
     {
@@ -5728,13 +5728,13 @@
         "vi": "Rau lá xanh",
         "zh": "绿叶蔬菜"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2376,
-        "sha256": "b0814eea0c44a810da8b2b713423ad8833a2056d477c5b6c5ea6b65025161115"
+        "size": 2784,
+        "sha256": "7a477b3ed7207952a3cc14306c4b0acb3dd43c7b19ece97a8c1ffde99a866f91"
       }
     },
     {
@@ -5752,13 +5752,13 @@
         "vi": "Bát sứ",
         "zh": "瓷碗"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1041,
-        "sha256": "7289cecd621c67e34d0d3ae5963157db467acbd7c925cffb4dff34da89cc5df2"
+        "size": 1242,
+        "sha256": "af16671873be52d9b93c2b30022b2af1b3bb6749a02d07e7cb3f5a6aef2a02d3"
       }
     },
     {
@@ -5776,13 +5776,13 @@
         "vi": "Nắm đấm cong",
         "zh": "卷曲的拳头"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 743,
-        "sha256": "b903fd12efdb94a106af67a5f2bd707342e8c95277da57321b22ea04706b5ed2"
+        "size": 881,
+        "sha256": "3aa45b3d787bc6a92f13b97643999397be3848754da01166ad0200b1ca781aa7"
       }
     },
     {
@@ -5800,13 +5800,13 @@
         "vi": "Mặt trước nắm tay",
         "zh": "前视图拳头"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 964,
-        "sha256": "c104abcce8d5261172f5073e600adbdd01747fd6a7901bd9bd43ad64474d0272"
+        "size": 1141,
+        "sha256": "42800d7c91cf92623f2fe882507593fe35580c568c54f74a13abf8d30018f83d"
       }
     },
     {
@@ -5824,13 +5824,13 @@
         "vi": "Móc ngón tay",
         "zh": "钩状手指"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 946,
-        "sha256": "0745dc035d408749cf4cea109a0a505f762f0d73d8d2e3a6bad2fd3caef689cf"
+        "size": 1136,
+        "sha256": "0cc16cc0948437ccdc577912e439a5cad7a3a74a638fc153f949c68a5b65ca13"
       }
     },
     {
@@ -5848,13 +5848,13 @@
         "vi": "Tay tựa cằm",
         "zh": "下巴托手"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 900,
-        "sha256": "bda760bd8f3ec50417ff603a2a7a6a74c6911d7a04c87a69f2ec09a7e19c07cf"
+        "size": 1075,
+        "sha256": "9a2458902ebd0d3cb2b89f9e7a0768da5880c00b3dd6cd4e936c7753b3a70467"
       }
     },
     {
@@ -5872,13 +5872,13 @@
         "vi": "Xòe tay",
         "zh": "张开的手"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 863,
-        "sha256": "15502bded587b86977712127c1cf14a1777076c1e57121c3fde39c74edd11912"
+        "size": 1026,
+        "sha256": "3be93345fe88a54481754bb34bdbcd57afee195437b0748e544c53ad808c0733"
       }
     },
     {
@@ -5896,13 +5896,13 @@
         "vi": "Ngón trỏ giơ lên",
         "zh": "举起食指"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 580,
-        "sha256": "0af2335873e4315dffbcba3db628781790f24ee12aec4aefb712d4db8668a717"
+        "size": 673,
+        "sha256": "129586724d070c179db366a4cd9cad57943ff7cf5f3381689e7d4a286038b27d"
       }
     },
     {
@@ -5920,13 +5920,13 @@
         "vi": "Tay chỉ bên",
         "zh": "侧指手"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 892,
-        "sha256": "67adb1c70e56dba3af838cee0ae09663f275c3afe3cbf756586377c2621a90d0"
+        "size": 1064,
+        "sha256": "74d7679e813f411a2c87f71a9a7fa8d5a668581ffbcf0823398abf0ff576f2ab"
       }
     },
     {
@@ -5944,13 +5944,13 @@
         "vi": "Chỉ tay bằng ngón tay cái giơ lên",
         "zh": "举起拇指的手"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 792,
-        "sha256": "52a4b2abba518baae559a21bd92d247ee620512acbbec59ab916ea95f9269d16"
+        "size": 938,
+        "sha256": "397e34d307caa723bcbd0dca55fcf605afd6867586be77d8f18041f225daf752"
       }
     },
     {
@@ -5968,13 +5968,13 @@
         "vi": "Ba ngón tay",
         "zh": "三指"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 845,
-        "sha256": "7e21de2f747483b000606f41e586b596acdffc4d7c564b77fe02dd2c5ee31276"
+        "size": 1002,
+        "sha256": "510241abfdac7a8c1bccaf3365d9f0460e0ff268ffdca78f9798e1532080c784"
       }
     },
     {
@@ -5992,13 +5992,13 @@
         "vi": "Dấu hiệu tay tôi yêu bạn",
         "zh": "我爱你手势"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 791,
-        "sha256": "a0136a23eeba98b5c9596d8a62cc4d6ad24c658039685f4f6426a570aeaedad5"
+        "size": 933,
+        "sha256": "da1d9797423446dcdc8b2f4e4c9e2c26cbdd85ff0c39675bb1853ac2d9ba9291"
       }
     },
     {
@@ -6016,13 +6016,13 @@
         "vi": "Vòng tròn ngón tay",
         "zh": "手指圈"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 806,
-        "sha256": "20340fba3f65209da206b302da9745c3894ef605657ec28c0e993f164f9b082e"
+        "size": 964,
+        "sha256": "eaf404e34bed9577018bfdc55088a6db15797b457da5697f6141f633956e2374"
       }
     },
     {
@@ -6040,13 +6040,13 @@
         "vi": "Ngón giữa giơ lên",
         "zh": "竖起中指"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 673,
-        "sha256": "bc6486d13992a98bfc628160f0c198e95415b62061a777eb290771bc764257ce"
+        "size": 783,
+        "sha256": "8df1c81b956b07a94e6e75c4cbc43d83c2e6c28d23e39238dd5628932e0f9d5b"
       }
     },
     {
@@ -6064,13 +6064,13 @@
         "vi": "Bàn tay nửa trái tim",
         "zh": "半心形手"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 784,
-        "sha256": "b0144a8707751fcc9c3f135740e84650034f44d1672765c2557baea26fc520df"
+        "size": 926,
+        "sha256": "ed40d37b075f7f9764e5cc9abb8554524537c54ef7ad24b1351bfdb88e747f6b"
       }
     },
     {
@@ -6088,13 +6088,13 @@
         "vi": "Tay nắm tròn",
         "zh": "圆形握把"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 710,
-        "sha256": "ca72fa1a095f989623831210dbc34c65bee89fd5a592646faad7ad89d8f9a35a"
+        "size": 831,
+        "sha256": "5cb0698ca8fbd26eb5dd42d3ad47bb8a73bf23857153309f38cd7da8ef5f32de"
       }
     },
     {
@@ -6112,13 +6112,13 @@
         "vi": "Cọ đỡ",
         "zh": "支撑掌"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 886,
-        "sha256": "e790f8b9036aa17b6aebbf74163cf76f78cb929df2f6d2f859fa0b164d7da8e6"
+        "size": 1055,
+        "sha256": "200ae18b3466ecb536e4af5882de13c8c892892fbe2db590be336d6f8806f867"
       }
     },
     {
@@ -6136,13 +6136,13 @@
         "vi": "Tay cầm bàn chải",
         "zh": "刷握"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 969,
-        "sha256": "27723bb4b51fb8127f69d8fb03bccdee168d4623eda9f6046e40d650e9425cd6"
+        "size": 1154,
+        "sha256": "619f34ee1715101b7a06ff166ac476be47559fa092f851cb6d3ea2551408a4ae"
       }
     },
     {
@@ -6160,13 +6160,13 @@
         "vi": "Tay cầm thanh",
         "zh": "握把"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 813,
-        "sha256": "e0b79a7d5e3b181e77641bc513896253250925cf20977169f615688264f7ecf1"
+        "size": 963,
+        "sha256": "b4125f55837a3538ce5a73184897978734d776e2b105e961333c1e2899a1e5ed"
       }
     },
     {
@@ -6184,13 +6184,13 @@
         "vi": "Chụm hai ngón tay",
         "zh": "两指捏合"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1155,
-        "sha256": "03f9cc128974378196a307b4b79868e3adecfd3f8971560f1e768a7876bd2217"
+        "size": 1361,
+        "sha256": "2e1bcb191666eefea546ec825e3ac37d52c2f89c166d5800d962113489c98f8d"
       }
     },
     {
@@ -6208,13 +6208,13 @@
         "vi": "Bàn tay khum",
         "zh": "杯状手"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 629,
-        "sha256": "9e8207abd8661ecbb578ce48c75a4e6f6a96057f94c4bb2c6e90c325018cf0e7"
+        "size": 737,
+        "sha256": "b4099993f63dd24bb7905f4ee057926ce4e91c7212945d653976b56f70b99c70"
       }
     },
     {
@@ -6232,13 +6232,13 @@
         "vi": "Đèn lồng vườn đá",
         "zh": "石灯笼"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2193,
-        "sha256": "5d2935f9e54d944e9e0022e4a2e1287f8b1f8deb8adcbb4dd31acb7f0594fcb8"
+        "size": 2697,
+        "sha256": "c91461d5148c564e6567817e19753ec56597c6f761e3976f54e8eb9643c18d80"
       }
     },
     {
@@ -6256,13 +6256,13 @@
         "vi": "Đèn lồng sàn lụa",
         "zh": "丝绸地灯"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1848,
-        "sha256": "d439a6ea613e5e56e8947e3c6aaddef5fce032406ff8fc27b624e6419a8657ee"
+        "size": 2303,
+        "sha256": "7ed93139fae082ca5b029c3c80d05974cefe50fbfca8bfab81fafcabd63029cf"
       }
     },
     {
@@ -6280,13 +6280,13 @@
         "vi": "Đèn lồng giấy treo",
         "zh": "悬挂纸灯笼"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1866,
-        "sha256": "6b0ebc175ec868cef98fc297ce65629df0f4639ba4dfcd5415f466c2d0ee0f4a"
+        "size": 2272,
+        "sha256": "a9638c3cc832a62fe42f78ecc50fddf8783282baa6785f0d1c283d7051a15c83"
       }
     },
     {
@@ -6304,13 +6304,13 @@
         "vi": "Cây Bóng Mát Cũ",
         "zh": "老树荫"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 7682,
-        "sha256": "dab8f8d81cc813d456053e644dbe31ef6029a8251da0e0e9f9c5c98874400460"
+        "size": 9318,
+        "sha256": "a6fe1bcb4f4eace3950865dff9b746c5eef5907ac7e5d46c6487ff2fa41a1e18"
       }
     },
     {
@@ -6328,13 +6328,13 @@
         "vi": "Cụm tre",
         "zh": "竹丛"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 11910,
-        "sha256": "7a53fdae2e280e856af2e1525bf4822b0a7861bda64e9d561ca88c45fda92551"
+        "size": 14420,
+        "sha256": "9a4085be5d6fd936f117563c76c7639c6aff4e0408dfef2f06a2f032281773e3"
       }
     },
     {
@@ -6352,13 +6352,13 @@
         "vi": "Cây đào đang nở hoa",
         "zh": "开花的桃树"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 20291,
-        "sha256": "e5434c9739d19750f300a6f4c9c5f06199fa6882e159f0f8b0b43adbb1e2d2c3"
+        "size": 24724,
+        "sha256": "5f84d23a161279378f825c2594447da8210cc8fe12f78f6fd9c8e953416633dd"
       }
     },
     {
@@ -6376,13 +6376,13 @@
         "vi": "Đá sân vườn",
         "zh": "花园石头"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1240,
-        "sha256": "5df7adf947fe7bc7e1dcdfaa0276c6da384441bbf09bc2c5f05b6046d8cf9e90"
+        "size": 1486,
+        "sha256": "966f2d8d610187da099625220b826c82240cb731d78d135c89954827d2993c08"
       }
     },
     {
@@ -6400,13 +6400,13 @@
         "vi": "Cây bụi lá",
         "zh": "绿叶灌木"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1793,
-        "sha256": "df9e21f3bff0a53bea74a6af9bb3c5cccf2a5e453e8d0154f93298d9b3ef6262"
+        "size": 2160,
+        "sha256": "678f22a04870290c36c22141d95cf8ea8becd6e1ed990770211f7fc2dd4ec293"
       }
     },
     {
@@ -6424,13 +6424,13 @@
         "vi": "Nhà tranh",
         "zh": "草堂"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1899,
-        "sha256": "5bb0a593820b10fa6c312e5d0fab627e0816231f907cae4cef49fa1a66f86d7d"
+        "size": 2352,
+        "sha256": "2b6729409781598d0c2a13d2b31cb19f2b109a0e558cfc923241062c0276294c"
       }
     },
     {
@@ -6448,13 +6448,13 @@
         "vi": "Hàng rào tre đan",
         "zh": "编织竹篱笆"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1405,
-        "sha256": "6a42165b2af744446358f911bce999d3246f0086bf9fdf814b8b9a2718d96349"
+        "size": 1767,
+        "sha256": "55983b55b7f71140411cd5ddff53a564588f861e19a4996eafe47ea44c393e7e"
       }
     },
     {
@@ -6472,13 +6472,13 @@
         "vi": "Cửa đôi lưới",
         "zh": "格子双门"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1353,
-        "sha256": "c2553eb427b418c2d6678620888cb17fb33aa6240c677fd0c88bef301729b90f"
+        "size": 1705,
+        "sha256": "dc3bfb52a2ffa305d2f72e2437686abbac499b23ffca6524eafdca6525113070"
       }
     },
     {
@@ -6496,13 +6496,13 @@
         "vi": "Cửa sổ tròn ánh trăng",
         "zh": "月光圆窗"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1070,
-        "sha256": "326433411ebedf9120cfbd0dd9a804bc836087020d830d294a5c2467a1715c1f"
+        "size": 1285,
+        "sha256": "76fdd97316cd147aaa83c712af62986d05e486952ede798e7205ff14d1d55690"
       }
     },
     {
@@ -6520,13 +6520,13 @@
         "vi": "Cửa sổ tre",
         "zh": "竹窗"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1131,
-        "sha256": "8a47f0d11bc9542290adee5a0abd6fc0fcd1ccf159f6711dd4ee5f6dc2148e67"
+        "size": 1384,
+        "sha256": "c81c9e3e9c8e9ee49b476b1df71a7a62a77d726cd1b1f3cda1488ee74d8b1619"
       }
     },
     {
@@ -6544,13 +6544,13 @@
         "vi": "Bàn viết bằng gỗ",
         "zh": "木制写字台"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 634,
-        "sha256": "a2c7c798204c04e1fcb29008ecf5071dc9f09dee4a48f9b04133a331efefc047"
+        "size": 760,
+        "sha256": "17bdfcd535e2af7ae4e2039d9c0f5e53e9e22f7a612f6324176e9517a1c8a783"
       }
     },
     {
@@ -6568,13 +6568,13 @@
         "vi": "Cót tre",
         "zh": "竹床"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1606,
-        "sha256": "9d03e9b39a3783f9d355acc5a0ab730b369d382e454af587cc126f18d8220c80"
+        "size": 2059,
+        "sha256": "35f5a3de66d013ec4720cc34fafa355ad1040dc4ef7e0c9cb310ec36945697cc"
       }
     },
     {
@@ -6592,13 +6592,13 @@
         "vi": "Tấm đệm dệt",
         "zh": "编织枕垫"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 782,
-        "sha256": "fed7b4152a1446bf58764f340762b490eb4b0a580d2a3ea082479b945405967a"
+        "size": 925,
+        "sha256": "5d0f731df5dc15ac5cbfb05c9bedef62864ed8dbb9d9c12505ea2945c8f1558c"
       }
     },
     {
@@ -6616,13 +6616,13 @@
         "vi": "Giường tán",
         "zh": "四柱床"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1832,
-        "sha256": "d4e21a1ce5b8ea2c26afc12702347e28c8ac414e39f66eb5fce801b8e845ff85"
+        "size": 2267,
+        "sha256": "88296a42391cfd6e2cce293db6d953d8dc32761da4bb372b745f480224c67a84"
       }
     },
     {
@@ -6640,13 +6640,13 @@
         "vi": "Đồi có khung",
         "zh": "框架山"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 982,
-        "sha256": "f326475977285cb1e0403153ac613660f0e772c86f84716d57b95e83a36b56d8"
+        "size": 1177,
+        "sha256": "6fab1a8790b94bb29401e82b60eda11f7175032f17e3b68e25e26b3f4bf693fd"
       }
     },
     {
@@ -6664,13 +6664,13 @@
         "vi": "Tủ sách gỗ",
         "zh": "木制书柜"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 4647,
-        "sha256": "11b398da81e6c35c42df601ffcbe01c113adceaa97266a7cfc479131984cd18f"
+        "size": 7027,
+        "sha256": "3576a87e7c63b8ac71221bb4488bb7a6bba732c7d2666e24f9e870fc10c2ed57"
       }
     },
     {
@@ -6688,13 +6688,13 @@
         "vi": "Rèm lụa buộc",
         "zh": "绑丝帘"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1036,
-        "sha256": "c9262901be0c466bd1cea2cf04cd2409cdc57989434b7ca7c9974e6d78ec9e3b"
+        "size": 1234,
+        "sha256": "499144bb023ac3d10c8cd6881d412c323ffed862f75e412ab24d7baf8cfeb6b6"
       }
     },
     {
@@ -6712,13 +6712,13 @@
         "vi": "Trụ gỗ",
         "zh": "木柱"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 758,
-        "sha256": "e3def1be3fee1e339623fac893d4998e62fadd7310e99e6197462433992115da"
+        "size": 904,
+        "sha256": "d0bcfe75eacab6b0e633b1334630308442d356ff5f91bfb4660007aaa45273c0"
       }
     },
     {
@@ -6736,13 +6736,13 @@
         "vi": "Bảng họa tiết mặt trời",
         "zh": "太阳图案面板"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 618,
-        "sha256": "113d1a7622649a2fee2bd6cb832f892c473f9fbdf9375f4e4d4e24e28aab8dc3"
+        "size": 726,
+        "sha256": "cde5e65df420e3abfd60a07c3c0a2dc47dde8e54c65bfa66f17ae2ce83c08014"
       }
     },
     {
@@ -6760,13 +6760,13 @@
         "vi": "Đài đá",
         "zh": "石台"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 571,
-        "sha256": "3ff764f20af21dd75f7747c8ceabe3c3cf0c66468a1f4fd6a7b8b8fd52cdee2d"
+        "size": 677,
+        "sha256": "eb1f5db61f28cfced6e3e09411dba63273e13a50e62c1b1968ba0966c983147d"
       }
     },
     {
@@ -6784,13 +6784,13 @@
         "vi": "Bàn Thẩm phán",
         "zh": "法官办公桌"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 613,
-        "sha256": "311bdf7640f568bece75606c27c9fd52f18345fee23f58729d23295b573a49a8"
+        "size": 729,
+        "sha256": "80ec0bebec800364402217605b7ddb5516a834b965868a2f7e84fce497f52c86"
       }
     },
     {
@@ -6808,13 +6808,13 @@
         "vi": "Lan can gỗ",
         "zh": "木栏杆"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1164,
-        "sha256": "5283b1ed08c9893d693137cc394550cba3a8fa61c4a2307562efd84955785e80"
+        "size": 1504,
+        "sha256": "8cfaf4823e03dbd0f4279e185e6dabcbe2d681f9020edc2e02f4f7bbedf930c1"
       }
     },
     {
@@ -6832,13 +6832,13 @@
         "vi": "Cột Viền Vàng",
         "zh": "金边柱"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 877,
-        "sha256": "53410665bf500bf35b5e856ee0a9a81ec2acfcd87128401a5d723089a8127d79"
+        "size": 1045,
+        "sha256": "3b44f1c4b96fb42539a13a3a90d9496dbc3f3ed76915e2e62a3d70f9ddf7d247"
       }
     },
     {
@@ -6856,13 +6856,13 @@
         "vi": "Rèm mận",
         "zh": "梅花帘"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1052,
-        "sha256": "fbeedcf131c60717ee0249842e22fae4991cda9519cbcb8843b1d467d7bc4a57"
+        "size": 1251,
+        "sha256": "d7734dd73076bea30636122d37497c2a420adbd9cad9992d849867863fd4f5dd"
       }
     },
     {
@@ -6880,13 +6880,13 @@
         "vi": "Tường cổng mặt trăng",
         "zh": "月门墙"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2100,
-        "sha256": "5eb5bbf9f05ef0babbfe75e394675f5888bb420f147033031bf67d8e3585a3c0"
+        "size": 2654,
+        "sha256": "528f865dc7a99949537ce872f818b50b1c4dcceae429a8dc47f751e274b02aea"
       }
     },
     {
@@ -6904,13 +6904,13 @@
         "vi": "Lưới tennis",
         "zh": "网球网"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1705,
-        "sha256": "fcedf459858972c119cdc7f4768c9d2d05a5290168f65339430fa54682b63ba7"
+        "size": 2335,
+        "sha256": "49a0d95b75d0117dae616aefadf9f685c31959f42cc7985a6ff1d5451a1552ab"
       }
     },
     {
@@ -6928,13 +6928,13 @@
         "vi": "Biệt thự gỗ hai tầng",
         "zh": "两层木屋"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3639,
-        "sha256": "3ad0c30c8469a483c34da5b27700b9efff92cd94f999e18a86b19254778885ad"
+        "size": 4739,
+        "sha256": "8cb82a39c360dfca751cb44c5d1002754307e4f09175c779288723e1361fe1c6"
       }
     },
     {
@@ -6952,13 +6952,13 @@
         "vi": "Nhà phố đất nung",
         "zh": "赤土联排别墅"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1485,
-        "sha256": "06fd5e1ce04b3009601bf9c30d3f2227520b00d91fd7fc2b993fa43d41847ae8"
+        "size": 1853,
+        "sha256": "c20761b431977348b06051725b0eb3547bfefa0fc8237acbcd247df46963b448"
       }
     },
     {
@@ -6976,13 +6976,13 @@
         "vi": "Nhà phố màu son",
         "zh": "赭色联排别墅"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1719,
-        "sha256": "00932e386041aed6301e7d421bbdf2df498f726bca4393213d1388d97aaadca4"
+        "size": 2147,
+        "sha256": "08cbc5f685d0e0f9486f37897f21b2a3f12280f62ac214e58724cd4412079b08"
       }
     },
     {
@@ -7000,13 +7000,13 @@
         "vi": "Nhà phố đào",
         "zh": "桃子联排别墅"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1583,
-        "sha256": "e47ae678fe8e2d9efdb94b00db3c867a716d44c701948a46a976ba94f25a08ea"
+        "size": 1981,
+        "sha256": "25f5bc2763e99c58c2cc51ac80abb46e54e9e522fabc3ab7a1b0f9ef5f812175"
       }
     },
     {
@@ -7024,13 +7024,13 @@
         "vi": "Nhà phố hiền",
         "zh": "鼠尾草联排别墅"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1785,
-        "sha256": "93ae997646c70236d2866bf0e316c08174a41fbeb87f4fe79fcb9eb1a789a3c4"
+        "size": 2217,
+        "sha256": "943f829272ed575eb511cc870dcf9906ff3b5678ef6e9f87b9cdd0c8278bbd06"
       }
     },
     {
@@ -7048,13 +7048,13 @@
         "vi": "Mặt bàn gỗ",
         "zh": "木质办公桌正面"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 893,
-        "sha256": "6d72bca1aff93f0d93fe4688f4dab2139ee5a5f3330167708edfa10e8acd5a15"
+        "size": 1063,
+        "sha256": "1ba3a694121cb2b9d093c7ecd04f142c1d31cd0ec70e60d00fc7ec42e0876978"
       }
     },
     {
@@ -7072,13 +7072,13 @@
         "vi": "Trụ cột đỏ son",
         "zh": "朱红柱"
       },
-      "version": 1,
+      "version": 2,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 545,
-        "sha256": "001995279dc32001791c255423605bae733ac3324ed3223c704350ab3a7ba8d8"
+        "size": 642,
+        "sha256": "8f42c5d1266f3dd0b8c454c377015bd1166dca49bcd3b2761eb70ceb507c2fdd"
       }
     }
   ]
