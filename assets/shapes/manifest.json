@@ -4144,13 +4144,13 @@
         "vi": "Vòng Tay Vàng",
         "zh": "金手镯"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1743,
-        "sha256": "1e4cd4947036398058dbeb360c0dde447b98736e67491910e0f70b20a85eb19b"
+        "size": 1143,
+        "sha256": "e7227ab2ad792d3352000f3f7f46b5a3274dac88d3c6e6c6987ddea2372e2bae"
       }
     },
     {
@@ -4168,13 +4168,13 @@
         "vi": "Kẹp tóc ngọc",
         "zh": "玉簪"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1197,
-        "sha256": "1952fe0baca9833f06da981240fe2ffdcd6bc01eb3a2932c7fb345c98179a067"
+        "size": 1095,
+        "sha256": "7b3a64402219398917363f8ed7f7dec1205f83275ab5f6e2f14c681f5f37e89e"
       }
     },
     {
@@ -4216,13 +4216,13 @@
         "vi": "Thỏi bạc",
         "zh": "银锭"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1485,
-        "sha256": "b71fe3755e71449d787a144c7d3999d836167a1fc74ec0f4f19fb1666cb61be7"
+        "size": 1139,
+        "sha256": "00cfac61ee11cce50d679ca9a58c2d7baa617b4827fde9917678faa739317376"
       }
     },
     {
@@ -4264,13 +4264,13 @@
         "vi": "Rương kho báu",
         "zh": "宝箱"
       },
-      "version": 3,
+      "version": 4,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2111,
-        "sha256": "2131c78009060ae58b31b4b792ff02ab575f5bf7f11d94fd5d22d080134f7032"
+        "size": 2157,
+        "sha256": "4e7e15316033ff1eb9729b38e962b5c5c834736dc9561c3a76fa63b006f8a5f5"
       }
     },
     {
@@ -4288,13 +4288,13 @@
         "vi": "Đàn tỳ bà",
         "zh": "琵琶"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2556,
-        "sha256": "55c8688dca8ed4092b92374cdfd25aff426a5ca38d0aaa09c7fc73c7da13a6c7"
+        "size": 2478,
+        "sha256": "f535d38ed8bfa8d93ca81876ab27e9e8006d70434999cd3eee6b68af1896da0a"
       }
     },
     {
@@ -4312,13 +4312,13 @@
         "vi": "Khăn tay thêu",
         "zh": "绣花手帕"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 6291,
-        "sha256": "bb7943060b2fa00a3c65d1560bbba67ac1e257ac015d2935a28965d8113416ab"
+        "size": 3030,
+        "sha256": "6f49bdc6dd6f79cd047e2fe824d16b5a2023622a56ef257d539112f235a399e7"
       }
     },
     {
@@ -4360,13 +4360,13 @@
         "vi": "Cuộn phong cảnh",
         "zh": "风景卷轴"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2601,
-        "sha256": "3be88c9301c8e79aa53acd7e651a5bd0071de6aeb6effdb75a8ea51389f893fa"
+        "size": 1923,
+        "sha256": "70b7effa19bd36610a70c8a9e59ff2b078eafba045b1af1ab6bac98a506f0b40"
       }
     },
     {
@@ -4408,13 +4408,13 @@
         "vi": "Bạch Mã",
         "zh": "白马"
       },
-      "version": 5,
+      "version": 6,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 7866,
-        "sha256": "0a99b548fe1b2b647cfd6cfda97ccb628a653b806cf9d77b7a702d7af1e7d9f8"
+        "size": 7262,
+        "sha256": "a23ad5f746d1da58502d6fdb514039688609f41065aeec7d47a4eadf2cfb22a3"
       }
     },
     {
@@ -4456,13 +4456,13 @@
         "vi": "Cần cẩu bay",
         "zh": "飞鹤"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2364,
-        "sha256": "267e4627813bff4af392205f7b4ba4e0e6fef65ba594ad590f34b972140c161b"
+        "size": 2269,
+        "sha256": "32696f3fda855ed11bcb97741d18c2704695f9fcf33247a439cde585bbf67e19"
       }
     },
     {
@@ -4480,13 +4480,13 @@
         "vi": "Bướm",
         "zh": "蝴蝶"
       },
-      "version": 2,
+      "version": 3,
       "score": 6000,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 3211,
-        "sha256": "addfce7acaf862e32db0e2550fa06d898dbe561b0eef1f1e3691910c1e0d79aa"
+        "size": 3067,
+        "sha256": "05c7e20fc66daa779a5b96240e5e6081958f9d0bc20dd00c67073e8290961792"
       }
     },
     {
@@ -4576,13 +4576,13 @@
         "vi": "Cây cảnh trong chậu",
         "zh": "盆栽盆景"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2504,
-        "sha256": "2728fdbb01f78c210ed2042ecf07c2ea4cda41c9570f00b848793c7939b019ef"
+        "size": 2987,
+        "sha256": "0715e74db4bdb8c5920e4bfd1291077609be773c346a3202299c97f1dbdcacca"
       }
     },
     {
@@ -4600,13 +4600,13 @@
         "vi": "Bình hoa",
         "zh": "花瓶里的花"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 4780,
-        "sha256": "7ac6695a7a3d571e461672f861db20ee79acde4d4af403aebf39efcb5577c4f5"
+        "size": 3401,
+        "sha256": "21fb24ea88cca836d0524ddfec76a5eedf78f4904bc75bca02af8a0128037189"
       }
     },
     {
@@ -4672,13 +4672,13 @@
         "vi": "Gò Mộ",
         "zh": "坟丘"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2103,
-        "sha256": "f73b9ad8da7578b1ce94fe2bbb8c214fa938cee580eb8878959842ee2cb4c88f"
+        "size": 1525,
+        "sha256": "d3ccfc9acd9fc0f272a585d5689fbcf6cc837ffde0d2faf965b1e637201446d7"
       }
     },
     {
@@ -4696,13 +4696,13 @@
         "vi": "Nến phát sáng",
         "zh": "发光蜡烛"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2312,
-        "sha256": "f7d514ba3934b6311ab83334678ee0324492c0fdd12da12b299a2a73a34cf22b"
+        "size": 2265,
+        "sha256": "5f96b4020da49f97f298427250affbd6e6e5d982e38b64c08da8de78abe80265"
       }
     },
     {
@@ -4720,13 +4720,13 @@
         "vi": "Đèn lồng đỏ",
         "zh": "红灯笼"
       },
-      "version": 2,
+      "version": 3,
       "score": 6400,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2114,
-        "sha256": "58ec33322ad87ebebed4fa9e73add707fd1648e738faac7c3fa2da70af2b9313"
+        "size": 2355,
+        "sha256": "e1cacb72d8ceff1ff3209fc9f8bb30a47d622ad0a0b154539216c19a3a79200e"
       }
     },
     {
@@ -4744,13 +4744,13 @@
         "vi": "Cuộn trống",
         "zh": "空白卷轴"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1749,
-        "sha256": "44b58e41a28a5cebbc2c3dfad823011625e90d73eff9288cdc145024ebb09475"
+        "size": 1532,
+        "sha256": "ba67a36c09a01742cd960f1034958b20c9e6350e61e5c603588ef28f5eba0712"
       }
     },
     {
@@ -4840,13 +4840,13 @@
         "vi": "Tiền giấy có cánh",
         "zh": "带翅膀的钞票"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1912,
-        "sha256": "7911b3481d2ef33f6ebfb9d4c539a3651d59249b086b1f09fb316a7fb875317b"
+        "size": 1890,
+        "sha256": "79a1bbc7644981ba0fc18e74517049d336ae448ba6a4dd87813f56a700940059"
       }
     },
     {
@@ -5296,13 +5296,13 @@
         "vi": "Lư Hương",
         "zh": "香炉"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2906,
-        "sha256": "c1833f4340e76c4e63bc9b10c7838b4da20ee602e9f642cad9336379282354a9"
+        "size": 2066,
+        "sha256": "17e286caeb2861834c737ffee5b379f72393806a77b99c9d179df090a60f1168"
       }
     },
     {
@@ -5368,13 +5368,13 @@
         "vi": "Bàn tròn vải",
         "zh": "布圆桌"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1389,
-        "sha256": "7a679e83f88721adb0cecffa82acf703f9789eb9b96a6ebce4ca22c3b0bda41d"
+        "size": 1540,
+        "sha256": "619b289ac9de91eed83ebfb622cc5397b736d98669bf2a1b30b27b9343c92c25"
       }
     },
     {
@@ -5464,13 +5464,13 @@
         "vi": "Đèn nến bốn nhánh",
         "zh": "四枝烛台"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2452,
-        "sha256": "7f3ab10ae3f397055f102074438eb3eb721934d03fa839695eab43313e92d85a"
+        "size": 3204,
+        "sha256": "0ce6563865efb78a004c56447e56a0a542a05b9a6fb522ea92f48d22524b836d"
       }
     },
     {
@@ -5488,13 +5488,13 @@
         "vi": "Quạt gấp vàng",
         "zh": "金色折扇"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 5424,
-        "sha256": "84210858699f202ceba6037b1a13ca54eeedf9108897215efe61fb4ab03534a7"
+        "size": 4182,
+        "sha256": "6f5081b9d6bac25a183c8410ccee46793a0b8739b7b279ad2f820c61c49d0e29"
       }
     },
     {
@@ -5512,13 +5512,13 @@
         "vi": "Dao ngắn",
         "zh": "短刀"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1606,
-        "sha256": "8e35039f35950685df495eee5fd56fb885981eeabdf050db3d1fdf323be92d52"
+        "size": 1513,
+        "sha256": "337df26c271400152eea31a532bd8e86e52d133b67a770f9f35ffc8c45db164e"
       }
     },
     {
@@ -5536,13 +5536,13 @@
         "vi": "Tờ giấy cuộn tròn",
         "zh": "卷曲的纸"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 900,
-        "sha256": "154778eac9543ff8e52ca4bebbfca5cc714d342edfee57055851b901c5c94029"
+        "size": 866,
+        "sha256": "a0dad8463e71c4004e0928ae4c436c48fc98640b0d96516b6248edca6337fde3"
       }
     },
     {
@@ -5656,13 +5656,13 @@
         "vi": "Cuộn lụa đỏ",
         "zh": "红丝卷"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1564,
-        "sha256": "8b053669a8185a215718474d984661807138132a352ed3d2b40bf32763074083"
+        "size": 1480,
+        "sha256": "8fa56c0368c61e4024ad5afa62dd64c775969f2e9826fb10234bc7dcef96e039"
       }
     },
     {
@@ -6232,13 +6232,13 @@
         "vi": "Đèn lồng vườn đá",
         "zh": "石灯笼"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2697,
-        "sha256": "c91461d5148c564e6567817e19753ec56597c6f761e3976f54e8eb9643c18d80"
+        "size": 2560,
+        "sha256": "59819e4af7c69eb8b343da5e1355a53e2362bfdfaa26f3f512facb47ad21508a"
       }
     },
     {
@@ -6256,13 +6256,13 @@
         "vi": "Đèn lồng sàn lụa",
         "zh": "丝绸地灯"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2303,
-        "sha256": "7ed93139fae082ca5b029c3c80d05974cefe50fbfca8bfab81fafcabd63029cf"
+        "size": 2222,
+        "sha256": "8c631fefbf410bd590b970fddbc5a055a1d2cd0624aa6c4c11b8f98485eff4a3"
       }
     },
     {
@@ -6280,13 +6280,13 @@
         "vi": "Đèn lồng giấy treo",
         "zh": "悬挂纸灯笼"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2272,
-        "sha256": "a9638c3cc832a62fe42f78ecc50fddf8783282baa6785f0d1c283d7051a15c83"
+        "size": 2333,
+        "sha256": "96ac5de95f21392aa393899d4b1e3a88f8c0077538b7aa83d22fa094a6e0c8d3"
       }
     },
     {
@@ -6496,13 +6496,13 @@
         "vi": "Cửa sổ tròn ánh trăng",
         "zh": "月光圆窗"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1285,
-        "sha256": "76fdd97316cd147aaa83c712af62986d05e486952ede798e7205ff14d1d55690"
+        "size": 1492,
+        "sha256": "97161911b8feccb463ee6a46834dfa51dcb07d1cf25cd7efb4bb9a03076e93c5"
       }
     },
     {
@@ -6544,13 +6544,13 @@
         "vi": "Bàn viết bằng gỗ",
         "zh": "木制写字台"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 760,
-        "sha256": "17bdfcd535e2af7ae4e2039d9c0f5e53e9e22f7a612f6324176e9517a1c8a783"
+        "size": 906,
+        "sha256": "f16c2b94bea53c186c6574f29101529648d5d60056793f9a8fb9839ae277ad1a"
       }
     },
     {
@@ -6592,13 +6592,13 @@
         "vi": "Tấm đệm dệt",
         "zh": "编织枕垫"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 925,
-        "sha256": "5d0f731df5dc15ac5cbfb05c9bedef62864ed8dbb9d9c12505ea2945c8f1558c"
+        "size": 962,
+        "sha256": "716866eff21a17c4840ca499d8dba08ea232924df0401b04edb11dadc8bcd187"
       }
     },
     {
@@ -6616,13 +6616,13 @@
         "vi": "Giường tán",
         "zh": "四柱床"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 2267,
-        "sha256": "88296a42391cfd6e2cce293db6d953d8dc32761da4bb372b745f480224c67a84"
+        "size": 6213,
+        "sha256": "1071b87f20c9bd91b4f9e011646387e11bc5f24959cb3d7ca6ebd6ba306cd2ef"
       }
     },
     {
@@ -6688,13 +6688,13 @@
         "vi": "Rèm lụa buộc",
         "zh": "绑丝帘"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1234,
-        "sha256": "499144bb023ac3d10c8cd6881d412c323ffed862f75e412ab24d7baf8cfeb6b6"
+        "size": 2876,
+        "sha256": "64c52ef4192f6fb02e473d60d26384ac23cf72fd90229da5710b78955ccd43a8"
       }
     },
     {
@@ -6856,13 +6856,13 @@
         "vi": "Rèm mận",
         "zh": "梅花帘"
       },
-      "version": 2,
+      "version": 3,
       "score": 0,
       "status": "active",
       "listed": true,
       "package": {
-        "size": 1251,
-        "sha256": "d7734dd73076bea30636122d37497c2a420adbd9cad9992d849867863fd4f5dd"
+        "size": 2920,
+        "sha256": "32b7286d33c603db92ec991218319fc7d0c2362525ecb5e768f43699cf65168d"
       }
     },
     {
@@ -7079,6 +7079,1494 @@
       "package": {
         "size": 642,
         "sha256": "8f42c5d1266f3dd0b8c454c377015bd1166dca49bcd3b2761eb70ceb507c2fdd"
+      }
+    },
+    {
+      "id": "story-abacus-frame",
+      "name": "Wooden Abacus",
+      "names": {
+        "en": "Wooden Abacus",
+        "de": "Holzabakus",
+        "es": "Ábaco de madera",
+        "fr": "Boulier en bois",
+        "ja": "木製そろばん",
+        "ko": "나무 주판",
+        "pt": "Ábaco de madeira",
+        "ru": "Деревянные счёты",
+        "vi": "Bàn tính gỗ",
+        "zh": "木算盘"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2417,
+        "sha256": "dbc2f7cc81447d4b423b4e2c522a4a6516b220a190bf3b32d7b9e0b8f36ba3d4"
+      }
+    },
+    {
+      "id": "story-altar-table",
+      "name": "Carved Altar Table",
+      "names": {
+        "en": "Carved Altar Table",
+        "de": "Geschnitzter Altartisch",
+        "es": "Mesa de altar tallada",
+        "fr": "Table d'autel sculptée",
+        "ja": "彫刻の祭壇卓",
+        "ko": "조각 제단 탁자",
+        "pt": "Mesa de altar entalhada",
+        "ru": "Резной алтарный стол",
+        "vi": "Án thờ chạm khắc",
+        "zh": "雕花供桌"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1094,
+        "sha256": "408d19553a28a391b514bc58237daa1b205070ca417558fafca4eef2fff45b09"
+      }
+    },
+    {
+      "id": "story-aromatic-bath",
+      "name": "Wooden Bath Tub",
+      "names": {
+        "en": "Wooden Bath Tub",
+        "de": "Holzbadewanne",
+        "es": "Tina de baño de madera",
+        "fr": "Baignoire en bois",
+        "ja": "木の浴槽",
+        "ko": "나무 목욕통",
+        "pt": "Banheira de madeira",
+        "ru": "Деревянная купель",
+        "vi": "Bồn tắm gỗ",
+        "zh": "木浴桶"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1353,
+        "sha256": "4003488a148828a19179c145a6996f4006cfaaf3170303447fa5294bd286df8c"
+      }
+    },
+    {
+      "id": "story-autumn-maple",
+      "name": "Autumn Maple",
+      "names": {
+        "en": "Autumn Maple",
+        "de": "Herbstahorn",
+        "es": "Arce otoñal",
+        "fr": "Érable d'automne",
+        "ja": "秋のカエデ",
+        "ko": "가을 단풍나무",
+        "pt": "Bordo de outono",
+        "ru": "Осенний клён",
+        "vi": "Cây phong mùa thu",
+        "zh": "秋枫树"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 4117,
+        "sha256": "8387a70d76053b91e78a5bbacecaaa446df89ee7327ab26e008733f520035b20"
+      }
+    },
+    {
+      "id": "story-bridal-sedan",
+      "name": "Bridal Sedan Chair",
+      "names": {
+        "en": "Bridal Sedan Chair",
+        "de": "Brautsänfte",
+        "es": "Palanquín nupcial",
+        "fr": "Palanquin nuptial",
+        "ja": "花嫁の輿",
+        "ko": "꽃가마",
+        "pt": "Liteira nupcial",
+        "ru": "Свадебный паланкин",
+        "vi": "Kiệu hoa",
+        "zh": "花轿"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2693,
+        "sha256": "28a7ed21a032425fa0c05d81bee5b779e80fe5435a2b38a9fd7456bba518e9ce"
+      }
+    },
+    {
+      "id": "story-calling-card",
+      "name": "Red Calling Card",
+      "names": {
+        "en": "Red Calling Card",
+        "de": "Rote Besuchskarte",
+        "es": "Tarjeta de visita roja",
+        "fr": "Carte de visite rouge",
+        "ja": "赤い名刺",
+        "ko": "붉은 초대장",
+        "pt": "Cartão de visita vermelho",
+        "ru": "Красная визитная карточка",
+        "vi": "Thiếp mời đỏ",
+        "zh": "红色拜帖"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1050,
+        "sha256": "c10e0a8ef6d39d705657282828da8e494511212d8017be84542cc9d07563e671"
+      }
+    },
+    {
+      "id": "story-candle-stick",
+      "name": "Brass Candlestick",
+      "names": {
+        "en": "Brass Candlestick",
+        "de": "Messingkerzenständer",
+        "es": "Candelero de latón",
+        "fr": "Bougeoir en laiton",
+        "ja": "真鍮の燭台",
+        "ko": "놋쇠 촛대",
+        "pt": "Castiçal de latão",
+        "ru": "Латунный подсвечник",
+        "vi": "Chân nến đồng",
+        "zh": "黄铜烛台"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1393,
+        "sha256": "717862bff9de35b87f42ac537f4a2c6ed45ac248c9d952e329778061bb6a0389"
+      }
+    },
+    {
+      "id": "story-ceramic-ewer",
+      "name": "Pear-Shaped Wine Ewer",
+      "names": {
+        "en": "Pear-Shaped Wine Ewer",
+        "de": "Birnenförmige Weinkanne",
+        "es": "Jarra de vino en forma de pera",
+        "fr": "Verseuse à vin piriforme",
+        "ja": "洋梨形の酒器",
+        "ko": "배 모양 술 주전자",
+        "pt": "Jarro de vinho em forma de pera",
+        "ru": "Грушевидный винный кувшин",
+        "vi": "Bình rượu quai cong",
+        "zh": "梨形酒壶"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1696,
+        "sha256": "306ed5dd540d562b491d1985c53c7d107b1791af53934aa1e2a2aaf507f8c51e"
+      }
+    },
+    {
+      "id": "story-ceremonial-swag",
+      "name": "Wedding Silk Swag",
+      "names": {
+        "en": "Wedding Silk Swag",
+        "de": "Hochzeitsgirlande aus Seide",
+        "es": "Guirnalda nupcial de seda",
+        "fr": "Guirlande de soie nuptiale",
+        "ja": "婚礼の絹飾り",
+        "ko": "혼례 비단 장식",
+        "pt": "Guirlanda nupcial de seda",
+        "ru": "Свадебная шёлковая гирлянда",
+        "vi": "Dải lụa kết hoa",
+        "zh": "婚礼绸花"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1160,
+        "sha256": "eb5e0ccaaf611d043d01522302fa6f1e7b270b7478adf8e4a1b3b8619dc76b23"
+      }
+    },
+    {
+      "id": "story-cloud-carved-desk",
+      "name": "Cloud-Carved Bench",
+      "names": {
+        "en": "Cloud-Carved Bench",
+        "de": "Bank mit Wolkenschnitzerei",
+        "es": "Banco tallado con nubes",
+        "fr": "Banc sculpté de nuages",
+        "ja": "雲彫りの机",
+        "ko": "구름무늬 책상",
+        "pt": "Banco entalhado com nuvens",
+        "ru": "Скамья с резными облаками",
+        "vi": "Án thư chạm mây",
+        "zh": "云纹案几"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1273,
+        "sha256": "8aae71f3594621963965391f165ef2793b25df69d6c064103747fd500bc86e37"
+      }
+    },
+    {
+      "id": "story-court-rod",
+      "name": "Bamboo Rod",
+      "names": {
+        "en": "Bamboo Rod",
+        "de": "Bambusstock",
+        "es": "Vara de bambú",
+        "fr": "Bâton de bambou",
+        "ja": "竹の棒",
+        "ko": "대나무 막대",
+        "pt": "Vara de bambu",
+        "ru": "Бамбуковая палка",
+        "vi": "Roi trúc",
+        "zh": "竹杖"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 867,
+        "sha256": "60e6430666b5ceda621ea77bea3aa508153b1b0aaf00d52ba63876ba03e42646"
+      }
+    },
+    {
+      "id": "story-court-summons",
+      "name": "Official Summons",
+      "names": {
+        "en": "Official Summons",
+        "de": "Amtliche Vorladung",
+        "es": "Citación oficial",
+        "fr": "Convocation officielle",
+        "ja": "召喚状",
+        "ko": "소환장",
+        "pt": "Intimação oficial",
+        "ru": "Официальная повестка",
+        "vi": "Phiếu triệu",
+        "zh": "传票"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1068,
+        "sha256": "929f82c619310da4aaea9e748bda615912d9f70ff57bbff6f4ba6880810b0b83"
+      }
+    },
+    {
+      "id": "story-courtyard-house",
+      "name": "Tile-Roof Courtyard House",
+      "names": {
+        "en": "Tile-Roof Courtyard House",
+        "de": "Hofhaus mit Ziegeldach",
+        "es": "Casa con patio y tejas",
+        "fr": "Maison à cour au toit de tuiles",
+        "ja": "瓦屋根の屋敷",
+        "ko": "기와집",
+        "pt": "Casa com pátio e telhado de telhas",
+        "ru": "Дом с черепичной крышей",
+        "vi": "Nhà ngang mái ngói",
+        "zh": "瓦顶院宅"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 4308,
+        "sha256": "1f57ef9537cf74482987df20c27d262db3664a630cae56d003dd796edc14bf07"
+      }
+    },
+    {
+      "id": "story-double-joy",
+      "name": "Double Happiness Emblem",
+      "names": {
+        "en": "Double Happiness Emblem",
+        "de": "Doppeltes-Glück-Emblem",
+        "es": "Emblema de doble felicidad",
+        "fr": "Emblème du double bonheur",
+        "ja": "双喜紋",
+        "ko": "쌍희 문양",
+        "pt": "Emblema da dupla felicidade",
+        "ru": "Эмблема двойного счастья",
+        "vi": "Chữ song hỷ",
+        "zh": "囍字"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1379,
+        "sha256": "ce2a887853b4804694e7f06adb4707fac73747289f07aaf1ab6a5e22433b9efe"
+      }
+    },
+    {
+      "id": "story-drum-mallet",
+      "name": "Drum Mallet",
+      "names": {
+        "en": "Drum Mallet",
+        "de": "Trommelschlägel",
+        "es": "Mazo de tambor",
+        "fr": "Mailloche de tambour",
+        "ja": "太鼓のばち",
+        "ko": "북채",
+        "pt": "Baqueta de tambor",
+        "ru": "Колотушка для барабана",
+        "vi": "Dùi trống",
+        "zh": "鼓槌"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 632,
+        "sha256": "e0701eef309236806ded0bdad76d8a804e22a6973c92dbcc2f18056c2558eabe"
+      }
+    },
+    {
+      "id": "story-festival-drum",
+      "name": "Festival Drum",
+      "names": {
+        "en": "Festival Drum",
+        "de": "Festtrommel",
+        "es": "Tambor festivo",
+        "fr": "Tambour de fête",
+        "ja": "祭り太鼓",
+        "ko": "축제 북",
+        "pt": "Tambor festivo",
+        "ru": "Праздничный барабан",
+        "vi": "Trống hội",
+        "zh": "节庆鼓"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1320,
+        "sha256": "0408690ad782cf41f1085f774f501c48f6fd60d675cbc75d3bd35e3784eb76f7"
+      }
+    },
+    {
+      "id": "story-floral-paper",
+      "name": "Floral Writing Paper",
+      "names": {
+        "en": "Floral Writing Paper",
+        "de": "Blumenbriefpapier",
+        "es": "Papel de escribir floral",
+        "fr": "Papier à lettres fleuri",
+        "ja": "花柄の便箋",
+        "ko": "꽃무늬 편지지",
+        "pt": "Papel de carta floral",
+        "ru": "Бумага с цветочным узором",
+        "vi": "Giấy hoa đề thơ",
+        "zh": "花笺"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1522,
+        "sha256": "d3643650b340f6e6f3497efd3c76dfe39032539de9660d4b3453826fdd2921d5"
+      }
+    },
+    {
+      "id": "story-flower-bush",
+      "name": "Flowering Bush",
+      "names": {
+        "en": "Flowering Bush",
+        "de": "Blühender Busch",
+        "es": "Arbusto en flor",
+        "fr": "Buisson fleuri",
+        "ja": "花の茂み",
+        "ko": "꽃 덤불",
+        "pt": "Arbusto florido",
+        "ru": "Цветущий куст",
+        "vi": "Khóm hoa",
+        "zh": "花丛"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 6264,
+        "sha256": "b04653215d3d1bd90133b3f893726b653580f7c60c50306a4883cc0a5047ce8b"
+      }
+    },
+    {
+      "id": "story-flowering-pomegranate",
+      "name": "Flowering Pomegranate",
+      "names": {
+        "en": "Flowering Pomegranate",
+        "de": "Blühender Granatapfelbaum",
+        "es": "Granado en flor",
+        "fr": "Grenadier en fleurs",
+        "ja": "花咲くザクロの木",
+        "ko": "꽃 핀 석류나무",
+        "pt": "Romãzeira em flor",
+        "ru": "Цветущий гранат",
+        "vi": "Cây lựu trổ hoa",
+        "zh": "石榴花树"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 7827,
+        "sha256": "48e9edea17de5423894581f66c4ac60fb621d75e09f751dcdf5fffd66cea77d3"
+      }
+    },
+    {
+      "id": "story-garden-bough",
+      "name": "Overhanging Branch",
+      "names": {
+        "en": "Overhanging Branch",
+        "de": "Überhängender Ast",
+        "es": "Rama colgante",
+        "fr": "Branche retombante",
+        "ja": "垂れた枝",
+        "ko": "늘어진 나뭇가지",
+        "pt": "Galho pendente",
+        "ru": "Свисающая ветка",
+        "vi": "Cành lá rủ",
+        "zh": "垂枝"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 3323,
+        "sha256": "aa74c8ba68d8c8a12dca006f1ff4a3fe945a700230a3724bba05391081e092bc"
+      }
+    },
+    {
+      "id": "story-go-board",
+      "name": "Wooden Go Board",
+      "names": {
+        "en": "Wooden Go Board",
+        "de": "Go-Brett aus Holz",
+        "es": "Tablero de go de madera",
+        "fr": "Goban en bois",
+        "ja": "木の碁盤",
+        "ko": "나무 바둑판",
+        "pt": "Tabuleiro de go de madeira",
+        "ru": "Деревянная доска для го",
+        "vi": "Bàn cờ vây",
+        "zh": "木围棋盘"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2078,
+        "sha256": "144f971d6a42e092f538d9c7341f6d01948c042f56fe95b84638d7eade23c428"
+      }
+    },
+    {
+      "id": "story-go-bowl",
+      "name": "Go Stone Bowl",
+      "names": {
+        "en": "Go Stone Bowl",
+        "de": "Schale für Go-Steine",
+        "es": "Cuenco para piedras de go",
+        "fr": "Bol à pierres de go",
+        "ja": "碁笥",
+        "ko": "바둑통",
+        "pt": "Tigela para pedras de go",
+        "ru": "Чаша для камней го",
+        "vi": "Hộp đựng quân cờ",
+        "zh": "围棋罐"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 730,
+        "sha256": "cd00fd003b231b826de7f6ed7934d91683316feaf45f581c753841f7672b25f3"
+      }
+    },
+    {
+      "id": "story-go-stone-black",
+      "name": "Black Go Stone",
+      "names": {
+        "en": "Black Go Stone",
+        "de": "Schwarzer Go-Stein",
+        "es": "Piedra de go negra",
+        "fr": "Pierre de go noire",
+        "ja": "黒の碁石",
+        "ko": "검은 바둑돌",
+        "pt": "Pedra de go preta",
+        "ru": "Чёрный камень го",
+        "vi": "Quân cờ đen",
+        "zh": "黑棋子"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 638,
+        "sha256": "51565cff9ce987eae2c2e0433b932ceafaac764cacf1a9d5d41506c993b0d2a2"
+      }
+    },
+    {
+      "id": "story-go-stone-white",
+      "name": "White Go Stone",
+      "names": {
+        "en": "White Go Stone",
+        "de": "Weißer Go-Stein",
+        "es": "Piedra de go blanca",
+        "fr": "Pierre de go blanche",
+        "ja": "白の碁石",
+        "ko": "흰 바둑돌",
+        "pt": "Pedra de go branca",
+        "ru": "Белый камень го",
+        "vi": "Quân cờ trắng",
+        "zh": "白棋子"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 639,
+        "sha256": "d6ee6403536ff79acc898c06b07c01fe1d80e2ccbfbba793b3aaed9b22550da5"
+      }
+    },
+    {
+      "id": "story-golden-parasol-tree",
+      "name": "Autumn Parasol Tree",
+      "names": {
+        "en": "Autumn Parasol Tree",
+        "de": "Herbstlicher Parasolbaum",
+        "es": "Árbol parasol otoñal",
+        "fr": "Arbre parasol d'automne",
+        "ja": "秋のアオギリ",
+        "ko": "가을 벽오동",
+        "pt": "Árvore-guarda-sol de outono",
+        "ru": "Осенняя фирмиана",
+        "vi": "Cây ngô đồng mùa thu",
+        "zh": "秋梧桐"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 3629,
+        "sha256": "c0cdd19ebf753389e0d2a9efd18d83d0770e928effd16f030e2cfe4162bbe2ac"
+      }
+    },
+    {
+      "id": "story-guarantee",
+      "name": "Letter of Guarantee",
+      "names": {
+        "en": "Letter of Guarantee",
+        "de": "Bürgschaftsschreiben",
+        "es": "Carta de garantía",
+        "fr": "Lettre de garantie",
+        "ja": "保証書",
+        "ko": "보증서",
+        "pt": "Carta de garantia",
+        "ru": "Гарантийное письмо",
+        "vi": "Giấy bảo lãnh",
+        "zh": "保书"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1019,
+        "sha256": "19777e1f252eff23cacd7d59092443d0844e126678522ed6424752514d38f41d"
+      }
+    },
+    {
+      "id": "story-hearse-cart",
+      "name": "Covered Cart",
+      "names": {
+        "en": "Covered Cart",
+        "de": "Planwagen",
+        "es": "Carreta cubierta",
+        "fr": "Charrette bâchée",
+        "ja": "幌付きの荷車",
+        "ko": "덮개 수레",
+        "pt": "Carroça coberta",
+        "ru": "Крытая повозка",
+        "vi": "Xe kéo phủ vải",
+        "zh": "篷车"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 5386,
+        "sha256": "c62c98ccd138ab2fc56668c40d57069d08ac98f32647f21eab80a7c53ae96cbc"
+      }
+    },
+    {
+      "id": "story-imac",
+      "name": "Blue Desktop Computer",
+      "names": {
+        "en": "Blue Desktop Computer",
+        "de": "Blauer Desktop-Computer",
+        "es": "Ordenador de sobremesa azul",
+        "fr": "Ordinateur de bureau bleu",
+        "ja": "青いデスクトップパソコン",
+        "ko": "파란색 데스크톱 컴퓨터",
+        "pt": "Computador de mesa azul",
+        "ru": "Синий настольный компьютер",
+        "vi": "Máy tính để bàn xanh",
+        "zh": "蓝色台式电脑"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1313,
+        "sha256": "8ba8f4c657140f896f924d45eb6cea4624af481189a021125fa9a8fb3537f508"
+      }
+    },
+    {
+      "id": "story-imac-back",
+      "name": "Desktop Computer Back View",
+      "names": {
+        "en": "Desktop Computer Back View",
+        "de": "Desktop-Computer von hinten",
+        "es": "Ordenador de sobremesa por detrás",
+        "fr": "Ordinateur de bureau vu de dos",
+        "ja": "デスクトップパソコンの背面",
+        "ko": "데스크톱 컴퓨터 뒷면",
+        "pt": "Computador de mesa visto de trás",
+        "ru": "Настольный компьютер сзади",
+        "vi": "Mặt sau máy tính để bàn",
+        "zh": "台式电脑背面"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1258,
+        "sha256": "4a634cc2367c65f42df1a2be55d2d78fdf76912ac0cdd446e228a4988c66f857"
+      }
+    },
+    {
+      "id": "story-inkstone",
+      "name": "Carved Inkstone",
+      "names": {
+        "en": "Carved Inkstone",
+        "de": "Geschnitzter Tuschestein",
+        "es": "Piedra de tinta tallada",
+        "fr": "Pierre à encre sculptée",
+        "ja": "彫りのある硯",
+        "ko": "벼루",
+        "pt": "Pedra de tinta entalhada",
+        "ru": "Резная тушечница",
+        "vi": "Nghiên mực",
+        "zh": "砚台"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 942,
+        "sha256": "419d31adf42e6bc64d1be4e0963b4002d2a39d110473b29297af67f29196b44a"
+      }
+    },
+    {
+      "id": "story-judges-block",
+      "name": "Judge's Wooden Block",
+      "names": {
+        "en": "Judge's Wooden Block",
+        "de": "Holzklotz des Richters",
+        "es": "Bloque de madera del juez",
+        "fr": "Bloc de bois du juge",
+        "ja": "裁きの拍子木",
+        "ko": "판관의 나무토막",
+        "pt": "Bloco de madeira do juiz",
+        "ru": "Деревянный брусок судьи",
+        "vi": "Thẻ gõ án",
+        "zh": "惊堂木"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 600,
+        "sha256": "0d7977b8ed8f2e3143cdd40a99ed4a58bb1f7e5c79a42334ba0558b9ee50934a"
+      }
+    },
+    {
+      "id": "story-lacquer-screen",
+      "name": "Lacquer Folding Screen",
+      "names": {
+        "en": "Lacquer Folding Screen",
+        "de": "Lack-Paravent",
+        "es": "Biombo lacado",
+        "fr": "Paravent laqué",
+        "ja": "漆塗りの屏風",
+        "ko": "옻칠 병풍",
+        "pt": "Biombo laqueado",
+        "ru": "Лаковая ширма",
+        "vi": "Bình phong sơn mài",
+        "zh": "漆屏风"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 3326,
+        "sha256": "333b53b1bbbde4eaeee4f6985f5986c5b666b89bfe0265c48afef579da2e6a0f"
+      }
+    },
+    {
+      "id": "story-low-daybed",
+      "name": "Wooden Daybed",
+      "names": {
+        "en": "Wooden Daybed",
+        "de": "Holzliege",
+        "es": "Diván de madera",
+        "fr": "Lit de repos en bois",
+        "ja": "木製の寝台",
+        "ko": "나무 평상",
+        "pt": "Cama de dia de madeira",
+        "ru": "Деревянная кушетка",
+        "vi": "Giường gỗ thấp",
+        "zh": "木榻"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 833,
+        "sha256": "228c2be39e2edfd41c4a2f9b8a6e55e64f41a72eaed936317f8dafc360ac219f"
+      }
+    },
+    {
+      "id": "story-offering-tray",
+      "name": "Fruit Offering Tray",
+      "names": {
+        "en": "Fruit Offering Tray",
+        "de": "Obstopferschale",
+        "es": "Bandeja de ofrendas de fruta",
+        "fr": "Plateau d'offrande de fruits",
+        "ja": "供物の果物盆",
+        "ko": "과일 제물 쟁반",
+        "pt": "Bandeja de oferendas de frutas",
+        "ru": "Поднос с фруктами",
+        "vi": "Mâm quả",
+        "zh": "果品供盘"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1910,
+        "sha256": "47f48eed9f38c9208b0c95db51b2f051a155df79f01d4493d1f71bb2e20697ed"
+      }
+    },
+    {
+      "id": "story-old-print",
+      "name": "Old Woodblock Book",
+      "names": {
+        "en": "Old Woodblock Book",
+        "de": "Altes Holzschnittbuch",
+        "es": "Libro xilográfico antiguo",
+        "fr": "Livre xylographique ancien",
+        "ja": "古い木版本",
+        "ko": "오래된 목판본",
+        "pt": "Livro xilográfico antigo",
+        "ru": "Старинная ксилографическая книга",
+        "vi": "Sách khắc ván cổ",
+        "zh": "古刻本"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 6935,
+        "sha256": "09683d2e6b2d6e0f23bcca9dc06a7466c51d1df16158688aff962417565f5ddd"
+      }
+    },
+    {
+      "id": "story-painting-easel",
+      "name": "Painting Easel",
+      "names": {
+        "en": "Painting Easel",
+        "de": "Staffelei",
+        "es": "Caballete de pintura",
+        "fr": "Chevalet de peinture",
+        "ja": "絵画用イーゼル",
+        "ko": "그림 이젤",
+        "pt": "Cavalete de pintura",
+        "ru": "Мольберт с картиной",
+        "vi": "Giá vẽ tranh",
+        "zh": "画架"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 5964,
+        "sha256": "2fc0e7e52ee7efccc77e56a335c721cf2e26736416b48b3ffc4dda4c52bb6900"
+      }
+    },
+    {
+      "id": "story-pale-bed",
+      "name": "Lilac Canopy Bed",
+      "names": {
+        "en": "Lilac Canopy Bed",
+        "de": "Fliederfarbenes Himmelbett",
+        "es": "Cama con dosel lila",
+        "fr": "Lit à baldaquin lilas",
+        "ja": "薄紫の天蓋ベッド",
+        "ko": "연보라 캐노피 침대",
+        "pt": "Cama com dossel lilás",
+        "ru": "Сиреневая кровать с балдахином",
+        "vi": "Giường màn tím nhạt",
+        "zh": "淡紫帐床"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 6191,
+        "sha256": "467de380a2667610ed124d77e182cc7c39878db04810ab8058547d2e98d13a94"
+      }
+    },
+    {
+      "id": "story-petition",
+      "name": "Written Petition",
+      "names": {
+        "en": "Written Petition",
+        "de": "Bittschrift",
+        "es": "Petición escrita",
+        "fr": "Pétition écrite",
+        "ja": "嘆願書",
+        "ko": "청원서",
+        "pt": "Petição escrita",
+        "ru": "Письменное прошение",
+        "vi": "Đơn trình",
+        "zh": "诉状"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1017,
+        "sha256": "d84028f9be19bf02c2341fe02c145d6c9da6080f2fc17fed830018d2faaa85a1"
+      }
+    },
+    {
+      "id": "story-porcelain-teacup",
+      "name": "Celadon Tea Cup",
+      "names": {
+        "en": "Celadon Tea Cup",
+        "de": "Seladon-Teeschale",
+        "es": "Taza de té celadón",
+        "fr": "Tasse à thé céladon",
+        "ja": "青磁の茶碗",
+        "ko": "청자 찻잔",
+        "pt": "Xícara de chá celadon",
+        "ru": "Селадоновая чайная чашка",
+        "vi": "Chén trà men ngọc",
+        "zh": "青瓷茶碗"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 957,
+        "sha256": "eb1d098ceb01e0a74781339180bfff22e97d0f98bbb522917c6b2f833c297a4e"
+      }
+    },
+    {
+      "id": "story-red-canopy-bed",
+      "name": "Crimson Canopy Bed",
+      "names": {
+        "en": "Crimson Canopy Bed",
+        "de": "Purpurrotes Himmelbett",
+        "es": "Cama con dosel carmesí",
+        "fr": "Lit à baldaquin cramoisi",
+        "ja": "深紅の天蓋ベッド",
+        "ko": "진홍 캐노피 침대",
+        "pt": "Cama com dossel carmesim",
+        "ru": "Багровая кровать с балдахином",
+        "vi": "Giường màn đỏ",
+        "zh": "红帐床"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 6207,
+        "sha256": "7360c2dc2cad5e5030096cdb080d1337c5a19216211e0000d20d3f81f0ac420e"
+      }
+    },
+    {
+      "id": "story-red-torch",
+      "name": "Burning Torch",
+      "names": {
+        "en": "Burning Torch",
+        "de": "Brennende Fackel",
+        "es": "Antorcha encendida",
+        "fr": "Torche allumée",
+        "ja": "燃える松明",
+        "ko": "타오르는 횃불",
+        "pt": "Tocha acesa",
+        "ru": "Горящий факел",
+        "vi": "Đuốc cháy",
+        "zh": "燃烧的火把"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2020,
+        "sha256": "014911356aa24a89ffb342a291d3acff86cedcf55edcecf1c5d2c00b7f48a575"
+      }
+    },
+    {
+      "id": "story-reed-horn",
+      "name": "Double Reed Horn",
+      "names": {
+        "en": "Double Reed Horn",
+        "de": "Doppelrohrblatt-Horn",
+        "es": "Cuerno de doble lengüeta",
+        "fr": "Hautbois traditionnel",
+        "ja": "チャルメラ",
+        "ko": "태평소",
+        "pt": "Corneta de palheta dupla",
+        "ru": "Двухъязычковый рожок",
+        "vi": "Kèn bầu",
+        "zh": "唢呐"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1182,
+        "sha256": "4353c71d295fb81db1a468222cf54ec194b42442b7fa8d55b39c873de1935eff"
+      }
+    },
+    {
+      "id": "story-release-paper",
+      "name": "Sealed Certificate",
+      "names": {
+        "en": "Sealed Certificate",
+        "de": "Gesiegelte Urkunde",
+        "es": "Certificado sellado",
+        "fr": "Certificat scellé",
+        "ja": "印のある証書",
+        "ko": "인장 찍힌 증서",
+        "pt": "Certificado selado",
+        "ru": "Свидетельство с печатью",
+        "vi": "Giấy chứng có ấn",
+        "zh": "盖印文书"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1070,
+        "sha256": "758e222caf5f982e7f361c0bf846556b6bf473e290c5b4f2d597d53b39a27d4c"
+      }
+    },
+    {
+      "id": "story-rice-paper-folio",
+      "name": "Thread-Bound Ledger",
+      "names": {
+        "en": "Thread-Bound Ledger",
+        "de": "Fadengeheftetes Buch",
+        "es": "Libro cosido con hilo",
+        "fr": "Registre relié au fil",
+        "ja": "糸綴じの帳面",
+        "ko": "실로 엮은 장부",
+        "pt": "Livro costurado com fio",
+        "ru": "Книга, прошитая нитью",
+        "vi": "Sổ đóng chỉ",
+        "zh": "线装账簿"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 809,
+        "sha256": "17c29fa1a200d929ca4c59547dbd5b013da034982aed68ca13a3cbb807b55171"
+      }
+    },
+    {
+      "id": "story-river-pavilion",
+      "name": "Riverside Pavilion",
+      "names": {
+        "en": "Riverside Pavilion",
+        "de": "Pavillon am Fluss",
+        "es": "Pabellón junto al río",
+        "fr": "Pavillon au bord de l'eau",
+        "ja": "川辺の東屋",
+        "ko": "강가 정자",
+        "pt": "Pavilhão à beira do rio",
+        "ru": "Беседка у реки",
+        "vi": "Đình ven sông",
+        "zh": "河畔亭"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2295,
+        "sha256": "6df2a15fdbd95b1e4e8daa9aa235a9e6f80dbca4036eae27edae068bdf8f22a2"
+      }
+    },
+    {
+      "id": "story-river-willow",
+      "name": "Weeping Willow",
+      "names": {
+        "en": "Weeping Willow",
+        "de": "Trauerweide",
+        "es": "Sauce llorón",
+        "fr": "Saule pleureur",
+        "ja": "しだれ柳",
+        "ko": "수양버들",
+        "pt": "Salgueiro-chorão",
+        "ru": "Плакучая ива",
+        "vi": "Liễu rủ",
+        "zh": "垂柳"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 5631,
+        "sha256": "b18ae08e304b179a7ac6d297db8de9e8e02ec64e739b5bcd3ea8c6c49aeb4889"
+      }
+    },
+    {
+      "id": "story-round-wood-stool",
+      "name": "Round Wooden Stool",
+      "names": {
+        "en": "Round Wooden Stool",
+        "de": "Runder Holzhocker",
+        "es": "Taburete redondo de madera",
+        "fr": "Tabouret rond en bois",
+        "ja": "丸い木の椅子",
+        "ko": "둥근 나무 의자",
+        "pt": "Banquinho redondo de madeira",
+        "ru": "Круглый деревянный табурет",
+        "vi": "Ghế đẩu gỗ tròn",
+        "zh": "圆木凳"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1111,
+        "sha256": "66bd885d7d93287a5ba04bcaf3854453fe1514989a059a69374a15b5417b6c20"
+      }
+    },
+    {
+      "id": "story-shoe-prints",
+      "name": "Shoe Prints in Moss",
+      "names": {
+        "en": "Shoe Prints in Moss",
+        "de": "Schuhabdrücke im Moos",
+        "es": "Huellas de zapatos en musgo",
+        "fr": "Empreintes de pas dans la mousse",
+        "ja": "苔の上の足跡",
+        "ko": "이끼 위 신발 자국",
+        "pt": "Pegadas no musgo",
+        "ru": "Следы обуви на мху",
+        "vi": "Dấu giày trên rêu",
+        "zh": "苔上鞋印"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1998,
+        "sha256": "22018fc45f733261deba9bb549f30f220ba50021207738fec457684d66047ad1"
+      }
+    },
+    {
+      "id": "story-shop-counter",
+      "name": "Wooden Shop Counter",
+      "names": {
+        "en": "Wooden Shop Counter",
+        "de": "Hölzerne Ladentheke",
+        "es": "Mostrador de madera",
+        "fr": "Comptoir en bois",
+        "ja": "木の店台",
+        "ko": "나무 가게 계산대",
+        "pt": "Balcão de loja de madeira",
+        "ru": "Деревянный прилавок",
+        "vi": "Quầy hàng gỗ",
+        "zh": "木柜台"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1035,
+        "sha256": "969afabcc7365ab4cbde5364d273081278a71e8957d96eac7d634fcfc8a65dca"
+      }
+    },
+    {
+      "id": "story-silk-veil",
+      "name": "Hanging Silk Veil",
+      "names": {
+        "en": "Hanging Silk Veil",
+        "de": "Hängender Seidenvorhang",
+        "es": "Velo de seda colgante",
+        "fr": "Voile de soie suspendu",
+        "ja": "絹の垂れ幕",
+        "ko": "비단 휘장",
+        "pt": "Véu de seda pendurado",
+        "ru": "Висящая шёлковая завеса",
+        "vi": "Mành lụa",
+        "zh": "丝绸门帘"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1028,
+        "sha256": "39b9a455d503bc7d3b589373a7765a55e37ec1e2d46f2c2eef2a066bd045ccf0"
+      }
+    },
+    {
+      "id": "story-smartphone",
+      "name": "Smartphone Back View",
+      "names": {
+        "en": "Smartphone Back View",
+        "de": "Smartphone-Rückseite",
+        "es": "Parte trasera del móvil",
+        "fr": "Dos de smartphone",
+        "ja": "スマートフォンの背面",
+        "ko": "스마트폰 뒷면",
+        "pt": "Traseira do smartphone",
+        "ru": "Смартфон сзади",
+        "vi": "Mặt sau điện thoại",
+        "zh": "智能手机背面"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1048,
+        "sha256": "1a2891d137619cae12fbc2cb53aa08ff8a6897ca4da67db446d1a21ce91c2600"
+      }
+    },
+    {
+      "id": "story-sparkle",
+      "name": "Golden Sparkle",
+      "names": {
+        "en": "Golden Sparkle",
+        "de": "Goldener Funkelstern",
+        "es": "Destello dorado",
+        "fr": "Étincelle dorée",
+        "ja": "金色のきらめき",
+        "ko": "금빛 반짝임",
+        "pt": "Brilho dourado",
+        "ru": "Золотая искра",
+        "vi": "Ánh lấp lánh vàng",
+        "zh": "金色闪光"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 873,
+        "sha256": "c5efadd13a037ccd26eab65ba8f412cd15b3c3fcc04f44542d1f29e75511b988"
+      }
+    },
+    {
+      "id": "story-tiled-gate",
+      "name": "Tiled Double Gate",
+      "names": {
+        "en": "Tiled Double Gate",
+        "de": "Doppeltor mit Ziegeldach",
+        "es": "Portón doble con tejas",
+        "fr": "Double porte à toit de tuiles",
+        "ja": "瓦屋根の門",
+        "ko": "기와 대문",
+        "pt": "Portão duplo com telhas",
+        "ru": "Двустворчатые ворота с черепицей",
+        "vi": "Cổng ngói hai cánh",
+        "zh": "瓦顶双扇门"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2157,
+        "sha256": "01ba42e9bf92938b5d3def6a4f9fd5617494ab66703a5cf654ba431ed1eb982c"
+      }
+    },
+    {
+      "id": "story-vase-pedestal",
+      "name": "Rosewood Flower Stand",
+      "names": {
+        "en": "Rosewood Flower Stand",
+        "de": "Blumenständer aus Palisander",
+        "es": "Pedestal de palisandro",
+        "fr": "Sellette en palissandre",
+        "ja": "紫檀の花台",
+        "ko": "자단 꽃받침대",
+        "pt": "Pedestal de jacarandá",
+        "ru": "Подставка из палисандра",
+        "vi": "Đôn gỗ kê bình",
+        "zh": "红木花几"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 904,
+        "sha256": "8340347df01aed08090aed8a0e507b61a359a381d1aee0eb72b3e61be1c23c9b"
+      }
+    },
+    {
+      "id": "story-votive-figure",
+      "name": "Stone Votive Statue",
+      "names": {
+        "en": "Stone Votive Statue",
+        "de": "Votivstatue aus Stein",
+        "es": "Estatua votiva de piedra",
+        "fr": "Statue votive en pierre",
+        "ja": "石の奉納像",
+        "ko": "돌 봉헌상",
+        "pt": "Estátua votiva de pedra",
+        "ru": "Каменная вотивная статуя",
+        "vi": "Tượng thờ đá",
+        "zh": "石供像"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1362,
+        "sha256": "b504082ba2b99674ad8c82b6eba6f04272576e172514a33e917dbb90b41ac598"
+      }
+    },
+    {
+      "id": "story-wild-grass",
+      "name": "Wild Grass Tuft",
+      "names": {
+        "en": "Wild Grass Tuft",
+        "de": "Wildgrasbüschel",
+        "es": "Mata de hierba silvestre",
+        "fr": "Touffe d'herbe sauvage",
+        "ja": "野草の株",
+        "ko": "들풀 포기",
+        "pt": "Tufo de capim selvagem",
+        "ru": "Пучок дикой травы",
+        "vi": "Bụi cỏ dại",
+        "zh": "野草丛"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 802,
+        "sha256": "fa1a7a8a464904c9d430446c49fc0869a347f3ce099da321dfe8f4bce7e36f9e"
+      }
+    },
+    {
+      "id": "story-wind-gust",
+      "name": "Wind Gust",
+      "names": {
+        "en": "Wind Gust",
+        "de": "Windböe",
+        "es": "Ráfaga de viento",
+        "fr": "Rafale de vent",
+        "ja": "突風",
+        "ko": "돌풍",
+        "pt": "Rajada de vento",
+        "ru": "Порыв ветра",
+        "vi": "Cơn gió",
+        "zh": "一阵风"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1305,
+        "sha256": "6536cb99da75392b46cd032ab81d1814c2c3ba7d4a27a52fcb0891eec85b704e"
+      }
+    },
+    {
+      "id": "story-winter-elm",
+      "name": "Bare Elm Tree",
+      "names": {
+        "en": "Bare Elm Tree",
+        "de": "Kahle Ulme",
+        "es": "Olmo desnudo",
+        "fr": "Orme dénudé",
+        "ja": "冬枯れのニレ",
+        "ko": "앙상한 느릅나무",
+        "pt": "Olmo sem folhas",
+        "ru": "Голый вяз",
+        "vi": "Cây du trụi lá",
+        "zh": "枯榆树"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1725,
+        "sha256": "b96b3a09c5b03362bd3a405a6c46c519cc81397b0ffda38d93dec007d49b8269"
+      }
+    },
+    {
+      "id": "story-wood-screen",
+      "name": "Wooden Lattice Screen",
+      "names": {
+        "en": "Wooden Lattice Screen",
+        "de": "Holzgitterwand",
+        "es": "Panel de celosía de madera",
+        "fr": "Cloison ajourée en bois",
+        "ja": "木の格子戸",
+        "ko": "나무 격자 칸막이",
+        "pt": "Painel treliçado de madeira",
+        "ru": "Деревянная решётчатая ширма",
+        "vi": "Vách song gỗ",
+        "zh": "木格栅"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1306,
+        "sha256": "c917cde7247a9caa98f151609be17f4f5323e02360a1d78d400354e8489c3c3f"
+      }
+    },
+    {
+      "id": "story-wooden-cangue",
+      "name": "Wooden Cangue",
+      "names": {
+        "en": "Wooden Cangue",
+        "de": "Hölzerner Halsblock",
+        "es": "Canga de madera",
+        "fr": "Cangue en bois",
+        "ja": "木の首枷",
+        "ko": "나무 칼",
+        "pt": "Canga de madeira",
+        "ru": "Деревянная канга",
+        "vi": "Gông gỗ",
+        "zh": "木枷"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 852,
+        "sha256": "cfd07550f327e1bd4be6a3719e4b80817014aedfeb32402d531a3ffb6b00bf8e"
+      }
+    },
+    {
+      "id": "story-woven-carpet",
+      "name": "Woven Rug",
+      "names": {
+        "en": "Woven Rug",
+        "de": "Gewebter Teppich",
+        "es": "Alfombra tejida",
+        "fr": "Tapis tissé",
+        "ja": "織物の敷物",
+        "ko": "직조 깔개",
+        "pt": "Tapete tecido",
+        "ru": "Тканый ковёр",
+        "vi": "Thảm dệt",
+        "zh": "编织地毯"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 632,
+        "sha256": "90ae8787aa67732339fc04393cd9f7a33c62ad6d6ada7bcccc2090826a891ff5"
+      }
+    },
+    {
+      "id": "story-writing-brush",
+      "name": "Bamboo Writing Brush",
+      "names": {
+        "en": "Bamboo Writing Brush",
+        "de": "Schreibpinsel aus Bambus",
+        "es": "Pincel de escritura de bambú",
+        "fr": "Pinceau en bambou",
+        "ja": "竹の筆",
+        "ko": "대나무 붓",
+        "pt": "Pincel de bambu",
+        "ru": "Бамбуковая кисть",
+        "vi": "Bút lông",
+        "zh": "竹毛笔"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 993,
+        "sha256": "7af1f9a65cb304340f3abb3225381c0d01a6d91e0a3e7f10cf09d8c72abc8e76"
       }
     }
   ]
