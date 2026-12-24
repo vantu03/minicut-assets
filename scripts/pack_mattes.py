@@ -54,7 +54,6 @@ VALID_PATH_KEYS = {
     "fillRule",
     "contours",
     "transform",
-    "keyframes",
 }
 VALID_TRANSFORM_NUM_KEYS = {
     "positionX",
@@ -68,7 +67,7 @@ VALID_TRANSFORM_NUM_KEYS = {
 }
 VALID_TRANSFORM_BOOL_KEYS = {"flipHorizontal", "flipVertical"}
 VALID_CONTOUR_KEYS = {"id", "closed", "points"}
-VALID_POINT_KEYS = {"id", "x", "y", "handleIn", "handleOut", "keyframes"}
+VALID_POINT_KEYS = {"id", "x", "y", "handleIn", "handleOut"}
 
 
 def sha256_file(path: Path) -> str:

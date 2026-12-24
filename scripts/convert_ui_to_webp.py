@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Convert all UI thumbnail.* and preview.* files in minicut-assets to WebP
-under assets/{effects,stickers,shapes}/packages/<id>/ and strip explicit
-thumbnail/preview/package.path fields from manifest.json.
+under assets/{effects,stickers,shapes,mattes,brushes}/packages/<id>/ and strip
+explicit thumbnail/preview/package.path fields from manifest.json.
 """
 
 from __future__ import annotations
@@ -80,7 +80,7 @@ def main() -> int:
     tasks: list[tuple[Path, Path]] = []
     manifest_updates: list[tuple[Path, dict]] = []
 
-    for cat in ("effects", "stickers", "shapes"):
+    for cat in ("effects", "stickers", "shapes", "mattes", "brushes"):
         cat_dir = assets_root / cat
         manifest_path = cat_dir / "manifest.json"
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
@@ -133,7 +133,7 @@ def main() -> int:
     non_webp_names = {
         name for name in (*THUMBNAIL_NAMES, *PREVIEW_NAMES) if not name.endswith(".webp")
     }
-    for cat in ("effects", "stickers", "shapes"):
+    for cat in ("effects", "stickers", "shapes", "mattes", "brushes"):
         cat_dir = assets_root / cat
         manifest = json.loads((cat_dir / "manifest.json").read_text(encoding="utf-8"))
         for entry in manifest[cat]:

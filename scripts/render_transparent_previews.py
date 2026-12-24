@@ -7,7 +7,7 @@ Output per effect under assets/effects/packages/<id>/:
   - thumbnail.webp  (384x216, transparent RGBA, lossless/high-quality static WebP)
   - preview.webp    (384x216, transparent RGBA, 24 fps animated WebP via MC WebP exporter)
 
-Requires MC C ABI 3. The manifest is left untouched: clients resolve both files
+Requires MC C ABI 4. The manifest is left untouched: clients resolve both files
 by convention under packages/<id>/ and invalidate caches by the entry version.
 """
 
@@ -152,7 +152,8 @@ def encode_mc_wire(value) -> bytes:
     return bytes(out)
 
 
-MC_C_ABI_VERSION = 3
+MC_C_ABI_VERSION = 4
+MC_VIDEO_PRESET_BALANCED = 1
 
 
 class McTime(ctypes.Structure):
@@ -175,7 +176,7 @@ class McExportOutput(ctypes.Structure):
         ("audio_bitrate", ctypes.c_int64),
         ("gif_loop", ctypes.c_int32),
         ("gif_palette_colors", ctypes.c_int32),
-        ("video_preset", ctypes.c_char_p),
+        ("video_preset", ctypes.c_int32),
         ("hardware_mode", ctypes.c_int32),
         ("video_encoder", ctypes.c_char_p),
         ("metadata", ctypes.c_void_p),
@@ -191,6 +192,21 @@ class McExportEvent(ctypes.Structure):
         ("kind", ctypes.c_int32),
         ("progress", ctypes.c_double),
         ("error_message", ctypes.c_char_p),
+        ("published_files", ctypes.c_void_p),
+        ("published_file_count", ctypes.c_size_t),
+        ("file_results", ctypes.c_void_p),
+        ("file_result_count", ctypes.c_size_t),
+        ("video_codec", ctypes.c_int32),
+        ("audio_codec", ctypes.c_int32),
+        ("video_encoder", ctypes.c_char_p),
+        ("audio_encoder", ctypes.c_char_p),
+        ("hardware_encode_fallback_reason", ctypes.c_char_p),
+        ("hardware_encoding", ctypes.c_int32),
+        ("gpu_input", ctypes.c_int32),
+        ("stream_copied", ctypes.c_int32),
+        ("audio_stream_copied", ctypes.c_int32),
+        ("stream_copied_video_frames", ctypes.c_int64),
+        ("parallel_segments", ctypes.c_uint32),
     ]
 
 
@@ -246,7 +262,7 @@ def export_animated_webp(
     width: int = WIDTH,
     height: int = HEIGHT,
     fps: int = FPS,
-    preset: bytes = b"balanced",
+    preset: int = MC_VIDEO_PRESET_BALANCED,
 ) -> None:
     if out_path.exists():
         out_path.unlink()
@@ -332,20 +348,30 @@ def render_thumbnail_frame(lib, wire: bytes, time_ms: int, extent: int = WIDTH) 
     return captured[0]
 
 
-def load_effect_entry(effects_root: Path, eid: str, extract_dir: Path) -> dict:
+def load_effect_entry(
+    effects_root: Path,
+    eid: str,
+    extract_dir: Path,
+) -> tuple[dict, dict[str, str]]:
     zp = effects_root / "packages" / eid / "package.zip"
     with zipfile.ZipFile(zp) as zf:
         zf.extractall(extract_dir)
     ej = json.loads((extract_dir / "effects.json").read_text(encoding="utf-8"))
+    effect_models: dict[str, str] = {}
     graph = ej.get("graph", {})
     for asset in graph.get("assets", []):
+        resolved_path = None
         if "path" in asset and asset["path"]:
-            asset["path"] = str((extract_dir / asset["path"]).resolve())
+            resolved_path = str((extract_dir / asset["path"]).resolve())
+            asset["path"] = resolved_path
+        model_id = asset.get("modelId")
+        if isinstance(model_id, str) and model_id and resolved_path:
+            effect_models[model_id] = resolved_path
         for page in asset.get("atlasPages", []):
             if "path" in page and page["path"]:
                 page["path"] = str((extract_dir / page["path"]).resolve())
     ej["id"] = eid
-    return ej
+    return ej, effect_models
 
 
 def make_star_points(outer_r: float, inner_r: float) -> list[dict]:
@@ -368,6 +394,7 @@ def build_effect_graph(
     etype: str,
     escope: str,
     effect_pkg: dict,
+    effect_models: dict[str, str] | None = None,
     width: int = WIDTH,
     height: int = HEIGHT,
     fps: int = FPS,
@@ -428,7 +455,7 @@ def build_effect_graph(
                 "fontWeight": 800,
                 "fontSize": font_size,
                 "fontSizeUnit": "sequence-pixels",
-                "color": "#FFFFFFFF",
+                "fill": {"type": "solid", "solid": {"color": "#FFFFFFFF"}},
                 "horizontalAlign": "center",
                 "verticalAlign": "middle",
                 "lineSpacing": line_spacing,
@@ -475,7 +502,7 @@ def build_effect_graph(
                 "fontWeight": 800,
                 "fontSize": 96.0,
                 "fontSizeUnit": "sequence-pixels",
-                "color": "#FFFFFFFF",
+                "fill": {"type": "solid", "solid": {"color": "#FFFFFFFF"}},
                 "horizontalAlign": "center",
                 "verticalAlign": "middle",
             },
@@ -540,7 +567,8 @@ def build_effect_graph(
                         },
                         "stroke": {
                             "enabled": True,
-                            "color": "#FFFFFFFF",
+                            "type": "solid",
+                            "solid": {"color": "#FFFFFFFF"},
                             "opacity": 0.96,
                             "width": 4.5,
                             "join": "round",
@@ -559,7 +587,7 @@ def build_effect_graph(
         }
         track_type = "shape"
 
-    graph = {
+    graph: dict[str, object] = {
         "width": width,
         "height": height,
         "sequence": {
@@ -578,6 +606,8 @@ def build_effect_graph(
             }
         ],
     }
+    if effect_models:
+        graph["effectModels"] = effect_models
     return graph, clip_ms, default_thumb_ms
 
 
@@ -624,6 +654,12 @@ def main() -> int:
         help="Optional comma-separated effect IDs to render",
     )
     parser.add_argument(
+        "--out-dir",
+        type=Path,
+        default=None,
+        help="Optional output directory (<out-dir>/<id>/{thumbnail,preview}.webp) instead of modifying packages/ in-place",
+    )
+    parser.add_argument(
         "--sheet-dir",
         type=Path,
         default=None,
@@ -664,15 +700,30 @@ def main() -> int:
     with tempfile.TemporaryDirectory() as tmp_root:
         tmp_path = Path(tmp_root)
         for i, (eid, etype, escope) in enumerate(targets, start=1):
-            pkg_dir = effects_root / "packages" / eid
+            pkg_dir = (args.out_dir / eid) if args.out_dir else (effects_root / "packages" / eid)
+            pkg_dir.mkdir(parents=True, exist_ok=True)
             ext_dir = tmp_path / eid
-            effect_pkg = load_effect_entry(effects_root, eid, ext_dir)
-            graph, clip_ms, default_thumb_ms = build_effect_graph(eid, etype, escope, effect_pkg)
+            effect_pkg, effect_models = load_effect_entry(effects_root, eid, ext_dir)
+            graph, clip_ms, default_thumb_ms = build_effect_graph(
+                eid,
+                etype,
+                escope,
+                effect_pkg,
+                effect_models=effect_models,
+            )
             wire = encode_mc_wire(graph)
 
             # 1. Animated transparent hover preview via MC's native WebP exporter
             preview_tmp = tmp_path / f"{eid}_preview.webp"
-            export_animated_webp(lib, wire, preview_tmp, WIDTH, HEIGHT, FPS, preset=b"balanced")
+            export_animated_webp(
+                lib,
+                wire,
+                preview_tmp,
+                WIDTH,
+                HEIGHT,
+                FPS,
+                preset=MC_VIDEO_PRESET_BALANCED,
+            )
 
             # Verify animated WebP
             preview_bytes = preview_tmp.read_bytes()

@@ -43,6 +43,116 @@ STORED_EXTENSIONS = {
 }
 
 FIXED_ZIP_TIME = (2026, 1, 1, 0, 0, 0)
+VALID_RESOLUTION_MODES = {
+    "auto",
+    "design-width",
+    "design-height",
+    "short-edge",
+    "original",
+    "contained",
+}
+VALID_ATLAS_PLAYBACK = {"loop", "hold"}
+
+
+def validate_sticker_json(
+    sticker_json_bytes: bytes,
+    sticker_id: str,
+    archive_names: set[str] | None = None,
+) -> None:
+    payload = json.loads(sticker_json_bytes.decode("utf-8"))
+    if not isinstance(payload, dict):
+        raise RuntimeError(f"sticker.json for {sticker_id} must be a JSON object")
+    allowed = {
+        "id",
+        "path",
+        "assetId",
+        "referenceWidth",
+        "referenceHeight",
+        "resolutionMode",
+        "atlas",
+    }
+    unknown = set(payload.keys()) - allowed
+    if unknown:
+        raise RuntimeError(
+            f"sticker.json for {sticker_id} has unrecognized keys: {sorted(unknown)}"
+        )
+    if "id" in payload and payload["id"] != sticker_id:
+        raise RuntimeError(
+            f"sticker.json for {sticker_id} has mismatched id: {payload['id']!r}"
+        )
+    rel = payload.get("path", "")
+    asset_id = payload.get("assetId", "")
+    if bool(rel) == bool(asset_id):
+        raise RuntimeError(
+            f"sticker.json for {sticker_id} requires either path or assetId"
+        )
+    if rel:
+        if not isinstance(rel, str) or not rel.startswith("/assets/"):
+            raise RuntimeError(
+                f"sticker.json for {sticker_id} path must start with '/assets/': {rel!r}"
+            )
+        arc_rel = rel[1:]
+        if archive_names is not None and arc_rel not in archive_names:
+            raise RuntimeError(
+                f"sticker.json for {sticker_id} path {rel!r} ({arc_rel!r}) missing from package.zip"
+            )
+    for k in ("referenceWidth", "referenceHeight"):
+        if k in payload and payload[k] is not None:
+            v = payload[k]
+            if not isinstance(v, (int, float)) or isinstance(v, bool) or v <= 0:
+                raise RuntimeError(f"sticker.json for {sticker_id} invalid {k}: {v!r}")
+    if "resolutionMode" in payload and payload["resolutionMode"] not in VALID_RESOLUTION_MODES:
+        raise RuntimeError(
+            f"sticker.json for {sticker_id} invalid resolutionMode: {payload['resolutionMode']!r}"
+        )
+    if "atlas" in payload and payload["atlas"] is not None:
+        atlas = payload["atlas"]
+        if not isinstance(atlas, dict):
+            raise RuntimeError(f"sticker.json for {sticker_id} atlas must be object")
+        unknown_a = set(atlas.keys()) - {"duration", "playback", "frames"}
+        if unknown_a:
+            raise RuntimeError(
+                f"sticker.json for {sticker_id} atlas unrecognized keys: {sorted(unknown_a)}"
+            )
+        dur = atlas.get("duration")
+        if (
+            not isinstance(dur, dict)
+            or set(dur.keys()) != {"value", "timescale"}
+            or not isinstance(dur["value"], int)
+            or isinstance(dur["value"], bool)
+            or dur["value"] <= 0
+            or not isinstance(dur["timescale"], int)
+            or isinstance(dur["timescale"], bool)
+            or dur["timescale"] <= 0
+        ):
+            raise RuntimeError(f"sticker.json for {sticker_id} invalid atlas.duration")
+        if "playback" in atlas and atlas["playback"] not in VALID_ATLAS_PLAYBACK:
+            raise RuntimeError(
+                f"sticker.json for {sticker_id} invalid atlas.playback: {atlas['playback']!r}"
+            )
+        frames = atlas.get("frames")
+        if not isinstance(frames, list) or len(frames) == 0:
+            raise RuntimeError(
+                f"sticker.json for {sticker_id} atlas.frames must be non-empty list"
+            )
+        for idx, fr in enumerate(frames):
+            if not isinstance(fr, dict) or set(fr.keys()) != {"x", "y", "width", "height"}:
+                raise RuntimeError(
+                    f"sticker.json for {sticker_id} invalid atlas.frames[{idx}]"
+                )
+            if (
+                not isinstance(fr["x"], int)
+                or fr["x"] < 0
+                or not isinstance(fr["y"], int)
+                or fr["y"] < 0
+                or not isinstance(fr["width"], int)
+                or fr["width"] <= 0
+                or not isinstance(fr["height"], int)
+                or fr["height"] <= 0
+            ):
+                raise RuntimeError(
+                    f"sticker.json for {sticker_id} out-of-range atlas.frames[{idx}]"
+                )
 
 
 def sha256_file(path: Path) -> str:
@@ -182,6 +292,7 @@ def main() -> int:
             names = zf.namelist()
             if "sticker.json" not in names:
                 raise RuntimeError(f"Missing sticker.json in {zip_path}")
+            validate_sticker_json(zf.read("sticker.json"), sticker_id, set(names))
             for ui_name in UI_ROOT_FILES:
                 if ui_name in names:
                     raise RuntimeError(f"UI file {ui_name} leaked into {zip_path}")
