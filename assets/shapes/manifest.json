@@ -8568,6 +8568,30 @@
         "size": 993,
         "sha256": "7af1f9a65cb304340f3abb3225381c0d01a6d91e0a3e7f10cf09d8c72abc8e76"
       }
+    },
+    {
+      "id": "story-twinkling-stars",
+      "name": "Twinkling Stars",
+      "names": {
+        "en": "Twinkling Stars",
+        "de": "Funkelnde Sterne",
+        "es": "Estrellas centelleantes",
+        "fr": "Étoiles scintillantes",
+        "ja": "きらめく星々",
+        "ko": "반짝이는 별들",
+        "pt": "Estrelas cintilantes",
+        "ru": "Мерцающие звёзды",
+        "vi": "Sao lấp lánh thay nhau nháy",
+        "zh": "闪烁群星"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 3912,
+        "sha256": "e46cd4438f8ef64473b81b95a67487d12fc0c2632ec7a6f729a806dcf8a7af88"
+      }
     }
   ]
 }
