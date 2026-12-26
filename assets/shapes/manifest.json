@@ -8640,6 +8640,30 @@
         "size": 40334,
         "sha256": "532834ee91c610f1fc2d2f46678dd587da6a932f39d293be2caf5998655e4e2b"
       }
+    },
+    {
+      "id": "gloom-lines",
+      "name": "Gloom Lines",
+      "names": {
+        "en": "Gloom Lines",
+        "de": "Trübsinnslinien",
+        "es": "Líneas de desánimo",
+        "fr": "Lignes de dépit",
+        "ja": "ガーン縦線",
+        "ko": "당황 세로선",
+        "pt": "Linhas de desânimo",
+        "ru": "Линии уныния",
+        "vi": "Vạch đen cạn lời",
+        "zh": "无语黑线"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 33784,
+        "sha256": "71d4739e676e52e54e1f0d0d84832ff1058ad660dd09f8ecd407fa4f1202d50c"
+      }
     }
   ]
 }
