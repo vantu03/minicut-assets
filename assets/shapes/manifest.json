@@ -8592,6 +8592,30 @@
         "size": 3912,
         "sha256": "e46cd4438f8ef64473b81b95a67487d12fc0c2632ec7a6f729a806dcf8a7af88"
       }
+    },
+    {
+      "id": "lightning-strike",
+      "name": "Lightning Strike",
+      "names": {
+        "en": "Lightning Strike",
+        "de": "Blitzeinschlag",
+        "es": "Impacto de rayo",
+        "fr": "Éclair foudroyant",
+        "ja": "落雷",
+        "ko": "벼락",
+        "pt": "Queda de raio",
+        "ru": "Удар молнии",
+        "vi": "Sét đánh",
+        "zh": "闪电劈下"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 13215,
+        "sha256": "099c36ffdb1d56b653a803c047e3c20a70ab3c83e76e64a9fa5c5cba59da2ba9"
+      }
     }
   ]
 }
