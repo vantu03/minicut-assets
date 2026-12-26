@@ -8616,6 +8616,30 @@
         "size": 13215,
         "sha256": "099c36ffdb1d56b653a803c047e3c20a70ab3c83e76e64a9fa5c5cba59da2ba9"
       }
+    },
+    {
+      "id": "fight-cloud",
+      "name": "Fight Cloud",
+      "names": {
+        "en": "Fight Cloud",
+        "de": "Kampfwolke",
+        "es": "Nube de pelea",
+        "fr": "Nuage de bagarre",
+        "ja": "ケンカ煙",
+        "ko": "싸움 먼지구름",
+        "pt": "Nuvem de briga",
+        "ru": "Облако драки",
+        "vi": "Khói đánh nhau",
+        "zh": "打斗烟尘"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 40334,
+        "sha256": "532834ee91c610f1fc2d2f46678dd587da6a932f39d293be2caf5998655e4e2b"
+      }
     }
   ]
 }
