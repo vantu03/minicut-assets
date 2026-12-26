@@ -8664,6 +8664,54 @@
         "size": 33784,
         "sha256": "71d4739e676e52e54e1f0d0d84832ff1058ad660dd09f8ecd407fa4f1202d50c"
       }
+    },
+    {
+      "id": "rising-smoke",
+      "name": "Rising Smoke",
+      "names": {
+        "en": "Rising Smoke",
+        "de": "Aufsteigender Rauch",
+        "es": "Humo ascendente",
+        "fr": "Fumée montante",
+        "ja": "立ち上る煙",
+        "ko": "피어오르는 연기",
+        "pt": "Fumaça subindo",
+        "ru": "Поднимающийся дым",
+        "vi": "Khói bốc lên",
+        "zh": "袅袅升烟"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 37221,
+        "sha256": "120cc4eaf415499a3e02186136a5e97326e3f18e93c9c42db79f49f710eb644e"
+      }
+    },
+    {
+      "id": "wind-leaves",
+      "name": "Wind & Leaves",
+      "names": {
+        "en": "Wind & Leaves",
+        "de": "Wind & Blätter",
+        "es": "Viento y hojas",
+        "fr": "Vent et feuilles",
+        "ja": "風と舞う葉",
+        "ko": "바람과 날리는 잎",
+        "pt": "Vento e folhas",
+        "ru": "Ветер и листья",
+        "vi": "Gió thổi lá bay",
+        "zh": "风吹落叶"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 30389,
+        "sha256": "1f04e65130e76842a90a4721a0c7867c5b8209e31e565214836183b645a5e53a"
+      }
     }
   ]
 }
