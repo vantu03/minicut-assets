@@ -8808,6 +8808,30 @@
         "size": 14201,
         "sha256": "9435c2f445b3d74043d57c2cbe09833659d63f4f0e3f9f9b1905e734c81d4d90"
       }
+    },
+    {
+      "id": "hon-non-bo",
+      "name": "Miniature Rockery",
+      "names": {
+        "de": "Miniatur-Steingarten",
+        "en": "Miniature Rockery",
+        "es": "Rocalla en miniatura",
+        "fr": "Rocaille miniature",
+        "ja": "盆石・築山",
+        "ko": "수석 분경",
+        "pt": "Jardim de pedras miniatura",
+        "ru": "Миниатюрный сад камней",
+        "vi": "Hòn non bộ",
+        "zh": "假山盆景"
+      },
+      "version": 1,
+      "score": 0,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 13868,
+        "sha256": "fc4da988eb006eabfa479d6db9cc13ab048327f5fbbf899f908c3f36758e305c"
+      }
     }
   ]
 }
