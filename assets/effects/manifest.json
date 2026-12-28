@@ -17679,6 +17679,2086 @@
         "size": 1425,
         "sha256": "691119898d8982e20c9eeded421ad184b501f7da9204a8718fff9e602d1b648e"
       }
+    },
+    {
+      "id": "caption-liquid-glass",
+      "name": "Liquid Glass",
+      "names": {
+        "en": "Liquid Glass",
+        "vi": "Kính lỏng Apple",
+        "de": "Flüssigglas",
+        "es": "Cristal líquido",
+        "fr": "Verre liquide",
+        "ja": "リキッドグラス",
+        "ko": "리퀴드 글래스",
+        "pt": "Vidro líquido",
+        "ru": "Жидкое стекло",
+        "zh": "液态玻璃"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9200,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2539,
+        "sha256": "83f3382cf38926b8850ec97b6bbb687676c7bd5a697a3b7c8329fec9a8ab021b"
+      }
+    },
+    {
+      "id": "caption-paper-cutout",
+      "name": "Paper Cutout",
+      "names": {
+        "en": "Paper Cutout",
+        "vi": "Cắt giấy Vox",
+        "de": "Papierausschnitt",
+        "es": "Recorte papel",
+        "fr": "Découpe papier",
+        "ja": "ペーパークラフト",
+        "ko": "페이퍼 컷아웃",
+        "pt": "Recorte de papel",
+        "ru": "Бумажная вырезка",
+        "zh": "剪纸拼贴风"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9180,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1254,
+        "sha256": "29af6ab56a61d16e65ea1596ab27f34b915ffb8538a345bff5e5541f7dbd6b7b"
+      }
+    },
+    {
+      "id": "caption-redacted-reveal",
+      "name": "Redacted Secret",
+      "names": {
+        "en": "Redacted Secret",
+        "vi": "Giải mật tài liệu",
+        "de": "Geschwärzt",
+        "es": "Texto censurado",
+        "fr": "Censure révélée",
+        "ja": "黒塗り解除",
+        "ko": "기밀 해제",
+        "pt": "Texto censurado",
+        "ru": "Рассекречивание",
+        "zh": "机密涂黑揭晓"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9160,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1246,
+        "sha256": "da663544d1827d892bf66b48a5ce13554139b20d4dfe87ba85f7a1de61af7355"
+      }
+    },
+    {
+      "id": "caption-outline-fill",
+      "name": "Hollow to Solid",
+      "names": {
+        "en": "Hollow to Solid",
+        "vi": "Viền hóa đặc",
+        "de": "Kontur zu Voll",
+        "es": "Contorno a sólido",
+        "fr": "Contour vers plein",
+        "ja": "アウトライン塗り",
+        "ko": "외곽선 채우기",
+        "pt": "Contorno sólido",
+        "ru": "Контур в заливку",
+        "zh": "空心转实心"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9140,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1938,
+        "sha256": "29864620103f191e7f4344169c9ea4f93f9a432b64105bb1b2e1d145bb6237f4"
+      }
+    },
+    {
+      "id": "caption-brutalist-invert",
+      "name": "Brutalist Invert",
+      "names": {
+        "en": "Brutalist Invert",
+        "vi": "Đảo màu Brutalist",
+        "de": "Brutalist-Invert",
+        "es": "Inversión brutalista",
+        "fr": "Inversion brutaliste",
+        "ja": "ブルータリスト反転",
+        "ko": "브루탈리스트 반전",
+        "pt": "Inversão brutalista",
+        "ru": "Брутализм-инверсия",
+        "zh": "粗野主义反色"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9120,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1183,
+        "sha256": "78f71fdb61269e6425955a3d2bf536a8f62fa987332de29165165e18d5591903"
+      }
+    },
+    {
+      "id": "caption-hud-brackets",
+      "name": "Cyber HUD Target",
+      "names": {
+        "en": "Cyber HUD Target",
+        "vi": "Khung ngắm HUD",
+        "de": "Cyber-HUD-Ziel",
+        "es": "Mira HUD cyber",
+        "fr": "Cible HUD cyber",
+        "ja": "サイバーHUD照準",
+        "ko": "사이버 HUD 타겟",
+        "pt": "Mira HUD cyber",
+        "ru": "Кибер-прицел HUD",
+        "zh": "赛博HUD瞄准框"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9100,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2697,
+        "sha256": "d3785330d653f1f5cef4dcc038caa9b9ef6ca585b3db14d12ff4f2b6f6275ab0"
+      }
+    },
+    {
+      "id": "caption-y2k-iridescent",
+      "name": "Y2K Oil Slick",
+      "names": {
+        "en": "Y2K Oil Slick",
+        "vi": "Ánh dầu Y2K",
+        "de": "Y2K-Schimmer",
+        "es": "Brillo Y2K",
+        "fr": "Reflet Y2K",
+        "ja": "Y2Kイリデッセント",
+        "ko": "Y2K 오일 슬릭",
+        "pt": "Brilho Y2K",
+        "ru": "Y2K перламутр",
+        "zh": "Y2K幻彩液态"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9080,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2111,
+        "sha256": "d2a833e780f25ac5c2ee07c29db4ea4955a5ec172e15dceda9d96ccd25d38678"
+      }
+    },
+    {
+      "id": "caption-submagic-pop",
+      "name": "Viral Dual-Tone",
+      "names": {
+        "en": "Viral Dual-Tone",
+        "vi": "Nhấn từ Viral",
+        "de": "Viral-Zweifarbig",
+        "es": "Viral bicolor",
+        "fr": "Viral bicolore",
+        "ja": "バイラル強調",
+        "ko": "바이럴 듀얼톤",
+        "pt": "Viral bicolor",
+        "ru": "Вирусный акцент",
+        "zh": "爆款双色字幕"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9060,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 3114,
+        "sha256": "35128906ba57dd7639b2423cafe4ffed03f6a9f9894745bbc78e3e36edf367a5"
+      }
+    },
+    {
+      "id": "caption-bento-pill",
+      "name": "Notion Bento Tag",
+      "names": {
+        "en": "Notion Bento Tag",
+        "vi": "Thẻ Bento Notion",
+        "de": "Bento-Tag",
+        "es": "Etiqueta Bento",
+        "fr": "Tag Bento UI",
+        "ja": "ベントUIタグ",
+        "ko": "노션 벤토 태그",
+        "pt": "Tag Bento UI",
+        "ru": "Бенто-плашка",
+        "zh": "Bento极简标签"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9040,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1362,
+        "sha256": "43acb2ad979299919657b34d99a91baaed195741c3e9b77ee12226a4c15bf9b7"
+      }
+    },
+    {
+      "id": "caption-thermal-word",
+      "name": "Thermal Vision",
+      "names": {
+        "en": "Thermal Vision",
+        "vi": "Ảnh nhiệt Thermal",
+        "de": "Wärmebild",
+        "es": "Visión térmica",
+        "fr": "Vision thermique",
+        "ja": "サーマルビジョン",
+        "ko": "열화상 비전",
+        "pt": "Visão térmica",
+        "ru": "Тепловизор",
+        "zh": "热成像字幕"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9020,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 3252,
+        "sha256": "b29eb90da1559deaafc1fe1cfa98fbb2083966e7910ea0fea2377c63cae02e54"
+      }
+    },
+    {
+      "id": "caption-led-matrix",
+      "name": "LED Jumbotron",
+      "names": {
+        "en": "LED Jumbotron",
+        "vi": "Bảng LED sân khấu",
+        "de": "LED-Anzeige",
+        "es": "Pantalla LED",
+        "fr": "Panneau LED",
+        "ja": "LEDマトリックス",
+        "ko": "LED 전광판",
+        "pt": "Painel LED",
+        "ru": "LED-табло",
+        "zh": "LED点阵屏"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9000,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2933,
+        "sha256": "1fbc61063897e68f0f47692aede4408f5e6707ecaf1ed85a42f0a291259a4e11"
+      }
+    },
+    {
+      "id": "caption-stopmotion-12fps",
+      "name": "12fps Handmade",
+      "names": {
+        "en": "12fps Handmade",
+        "vi": "Thủ công 12fps",
+        "de": "12fps-Handgemacht",
+        "es": "Artesanal 12fps",
+        "fr": "Artisanal 12fps",
+        "ja": "12fpsコマ撮り",
+        "ko": "12fps 스톱모션",
+        "pt": "Artesanal 12fps",
+        "ru": "Ручной 12fps",
+        "zh": "12帧定格手作"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 8980,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1130,
+        "sha256": "468f98095c183b9429abc762c4e43a5f9055d59e320f41d9cf27425cb887771f"
+      }
+    },
+    {
+      "id": "caption-vintage-8mm",
+      "name": "8mm Film Burn",
+      "names": {
+        "en": "8mm Film Burn",
+        "vi": "Phim nhựa 8mm",
+        "de": "8mm-Filmbrand",
+        "es": "Película 8mm",
+        "fr": "Film 8mm vintage",
+        "ja": "8mmフィルム",
+        "ko": "8mm 필름 번",
+        "pt": "Filme 8mm",
+        "ru": "Плёнка 8мм",
+        "zh": "8毫米复古胶片"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 8960,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2884,
+        "sha256": "05380ed88ca92926f50fb3123f3422eb3f0489ba4fa5976c003f2e62fdc737c7"
+      }
+    },
+    {
+      "id": "caption-anime-slash",
+      "name": "Anime Slash",
+      "names": {
+        "en": "Anime Slash",
+        "vi": "Chém Anime",
+        "de": "Anime-Schnitt",
+        "es": "Corte anime",
+        "fr": "Entaille anime",
+        "ja": "アニメスラッシュ",
+        "ko": "애니메 슬래시",
+        "pt": "Corte anime",
+        "ru": "Аниме-удар",
+        "zh": "动漫斩击字幕"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 8940,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 3080,
+        "sha256": "59450cf5cd25081c381e5f05ce0ffdbbadaa482b5268fb91e6e7154f234a6cad"
+      }
+    },
+    {
+      "id": "caption-split-stack",
+      "name": "3-Layer Echo Stack",
+      "names": {
+        "en": "3-Layer Echo Stack",
+        "vi": "Xếp 3 tầng Echo",
+        "de": "3-Ebenen-Echo",
+        "es": "Eco triple",
+        "fr": "Écho 3 couches",
+        "ja": "3層エコースタック",
+        "ko": "3레이어 에코 스택",
+        "pt": "Eco triplo",
+        "ru": "Тройной стек",
+        "zh": "三层空心叠影"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 8920,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1916,
+        "sha256": "35b2781d91f33a6ca8ab6a3eb7799b316054f68799430a862fa286cad5bed4a0"
+      }
+    },
+    {
+      "id": "caption-blueprint-cad",
+      "name": "Blueprint CAD",
+      "names": {
+        "en": "Blueprint CAD",
+        "vi": "Bản vẽ kỹ thuật",
+        "de": "Blaupause CAD",
+        "es": "Plano técnico",
+        "fr": "Plan technique",
+        "ja": "ブループリント",
+        "ko": "블루프린트 CAD",
+        "pt": "Planta técnica",
+        "ru": "Чертёж CAD",
+        "zh": "科技蓝图线框"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 8900,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1699,
+        "sha256": "b438b2ca32bca59a737ef93fe4f230b8baff4eb44116e85eb2a01a7dc60e2ea7"
+      }
+    },
+    {
+      "id": "caption-pastel-sticker",
+      "name": "Pastel Sticker",
+      "names": {
+        "en": "Pastel Sticker",
+        "vi": "Nhãn dán Pastel",
+        "de": "Pastell-Sticker",
+        "es": "Pegatina pastel",
+        "fr": "Sticker pastel",
+        "ja": "パステルステッカー",
+        "ko": "파스텔 스티커",
+        "pt": "Adesivo pastel",
+        "ru": "Пастельный стикер",
+        "zh": "粉彩贴纸"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 8880,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2141,
+        "sha256": "b7650e636fed9b389f3127f8da4497272e6716b9bc7bd4cb59dd6af6da4d8143"
+      }
+    },
+    {
+      "id": "caption-quote-bar",
+      "name": "Editorial Quote Bar",
+      "names": {
+        "en": "Editorial Quote Bar",
+        "vi": "Thanh trích dẫn",
+        "de": "Zitat-Balken",
+        "es": "Barra editorial",
+        "fr": "Barre citation",
+        "ja": "引用アクセントバー",
+        "ko": "인용구 액센트 바",
+        "pt": "Barra editorial",
+        "ru": "Редакционная черта",
+        "zh": "引用强调条"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 8860,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1354,
+        "sha256": "ee23232539077fd9874e9b3954cd749d2447a0290918020effbe97f8be52fb14"
+      }
+    },
+    {
+      "id": "caption-glass-blur-word",
+      "name": "Depth Focus Pull",
+      "names": {
+        "en": "Depth Focus Pull",
+        "vi": "Nét sâu điện ảnh",
+        "de": "Tiefenschärfe",
+        "es": "Enfoque selectivo",
+        "fr": "Mise au point",
+        "ja": "シネマフォーカス",
+        "ko": "시네마 심도 포커스",
+        "pt": "Foco cinematográfico",
+        "ru": "Глубина резкости",
+        "zh": "电影景深对焦"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 8840,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 3626,
+        "sha256": "492729b6b39d1b9fbcdbed07c069cc98b3cbe6a73e0d0d695f6ee35ff84dd143"
+      }
+    },
+    {
+      "id": "caption-news-ticker",
+      "name": "Breaking Alert",
+      "names": {
+        "en": "Breaking Alert",
+        "vi": "Bản tin nóng",
+        "de": "Eilmeldung",
+        "es": "Última hora",
+        "fr": "Flash info",
+        "ja": "速報テロップ",
+        "ko": "속보 알림",
+        "pt": "Plantão urgente",
+        "ru": "Срочная новость",
+        "zh": "突发快讯条"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 8820,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1228,
+        "sha256": "94958384f4e439ce0b17c6c77dae9303015ada3bd359db02bb2def8c784e4624"
+      }
+    },
+    {
+      "id": "text-apple-blur-in",
+      "name": "Apple Focus In",
+      "names": {
+        "en": "Apple Focus In",
+        "vi": "Lấy nét Apple vào",
+        "de": "Apple-Fokus rein",
+        "es": "Enfoque Apple",
+        "fr": "Focus Apple entrée",
+        "ja": "アップルフォーカス",
+        "ko": "애플 포커스 인",
+        "pt": "Foco Apple entrada",
+        "ru": "Фокус Apple вход",
+        "zh": "苹果柔焦入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9200,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2167,
+        "sha256": "238bae1dcd9503c957219a5ab794193381e882776bc38b42c1d38981c44fa67e"
+      }
+    },
+    {
+      "id": "text-outline-fill-in",
+      "name": "Outline to Fill In",
+      "names": {
+        "en": "Outline to Fill In",
+        "vi": "Vẽ viền tô đặc",
+        "de": "Kontur zu Füllung",
+        "es": "Contorno a relleno",
+        "fr": "Contour rempli",
+        "ja": "アウトラインイン",
+        "ko": "윤곽선 채우기 인",
+        "pt": "Contorno preenchido",
+        "ru": "Заливка контура",
+        "zh": "描边填充入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9180,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1595,
+        "sha256": "55ccfac27d5e6291d2d60d374467df9fa083ac75428161982c7950eb66af4540"
+      }
+    },
+    {
+      "id": "text-redacted-in",
+      "name": "Redacted Reveal In",
+      "names": {
+        "en": "Redacted Reveal In",
+        "vi": "Gỡ thanh che mật",
+        "de": "Zensur aufdecken",
+        "es": "Revelar censura",
+        "fr": "Révélation censurée",
+        "ja": "黒塗りオープン",
+        "ko": "기밀 바 열림",
+        "pt": "Revelar censura",
+        "ru": "Снятие цензуры",
+        "zh": "涂黑条揭晓入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9160,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1552,
+        "sha256": "6b81fffbfd090882f7510a9513598f462dca74737d34e30c5ac28088ba6eada0"
+      }
+    },
+    {
+      "id": "text-letterbox-in",
+      "name": "Cinema Letterbox In",
+      "names": {
+        "en": "Cinema Letterbox In",
+        "vi": "Thanh phim mở vào",
+        "de": "Kino-Letterbox rein",
+        "es": "Barras cine entrada",
+        "fr": "Cinéma letterbox",
+        "ja": "シネマレターボックス",
+        "ko": "시네마 레터박스 인",
+        "pt": "Barras cinema",
+        "ru": "Кино-полосы вход",
+        "zh": "电影遮幅展开"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9140,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1531,
+        "sha256": "6ffb81c38f4172abb44dad7028cd22aee610bc4742e3f62ebf70666a8815bead"
+      }
+    },
+    {
+      "id": "text-3d-hinge-top-in",
+      "name": "3D Ceiling Swing",
+      "names": {
+        "en": "3D Ceiling Swing",
+        "vi": "Đung đưa trần 3D",
+        "de": "3D-Deckenpendel",
+        "es": "Columpio techo 3D",
+        "fr": "Bascule plafond 3D",
+        "ja": "3Dシーリングスイング",
+        "ko": "3D 천장 스윙 인",
+        "pt": "Balanço teto 3D",
+        "ru": "3D-маятник сверху",
+        "zh": "3D顶部悬挂摆入"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9120,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 834,
+        "sha256": "78fc6073140b21b2f425ebe408e102d8fd69a38939cf7f7657e97864c02be7e1"
+      }
+    },
+    {
+      "id": "text-3d-helix-in",
+      "name": "3D Helix Twist",
+      "names": {
+        "en": "3D Helix Twist",
+        "vi": "Xoắn ốc 3D vào",
+        "de": "3D-Helix rein",
+        "es": "Hélice 3D",
+        "fr": "Hélice 3D entrée",
+        "ja": "3Dヘリックスイン",
+        "ko": "3D 나선 트위스트",
+        "pt": "Hélice 3D",
+        "ru": "3D-спираль вход",
+        "zh": "3D螺旋旋入"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9100,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 947,
+        "sha256": "6fd8fc150f86d162f961c4169da02760ce96f7a65bc9aba2884b0121bb15521e"
+      }
+    },
+    {
+      "id": "text-3d-card-deck-in",
+      "name": "3D Deck Deal In",
+      "names": {
+        "en": "3D Deck Deal In",
+        "vi": "Chia bài 3D vào",
+        "de": "3D-Kartenwurf",
+        "es": "Reparto 3D",
+        "fr": "Donne 3D entrée",
+        "ja": "3Dカードディール",
+        "ko": "3D 카드 딜 인",
+        "pt": "Cartas 3D entrada",
+        "ru": "3D-раздача карт",
+        "zh": "3D发牌入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9080,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1013,
+        "sha256": "2d91e4c120af31aa30e6b034775d1dce22d459140e8726a831330b12b4bb9a4a"
+      }
+    },
+    {
+      "id": "text-12fps-stopmotion-in",
+      "name": "12fps Craft Pop In",
+      "names": {
+        "en": "12fps Craft Pop In",
+        "vi": "Bật 12fps thủ công",
+        "de": "12fps-Pop rein",
+        "es": "Pop 12fps",
+        "fr": "Pop 12fps entrée",
+        "ja": "12fpsコマ撮りイン",
+        "ko": "12fps 수제 팝 인",
+        "pt": "Pop 12fps entrada",
+        "ru": "Стоп-моушн 12fps",
+        "zh": "12帧定格弹出"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9060,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 798,
+        "sha256": "79f5be677c31e61df751ef681f5a5007dce5f3005a6174097734ccc2f2932b8e"
+      }
+    },
+    {
+      "id": "text-beat-punch-in",
+      "name": "Beat Drop Punch",
+      "names": {
+        "en": "Beat Drop Punch",
+        "vi": "Đập nhịp Beat",
+        "de": "Beat-Drop-Punch",
+        "es": "Golpe de ritmo",
+        "fr": "Impact beat",
+        "ja": "ビートドロップ",
+        "ko": "비트 드롭 펀치",
+        "pt": "Impacto beat",
+        "ru": "Удар в бит",
+        "zh": "卡点重击入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9040,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1753,
+        "sha256": "a704e0ec35b845b025dc455a358714224c660a5f61fbd34f39ec3f8a06832a64"
+      }
+    },
+    {
+      "id": "text-anime-slash-in",
+      "name": "Katana Slash In",
+      "names": {
+        "en": "Katana Slash In",
+        "vi": "Vết chém vào",
+        "de": "Katana-Schnitt rein",
+        "es": "Corte katana",
+        "fr": "Entaille katana",
+        "ja": "カタナスラッシュ",
+        "ko": "카타나 슬래시 인",
+        "pt": "Corte katana",
+        "ru": "Удар катаны вход",
+        "zh": "武士刀斩击入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9020,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1607,
+        "sha256": "00ac7e6f400f1e195142f0d8b55a1417cd03fda374c62cfb58e64db5bf6287a1"
+      }
+    },
+    {
+      "id": "text-liquid-glass-in",
+      "name": "Liquid Glass In",
+      "names": {
+        "en": "Liquid Glass In",
+        "vi": "Kính lỏng vào",
+        "de": "Flüssigglas rein",
+        "es": "Cristal líquido",
+        "fr": "Verre liquide entrée",
+        "ja": "リキッドグラスイン",
+        "ko": "리퀴드 글래스 인",
+        "pt": "Vidro líquido",
+        "ru": "Жидкое стекло вход",
+        "zh": "液态玻璃入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9000,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1629,
+        "sha256": "6e7b06c8c9ce10583f409d2fca2525fc67ef474afb3f8f72328f3f724941325d"
+      }
+    },
+    {
+      "id": "text-film-burn-in",
+      "name": "8mm Film Burn In",
+      "names": {
+        "en": "8mm Film Burn In",
+        "vi": "Cháy phim 8mm vào",
+        "de": "8mm-Brand rein",
+        "es": "Quemado 8mm",
+        "fr": "Brûlure 8mm entrée",
+        "ja": "8mmフィルムイン",
+        "ko": "8mm 필름 번 인",
+        "pt": "Queima 8mm entrada",
+        "ru": "Засветка 8мм вход",
+        "zh": "8毫米灼烧入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 8980,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2239,
+        "sha256": "fc9cd284667002fa3025a7ebeaa99765c8ac1237f57f5db7a0cb0df696c76a94"
+      }
+    },
+    {
+      "id": "text-thermal-scan-in",
+      "name": "Thermal Scan In",
+      "names": {
+        "en": "Thermal Scan In",
+        "vi": "Quét ảnh nhiệt vào",
+        "de": "Thermoscan rein",
+        "es": "Escaneo térmico",
+        "fr": "Scan thermique",
+        "ja": "サーマルスキャン",
+        "ko": "열화상 스캔 인",
+        "pt": "Scan térmico",
+        "ru": "Термоскан вход",
+        "zh": "热成像扫描入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 8960,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1423,
+        "sha256": "b7e406736143eca2812ea9faadf846b9069b923073e2851cb6d4b4f3c00bc163"
+      }
+    },
+    {
+      "id": "text-hud-lock-in",
+      "name": "HUD Target Lock",
+      "names": {
+        "en": "HUD Target Lock",
+        "vi": "Khóa mục tiêu HUD",
+        "de": "HUD-Erfassung",
+        "es": "Bloqueo HUD",
+        "fr": "Verrouillage HUD",
+        "ja": "HUDロックイン",
+        "ko": "HUD 타겟 락 인",
+        "pt": "Trava HUD",
+        "ru": "Захват HUD",
+        "zh": "HUD扫描锁定"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 8940,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1600,
+        "sha256": "ff165be5bb00a946d60e45d435ae477fa8e21697da9a31827943725fe3a1e6e8"
+      }
+    },
+    {
+      "id": "text-brutalist-cut-in",
+      "name": "Brutalist Snap In",
+      "names": {
+        "en": "Brutalist Snap In",
+        "vi": "Cắt cứng Brutalist",
+        "de": "Brutalist-Schnitt",
+        "es": "Corte brutalista",
+        "fr": "Coupe brutaliste",
+        "ja": "ブルータリストカット",
+        "ko": "브루탈리스트 컷",
+        "pt": "Corte brutalista",
+        "ru": "Брутализм-вход",
+        "zh": "粗野主义硬切"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 8920,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 770,
+        "sha256": "5b02e4ba29499f0389b36c38e08dae4eaf82634d2697c3c36e3b9c29bb41e85f"
+      }
+    },
+    {
+      "id": "text-y2k-chrome-in",
+      "name": "Y2K Mercury In",
+      "names": {
+        "en": "Y2K Mercury In",
+        "vi": "Thủy ngân Y2K vào",
+        "de": "Y2K-Quecksilber",
+        "es": "Mercurio Y2K",
+        "fr": "Mercure Y2K entrée",
+        "ja": "Y2Kマーキュリー",
+        "ko": "Y2K 머큐리 인",
+        "pt": "Mercúrio Y2K",
+        "ru": "Ртуть Y2K вход",
+        "zh": "Y2K液态金属入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 8900,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1559,
+        "sha256": "a08938b465ce8a39eb7907e967f6c25deb7353634a3e3443384400c353e97853"
+      }
+    },
+    {
+      "id": "text-staircase-in",
+      "name": "Staircase Rise In",
+      "names": {
+        "en": "Staircase Rise In",
+        "vi": "Bậc thang lên",
+        "de": "Treppenaufstieg",
+        "es": "Subida escalera",
+        "fr": "Montée escalier",
+        "ja": "ステップライズ",
+        "ko": "계단 상승 인",
+        "pt": "Subida escada",
+        "ru": "Лесенка вверх",
+        "zh": "阶梯斜升入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 8880,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 971,
+        "sha256": "3d163fc00078b80555e97964c20c68e80caa4191ec8a63e38412db81879df630"
+      }
+    },
+    {
+      "id": "text-squeeze-open-in",
+      "name": "Kinetic Stretch In",
+      "names": {
+        "en": "Kinetic Stretch In",
+        "vi": "Nén bật ngang",
+        "de": "Kinetik-Dehnung",
+        "es": "Expansión cinética",
+        "fr": "Extension cinétique",
+        "ja": "キネティック展開",
+        "ko": "키네틱 스트레치",
+        "pt": "Expansão cinética",
+        "ru": "Кинетик-раскрытие",
+        "zh": "动态字宽展开"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 8860,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 829,
+        "sha256": "63dca33d4cd7b609146b2b32fd5a0b4783299812a27ff772bed4c92d33057a15"
+      }
+    },
+    {
+      "id": "text-echo-converge-in",
+      "name": "Ghost Converge In",
+      "names": {
+        "en": "Ghost Converge In",
+        "vi": "Hội tụ bóng vào",
+        "de": "Echo-Konvergenz",
+        "es": "Convergencia eco",
+        "fr": "Convergence écho",
+        "ja": "ゴースト収束",
+        "ko": "고스트 수렴 인",
+        "pt": "Convergência eco",
+        "ru": "Схождение теней",
+        "zh": "三影汇聚入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 8840,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1570,
+        "sha256": "c9818b3decbf88782d888ffeb6ad93e81d798b2a4f023c510759ba98ecd50ef7"
+      }
+    },
+    {
+      "id": "text-led-boot-in",
+      "name": "LED Billboard In",
+      "names": {
+        "en": "LED Billboard In",
+        "vi": "Bật bảng LED",
+        "de": "LED-Start rein",
+        "es": "Encendido LED",
+        "fr": "Allumage LED",
+        "ja": "LED起動イン",
+        "ko": "LED 빌보드 인",
+        "pt": "Painel LED entrada",
+        "ru": "Включение LED",
+        "zh": "LED点亮入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 8820,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1598,
+        "sha256": "01efdc4e65760d0b986b06761694a80298daeaa48ccc26ffa849c2aaf7ca9d7d"
+      }
+    },
+    {
+      "id": "text-apple-blur-out",
+      "name": "Apple Focus Out",
+      "names": {
+        "en": "Apple Focus Out",
+        "vi": "Mờ nét Apple ra",
+        "de": "Apple-Fokus raus",
+        "es": "Desenfoque Apple",
+        "fr": "Focus Apple sortie",
+        "ja": "アップルフェード",
+        "ko": "애플 포커스 아웃",
+        "pt": "Foco Apple saída",
+        "ru": "Фокус Apple выход",
+        "zh": "苹果柔焦退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9200,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2185,
+        "sha256": "3d599a8bbc69d09eb5939b4e8978423fd377c3072483487679c96914d912bf10"
+      }
+    },
+    {
+      "id": "text-fill-outline-out",
+      "name": "Solid to Hollow Out",
+      "names": {
+        "en": "Solid to Hollow Out",
+        "vi": "Đặc hóa viền tan",
+        "de": "Voll zu Kontur",
+        "es": "Sólido a contorno",
+        "fr": "Plein vers contour",
+        "ja": "アウトラインアウト",
+        "ko": "외곽선 소멸 아웃",
+        "pt": "Sólido contorno saída",
+        "ru": "В контур и исчезновение",
+        "zh": "实心转空心退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9180,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1627,
+        "sha256": "1993b1a795e00b8a79f3c9736d6bc2b36fa4502216c956b8f4f7f7f418bb284f"
+      }
+    },
+    {
+      "id": "text-redacted-out",
+      "name": "Redacted Censor Out",
+      "names": {
+        "en": "Redacted Censor Out",
+        "vi": "Đóng thanh che mật",
+        "de": "Zensur schließen",
+        "es": "Censura salida",
+        "fr": "Censure sortie",
+        "ja": "黒塗りクローズ",
+        "ko": "기밀 바 닫힘",
+        "pt": "Censura saída",
+        "ru": "Цензура выход",
+        "zh": "涂黑条封闭退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9160,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1583,
+        "sha256": "b580faa571f02ca03aa7da34b4d1dc518dba924137dc93402e7509d6675c4ec7"
+      }
+    },
+    {
+      "id": "text-letterbox-out",
+      "name": "Cinema Letterbox Out",
+      "names": {
+        "en": "Cinema Letterbox Out",
+        "vi": "Khép thanh phim ra",
+        "de": "Kino-Letterbox raus",
+        "es": "Barras cine salida",
+        "fr": "Letterbox sortie",
+        "ja": "レターボックスアウト",
+        "ko": "레터박스 아웃",
+        "pt": "Barras cinema saída",
+        "ru": "Кино-полосы выход",
+        "zh": "电影遮幅合拢"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9140,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1555,
+        "sha256": "bbd31f0a5db69050285ed6fc2a500974887a251ac66c032b825e6861d6d240aa"
+      }
+    },
+    {
+      "id": "text-3d-hinge-top-out",
+      "name": "3D Ceiling Fold Out",
+      "names": {
+        "en": "3D Ceiling Fold Out",
+        "vi": "Gập lên trần 3D",
+        "de": "3D-Decke hochklappen",
+        "es": "Pliegue techo 3D",
+        "fr": "Pli plafond 3D",
+        "ja": "3Dシーリングアウト",
+        "ko": "3D 천장 접기 아웃",
+        "pt": "Dobra teto 3D",
+        "ru": "3D-складывание вверх",
+        "zh": "3D顶部折叠退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9120,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 797,
+        "sha256": "cb21e6721888fcb73ad5985d4bfc1a15d0b61abacf818f0cb231e479fdcbdadf"
+      }
+    },
+    {
+      "id": "text-3d-helix-out",
+      "name": "3D Helix Unwind",
+      "names": {
+        "en": "3D Helix Unwind",
+        "vi": "Xoắn ốc 3D ra",
+        "de": "3D-Helix raus",
+        "es": "Hélice 3D salida",
+        "fr": "Hélice 3D sortie",
+        "ja": "3Dヘリックスアウト",
+        "ko": "3D 나선 아웃",
+        "pt": "Hélice 3D saída",
+        "ru": "3D-спираль выход",
+        "zh": "3D螺旋旋出"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9100,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 969,
+        "sha256": "e880c0ad3a92de33dc86af12b451a462ec0d23af549a7a4855b37601fd1af090"
+      }
+    },
+    {
+      "id": "text-3d-card-deck-out",
+      "name": "3D Deck Toss Out",
+      "names": {
+        "en": "3D Deck Toss Out",
+        "vi": "Tung bài 3D ra",
+        "de": "3D-Kartenwurf raus",
+        "es": "Reparto 3D salida",
+        "fr": "Donne 3D sortie",
+        "ja": "3Dカードトス",
+        "ko": "3D 카드 던지기",
+        "pt": "Cartas 3D saída",
+        "ru": "3D-сброс карт",
+        "zh": "3D飞牌退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9080,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1034,
+        "sha256": "f0ef852713ec97cc277b610868fd9d33ce39fb29e1521bb3a95e8d988366cfbc"
+      }
+    },
+    {
+      "id": "text-12fps-stopmotion-out",
+      "name": "12fps Craft Out",
+      "names": {
+        "en": "12fps Craft Out",
+        "vi": "Tắt 12fps thủ công",
+        "de": "12fps-Pop raus",
+        "es": "Salida 12fps",
+        "fr": "Sortie 12fps",
+        "ja": "12fpsコマ撮りアウト",
+        "ko": "12fps 수제 아웃",
+        "pt": "Saída 12fps",
+        "ru": "Стоп-моушн 12fps вых.",
+        "zh": "12帧定格收出"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9060,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 810,
+        "sha256": "a1d2b1b069d0378dfd947b2f0951f4e3f335685ffb4a642a24691779088e1320"
+      }
+    },
+    {
+      "id": "text-beat-drop-out",
+      "name": "Beat Punch Out",
+      "names": {
+        "en": "Beat Punch Out",
+        "vi": "Đập nhịp tan biến",
+        "de": "Beat-Punch raus",
+        "es": "Golpe salida",
+        "fr": "Impact sortie",
+        "ja": "ビートアウト",
+        "ko": "비트 펀치 아웃",
+        "pt": "Impacto beat saída",
+        "ru": "Удар в бит выход",
+        "zh": "卡点重击退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9040,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1732,
+        "sha256": "628e350607d34d9b6b0bcafc00c7bc16acd62bb4569c5d3cb096e2dd8366a882"
+      }
+    },
+    {
+      "id": "text-anime-slash-out",
+      "name": "Katana Split Out",
+      "names": {
+        "en": "Katana Split Out",
+        "vi": "Chém đôi tan biến",
+        "de": "Katana-Schnitt raus",
+        "es": "Corte katana salida",
+        "fr": "Entaille sortie",
+        "ja": "カタナアウト",
+        "ko": "카타나 분할 아웃",
+        "pt": "Corte katana saída",
+        "ru": "Рассечение выход",
+        "zh": "武士刀劈开退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9020,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1627,
+        "sha256": "fcb336d386813f2d98e9c6a481abf0665eabe9f566d7eea352ecd033cab8268c"
+      }
+    },
+    {
+      "id": "text-liquid-glass-out",
+      "name": "Liquid Melt Out",
+      "names": {
+        "en": "Liquid Melt Out",
+        "vi": "Tan kính lỏng ra",
+        "de": "Flüssigglas raus",
+        "es": "Cristal salida",
+        "fr": "Verre liquide sortie",
+        "ja": "リキッドグラスアウト",
+        "ko": "리퀴드 글래스 아웃",
+        "pt": "Vidro líquido saída",
+        "ru": "Жидкое стекло вых.",
+        "zh": "液态玻璃消融"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9000,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1579,
+        "sha256": "14a1bafa874150a84a9193bb02d8f7761c8e16b942bc199f7b5d48ec3c533b42"
+      }
+    },
+    {
+      "id": "text-film-burn-out",
+      "name": "8mm Film Burn Out",
+      "names": {
+        "en": "8mm Film Burn Out",
+        "vi": "Cháy phim 8mm ra",
+        "de": "8mm-Brand raus",
+        "es": "Quemado 8mm salida",
+        "fr": "Brûlure 8mm sortie",
+        "ja": "8mmフィルムアウト",
+        "ko": "8mm 필름 번 아웃",
+        "pt": "Queima 8mm saída",
+        "ru": "Засветка 8мм выход",
+        "zh": "8毫米灼烧退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 8980,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2297,
+        "sha256": "5d479d4a246a2175781420d1b11bc1ce81c11e7f315a70cf63fbabf92229c16d"
+      }
+    },
+    {
+      "id": "text-thermal-cool-out",
+      "name": "Thermal Cool Out",
+      "names": {
+        "en": "Thermal Cool Out",
+        "vi": "Hạ nhiệt tan biến",
+        "de": "Thermoscan raus",
+        "es": "Enfriamiento térmico",
+        "fr": "Refroidissement",
+        "ja": "サーマルアウト",
+        "ko": "열화상 쿨 아웃",
+        "pt": "Scan térmico saída",
+        "ru": "Охлаждение выход",
+        "zh": "热成像冷却退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 8960,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1449,
+        "sha256": "0d5de51df8ac1673f6ca66ea7eaab08cabeacdb69ea236ada521ca1e99d8c1b9"
+      }
+    },
+    {
+      "id": "text-hud-shutdown-out",
+      "name": "HUD Signal Lost",
+      "names": {
+        "en": "HUD Signal Lost",
+        "vi": "Mất tín hiệu HUD",
+        "de": "HUD-Abschaltung",
+        "es": "Señal HUD perdida",
+        "fr": "Perte signal HUD",
+        "ja": "HUDシャットダウン",
+        "ko": "HUD 신호 종료",
+        "pt": "Sinal HUD perdido",
+        "ru": "Отключение HUD",
+        "zh": "HUD信号断开"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 8940,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1625,
+        "sha256": "cc0468862cd447aee3b5f3a7d9a91e54d6b3dc71cf2b5e73f209d1da05172310"
+      }
+    },
+    {
+      "id": "text-brutalist-cut-out",
+      "name": "Brutalist Cut Out",
+      "names": {
+        "en": "Brutalist Cut Out",
+        "vi": "Cắt cứng ra",
+        "de": "Brutalist-Schnitt raus",
+        "es": "Corte brutalista sal.",
+        "fr": "Coupe brutaliste sor.",
+        "ja": "ブルータリストアウト",
+        "ko": "브루탈리스트 컷 아웃",
+        "pt": "Corte brutalista saída",
+        "ru": "Брутализм-выход",
+        "zh": "粗野主义硬切退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 8920,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 783,
+        "sha256": "a2fac8ab302cf588dfa75b54060c911e1e2234343ce4da523f4202bfd0e6519a"
+      }
+    },
+    {
+      "id": "text-y2k-chrome-out",
+      "name": "Y2K Mercury Out",
+      "names": {
+        "en": "Y2K Mercury Out",
+        "vi": "Tan thủy ngân Y2K",
+        "de": "Y2K-Quecksilber raus",
+        "es": "Mercurio Y2K salida",
+        "fr": "Mercure Y2K sortie",
+        "ja": "Y2Kマーキュリーアウト",
+        "ko": "Y2K 머큐리 아웃",
+        "pt": "Mercúrio Y2K saída",
+        "ru": "Ртуть Y2K выход",
+        "zh": "Y2K液态消散"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 8900,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1575,
+        "sha256": "8c72ce38af76257e745136a4b29d8480e4e8b4bec0a6c0d321f25230a5c83cfe"
+      }
+    },
+    {
+      "id": "text-staircase-out",
+      "name": "Staircase Drop Out",
+      "names": {
+        "en": "Staircase Drop Out",
+        "vi": "Rơi bậc thang ra",
+        "de": "Treppenabstieg",
+        "es": "Bajada escalera",
+        "fr": "Descente escalier",
+        "ja": "ステップダウン",
+        "ko": "계단 하강 아웃",
+        "pt": "Descida escada",
+        "ru": "Лесенка вниз",
+        "zh": "阶梯斜降退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 8880,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 949,
+        "sha256": "0a623062b6239830f4e7705736fce224e7071e786d0b5bdc9ad09ac55f286c0a"
+      }
+    },
+    {
+      "id": "text-squeeze-shut-out",
+      "name": "Kinetic Crush Out",
+      "names": {
+        "en": "Kinetic Crush Out",
+        "vi": "Ép dọc biến mất",
+        "de": "Kinetik-Quetschung",
+        "es": "Compresión cinética",
+        "fr": "Compression cinétique",
+        "ja": "キネティック圧縮",
+        "ko": "키네틱 압축 아웃",
+        "pt": "Compressão cinética",
+        "ru": "Кинетик-сжатие",
+        "zh": "动态字宽挤压退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 8860,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 844,
+        "sha256": "20176867c64a9f4e6de9096f48dff7817a912d01ccce9a70d6771b25fa3b93ca"
+      }
+    },
+    {
+      "id": "text-echo-split-out",
+      "name": "Ghost Split Out",
+      "names": {
+        "en": "Ghost Split Out",
+        "vi": "Tách bóng tan biến",
+        "de": "Echo-Trennung",
+        "es": "Separación eco",
+        "fr": "Séparation écho",
+        "ja": "ゴースト分離",
+        "ko": "고스트 분리 아웃",
+        "pt": "Separação eco",
+        "ru": "Распад на тени",
+        "zh": "三影分离退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 8840,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1594,
+        "sha256": "a58257c0cdba280149702cfc1af02d85e33f2c1fcc133633dcf3c8c79346be5b"
+      }
+    },
+    {
+      "id": "text-led-poweroff-out",
+      "name": "LED Blackout Out",
+      "names": {
+        "en": "LED Blackout Out",
+        "vi": "Tắt bảng LED",
+        "de": "LED-Ausfall",
+        "es": "Apagado LED",
+        "fr": "Extinction LED",
+        "ja": "LEDブラックアウト",
+        "ko": "LED 블랙아웃",
+        "pt": "Apagar LED",
+        "ru": "Отключение LED",
+        "zh": "LED熄灭退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 8820,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1620,
+        "sha256": "31265e9fb680463618ffb709f8fa76962806159ebc4ce0f942c4f6962063b677"
+      }
+    },
+    {
+      "id": "text-loop-liquid-glass",
+      "name": "Liquid Glass Sheen",
+      "names": {
+        "en": "Liquid Glass Sheen",
+        "vi": "Kính lỏng óng ánh",
+        "de": "Flüssigglas-Glanz",
+        "es": "Brillo cristal",
+        "fr": "Éclat verre liquide",
+        "ja": "リキッドグラス",
+        "ko": "리퀴드 글래스",
+        "pt": "Brilho vidro",
+        "ru": "Блеск жидкого стекла",
+        "zh": "液态玻璃流光"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9200,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1659,
+        "sha256": "edade18e49e4e2db20c41c3f9056cb4414aafb90d35557f3a6c2d6b68a87442f"
+      }
+    },
+    {
+      "id": "text-loop-y2k-oil",
+      "name": "Y2K Iridescent",
+      "names": {
+        "en": "Y2K Iridescent",
+        "vi": "Ánh dầu Y2K",
+        "de": "Y2K-Irisierend",
+        "es": "Iridiscente Y2K",
+        "fr": "Irisé Y2K",
+        "ja": "Y2Kイリデッセント",
+        "ko": "Y2K 오일 펄",
+        "pt": "Iridescente Y2K",
+        "ru": "Y2K-перелив",
+        "zh": "Y2K幻彩流油"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9180,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1595,
+        "sha256": "53cb336cbf518b22f90c3f5f606d368ab673be4a2d8cdab95bdd7c18567f842c"
+      }
+    },
+    {
+      "id": "text-loop-thermal",
+      "name": "Thermal Heat Map",
+      "names": {
+        "en": "Thermal Heat Map",
+        "vi": "Ảnh nhiệt Thermal",
+        "de": "Wärmekarte",
+        "es": "Mapa térmico",
+        "fr": "Carte thermique",
+        "ja": "サーマルヒート",
+        "ko": "열화상 히트맵",
+        "pt": "Mapa térmico",
+        "ru": "Тепловая карта",
+        "zh": "热成像脉冲"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9160,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2753,
+        "sha256": "57ce8a7dc0aa2674a90fe792cb93849c816d90344718112106d7f0e6c4dd5ef8"
+      }
+    },
+    {
+      "id": "text-loop-led-board",
+      "name": "LED Jumbotron",
+      "names": {
+        "en": "LED Jumbotron",
+        "vi": "Bảng đèn LED",
+        "de": "LED-Tafel",
+        "es": "Tablero LED",
+        "fr": "Panneau LED",
+        "ja": "LEDボード",
+        "ko": "LED 보드",
+        "pt": "Painel LED",
+        "ru": "LED-экран",
+        "zh": "LED电子屏"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9140,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2805,
+        "sha256": "7c2869b60ac5ea26b5e6866a049af71343bcfea8ea4dc272d3b5f2d44348d21e"
+      }
+    },
+    {
+      "id": "text-loop-hollow-neon",
+      "name": "Hollow Neon Edge",
+      "names": {
+        "en": "Hollow Neon Edge",
+        "vi": "Viền Neon rỗng",
+        "de": "Hohle Neonkontur",
+        "es": "Neón contorno",
+        "fr": "Néon contour",
+        "ja": "中抜きネオン",
+        "ko": "할로우 네온",
+        "pt": "Contorno neon",
+        "ru": "Полый неон",
+        "zh": "空心霓虹描边"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9120,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2824,
+        "sha256": "72a897b283d8ba4451c44ba764c8668342bf69b42f79094177b3d045db93ebd6"
+      }
+    },
+    {
+      "id": "text-loop-3-layer-echo",
+      "name": "3-Layer Stack Pulse",
+      "names": {
+        "en": "3-Layer Stack Pulse",
+        "vi": "Xếp 3 tầng nhịp",
+        "de": "3-Ebenen-Puls",
+        "es": "Pila 3 capas",
+        "fr": "Empilement 3x",
+        "ja": "3層エコーループ",
+        "ko": "3레이어 에코 펄스",
+        "pt": "Pilha 3 camadas",
+        "ru": "Тройной пульс",
+        "zh": "三层叠影律动"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9100,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1615,
+        "sha256": "2529da28bfd9fae5fbf0ae4b7b14651a93bd89ab9418a2b0d65cc073573429aa"
+      }
+    },
+    {
+      "id": "text-loop-12fps-paper",
+      "name": "12fps Stop-Motion",
+      "names": {
+        "en": "12fps Stop-Motion",
+        "vi": "Thủ công 12fps",
+        "de": "12fps-Stop-Motion",
+        "es": "Stop-motion 12fps",
+        "fr": "Stop-motion 12fps",
+        "ja": "12fpsコマ撮り",
+        "ko": "12fps 스톱모션",
+        "pt": "Stop-motion 12fps",
+        "ru": "Стоп-моушн 12fps",
+        "zh": "12帧手作抖动"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9080,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1730,
+        "sha256": "85b233007d25a42d34eb1bc4879a63446e374d96355e2624d6bd46850c05adaf"
+      }
+    },
+    {
+      "id": "text-loop-8mm-projector",
+      "name": "8mm Film Flicker",
+      "names": {
+        "en": "8mm Film Flicker",
+        "vi": "Máy chiếu 8mm",
+        "de": "8mm-Projektor",
+        "es": "Proyector 8mm",
+        "fr": "Projecteur 8mm",
+        "ja": "8mm映写機",
+        "ko": "8mm 영사기",
+        "pt": "Projetor 8mm",
+        "ru": "Кинопроектор 8мм",
+        "zh": "8毫米放映闪烁"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9060,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2768,
+        "sha256": "f50c23f4976a965bba01eb14adb67b42e9065f0f7926ea52c6781ed58a21b255"
+      }
+    },
+    {
+      "id": "text-loop-brutalist-strobe",
+      "name": "Brutalist Strobe",
+      "names": {
+        "en": "Brutalist Strobe",
+        "vi": "Chớp Brutalist",
+        "de": "Brutalist-Strobo",
+        "es": "Estrobo brutalista",
+        "fr": "Strobe brutaliste",
+        "ja": "ブルータリスト点滅",
+        "ko": "브루탈리스트 스트로브",
+        "pt": "Estrobo brutalista",
+        "ru": "Брутализм-строб",
+        "zh": "粗野主义频闪"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9040,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 724,
+        "sha256": "bd1b41a8d43802adde7a816294701862f7ad27c65eb1b7f3780bd1a043c1855d"
+      }
+    },
+    {
+      "id": "text-loop-blueprint",
+      "name": "Blueprint Wireframe",
+      "names": {
+        "en": "Blueprint Wireframe",
+        "vi": "Bản vẽ Blueprint",
+        "de": "Blaupause-Gitter",
+        "es": "Plano Blueprint",
+        "fr": "Filaire Blueprint",
+        "ja": "ブループリント",
+        "ko": "블루프린트 와이어",
+        "pt": "Planta Blueprint",
+        "ru": "Чертёж-сетка",
+        "zh": "蓝图线框扫描"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9020,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1576,
+        "sha256": "1790388441e7e89c734ec8f1ac9123bce62efa9278c303ead26e5d25d7f77482"
+      }
+    },
+    {
+      "id": "text-loop-kinetic-width",
+      "name": "Kinetic Stretch Loop",
+      "names": {
+        "en": "Kinetic Stretch Loop",
+        "vi": "Co giãn Kinetic",
+        "de": "Kinetik-Breite",
+        "es": "Ancho cinético",
+        "fr": "Largeur cinétique",
+        "ja": "キネティック伸縮",
+        "ko": "키네틱 폭 변환",
+        "pt": "Largura cinética",
+        "ru": "Кинетик-ширина",
+        "zh": "动态字宽呼吸"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9000,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 754,
+        "sha256": "75e21cf848a1de2d6feab79ac6b610b0ff7ecf701eadff1c372135550d4c9c11"
+      }
+    },
+    {
+      "id": "text-loop-3d-carousel-chars",
+      "name": "3D Char Carousel",
+      "names": {
+        "en": "3D Char Carousel",
+        "vi": "Vòng quay ký tự 3D",
+        "de": "3D-Zeichen-Karussell",
+        "es": "Carrusel letras 3D",
+        "fr": "Carrousel lettres 3D",
+        "ja": "3D文字スピン",
+        "ko": "3D 글자 회전",
+        "pt": "Carrossel 3D",
+        "ru": "3D-карусель букв",
+        "zh": "3D逐字自转"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 8980,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 864,
+        "sha256": "c294f44837cfc07b287c146ea2754e3eac7117996c91aa2a640b4cb19dfab795"
+      }
+    },
+    {
+      "id": "text-loop-3d-wave-tilt",
+      "name": "3D Tilt Ripple",
+      "names": {
+        "en": "3D Tilt Ripple",
+        "vi": "Sóng nghiêng 3D",
+        "de": "3D-Kippwelle",
+        "es": "Onda inclinada 3D",
+        "fr": "Vague inclinée 3D",
+        "ja": "3Dチルトウェーブ",
+        "ko": "3D 틸트 물결",
+        "pt": "Onda 3D inclinada",
+        "ru": "3D-волна наклона",
+        "zh": "3D波浪俯仰"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 8960,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 853,
+        "sha256": "c1653c1daa43b5c8477a22a6cd2a0e51b81227974a9726db065668741d6152ac"
+      }
+    },
+    {
+      "id": "text-loop-3d-card-float",
+      "name": "3D Luxury Hover",
+      "names": {
+        "en": "3D Luxury Hover",
+        "vi": "Lơ lửng 3D sang",
+        "de": "3D-Luxus-Schweben",
+        "es": "Flotación 3D lujo",
+        "fr": "Flottement 3D luxe",
+        "ja": "3Dフローティング",
+        "ko": "3D 럭셔리 호버",
+        "pt": "Flutuar 3D luxo",
+        "ru": "3D-парение люкс",
+        "zh": "3D高级悬浮"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 8940,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 879,
+        "sha256": "b70767fb45f14029d7582a73799d1d23c02fbc158e05367d9e92f91940ee5431"
+      }
+    },
+    {
+      "id": "text-loop-anime-aura",
+      "name": "Anime Energy Aura",
+      "names": {
+        "en": "Anime Energy Aura",
+        "vi": "Khí lực Anime",
+        "de": "Anime-Aura",
+        "es": "Aura anime",
+        "fr": "Aura anime",
+        "ja": "アニメオーラ",
+        "ko": "애니메 오라",
+        "pt": "Aura anime",
+        "ru": "Аура аниме",
+        "zh": "动漫气场光环"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 8920,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2202,
+        "sha256": "36ae36ec94147e06bffa3c333d6c65415786161d86cd4ec230c61e5e70e1d1cf"
+      }
+    },
+    {
+      "id": "text-loop-pastel-dream",
+      "name": "Pastel Sticker Pop",
+      "names": {
+        "en": "Pastel Sticker Pop",
+        "vi": "Sticker Pastel",
+        "de": "Pastell-Sticker",
+        "es": "Sticker pastel",
+        "fr": "Sticker pastel",
+        "ja": "パステルステッカー",
+        "ko": "파스텔 스티커",
+        "pt": "Adesivo pastel",
+        "ru": "Пастель-стикер",
+        "zh": "粉彩贴纸律动"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 8900,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1810,
+        "sha256": "b0ff446cfd1f43beb76d692b2aecb94da7e850d7734b9697a331fe265058391c"
+      }
+    },
+    {
+      "id": "text-loop-sunset-vapor",
+      "name": "Vaporwave Sunset",
+      "names": {
+        "en": "Vaporwave Sunset",
+        "vi": "Hoàng hôn Retro",
+        "de": "Vaporwave-Sonne",
+        "es": "Atardecer retro",
+        "fr": "Coucher Vaporwave",
+        "ja": "ヴェイパーウェーブ",
+        "ko": "베이퍼웨이브 석양",
+        "pt": "Pôr do sol retro",
+        "ru": "Ре́тро-закат",
+        "zh": "蒸汽波落日"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 8880,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2728,
+        "sha256": "d4be287d87689670393d61495db3968d88764f4a6b7d09cc778cff852a012989"
+      }
+    },
+    {
+      "id": "text-loop-rgb-scan",
+      "name": "Cyber Scan Bar",
+      "names": {
+        "en": "Cyber Scan Bar",
+        "vi": "Quét sáng Cyber",
+        "de": "Cyber-Scanbalken",
+        "es": "Barra escáner",
+        "fr": "Barre scan cyber",
+        "ja": "サイバースキャン",
+        "ko": "사이버 스캔 바",
+        "pt": "Barra scan cyber",
+        "ru": "Кибер-сканер",
+        "zh": "赛博光条扫描"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 8860,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1507,
+        "sha256": "07410df4a107263236c57f07b520ca158a6d5f3272265834b04c2592ab49721a"
+      }
+    },
+    {
+      "id": "text-loop-type-bounce-loop",
+      "name": "Bouncy Beat Wave",
+      "names": {
+        "en": "Bouncy Beat Wave",
+        "vi": "Nảy nhịp Beat",
+        "de": "Beat-Hüpfwelle",
+        "es": "Onda salto beat",
+        "fr": "Vague rebond beat",
+        "ja": "ビートバウンス波",
+        "ko": "비트 바운스 웨이브",
+        "pt": "Onda salto beat",
+        "ru": "Прыгающая волна",
+        "zh": "节拍弹跳波"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 8840,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 890,
+        "sha256": "effdcac2ff03d524dc4d9b68108d00490ad77453b7bf70e8c78709ba9123e93e"
+      }
+    },
+    {
+      "id": "text-loop-ink-shimmer",
+      "name": "Printed Ink Grain",
+      "names": {
+        "en": "Printed Ink Grain",
+        "vi": "Mực in thủ công",
+        "de": "Drucktinte-Korn",
+        "es": "Tinta impresa",
+        "fr": "Encre imprimée",
+        "ja": "印刷インクテクスチャ",
+        "ko": "인쇄 잉크 그레인",
+        "pt": "Tinta impressa",
+        "ru": "Печатные чернила",
+        "zh": "印刷油墨颗粒"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 8820,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1494,
+        "sha256": "673f8f69b9ddff57de58f48c8308407965ce9d5ca6608cb76df765af5c7125dd"
+      }
     }
   ]
 }

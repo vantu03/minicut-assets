@@ -147,6 +147,86 @@ THUMBNAIL_TIME_OVERRIDES_MS: dict[str, int] = {
     "text-loop-jitter-glitch": 260,
     "text-loop-breathing-blur": 720,
     "text-loop-double-vision": 325,
+    "caption-liquid-glass": 1480,
+    "caption-paper-cutout": 1480,
+    "caption-redacted-reveal": 820,
+    "caption-outline-fill": 820,
+    "caption-brutalist-invert": 1480,
+    "caption-hud-brackets": 1480,
+    "caption-y2k-iridescent": 1480,
+    "caption-submagic-pop": 1620,
+    "caption-bento-pill": 1480,
+    "caption-thermal-word": 1480,
+    "caption-led-matrix": 1620,
+    "caption-stopmotion-12fps": 1420,
+    "caption-vintage-8mm": 1480,
+    "caption-anime-slash": 1460,
+    "caption-split-stack": 1480,
+    "caption-blueprint-cad": 1480,
+    "caption-pastel-sticker": 1620,
+    "caption-quote-bar": 1620,
+    "caption-glass-blur-word": 820,
+    "caption-news-ticker": 1480,
+    "text-apple-blur-in": 340,
+    "text-outline-fill-in": 560,
+    "text-redacted-in": 480,
+    "text-letterbox-in": 320,
+    "text-3d-hinge-top-in": 130,
+    "text-3d-helix-in": 440,
+    "text-3d-card-deck-in": 440,
+    "text-12fps-stopmotion-in": 300,
+    "text-beat-punch-in": 260,
+    "text-anime-slash-in": 240,
+    "text-liquid-glass-in": 300,
+    "text-film-burn-in": 320,
+    "text-thermal-scan-in": 460,
+    "text-hud-lock-in": 340,
+    "text-brutalist-cut-in": 340,
+    "text-y2k-chrome-in": 280,
+    "text-staircase-in": 440,
+    "text-squeeze-open-in": 220,
+    "text-echo-converge-in": 260,
+    "text-led-boot-in": 460,
+    "text-apple-blur-out": 1120,
+    "text-fill-outline-out": 920,
+    "text-redacted-out": 720,
+    "text-letterbox-out": 960,
+    "text-3d-hinge-top-out": 960,
+    "text-3d-helix-out": 980,
+    "text-3d-card-deck-out": 980,
+    "text-12fps-stopmotion-out": 960,
+    "text-beat-drop-out": 960,
+    "text-anime-slash-out": 960,
+    "text-liquid-glass-out": 960,
+    "text-film-burn-out": 960,
+    "text-thermal-cool-out": 940,
+    "text-hud-shutdown-out": 940,
+    "text-brutalist-cut-out": 760,
+    "text-y2k-chrome-out": 940,
+    "text-staircase-out": 980,
+    "text-squeeze-shut-out": 1220,
+    "text-echo-split-out": 960,
+    "text-led-poweroff-out": 960,
+    "text-loop-liquid-glass": 560,
+    "text-loop-y2k-oil": 460,
+    "text-loop-thermal": 480,
+    "text-loop-led-board": 440,
+    "text-loop-hollow-neon": 600,
+    "text-loop-3-layer-echo": 320,
+    "text-loop-12fps-paper": 260,
+    "text-loop-8mm-projector": 420,
+    "text-loop-brutalist-strobe": 260,
+    "text-loop-blueprint": 520,
+    "text-loop-kinetic-width": 650,
+    "text-loop-3d-carousel-chars": 420,
+    "text-loop-3d-wave-tilt": 420,
+    "text-loop-3d-card-float": 180,
+    "text-loop-anime-aura": 400,
+    "text-loop-pastel-dream": 360,
+    "text-loop-sunset-vapor": 500,
+    "text-loop-rgb-scan": 700,
+    "text-loop-type-bounce-loop": 380,
+    "text-loop-ink-shimmer": 420,
     # Text motions — tailored mid-action hero timestamps
     "text-typewriter-in": 600,
     "text-flip-verbatim": 660,
@@ -567,6 +647,9 @@ def build_effect_graph(
     if etype == "caption":
         clip_ms = 2000
         line_spacing = 1.05
+        # --- WAVE3 CAPTION DICT BEGIN ---
+        _w3_cap = {'caption-liquid-glass': ('APPLE\nLIQUID UI', 68.0, None), 'caption-paper-cutout': ('VOX NEWS\nREPORT!', 68.0, None), 'caption-redacted-reveal': ('TOP\nSECRET 01', 68.0, None), 'caption-outline-fill': ('WATCH\nTHIS 123', 70.0, None), 'caption-brutalist-invert': ('RAW\nTRUTH 26', 70.0, None), 'caption-hud-brackets': ('LOCK ON\nTARGET!', 68.0, None), 'caption-y2k-iridescent': ('Y2K VIBE\n2026', 70.0, None), 'caption-submagic-pop': ('MAKE IT\n10X BIG!', 68.0, 3), 'caption-bento-pill': ('STEP 01\nFOCUS!', 72.0, None), 'caption-thermal-word': ('HEAT UP\n100C!', 70.0, None), 'caption-led-matrix': ('LIVE ON\nSTAGE 99', 64.0, None), 'caption-stopmotion-12fps': ('HAND\nCRAFT 12', 68.0, None), 'caption-vintage-8mm': ('SUMMER\nFILM 8MM', 68.0, None), 'caption-anime-slash': ('SLASH! POWER! MAX!', 66.0, None), 'caption-split-stack': ('DROP BEAT 2026', 84.0, None), 'caption-blueprint-cad': ('DESIGN\nSPEC 01', 68.0, None), 'caption-pastel-sticker': ('SO CUTE\nVLOG 01', 68.0, None), 'caption-quote-bar': ('KEY IDEA\nPOINT 1', 68.0, None), 'caption-glass-blur-word': ('STAY\nSHARP 26', 70.0, None), 'caption-news-ticker': ('BREAKING\nALERT 26', 66.0, None)}
+        # --- WAVE3 CAPTION DICT END ---
         # --- WAVE2 CAPTION TEXT BEGIN ---
         _w2_cap = {'caption-3d-cube-roll': ('ROLL 3D CUBE', 96.0, None), 'caption-3d-extrude-pop': ('3D POP\nSTYLE', 76.0, None), 'caption-3d-tilt-card': ('TILT 3D\nCARD', 76.0, None), 'caption-3d-drop-bounce': ('DROP IN\n123 GO!', 72.0, None), 'caption-3d-carousel-word': ('SPIN 3D 123', 96.0, None), 'caption-chrome-bevel': ('CHROME\nSHINE 3D', 68.0, None), 'caption-vhs-retro': ('RETRO 98\nVHS', 72.0, None), 'caption-neon-pink-box': ('NEON\nGLOW BOX', 68.0, None), 'caption-ribbon-banner': ('LIVE NOW\nBREAKING', 62.0, None), 'caption-underline-glow': ('STEP ONE\nSTEP TWO', 66.0, None), 'caption-dashed-frame': ('FRAME\nTHIS ONE', 68.0, None), 'caption-keyword-pill': ('MAKE IT\nVIRAL!', 74.0, 2), 'caption-two-line-karaoke': ('LINE ONE\nLINE TWO', 66.0, None), 'caption-rainbow-active': ('COLOR\nPOP 123', 70.0, None), 'caption-fire-word': ('FIRE UP\nBURN!', 74.0, None), 'caption-ice-frost': ('ICE COLD\nFROST', 68.0, None), 'caption-comic-halftone': ('POW! ZAP! BOOM!', 92.0, None), 'caption-type-jump': ('HELLO\n1 2 3!', 72.0, None), 'caption-ghost-trail': ('FAST\nECHO 3D', 72.0, None), 'caption-shadow-lift': ('LIFT UP\nHIGH!', 74.0, None)}
         if eid in _w2_cap:
@@ -581,6 +664,20 @@ def build_effect_graph(
                 if _kw_idx is not None and _i == _kw_idx:
                     _w['keyword'] = True
                 words.append(_w)
+        # --- WAVE3 CAPTION BRANCH BEGIN ---
+        elif eid in _w3_cap:
+            content, font_size, _kw_idx = _w3_cap[eid]
+            _toks = [(m.start(), m.end() - m.start()) for m in re.finditer(r'\S+', content)]
+            _step = clip_ms // max(len(_toks), 1)
+            words = []
+            for _i, (_st, _ln) in enumerate(_toks):
+                _off = _i * _step
+                _dur = (clip_ms - _off) if _i == len(_toks) - 1 else _step
+                _w = {'start': _st, 'length': _ln, 'offset': {'value': _off, 'timescale': 1000}, 'duration': {'value': _dur, 'timescale': 1000}}
+                if _kw_idx is not None and _i == _kw_idx:
+                    _w['keyword'] = True
+                words.append(_w)
+        # --- WAVE3 CAPTION BRANCH END ---
         elif eid == "caption-line-focus":
         # --- WAVE2 CAPTION TEXT END ---
             content = "Make it\npop now"
@@ -677,6 +774,10 @@ def build_effect_graph(
         _w2_mot = {'text-3d-cube-roll-in': ('3D CUBE', 78.0), 'text-3d-windmill-in': ('ABC 123', 74.0), 'text-3d-z-fly-in': ('HELLO 3D', 68.0), 'text-3d-book-open-in': ('OPEN UP', 74.0), 'text-3d-skew-slam-in': ('SLAM 3D!', 62.0), 'text-3d-orbit-in': ('ORBIT 3D', 60.0), 'text-vertical-split-in': ('SPLIT\nOPEN', 74.0), 'text-diagonal-wipe-in': ('SWIPE\n1 2 3', 72.0), 'text-iris-circle-in': ('HELLO\nWORLD', 70.0), 'text-pixel-assemble-in': ('PIXEL 8', 76.0), 'text-slice-merge-in': ('SLICE\nMERGE', 70.0), 'text-blinds-in': ('BLINDS\nOPEN', 70.0), 'text-elastic-stretch-in': ('BOUNCE!', 56.0), 'text-whip-up-in': ('WHIP UP!', 70.0), 'text-type-bounce-in': ('HELLO 123', 62.0), 'text-ink-bleed-in': ('INK DROP', 68.0), 'text-flash-white-in': ('FLASH!', 84.0), 'text-shake-slam-in': ('IMPACT!', 76.0), 'text-wave-unroll-in': ('ABC 1234', 68.0), 'text-crt-turnon-in': ('CRT ON', 78.0), 'text-3d-cube-roll-out': ('3D CUBE', 78.0), 'text-3d-windmill-out': ('ABC 123', 74.0), 'text-3d-z-recede-out': ('BYE 3D!', 76.0), 'text-3d-book-close-out': ('CLOSE IT', 70.0), 'text-3d-tumble-out': ('TUMBLE!', 74.0), 'text-3d-orbit-out': ('ORBIT 3D', 68.0), 'text-vertical-split-out': ('SPLIT\nCLOSE', 72.0), 'text-diagonal-wipe-out': ('SWIPE\nOUT!', 72.0), 'text-iris-close-out': ('HELLO\nWORLD', 70.0), 'text-blinds-out': ('BLINDS\nSHUT', 70.0), 'text-elastic-snap-out': ('SNAP!', 88.0), 'text-whip-down-out': ('DROP OUT', 68.0), 'text-whip-left-out': ('ZIP OUT!', 72.0), 'text-ink-evaporate-out': ('FADE INK', 68.0), 'text-flash-burn-out': ('BURN!', 88.0), 'text-crt-turnoff-out': ('CRT OFF', 76.0), 'text-domino-fall-out': ('DOMINO!', 74.0), 'text-scatter-up-out': ('ABC 123', 74.0), 'text-reverse-type-out': ('HELLO 123', 62.0), 'text-ripple-vanish-out': ('RIPPLE\nAWAY', 70.0), 'text-loop-3d-spin-y': ('SPIN 3D', 78.0), 'text-loop-3d-flip-x': ('FLIP 123', 70.0), 'text-loop-3d-extrude-pulse': ('3D DEPTH', 62.0), 'text-loop-3d-seesaw': ('3D TILT', 78.0), 'text-loop-3d-domino-wave': ('WAVE 123', 68.0), 'text-loop-chrome-shine': ('CHROME', 78.0), 'text-loop-vhs-tape': ('VHS 1998', 70.0), 'text-loop-aurora-glow': ('AURORA', 78.0), 'text-loop-cyber-strobe': ('CYBER 99', 70.0), 'text-loop-comic-bounce': ('BOOM!', 88.0), 'text-loop-matrix-green': ('MATRIX 01', 64.0), 'text-loop-lava-heat': ('LAVA HOT', 70.0), 'text-loop-ice-crystal': ('FROST', 86.0), 'text-loop-prism-chromatic': ('PRISM 3D', 70.0), 'text-loop-rubber-band': ('ELASTIC', 74.0), 'text-loop-type-wave-color': ('ABC 1234', 68.0), 'text-loop-orbit-halo': ('HALO 3D', 76.0), 'text-loop-jitter-glitch': ('GLITCH!', 78.0), 'text-loop-breathing-blur': ('DREAMY', 78.0), 'text-loop-double-vision': ('2X ECHO', 76.0)}
         _mot_content, _mot_size = _w2_mot.get(eid, ('Text', 96.0))
         # --- WAVE2 MOTION TEXT END ---
+        # --- WAVE3 MOTION TEXT BEGIN ---
+        _w3_mot = {'text-apple-blur-in': ('APPLE PRO', 64.0), 'text-outline-fill-in': ('NEW TREND', 62.0), 'text-redacted-in': ('CLASSIFIED', 58.0), 'text-letterbox-in': ('CHAPTER 1', 62.0), 'text-3d-hinge-top-in': ('HANG 3D', 76.0), 'text-3d-helix-in': ('HELIX 3D', 68.0), 'text-3d-card-deck-in': ('DEAL 123', 68.0), 'text-12fps-stopmotion-in': ('VOX 12FPS', 62.0), 'text-beat-punch-in': ('BEAT DROP', 60.0), 'text-anime-slash-in': ('SLASH\nOPEN!', 70.0), 'text-liquid-glass-in': ('GLASS UI', 68.0), 'text-film-burn-in': ('FILM 8MM', 68.0), 'text-thermal-scan-in': ('HEAT SCAN', 62.0), 'text-hud-lock-in': ('TARGET 01', 62.0), 'text-brutalist-cut-in': ('RAW 2026', 56.0), 'text-y2k-chrome-in': ('Y2K 2026', 68.0), 'text-staircase-in': ('STEP 1234', 62.0), 'text-squeeze-open-in': ('KINETIC!', 66.0), 'text-echo-converge-in': ('SYNC 3X', 74.0), 'text-led-boot-in': ('LED 2026', 70.0), 'text-apple-blur-out': ('APPLE PRO', 64.0), 'text-fill-outline-out': ('END TREND', 62.0), 'text-redacted-out': ('TOP SECRET', 56.0), 'text-letterbox-out': ('THE END', 74.0), 'text-3d-hinge-top-out': ('FOLD 3D', 76.0), 'text-3d-helix-out': ('HELIX 3D', 68.0), 'text-3d-card-deck-out': ('DEAL 123', 68.0), 'text-12fps-stopmotion-out': ('VOX 12FPS', 62.0), 'text-beat-drop-out': ('DROP OUT!', 62.0), 'text-anime-slash-out': ('SLASH\nOUT!', 70.0), 'text-liquid-glass-out': ('GLASS UI', 68.0), 'text-film-burn-out': ('FILM 8MM', 68.0), 'text-thermal-cool-out': ('COOL DOWN', 60.0), 'text-hud-shutdown-out': ('OFFLINE', 72.0), 'text-brutalist-cut-out': ('CUT 2026', 56.0), 'text-y2k-chrome-out': ('Y2K 2026', 68.0), 'text-staircase-out': ('STEP 1234', 62.0), 'text-squeeze-shut-out': ('CRUSH IT', 66.0), 'text-echo-split-out': ('SYNC 3X', 62.0), 'text-led-poweroff-out': ('LED OFF', 74.0), 'text-loop-liquid-glass': ('LIQUID UI', 64.0), 'text-loop-y2k-oil': ('Y2K 2026', 68.0), 'text-loop-thermal': ('THERMAL', 68.0), 'text-loop-led-board': ('LIVE LED', 70.0), 'text-loop-hollow-neon': ('OUTLINE', 70.0), 'text-loop-3-layer-echo': ('STACK 3X', 64.0), 'text-loop-12fps-paper': ('CRAFT 12', 68.0), 'text-loop-8mm-projector': ('8MM FILM', 68.0), 'text-loop-brutalist-strobe': ('RAW CUT!', 68.0), 'text-loop-blueprint': ('SPEC 2026', 64.0), 'text-loop-kinetic-width': ('KINETIC', 62.0), 'text-loop-3d-carousel-chars': ('ORBIT 123', 62.0), 'text-loop-3d-wave-tilt': ('WAVE 3D!', 68.0), 'text-loop-3d-card-float': ('PRO 2026', 68.0), 'text-loop-anime-aura': ('POWER UP!', 62.0), 'text-loop-pastel-dream': ('PASTEL!', 74.0), 'text-loop-sunset-vapor': ('SYNTH 84', 68.0), 'text-loop-rgb-scan': ('SCAN 01', 74.0), 'text-loop-type-bounce-loop': ('BEAT 123', 68.0), 'text-loop-ink-shimmer': ('EDITORIAL', 60.0)}
+        _mot_content, _mot_size = _w3_mot.get(eid, (_mot_content, _mot_size))
+        # --- WAVE3 MOTION TEXT END ---
         clip = {
             "id": "clip-1",
             "type": "text",
