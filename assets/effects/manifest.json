@@ -14039,6 +14039,1566 @@
         "size": 1313,
         "sha256": "f53e8751f9b11a20f51f5db82e7a91f1464f3e7941460db1ef8ce4cca0bf4145"
       }
+    },
+    {
+      "id": "text-slide-up-reveal",
+      "name": "Slide Up Mask",
+      "names": {
+        "en": "Slide Up Mask",
+        "vi": "Trượt rèm lên",
+        "de": "Hochschieben-Maske",
+        "es": "Deslizar arriba",
+        "fr": "Glisser haut",
+        "ja": "スライドアップ",
+        "ko": "슬라이드 업 마스크",
+        "pt": "Deslizar acima",
+        "ru": "Выезд снизу",
+        "zh": "遮罩上滑入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9900,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 864,
+        "sha256": "8dc95cd5abe593115e50efe25db0acbd0ff2e3ccd6340ec92c4bf0332d1825a5"
+      }
+    },
+    {
+      "id": "text-slide-down-reveal",
+      "name": "Slide Down Mask",
+      "names": {
+        "en": "Slide Down Mask",
+        "vi": "Trượt rèm xuống",
+        "de": "Runterschieben-Maske",
+        "es": "Deslizar abajo",
+        "fr": "Glisser bas",
+        "ja": "スライドダウン",
+        "ko": "슬라이드 다운 마스크",
+        "pt": "Deslizar abaixo",
+        "ru": "Выезд сверху",
+        "zh": "遮罩下滑入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9860,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 865,
+        "sha256": "0218f9dc55cd67613a8fc8aa073b9a64f8dbaaf959c28971d104571339fcf6c6"
+      }
+    },
+    {
+      "id": "text-wipe-left-in",
+      "name": "Wipe Right",
+      "names": {
+        "en": "Wipe Right",
+        "vi": "Quét ngang vào",
+        "de": "Nach rechts wischen",
+        "es": "Barrido horizontal",
+        "fr": "Balayage horizontal",
+        "ja": "横ワイプイン",
+        "ko": "가로 와이프 인",
+        "pt": "Varredura lateral",
+        "ru": "Горизонтальное проявление",
+        "zh": "横向擦除入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9820,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 912,
+        "sha256": "b2bd5868565e58735ebcae477f427a4f7b2480a07fddfb7f624ab149dd83c6e1"
+      }
+    },
+    {
+      "id": "text-center-split-in",
+      "name": "Center Curtain",
+      "names": {
+        "en": "Center Curtain",
+        "vi": "Mở rèm giữa",
+        "de": "Mittelvorhang",
+        "es": "Cortina central",
+        "fr": "Rideau central",
+        "ja": "センターカーテン",
+        "ko": "센터 커튼",
+        "pt": "Cortina central",
+        "ru": "Раскрытие из центра",
+        "zh": "中心拉开入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9780,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 930,
+        "sha256": "c18587e031bff01c51471946a72c4a344de25fadb4c9d44c422bb595b9e22a88"
+      }
+    },
+    {
+      "id": "text-slam-zoom-in",
+      "name": "Zoom Slam",
+      "names": {
+        "en": "Zoom Slam",
+        "vi": "Đập phóng vào",
+        "de": "Zoom-Schlag",
+        "es": "Golpe de zoom",
+        "fr": "Zoom choc",
+        "ja": "ズームスラム",
+        "ko": "줌 슬램",
+        "pt": "Impacto de zoom",
+        "ru": "Резкий наезд",
+        "zh": "重击缩放进场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9740,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 886,
+        "sha256": "e530a225b23d48a3d78c5d65297b12f0100e804825646cfab683eb6e71d6517a"
+      }
+    },
+    {
+      "id": "text-elastic-bounce-in",
+      "name": "Elastic Squash",
+      "names": {
+        "en": "Elastic Squash",
+        "vi": "Nảy đàn hồi",
+        "de": "Elastischer Sprung",
+        "es": "Rebote elástico",
+        "fr": "Rebond élastique",
+        "ja": "エラスティックバウンス",
+        "ko": "탄성 바운스",
+        "pt": "Salto elástico",
+        "ru": "Упругий прыжок",
+        "zh": "弹性挤压进场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9700,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1096,
+        "sha256": "b8448a899f43b996d9a0113cc0b32bf9fd8eacfcafb19cec044135b151e0cd12"
+      }
+    },
+    {
+      "id": "text-3d-flip-x-in",
+      "name": "3D Swing Down",
+      "names": {
+        "en": "3D Swing Down",
+        "vi": "Lật 3D xuống",
+        "de": "3D-Klappen",
+        "es": "Giro 3D vertical",
+        "fr": "Bascule 3D",
+        "ja": "3Dスイングダウン",
+        "ko": "3D 스윙 다운",
+        "pt": "Giro 3D",
+        "ru": "3D-раскрытие",
+        "zh": "3D向下翻入"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9660,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 923,
+        "sha256": "bf1a0c9b0b3843e73fda36978aae3ac72c68861c113f914be232c33231608ac7"
+      }
+    },
+    {
+      "id": "text-3d-door-open",
+      "name": "3D Door Swing",
+      "names": {
+        "en": "3D Door Swing",
+        "vi": "Mở cửa 3D",
+        "de": "3D-Türöffnung",
+        "es": "Puerta 3D",
+        "fr": "Porte 3D",
+        "ja": "3Dドアオープン",
+        "ko": "3D 도어 스윙",
+        "pt": "Porta 3D",
+        "ru": "3D-дверь",
+        "zh": "3D开门入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9620,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 816,
+        "sha256": "6e29bdd799954dd6a51b2c35b1cdca2e1ec5f5a6d11c8cd9642b9fa37deaf89c"
+      }
+    },
+    {
+      "id": "text-letter-rain-in",
+      "name": "Random Rain",
+      "names": {
+        "en": "Random Rain",
+        "vi": "Mưa chữ ngẫu nhiên",
+        "de": "Buchstabenregen",
+        "es": "Lluvia de letras",
+        "fr": "Pluie de lettres",
+        "ja": "ランダムレイン",
+        "ko": "랜덤 레인",
+        "pt": "Chuva de letras",
+        "ru": "Дождь из букв",
+        "zh": "随机雨滴落入"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9580,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 998,
+        "sha256": "794c66f0022827b3e5a176753b2ee94688f4a31cdecf8b1a57c07c3dc930b3f1"
+      }
+    },
+    {
+      "id": "text-center-bloom-in",
+      "name": "Center Bloom",
+      "names": {
+        "en": "Center Bloom",
+        "vi": "Nở từ tâm",
+        "de": "Mittelblüte",
+        "es": "Brote central",
+        "fr": "Éclosion centrale",
+        "ja": "センターブルーム",
+        "ko": "센터 블룸",
+        "pt": "Flor central",
+        "ru": "Расцвет из центра",
+        "zh": "中心绽放进场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9540,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 993,
+        "sha256": "97cbd214f321efbede4080f5bad308f305571cbcf0570201dc006ad9a58eda54"
+      }
+    },
+    {
+      "id": "text-tracking-compress-in",
+      "name": "Cinema Track In",
+      "names": {
+        "en": "Cinema Track In",
+        "vi": "Thu giãn điện ảnh",
+        "de": "Kino-Einzug",
+        "es": "Espaciado cine",
+        "fr": "Approche cinéma",
+        "ja": "シネマトラックイン",
+        "ko": "시네마 트랙 인",
+        "pt": "Espaçamento cinema",
+        "ru": "Кино-схождение",
+        "zh": "电影字距聚拢"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9500,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 842,
+        "sha256": "400d22f5be1001e561a0d365ec97fd971987ecb150b9555ee731ce9a126102ec"
+      }
+    },
+    {
+      "id": "text-whip-left-in",
+      "name": "Whip Pan Left",
+      "names": {
+        "en": "Whip Pan Left",
+        "vi": "Lướt tốc độ trái",
+        "de": "Peitschenschwenk",
+        "es": "Barrido veloz",
+        "fr": "Panoramique rapide",
+        "ja": "ウィップパンイン",
+        "ko": "휩 팬 인",
+        "pt": "Arraste veloz",
+        "ru": "Смазанный влёт",
+        "zh": "高速甩入"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9460,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1795,
+        "sha256": "95d8b6ea61d9bdb56b6f4a9e8d3ad6ae4b557f3958b6d0544718d585f5e1e770"
+      }
+    },
+    {
+      "id": "text-rgb-glitch-in",
+      "name": "Glitch Snap In",
+      "names": {
+        "en": "Glitch Snap In",
+        "vi": "Nhiễu RGB vào",
+        "de": "Glitch-Einblendung",
+        "es": "Entrada glitch",
+        "fr": "Entrée glitch",
+        "ja": "グリッチイン",
+        "ko": "글리치 스냅 인",
+        "pt": "Entrada glitch",
+        "ru": "Глитч-появление",
+        "zh": "故障风闪入"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9420,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1924,
+        "sha256": "8cac441d4403d275d8f9019d610ac5d47f604b2c0c59d044b05100d2c0c65a54"
+      }
+    },
+    {
+      "id": "text-blur-zoom-in",
+      "name": "Bokeh Zoom In",
+      "names": {
+        "en": "Bokeh Zoom In",
+        "vi": "Phóng nét Bokeh",
+        "de": "Bokeh-Zoom rein",
+        "es": "Zoom bokeh",
+        "fr": "Zoom bokeh",
+        "ja": "ボケズームイン",
+        "ko": "보케 줌 인",
+        "pt": "Zoom bokeh",
+        "ru": "Боке-приближение",
+        "zh": "散景聚焦放大"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9380,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2227,
+        "sha256": "73733011f577267116dd07212041c5dce6f6c40c982c8f2accbdb7205cf52035"
+      }
+    },
+    {
+      "id": "text-wave-cascade-in",
+      "name": "Wave Cascade",
+      "names": {
+        "en": "Wave Cascade",
+        "vi": "Thác sóng vào",
+        "de": "Wellenkaskade",
+        "es": "Cascada de onda",
+        "fr": "Cascade fluide",
+        "ja": "ウェーブカスケード",
+        "ko": "웨이브 캐스케이드",
+        "pt": "Cascata de onda",
+        "ru": "Волновой каскад",
+        "zh": "波浪级联进场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9340,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1004,
+        "sha256": "26eb8680c5a99bead3365d2edebaa3e8a832257182258d0bb353384e285cbec6"
+      }
+    },
+    {
+      "id": "text-spiral-gather-in",
+      "name": "Spiral Gather",
+      "names": {
+        "en": "Spiral Gather",
+        "vi": "Xoáy tụ chữ",
+        "de": "Spiralsammlung",
+        "es": "Espiral convergente",
+        "fr": "Spirale entrante",
+        "ja": "スパイラルギャザー",
+        "ko": "스파이럴 개더",
+        "pt": "Espiral convergente",
+        "ru": "Спиральный сбор",
+        "zh": "螺旋汇聚进场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9300,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 987,
+        "sha256": "b09895e90e5d64e459fd81823e87dd451b2f9978df8e0d650f244bd2216a6c2d"
+      }
+    },
+    {
+      "id": "text-pendulum-in",
+      "name": "Pendulum Drop",
+      "names": {
+        "en": "Pendulum Drop",
+        "vi": "Lắc quả lắc vào",
+        "de": "Pendel-Einfall",
+        "es": "Caída péndulo",
+        "fr": "Chute pendule",
+        "ja": "ペンデュラムドロップ",
+        "ko": "진자 드롭",
+        "pt": "Queda pêndulo",
+        "ru": "Маятник",
+        "zh": "钟摆落入"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9260,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 919,
+        "sha256": "b2bd06f5f907102ed8dae0ccaacb9ac38882f7abf3c6f3ac5ee65023de8d62a5"
+      }
+    },
+    {
+      "id": "text-neon-ignite-in",
+      "name": "Neon Ignite",
+      "names": {
+        "en": "Neon Ignite",
+        "vi": "Bật đèn Neon",
+        "de": "Neon-Zündung",
+        "es": "Encendido neón",
+        "fr": "Allumage néon",
+        "ja": "ネオン点灯",
+        "ko": "네온 점등",
+        "pt": "Ignição neon",
+        "ru": "Вспышка неона",
+        "zh": "霓虹点亮"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9220,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2263,
+        "sha256": "38a2be611a5b5244df04e16bc750ba9eb39735a69614a35d4e28588d6ae0179a"
+      }
+    },
+    {
+      "id": "text-prism-shine-in",
+      "name": "Prism Reveal",
+      "names": {
+        "en": "Prism Reveal",
+        "vi": "Ánh lăng kính vào",
+        "de": "Prisma-Enthüllung",
+        "es": "Revelado prisma",
+        "fr": "Révélation prisme",
+        "ja": "プリズムリビール",
+        "ko": "프리즘 리빌",
+        "pt": "Revelação prisma",
+        "ru": "Призматическое проявление",
+        "zh": "棱镜扫光入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9180,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1602,
+        "sha256": "83b39886f6d0457c50960b72b89306e012ba96cdc129cf6a6bb268d0c8e59844"
+      }
+    },
+    {
+      "id": "text-reverse-domino-in",
+      "name": "Reverse Domino",
+      "names": {
+        "en": "Reverse Domino",
+        "vi": "Domino ngược",
+        "de": "Rückwärts-Domino",
+        "es": "Dominó inverso",
+        "fr": "Domino inversé",
+        "ja": "リバースドミノ",
+        "ko": "역방향 도미노",
+        "pt": "Dominó reverso",
+        "ru": "Обратное домино",
+        "zh": "反向多米诺入场"
+      },
+      "type": "motion-in",
+      "scope": "text",
+      "version": 1,
+      "score": 9140,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 953,
+        "sha256": "112f3e781046198e389fd7db572d0833458a9f9a9ed590f09aec3c65574dc026"
+      }
+    },
+    {
+      "id": "text-slide-down-out",
+      "name": "Slide Down Out",
+      "names": {
+        "en": "Slide Down Out",
+        "vi": "Trượt rèm xuống ra",
+        "de": "Nach unten ausblenden",
+        "es": "Deslizar abajo salir",
+        "fr": "Glisser bas sortie",
+        "ja": "スライドダウンアウト",
+        "ko": "슬라이드 다운 아웃",
+        "pt": "Deslizar para baixo",
+        "ru": "Уход вниз",
+        "zh": "遮罩下滑退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9900,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 863,
+        "sha256": "6e72ddcf9a9521171e3a83b2740a70c6bae204a14ee7d2bc1b5b649ecac77b0b"
+      }
+    },
+    {
+      "id": "text-slide-up-out",
+      "name": "Slide Up Out",
+      "names": {
+        "en": "Slide Up Out",
+        "vi": "Trượt rèm lên ra",
+        "de": "Nach oben ausblenden",
+        "es": "Deslizar arriba salir",
+        "fr": "Glisser haut sortie",
+        "ja": "スライドアップアウト",
+        "ko": "슬라이드 업 아웃",
+        "pt": "Deslizar para cima",
+        "ru": "Уход вверх",
+        "zh": "遮罩上滑退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9860,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 865,
+        "sha256": "222bb2e3be546970d6d3499ec59eb8ebb7090b58d7275e0ed12faa9174fca51c"
+      }
+    },
+    {
+      "id": "text-wipe-right-out",
+      "name": "Wipe Clear Out",
+      "names": {
+        "en": "Wipe Clear Out",
+        "vi": "Quét xóa ngang",
+        "de": "Wegwischen",
+        "es": "Barrido de salida",
+        "fr": "Balayage sortie",
+        "ja": "横ワイプアウト",
+        "ko": "가로 와이프 아웃",
+        "pt": "Varredura de saída",
+        "ru": "Стирание вправо",
+        "zh": "横向擦除退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9820,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 900,
+        "sha256": "cc0632af04229e16231a8eb65702ba9477e08f395fd026ddcc1461ab83537537"
+      }
+    },
+    {
+      "id": "text-center-close-out",
+      "name": "Center Curtain Out",
+      "names": {
+        "en": "Center Curtain Out",
+        "vi": "Đóng rèm giữa",
+        "de": "Mittelvorhang zu",
+        "es": "Cierre central",
+        "fr": "Fermeture centrale",
+        "ja": "センタークローズ",
+        "ko": "센터 클로즈",
+        "pt": "Fechamento central",
+        "ru": "Схлопывание к центру",
+        "zh": "中心收拢退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9780,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 919,
+        "sha256": "adf591db7c34e4be91d57b25d598d3ac7dabeca61d15db5cef219854968732d8"
+      }
+    },
+    {
+      "id": "text-pop-shrink-out",
+      "name": "Elastic Pop Out",
+      "names": {
+        "en": "Elastic Pop Out",
+        "vi": "Bật thu biến mất",
+        "de": "Pop-Schrumpfen",
+        "es": "Pop salida",
+        "fr": "Pop rétrécissement",
+        "ja": "ポップアウト",
+        "ko": "팝 아웃",
+        "pt": "Pop de saída",
+        "ru": "Сжатие-хлопок",
+        "zh": "弹跳缩小退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9740,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 897,
+        "sha256": "9f632090127692989afcaf3bf875ddc3a1f1b1c06c21fd49e7a04697f1a9cd7a"
+      }
+    },
+    {
+      "id": "text-zoom-fly-out",
+      "name": "Camera Fly Out",
+      "names": {
+        "en": "Camera Fly Out",
+        "vi": "Phóng xuyên camera",
+        "de": "Kamera-Durchflug",
+        "es": "Zoom cámara fuera",
+        "fr": "Zoom caméra sortie",
+        "ja": "カメラフライアウト",
+        "ko": "카메라 플라이 아웃",
+        "pt": "Zoom para fora",
+        "ru": "Пролёт сквозь камеру",
+        "zh": "穿越镜头退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9700,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2201,
+        "sha256": "3f1d025347e4d435dc6f677c68f7f797a529896402c54931c23c5fd2f5d4a089"
+      }
+    },
+    {
+      "id": "text-3d-flip-out",
+      "name": "3D Flip Out",
+      "names": {
+        "en": "3D Flip Out",
+        "vi": "Lật 3D biến mất",
+        "de": "3D-Wegklappen",
+        "es": "Giro 3D salida",
+        "fr": "Bascule 3D sortie",
+        "ja": "3Dフリップアウト",
+        "ko": "3D 플립 아웃",
+        "pt": "Virada 3D saída",
+        "ru": "3D-переворот уход",
+        "zh": "3D翻转退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9660,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 886,
+        "sha256": "aa05cbe0e0eb1492c7bfb2e246669a7f42f31119c311da769ee443624b3b815c"
+      }
+    },
+    {
+      "id": "text-3d-door-close-out",
+      "name": "3D Door Close",
+      "names": {
+        "en": "3D Door Close",
+        "vi": "Đóng cửa 3D",
+        "de": "3D-Tür zu",
+        "es": "Cerrar puerta 3D",
+        "fr": "Fermer porte 3D",
+        "ja": "3Dドアクローズ",
+        "ko": "3D 도어 클로즈",
+        "pt": "Fechar porta 3D",
+        "ru": "3D-закрытие двери",
+        "zh": "3D关门退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9620,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 772,
+        "sha256": "9f2c123c2e18879ea098dcf351b5a848fabca5ccaed99ade33e39a682b27c199"
+      }
+    },
+    {
+      "id": "text-gravity-drop-out",
+      "name": "Gravity Fall",
+      "names": {
+        "en": "Gravity Fall",
+        "vi": "Rơi trọng lực",
+        "de": "Schwerkraft-Fall",
+        "es": "Caída por gravedad",
+        "fr": "Chute gravité",
+        "ja": "グラビティフォール",
+        "ko": "중력 낙하",
+        "pt": "Queda livre",
+        "ru": "Падение вниз",
+        "zh": "重力掉落退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9580,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 943,
+        "sha256": "c3191a11346646c3cf6ec579656536f326a59b6d8403e9aec9f0202998262304"
+      }
+    },
+    {
+      "id": "text-radial-explode-out",
+      "name": "Radial Burst Out",
+      "names": {
+        "en": "Radial Burst Out",
+        "vi": "Nổ tỏa tứ phía",
+        "de": "Radiale Explosion",
+        "es": "Explosión radial",
+        "fr": "Explosion radiale",
+        "ja": "ラジアルバースト",
+        "ko": "방사형 폭발",
+        "pt": "Explosão radial",
+        "ru": "Разлёт из центра",
+        "zh": "中心爆裂退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9540,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 979,
+        "sha256": "60716d0fc8b3225c9a2d00b25eec5b1ba91ad7c5ed3f80ab805c3373854ca603"
+      }
+    },
+    {
+      "id": "text-tracking-disperse-out",
+      "name": "Cinema Track Out",
+      "names": {
+        "en": "Cinema Track Out",
+        "vi": "Giãn chữ tan biến",
+        "de": "Kino-Ausklang",
+        "es": "Dispersión cine",
+        "fr": "Dispersion cinéma",
+        "ja": "シネマトラックアウト",
+        "ko": "시네마 트랙 아웃",
+        "pt": "Dispersão cinema",
+        "ru": "Кино-рассеивание",
+        "zh": "电影字距散开"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9500,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 785,
+        "sha256": "a61817740c4e12037f52d312aa7d04fae5a93aaee8e91390fa172f10cc99f3e2"
+      }
+    },
+    {
+      "id": "text-whip-right-out",
+      "name": "Whip Pan Right",
+      "names": {
+        "en": "Whip Pan Right",
+        "vi": "Lướt tốc độ phải",
+        "de": "Peitschen-Ausgang",
+        "es": "Salida veloz",
+        "fr": "Panoramique sortie",
+        "ja": "ウィップパンアウト",
+        "ko": "휩 팬 아웃",
+        "pt": "Saída veloz",
+        "ru": "Смазанный вылет",
+        "zh": "高速甩出"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9460,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1773,
+        "sha256": "a85bb4dd27a9de54240b8e518fd1a8abeef42c9598159ac9ff9211052634b418"
+      }
+    },
+    {
+      "id": "text-rgb-glitch-out",
+      "name": "Glitch Tear Out",
+      "names": {
+        "en": "Glitch Tear Out",
+        "vi": "Nhiễu RGB biến mất",
+        "de": "Glitch-Ausblendung",
+        "es": "Salida glitch",
+        "fr": "Sortie glitch",
+        "ja": "グリッチアウト",
+        "ko": "글리치 아웃",
+        "pt": "Saída glitch",
+        "ru": "Глитч-исчезновение",
+        "zh": "故障撕裂退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9420,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1836,
+        "sha256": "8840175f1512e4fb8213de722ce3b6341824f9b7075d3d8a45f13c834498b8a8"
+      }
+    },
+    {
+      "id": "text-blur-dissolve-out",
+      "name": "Bokeh Dissolve",
+      "names": {
+        "en": "Bokeh Dissolve",
+        "vi": "Mờ bokeh tan biến",
+        "de": "Bokeh-Auflösung",
+        "es": "Disolución bokeh",
+        "fr": "Fondu bokeh",
+        "ja": "ボケディゾルブ",
+        "ko": "보케 디졸브",
+        "pt": "Dissolver bokeh",
+        "ru": "Растворение боке",
+        "zh": "散景模糊消散"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9380,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2208,
+        "sha256": "9f384de839f8a92dabff0710a00331071616967701a5e5ddfef68ec7d938cde3"
+      }
+    },
+    {
+      "id": "text-vapor-rise-out",
+      "name": "Smoke Rise Out",
+      "names": {
+        "en": "Smoke Rise Out",
+        "vi": "Bốc hơi lên trên",
+        "de": "Rauch-Auflösung",
+        "es": "Humo ascendente",
+        "fr": "Évaporation",
+        "ja": "スモークライズ",
+        "ko": "스모크 라이즈",
+        "pt": "Evaporar acima",
+        "ru": "Испарение вверх",
+        "zh": "轻烟升腾退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9340,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2407,
+        "sha256": "361710575b88df1751512c42b99bbe30e4a9957b676f3c8312b5dd514b554f36"
+      }
+    },
+    {
+      "id": "text-spiral-vortex-out",
+      "name": "Vortex Spin Out",
+      "names": {
+        "en": "Vortex Spin Out",
+        "vi": "Xoáy hút biến mất",
+        "de": "Wirbel-Ausgang",
+        "es": "Vórtice salida",
+        "fr": "Vortex sortie",
+        "ja": "ボルテックスアウト",
+        "ko": "볼텍스 스핀 아웃",
+        "pt": "Vórtice saída",
+        "ru": "Вихревое исчезновение",
+        "zh": "漩涡旋转退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9300,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 907,
+        "sha256": "72b045ec640dcc5dd1e69a2164ccc3dcb8b9a0a78d0c81683aba69150497dce9"
+      }
+    },
+    {
+      "id": "text-neon-poweroff-out",
+      "name": "Neon Power Off",
+      "names": {
+        "en": "Neon Power Off",
+        "vi": "Tắt đèn Neon",
+        "de": "Neon-Abschaltung",
+        "es": "Apagado neón",
+        "fr": "Extinction néon",
+        "ja": "ネオン消灯",
+        "ko": "네온 꺼짐",
+        "pt": "Desligar neon",
+        "ru": "Затухание неона",
+        "zh": "霓虹熄灭退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9260,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2266,
+        "sha256": "7e5acd2fc7efce5f047bdde7ad5ccad186cd582c7a49ff02f7f062a52e9dd44a"
+      }
+    },
+    {
+      "id": "text-pixel-dissolve-out",
+      "name": "Pixel Mosaic Out",
+      "names": {
+        "en": "Pixel Mosaic Out",
+        "vi": "Tan hạt điểm ảnh",
+        "de": "Pixel-Auflösung",
+        "es": "Disolución píxel",
+        "fr": "Dispersion pixel",
+        "ja": "ピクセルモザイク",
+        "ko": "픽셀 모자이크 아웃",
+        "pt": "Mosaico de pixels",
+        "ru": "Пиксельное растворение",
+        "zh": "像素马赛克消散"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9220,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1560,
+        "sha256": "9b775859f56abf0806e5725229a563c2bf3ea8852da71193819dc49b93e0534e"
+      }
+    },
+    {
+      "id": "text-squash-flat-out",
+      "name": "Flat Squash Out",
+      "names": {
+        "en": "Flat Squash Out",
+        "vi": "Ép dẹt biến mất",
+        "de": "Flachdrücken",
+        "es": "Aplastamiento salida",
+        "fr": "Écrasement sortie",
+        "ja": "フラットスカッシュ",
+        "ko": "납작 스쿼시 아웃",
+        "pt": "Achatar saída",
+        "ru": "Сплющивание",
+        "zh": "压扁消失"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9180,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 855,
+        "sha256": "c573a1c69d76943cd87e4d58ccfd76909fb7b2b5aeddd624fea3d2d4380950a7"
+      }
+    },
+    {
+      "id": "text-slice-split-out",
+      "name": "Horizontal Slice Out",
+      "names": {
+        "en": "Horizontal Slice Out",
+        "vi": "Chẻ ngang tách đôi",
+        "de": "Horizontalschnitt",
+        "es": "Corte horizontal",
+        "fr": "Coupe horizontale",
+        "ja": "水平スライスアウト",
+        "ko": "가로 슬라이스 아웃",
+        "pt": "Corte horizontal",
+        "ru": "Разрез пополам",
+        "zh": "横向切开退场"
+      },
+      "type": "motion-out",
+      "scope": "text",
+      "version": 1,
+      "score": 9140,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1609,
+        "sha256": "b0dda543e1752b1667cf1e11c56a2961be2387d44886dad948962b047b0c3b8f"
+      }
+    },
+    {
+      "id": "text-loop-bounce-wave",
+      "name": "Bounce Wave",
+      "names": {
+        "en": "Bounce Wave",
+        "vi": "Sóng nảy nhịp",
+        "de": "Hüpfwelle",
+        "es": "Onda rebotante",
+        "fr": "Vague rebond",
+        "ja": "バウンスウェーブ",
+        "ko": "바운스 웨이브",
+        "pt": "Onda saltitante",
+        "ru": "Прыгающая волна",
+        "zh": "弹跳波浪循环"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9900,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 846,
+        "sha256": "2e2c0768315d699054ba540e03c7aece40bf5428d8a7e8113c8630e6b9d734b1"
+      }
+    },
+    {
+      "id": "text-loop-heartbeat",
+      "name": "Heartbeat Pulse",
+      "names": {
+        "en": "Heartbeat Pulse",
+        "vi": "Nhịp tim đập",
+        "de": "Herzschlag",
+        "es": "Latido",
+        "fr": "Battement de cœur",
+        "ja": "ハートビート",
+        "ko": "하트비트 펄스",
+        "pt": "Batimento cardíaco",
+        "ru": "Сердцебиение",
+        "zh": "心跳脉冲"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9860,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 758,
+        "sha256": "45c1ebb3c12cbd4df2fa7ccb159834eb60f800e4e93a1fcfa71b72717112a67a"
+      }
+    },
+    {
+      "id": "text-loop-float",
+      "name": "Gentle Float",
+      "names": {
+        "en": "Gentle Float",
+        "vi": "Trôi lơ lửng",
+        "de": "Sanftes Schweben",
+        "es": "Flotación suave",
+        "fr": "Flottement doux",
+        "ja": "ジェントルフロート",
+        "ko": "부드러운 부유",
+        "pt": "Flutuação suave",
+        "ru": "Плавное парение",
+        "zh": "轻盈悬浮"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9820,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 788,
+        "sha256": "62300ea329dddb83ff6bf0db8d28fc179b67407f5c8d89c0d840e7cb3a32a2e5"
+      }
+    },
+    {
+      "id": "text-loop-hand-jitter",
+      "name": "Doodle Jitter",
+      "names": {
+        "en": "Doodle Jitter",
+        "vi": "Rung nét vẽ tay",
+        "de": "Kritzel-Zittern",
+        "es": "Temblor dibujo",
+        "fr": "Tremblement croquis",
+        "ja": "手描きジッター",
+        "ko": "손그림 지터",
+        "pt": "Tremor rabisco",
+        "ru": "Ручная дрожь",
+        "zh": "手绘抖动循环"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9780,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 974,
+        "sha256": "64cb6f64f6eacdbda446aff2c848fc308ecc3f1b06bf70d7e8f4f5c8f385ce51"
+      }
+    },
+    {
+      "id": "text-loop-pendulum",
+      "name": "Pendulum Swing",
+      "names": {
+        "en": "Pendulum Swing",
+        "vi": "Lắc quả lắc",
+        "de": "Pendelschwung",
+        "es": "Balanceo péndulo",
+        "fr": "Balancier",
+        "ja": "ペンデュラムスイング",
+        "ko": "진자 스윙",
+        "pt": "Balanço pêndulo",
+        "ru": "Покачивание",
+        "zh": "钟摆摇晃"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9740,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 717,
+        "sha256": "d63c12f78a86b8de1fb8691e2df1cae205fdf38c1975014ca93baa28ed72191b"
+      }
+    },
+    {
+      "id": "text-loop-wobble",
+      "name": "Jelly Wobble",
+      "names": {
+        "en": "Jelly Wobble",
+        "vi": "Rung thạch dẻo",
+        "de": "Wackelpudding",
+        "es": "Gelatina",
+        "fr": "Effet gelée",
+        "ja": "ジェリーウォブル",
+        "ko": "젤리 워블",
+        "pt": "Gelatina",
+        "ru": "Желе",
+        "zh": "果冻摇摆"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9700,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 818,
+        "sha256": "9d7267450f5e67ffb09cbd36934e7be3dd80dea13e103c15ae619fe5f2bd77dc"
+      }
+    },
+    {
+      "id": "text-loop-3d-flip-wave",
+      "name": "3D Flip Wave",
+      "names": {
+        "en": "3D Flip Wave",
+        "vi": "Sóng lật 3D",
+        "de": "3D-Drehwelle",
+        "es": "Onda giro 3D",
+        "fr": "Vague 3D",
+        "ja": "3Dフリップウェーブ",
+        "ko": "3D 플립 웨이브",
+        "pt": "Onda 3D",
+        "ru": "3D-волна поворота",
+        "zh": "3D波浪旋转"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9660,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 795,
+        "sha256": "247cc55b29eac056daad675ebb4e9772c5879cc0cb78d4c477c5a19267a269b9"
+      }
+    },
+    {
+      "id": "text-loop-3d-tilt-rock",
+      "name": "3D Orbit Rock",
+      "names": {
+        "en": "3D Orbit Rock",
+        "vi": "Nghiêng 3D lắc",
+        "de": "3D-Schaukeln",
+        "es": "Balanceo 3D",
+        "fr": "Oscillation 3D",
+        "ja": "3Dオービットロック",
+        "ko": "3D 오르빗 록",
+        "pt": "Oscilação 3D",
+        "ru": "3D-покачивание",
+        "zh": "3D立体摇摆"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9620,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 794,
+        "sha256": "7a184d426f605a34073bb079c62c68eb8635e4c4d5101038a2fe07dd0868dd42"
+      }
+    },
+    {
+      "id": "text-loop-tracking-breathe",
+      "name": "Tracking Breathe",
+      "names": {
+        "en": "Tracking Breathe",
+        "vi": "Thở giãn chữ",
+        "de": "Atmender Abstand",
+        "es": "Respiración texto",
+        "fr": "Respiration texte",
+        "ja": "トラッキングブリーズ",
+        "ko": "자간 숨쉬기",
+        "pt": "Respiração de texto",
+        "ru": "Дыхание букв",
+        "zh": "呼吸字距"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9580,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 791,
+        "sha256": "a3bc0a3b1ff4c27d1763d63ef9b2df7ed2e1f1c0a331c4f3233aae34ae7aaaf8"
+      }
+    },
+    {
+      "id": "text-loop-rainbow-wave",
+      "name": "Rainbow Wave",
+      "names": {
+        "en": "Rainbow Wave",
+        "vi": "Cầu vồng lướt",
+        "de": "Regenbogenwelle",
+        "es": "Onda arcoíris",
+        "fr": "Vague arc-en-ciel",
+        "ja": "レインボーウェーブ",
+        "ko": "레인보우 웨이브",
+        "pt": "Onda arco-íris",
+        "ru": "Радужная волна",
+        "zh": "彩虹流光"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9540,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1393,
+        "sha256": "e4e7051e9bc4ebf606853725b044076b310daa353265d6716ada3d59dd47fe91"
+      }
+    },
+    {
+      "id": "text-loop-neon-flicker",
+      "name": "Neon Flicker",
+      "names": {
+        "en": "Neon Flicker",
+        "vi": "Đèn Neon nhấp nháy",
+        "de": "Neon-Flackern",
+        "es": "Parpadeo neón",
+        "fr": "Scintillement néon",
+        "ja": "ネオンフリッカー",
+        "ko": "네온 플리커",
+        "pt": "Piscar neon",
+        "ru": "Мерцание неона",
+        "zh": "霓虹闪烁"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9500,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2209,
+        "sha256": "9e43570edbebf5c4f9d453bd823f76d989c5198cd1fe61e3c0a198489559a347"
+      }
+    },
+    {
+      "id": "text-loop-rgb-glitch",
+      "name": "Glitch Pulse",
+      "names": {
+        "en": "Glitch Pulse",
+        "vi": "Nhiễu RGB nhịp",
+        "de": "Glitch-Puls",
+        "es": "Pulso glitch",
+        "fr": "Impulsion glitch",
+        "ja": "グリッチパルス",
+        "ko": "글리치 펄스",
+        "pt": "Pulso glitch",
+        "ru": "Глитч-импульс",
+        "zh": "故障脉冲"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9460,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1767,
+        "sha256": "5e2d277c840a6211d3dbc6e82ea8bb786c94c9fd9cc64060c4c442048dcb67e0"
+      }
+    },
+    {
+      "id": "text-loop-gold-glint",
+      "name": "Gold Sheen",
+      "names": {
+        "en": "Gold Sheen",
+        "vi": "Ánh kim lướt đều",
+        "de": "Goldglanz",
+        "es": "Brillo oro",
+        "fr": "Éclat doré",
+        "ja": "ゴールドシーン",
+        "ko": "골드 쉰",
+        "pt": "Brilho ouro",
+        "ru": "Золотой блеск",
+        "zh": "流金扫光循环"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9420,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1599,
+        "sha256": "e2e6223204b50486bf1fd36c101069e2d45826a37bb4635f487ed831aff6ad23"
+      }
+    },
+    {
+      "id": "text-loop-spotlight-scan",
+      "name": "Spotlight Sweep",
+      "names": {
+        "en": "Spotlight Sweep",
+        "vi": "Đèn rọi quét chữ",
+        "de": "Scheinwerfer",
+        "es": "Foco de luz",
+        "fr": "Projecteur",
+        "ja": "スポットライト",
+        "ko": "스포트라이트 스윕",
+        "pt": "Holofote",
+        "ru": "Луч прожектора",
+        "zh": "聚光灯扫过"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9380,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1392,
+        "sha256": "bed672163e78887773439d4c371d46f80557277acdd94d08327d0f24b089623d"
+      }
+    },
+    {
+      "id": "text-loop-hologram",
+      "name": "Holo Scanline",
+      "names": {
+        "en": "Holo Scanline",
+        "vi": "Hologram quét",
+        "de": "Hologramm",
+        "es": "Holograma",
+        "fr": "Hologramme",
+        "ja": "ホログラム",
+        "ko": "홀로그램 스캔",
+        "pt": "Holograma",
+        "ru": "Голограмма",
+        "zh": "全息扫描"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9340,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1514,
+        "sha256": "d33349d6ab665807649fc1235045e272dd60b7cf7ea298938df310ea1435fed5"
+      }
+    },
+    {
+      "id": "text-loop-liquid-ripple",
+      "name": "Liquid Ripple",
+      "names": {
+        "en": "Liquid Ripple",
+        "vi": "Gợn sóng nước",
+        "de": "Wasserwellen",
+        "es": "Onda líquida",
+        "fr": "Ondulation liquide",
+        "ja": "リキッドリップル",
+        "ko": "리퀴드 리플",
+        "pt": "Ondulação líquida",
+        "ru": "Водная рябь",
+        "zh": "水波荡漾"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9300,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1459,
+        "sha256": "4b33a9fe841002e84624f579ea6df0f19cdacef9ded9cd19d5921c9e4bf6d491"
+      }
+    },
+    {
+      "id": "text-loop-fire-glow",
+      "name": "Ember Glow",
+      "names": {
+        "en": "Ember Glow",
+        "vi": "Lửa rực cháy",
+        "de": "Glutschein",
+        "es": "Brillo de fuego",
+        "fr": "Lueur de feu",
+        "ja": "エンバーグロー",
+        "ko": "불꽃 글로우",
+        "pt": "Brilho de fogo",
+        "ru": "Пылающее пламя",
+        "zh": "烈焰灼烧"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9260,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2076,
+        "sha256": "aabdd8d86e210d27faac305eef8c2a755accb0d1f4597bfd146e5455adcce40a"
+      }
+    },
+    {
+      "id": "text-loop-type-cursor",
+      "name": "Scanner Pulse",
+      "names": {
+        "en": "Scanner Pulse",
+        "vi": "Quét sáng ký tự",
+        "de": "Scanner-Puls",
+        "es": "Escáner de pulso",
+        "fr": "Scan lumineux",
+        "ja": "スキャナーパルス",
+        "ko": "스캐너 펄스",
+        "pt": "Pulso scanner",
+        "ru": "Бегущий импульс",
+        "zh": "逐字扫描脉冲"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9220,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 916,
+        "sha256": "9cac3a83d5f6a565cb597d451af9a40105ddcdd4a18f3b6eee2f58b5b025568e"
+      }
+    },
+    {
+      "id": "text-loop-shake-alert",
+      "name": "Alert Shake",
+      "names": {
+        "en": "Alert Shake",
+        "vi": "Rung cảnh báo",
+        "de": "Alarm-Schütteln",
+        "es": "Sacudida alerta",
+        "fr": "Secousse alerte",
+        "ja": "アラートシェイク",
+        "ko": "알림 흔들림",
+        "pt": "Tremor alerta",
+        "ru": "Встряска-сигнал",
+        "zh": "警报抖动"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9180,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 822,
+        "sha256": "08673c02e1dc65800760aade40bc64eeb5f56eae72b23c23a463a020b348b00b"
+      }
+    },
+    {
+      "id": "text-loop-echo-ghost",
+      "name": "Ghost Echo",
+      "names": {
+        "en": "Ghost Echo",
+        "vi": "Bóng vang nhịp",
+        "de": "Geister-Echo",
+        "es": "Eco fantasma",
+        "fr": "Écho fantôme",
+        "ja": "ゴーストエコー",
+        "ko": "고스트 에코",
+        "pt": "Eco fantasma",
+        "ru": "Призрачное эхо",
+        "zh": "幻影回声脉冲"
+      },
+      "type": "motion-combo",
+      "scope": "text",
+      "version": 1,
+      "score": 9140,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1430,
+        "sha256": "cb8b0e8944c035152cd1c73053fe13708f3bed4226db57580df94617764ebee7"
+      }
     }
   ]
 }
