@@ -13519,6 +13519,526 @@
         "size": 2556,
         "sha256": "f12f76366543c41bfab197e1ce2a052d662a76052b56606217d1e0d50f0cc5a2"
       }
+    },
+    {
+      "id": "caption-hormozi-keyword",
+      "name": "Keyword Accent",
+      "names": {
+        "en": "Keyword Accent",
+        "vi": "Từ khóa nổi bật",
+        "de": "Schlüsselwort-Akzent",
+        "es": "Acento de palabra clave",
+        "fr": "Accent mot-clé",
+        "ja": "キーワード強調",
+        "ko": "키워드 강조",
+        "pt": "Destaque de palavra-chave",
+        "ru": "Акцент ключевых слов",
+        "zh": "关键词高亮"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9950,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2793,
+        "sha256": "92be79f5aa616aed4ced9934314a0d1b9f53c7e8b380e0833edd1ecf8d0cbadf"
+      }
+    },
+    {
+      "id": "caption-spring-bounce",
+      "name": "Spring Bounce",
+      "names": {
+        "en": "Spring Bounce",
+        "vi": "Nảy lò xo",
+        "de": "Federhüpfen",
+        "es": "Rebote elástico",
+        "fr": "Rebond ressort",
+        "ja": "スプリングバウンス",
+        "ko": "스프링 바운스",
+        "pt": "Salto elástico",
+        "ru": "Пружинный отскок",
+        "zh": "弹簧弹跳"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9900,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1277,
+        "sha256": "d201567ec09ad938449ed8c8bfd45d34aed99e3ae376d81faeafbc9c61eb205d"
+      }
+    },
+    {
+      "id": "caption-comic-tilt",
+      "name": "Comic Tilt",
+      "names": {
+        "en": "Comic Tilt",
+        "vi": "Nghiêng truyện tranh",
+        "de": "Comic-Kipp",
+        "es": "Inclinación cómic",
+        "fr": "Inclinaison BD",
+        "ja": "コミックチルト",
+        "ko": "코믹 틸트",
+        "pt": "Inclinação HQ",
+        "ru": "Комикс-наклон",
+        "zh": "漫画倾斜"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9850,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1475,
+        "sha256": "d6a2324461e8b7630a9793c0486d07e460af71ac5a97f8e6e626f2cfcd3c0eac"
+      }
+    },
+    {
+      "id": "caption-stack-pop",
+      "name": "Pop Accumulate",
+      "names": {
+        "en": "Pop Accumulate",
+        "vi": "Hiện bật từng từ",
+        "de": "Wort-Stapel-Pop",
+        "es": "Aparición acumulada",
+        "fr": "Apparition pop cumulée",
+        "ja": "ポップ積み上げ",
+        "ko": "누적 팝",
+        "pt": "Pop acumulado",
+        "ru": "Накопительный поп",
+        "zh": "逐词弹出累积"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9780,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2587,
+        "sha256": "77cc54efc7451a04b8232292aac2d84c2f1afb3d50823ce416e724e8c7b91050"
+      }
+    },
+    {
+      "id": "caption-one-word-slam",
+      "name": "Impact Slam",
+      "names": {
+        "en": "Impact Slam",
+        "vi": "Đập mạnh từng từ",
+        "de": "Wucht-Schlag",
+        "es": "Golpe de impacto",
+        "fr": "Frappe d'impact",
+        "ja": "インパクトスラム",
+        "ko": "임팩트 슬램",
+        "pt": "Impacto forte",
+        "ru": "Мощный удар",
+        "zh": "重击单字"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9720,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2020,
+        "sha256": "c342bbe5236904ba1e88ced86c42accf735e8414e5ba7bf943c32c2f7ff180b0"
+      }
+    },
+    {
+      "id": "caption-marker-swipe",
+      "name": "Marker Highlighter",
+      "names": {
+        "en": "Marker Highlighter",
+        "vi": "Bút dạ quang",
+        "de": "Textmarker",
+        "es": "Marcador fluorescente",
+        "fr": "Surligneur feutre",
+        "ja": "蛍光マーカー",
+        "ko": "형광펜 마커",
+        "pt": "Marca-texto",
+        "ru": "Маркер-выделитель",
+        "zh": "荧光笔划过"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9680,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1469,
+        "sha256": "de36f15a44ea0b2a01c65fab6740a6e411cc8f349c526f72d91106a05ef9b5f4"
+      }
+    },
+    {
+      "id": "caption-pill-wipe",
+      "name": "Wipe Pill",
+      "names": {
+        "en": "Wipe Pill",
+        "vi": "Hộp quét mượt",
+        "de": "Wisch-Pille",
+        "es": "Cápsula barrida",
+        "fr": "Pilule balayée",
+        "ja": "ワイプピル",
+        "ko": "와이프 필",
+        "pt": "Pílula deslizante",
+        "ru": "Скользящая капсула",
+        "zh": "平滑扫过胶囊"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9640,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1181,
+        "sha256": "69979fce65d661334e4c42913896620c123205169366b010bb3988cddb902b96"
+      }
+    },
+    {
+      "id": "caption-outline-trace",
+      "name": "Outline Trace",
+      "names": {
+        "en": "Outline Trace",
+        "vi": "Vẽ viền khung",
+        "de": "Kontur-Rahmen",
+        "es": "Marco trazado",
+        "fr": "Contour tracé",
+        "ja": "アウトライン枠",
+        "ko": "외곽선 트레이스",
+        "pt": "Contorno traçado",
+        "ru": "Контурная рамка",
+        "zh": "描边框高亮"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9600,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1417,
+        "sha256": "d7a0891a163e5069247fa3e97350e55fbf1f3fc155c3cb5f0ab0c56bbed42e00"
+      }
+    },
+    {
+      "id": "caption-gradient-pill",
+      "name": "Cyber Pill",
+      "names": {
+        "en": "Cyber Pill",
+        "vi": "Hộp chuyển sắc",
+        "de": "Cyber-Pille",
+        "es": "Cápsula cyber",
+        "fr": "Pilule cyber",
+        "ja": "サイバーピル",
+        "ko": "사이버 필",
+        "pt": "Pílula cyber",
+        "ru": "Кибер-капсула",
+        "zh": "赛博渐变胶囊"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9560,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1433,
+        "sha256": "990d48afb76e3c642150c736c9a869a29eb03d4432e18413e68b4694d7d4595e"
+      }
+    },
+    {
+      "id": "caption-double-bar",
+      "name": "Bracket Bars",
+      "names": {
+        "en": "Bracket Bars",
+        "vi": "Kẹp hai thanh",
+        "de": "Doppelbalken",
+        "es": "Barras dobles",
+        "fr": "Double barre",
+        "ja": "上下バー強調",
+        "ko": "상하 바 강조",
+        "pt": "Barras duplas",
+        "ru": "Двойная рамка",
+        "zh": "上下双杠强调"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9520,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1326,
+        "sha256": "bca70b981fb14d4b8c6e4caef0736ec02860559e1d3a7fd655daf37380df707f"
+      }
+    },
+    {
+      "id": "caption-3d-flip-up",
+      "name": "3D Flip Up",
+      "names": {
+        "en": "3D Flip Up",
+        "vi": "Lật 3D đứng",
+        "de": "3D-Hochklappen",
+        "es": "Giro 3D vertical",
+        "fr": "Bascule 3D",
+        "ja": "3Dフリップアップ",
+        "ko": "3D 플립 업",
+        "pt": "Virada 3D",
+        "ru": "3D-переворот",
+        "zh": "3D向上翻转"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9480,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1076,
+        "sha256": "251f5392bcec158cb4f385bdece6da80b7aa273d6ad8f604e1af50c513aa146b"
+      }
+    },
+    {
+      "id": "caption-3d-swing-y",
+      "name": "3D Card Spin",
+      "names": {
+        "en": "3D Card Spin",
+        "vi": "Xoay thẻ 3D",
+        "de": "3D-Kartendrehung",
+        "es": "Giro tarjeta 3D",
+        "fr": "Rotation carte 3D",
+        "ja": "3Dカード回転",
+        "ko": "3D 카드 스핀",
+        "pt": "Giro 3D",
+        "ru": "3D-вращение",
+        "zh": "3D卡片旋转"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9440,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1176,
+        "sha256": "a2e3bb27765afd84a0fca5f69f169d68019718a607627890b58c0b030159fcb2"
+      }
+    },
+    {
+      "id": "caption-elastic-track",
+      "name": "Elastic Expand",
+      "names": {
+        "en": "Elastic Expand",
+        "vi": "Giãn chữ đàn hồi",
+        "de": "Elastische Dehnung",
+        "es": "Expansión elástica",
+        "fr": "Espacement élastique",
+        "ja": "エラスティック拡張",
+        "ko": "탄성 자간 확장",
+        "pt": "Expansão elástica",
+        "ru": "Эластичное расширение",
+        "zh": "弹性字距舒展"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9400,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1184,
+        "sha256": "b4657c4e169661f7ae37b03318fe63b91358738113f30009aa53e4081239b869"
+      }
+    },
+    {
+      "id": "caption-wave-ripple",
+      "name": "Wave Ripple",
+      "names": {
+        "en": "Wave Ripple",
+        "vi": "Sóng gối đầu",
+        "de": "Wellen-Rippling",
+        "es": "Onda continua",
+        "fr": "Onde fluide",
+        "ja": "ウェーブリップル",
+        "ko": "웨이브 리플",
+        "pt": "Onda suave",
+        "ru": "Волновая рябь",
+        "zh": "波浪涟漪"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9360,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1019,
+        "sha256": "ce393e5cb9ae2183c87245e9dac8836880925dfd01703382256ad8ca6813496b"
+      }
+    },
+    {
+      "id": "caption-slide-curtain",
+      "name": "Slide Curtain",
+      "names": {
+        "en": "Slide Curtain",
+        "vi": "Trượt rèm từng từ",
+        "de": "Vorhang-Einschub",
+        "es": "Cortina deslizante",
+        "fr": "Rideau glissant",
+        "ja": "スライドカーテン",
+        "ko": "슬라이드 커튼",
+        "pt": "Cortina deslizante",
+        "ru": "Шторка снизу",
+        "zh": "遮罩上滑"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9320,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1161,
+        "sha256": "bb448c1064b0d544b322a694e44d7215236a8021e2c963556bed4389583abd16"
+      }
+    },
+    {
+      "id": "caption-focus-blur",
+      "name": "Focus Pull",
+      "names": {
+        "en": "Focus Pull",
+        "vi": "Lấy nét từ",
+        "de": "Fokus-Zug",
+        "es": "Enfoque selectivo",
+        "fr": "Mise au point",
+        "ja": "フォーカスプル",
+        "ko": "포커스 풀",
+        "pt": "Foco seletivo",
+        "ru": "Перевод фокуса",
+        "zh": "焦点拉近"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9280,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2330,
+        "sha256": "36c0852be6078e5ffbbe3fd0ff0ac5c4d4e1951c94ca05baeecd43b20d98eee6"
+      }
+    },
+    {
+      "id": "caption-rgb-glitch",
+      "name": "RGB Glitch",
+      "names": {
+        "en": "RGB Glitch",
+        "vi": "Nhiễu RGB",
+        "de": "RGB-Glitch",
+        "es": "Glitch RGB",
+        "fr": "Glitch RVB",
+        "ja": "RGBグリッチ",
+        "ko": "RGB 글리치",
+        "pt": "Glitch RGB",
+        "ru": "RGB-глитч",
+        "zh": "RGB故障风"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9240,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2183,
+        "sha256": "11ed3f657d1c3722f1aa95768c5b754a727da3d0dab2ccfbc5e8af913f31e298"
+      }
+    },
+    {
+      "id": "caption-neon-sweep",
+      "name": "Neon Sweep",
+      "names": {
+        "en": "Neon Sweep",
+        "vi": "Quét sáng Neon",
+        "de": "Neon-Sweep",
+        "es": "Barrido neón",
+        "fr": "Balayage néon",
+        "ja": "ネオンスイープ",
+        "ko": "네온 스윕",
+        "pt": "Varredura neon",
+        "ru": "Неоновая волна",
+        "zh": "霓虹扫光"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9200,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2497,
+        "sha256": "12edd34ec7262e7e53b92d65f62c64e4bb7208ae0fc2e8170d01f989b862940c"
+      }
+    },
+    {
+      "id": "caption-gold-shimmer",
+      "name": "Gold Shimmer",
+      "names": {
+        "en": "Gold Shimmer",
+        "vi": "Ánh kim lướt",
+        "de": "Goldschimmer",
+        "es": "Brillo dorado",
+        "fr": "Reflet doré",
+        "ja": "ゴールドシマー",
+        "ko": "골드 쉬머",
+        "pt": "Brilho dourado",
+        "ru": "Золотое сияние",
+        "zh": "流金闪耀"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9160,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2238,
+        "sha256": "606413c68c3876fff505d6dc7992c2ecd58b41125e3f50e03c3ac76ce0cc2e4a"
+      }
+    },
+    {
+      "id": "caption-strike-read",
+      "name": "Strike Read",
+      "names": {
+        "en": "Strike Read",
+        "vi": "Gạch ngang từ cũ",
+        "de": "Durchstreichen",
+        "es": "Tachar leídas",
+        "fr": "Barrer les mots lus",
+        "ja": "既読取り消し線",
+        "ko": "읽은 단어 취소선",
+        "pt": "Riscar lidas",
+        "ru": "Зачёркивание",
+        "zh": "已读划掉"
+      },
+      "type": "caption",
+      "scope": "text",
+      "version": 1,
+      "score": 9120,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1313,
+        "sha256": "f53e8751f9b11a20f51f5db82e7a91f1464f3e7941460db1ef8ce4cca0bf4145"
+      }
     }
   ]
 }

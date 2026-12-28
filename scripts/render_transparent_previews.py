@@ -46,6 +46,26 @@ THUMBNAIL_TIME_OVERRIDES_MS: dict[str, int] = {
     "caption-word-reveal": 1580,
     "caption-one-word-punch": 320,
     "caption-line-focus": 300,
+    "caption-hormozi-keyword": 1460,
+    "caption-spring-bounce": 1410,
+    "caption-comic-tilt": 1440,
+    "caption-stack-pop": 1620,
+    "caption-one-word-slam": 1400,
+    "caption-marker-swipe": 1520,
+    "caption-pill-wipe": 1540,
+    "caption-outline-trace": 1500,
+    "caption-gradient-pill": 1520,
+    "caption-double-bar": 1500,
+    "caption-3d-flip-up": 1560,
+    "caption-3d-swing-y": 1410,
+    "caption-elastic-track": 1500,
+    "caption-wave-ripple": 1240,
+    "caption-slide-curtain": 1575,
+    "caption-focus-blur": 1520,
+    "caption-rgb-glitch": 1480,
+    "caption-neon-sweep": 1320,
+    "caption-gold-shimmer": 1520,
+    "caption-strike-read": 1620,
     # Text motions — tailored mid-action hero timestamps
     "text-typewriter-in": 600,
     "text-flip-verbatim": 660,
@@ -415,7 +435,7 @@ def build_effect_graph(
                 {"start": 12, "length": 3, "offset": {"value": 1500, "timescale": 1000}, "duration": {"value": 500, "timescale": 1000}},
             ]
             font_size = 88.0
-        elif eid == "caption-one-word-punch":
+        elif eid in ("caption-one-word-punch", "caption-one-word-slam"):
             content = "POP IT NOW"
             words = [
                 {"start": 0, "length": 3, "offset": {"value": 0, "timescale": 1000}, "duration": {"value": 650, "timescale": 1000}},
@@ -423,7 +443,15 @@ def build_effect_graph(
                 {"start": 7, "length": 3, "offset": {"value": 1300, "timescale": 1000}, "duration": {"value": 700, "timescale": 1000}},
             ]
             font_size = 104.0
-        elif eid in ("caption-karaoke-sweep", "caption-karaoke-underline", "caption-word-reveal"):
+        elif eid == "caption-hormozi-keyword":
+            content = "Make it\npop"
+            words = [
+                {"start": 0, "length": 4, "offset": {"value": 0, "timescale": 1000}, "duration": {"value": 650, "timescale": 1000}},
+                {"start": 5, "length": 2, "offset": {"value": 650, "timescale": 1000}, "duration": {"value": 650, "timescale": 1000}},
+                {"start": 8, "length": 3, "offset": {"value": 1300, "timescale": 1000}, "duration": {"value": 700, "timescale": 1000}, "keyword": True},
+            ]
+            font_size = 72.0
+        elif eid in ("caption-karaoke-sweep", "caption-karaoke-underline", "caption-word-reveal", "caption-stack-pop", "caption-3d-flip-up", "caption-wave-ripple", "caption-slide-curtain", "caption-neon-sweep", "caption-strike-read"):
             content = "Make it\npop now"
             words = [
                 {"start": 0, "length": 4, "offset": {"value": 0, "timescale": 1000}, "duration": {"value": 500, "timescale": 1000}},
