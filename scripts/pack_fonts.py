@@ -297,10 +297,6 @@ def main() -> int:
                 "sha256": zip_sha,
             },
         }
-        if thumb_meta is not None:
-            item["thumbnail"] = thumb_meta
-        if preview_meta is not None:
-            item["preview"] = preview_meta
         packed_entries.append(item)
 
     out_manifest = {

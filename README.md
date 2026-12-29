@@ -45,6 +45,7 @@ assets/
     ├── manifest.json
     └── packages/
         └── <id>/
+            ├── thumbnail.webp
             └── package.zip          # font.json + .ttf/.otf face files (+ OFL.txt)
 ```
 

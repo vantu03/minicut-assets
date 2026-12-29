@@ -2,6 +2,131 @@
   "version": "1.0",
   "fonts": [
     {
+      "id": "agbalumo",
+      "name": "Agbalumo",
+      "names": {
+        "de": "Agbalumo",
+        "en": "Agbalumo",
+        "es": "Agbalumo",
+        "fr": "Agbalumo",
+        "ja": "Agbalumo",
+        "ko": "Agbalumo",
+        "pt": "Agbalumo",
+        "ru": "Agbalumo",
+        "vi": "Agbalumo",
+        "zh": "Agbalumo"
+      },
+      "family": "Agbalumo",
+      "version": 1,
+      "score": 6865,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 910657,
+        "sha256": "6136d2378bcbe97e7e21dfe5a6d83a12a6cb90f01034d2918e8523a309f8602e"
+      }
+    },
+    {
+      "id": "alex-brush",
+      "name": "Alex Brush",
+      "names": {
+        "de": "Alex Brush",
+        "en": "Alex Brush",
+        "es": "Alex Brush",
+        "fr": "Alex Brush",
+        "ja": "Alex Brush",
+        "ko": "Alex Brush",
+        "pt": "Alex Brush",
+        "ru": "Alex Brush",
+        "vi": "Alex Brush",
+        "zh": "Alex Brush"
+      },
+      "family": "Alex Brush",
+      "version": 1,
+      "score": 3810,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 65773,
+        "sha256": "b3eccb51a452e0da76c23080ce4a727468c4db7fad16268e5a7e9c481e4a2e15"
+      }
+    },
+    {
+      "id": "alfa-slab-one",
+      "name": "Alfa Slab One",
+      "names": {
+        "de": "Alfa Slab One",
+        "en": "Alfa Slab One",
+        "es": "Alfa Slab One",
+        "fr": "Alfa Slab One",
+        "ja": "Alfa Slab One",
+        "ko": "Alfa Slab One",
+        "pt": "Alfa Slab One",
+        "ru": "Alfa Slab One",
+        "vi": "Alfa Slab One",
+        "zh": "Alfa Slab One"
+      },
+      "family": "Alfa Slab One",
+      "version": 1,
+      "score": 9040,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 48087,
+        "sha256": "d07328c8d10f31d61ccc3c08cd1dc8bbad8ecccee7b86b65a9852ac840b54d16"
+      }
+    },
+    {
+      "id": "allura",
+      "name": "Allura",
+      "names": {
+        "de": "Allura",
+        "en": "Allura",
+        "es": "Allura",
+        "fr": "Allura",
+        "ja": "Allura",
+        "ko": "Allura",
+        "pt": "Allura",
+        "ru": "Allura",
+        "vi": "Allura",
+        "zh": "Allura"
+      },
+      "family": "Allura",
+      "version": 1,
+      "score": 3875,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 116611,
+        "sha256": "fdb477341b173525ff2810f159e6913f06b16e7502b785f8c3e5e66875bf1990"
+      }
+    },
+    {
+      "id": "alumni-sans-inline-one",
+      "name": "Alumni Sans Inline One",
+      "names": {
+        "de": "Alumni Sans Inline One",
+        "en": "Alumni Sans Inline One",
+        "es": "Alumni Sans Inline One",
+        "fr": "Alumni Sans Inline One",
+        "ja": "Alumni Sans Inline One",
+        "ko": "Alumni Sans Inline One",
+        "pt": "Alumni Sans Inline One",
+        "ru": "Alumni Sans Inline One",
+        "vi": "Alumni Sans Inline One",
+        "zh": "Alumni Sans Inline One"
+      },
+      "family": "Alumni Sans Inline One",
+      "version": 1,
+      "score": 8065,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 134621,
+        "sha256": "05b4d6f9f7d0b4ce8a7e4b366df04f3ad150fde204f9b0570dac9bf4e8eae7bb"
+      }
+    },
+    {
       "id": "amatic-sc",
       "name": "Amatic SC",
       "names": {
@@ -49,6 +174,56 @@
       "package": {
         "size": 81976,
         "sha256": "117b1ad427b16bdd3a1c29965f172fe413b5d5ae3ca1421c9b8c6aceba7f3934"
+      }
+    },
+    {
+      "id": "archivo",
+      "name": "Archivo",
+      "names": {
+        "de": "Archivo",
+        "en": "Archivo",
+        "es": "Archivo",
+        "fr": "Archivo",
+        "ja": "Archivo",
+        "ko": "Archivo",
+        "pt": "Archivo",
+        "ru": "Archivo",
+        "vi": "Archivo",
+        "zh": "Archivo"
+      },
+      "family": "Archivo",
+      "version": 1,
+      "score": 9560,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 543729,
+        "sha256": "15724e36a55f035324575fb57e9426308d0a49c1a9b02fe0b4a322ec1a409fdf"
+      }
+    },
+    {
+      "id": "baloo-2",
+      "name": "Baloo 2",
+      "names": {
+        "de": "Baloo 2",
+        "en": "Baloo 2",
+        "es": "Baloo 2",
+        "fr": "Baloo 2",
+        "ja": "Baloo 2",
+        "ko": "Baloo 2",
+        "pt": "Baloo 2",
+        "ru": "Baloo 2",
+        "vi": "Baloo 2",
+        "zh": "Baloo 2"
+      },
+      "family": "Baloo 2",
+      "version": 1,
+      "score": 7265,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 256981,
+        "sha256": "f40019e017a0dc53f45aa0af77292fd40e740235c1175f9114fc974b573ec5ff"
       }
     },
     {
@@ -102,6 +277,31 @@
       }
     },
     {
+      "id": "barriecito",
+      "name": "Barriecito",
+      "names": {
+        "de": "Barriecito",
+        "en": "Barriecito",
+        "es": "Barriecito",
+        "fr": "Barriecito",
+        "ja": "Barriecito",
+        "ko": "Barriecito",
+        "pt": "Barriecito",
+        "ru": "Barriecito",
+        "vi": "Barriecito",
+        "zh": "Barriecito"
+      },
+      "family": "Barriecito",
+      "version": 1,
+      "score": 6800,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 133162,
+        "sha256": "1c67a449eac44cdad93ec30a99f6640d1b1b5b52f7c88ab40659f7084ee70936"
+      }
+    },
+    {
       "id": "be-vietnam-pro",
       "name": "Be Vietnam Pro",
       "names": {
@@ -124,6 +324,331 @@
       "package": {
         "size": 436431,
         "sha256": "de7494b1e40158177081a925a8ea565e1b03977e5589f5fb7fe203d32559efa7"
+      }
+    },
+    {
+      "id": "bevan",
+      "name": "Bevan",
+      "names": {
+        "de": "Bevan",
+        "en": "Bevan",
+        "es": "Bevan",
+        "fr": "Bevan",
+        "ja": "Bevan",
+        "ko": "Bevan",
+        "pt": "Bevan",
+        "ru": "Bevan",
+        "vi": "Bevan",
+        "zh": "Bevan"
+      },
+      "family": "Bevan",
+      "version": 1,
+      "score": 5565,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 111748,
+        "sha256": "0aef889256dce05d644ec0b25739f045c2b7de3bfc4be6cd86d419c87a120a83"
+      }
+    },
+    {
+      "id": "big-shoulders",
+      "name": "Big Shoulders",
+      "names": {
+        "de": "Big Shoulders",
+        "en": "Big Shoulders",
+        "es": "Big Shoulders",
+        "fr": "Big Shoulders",
+        "ja": "Big Shoulders",
+        "ko": "Big Shoulders",
+        "pt": "Big Shoulders",
+        "ru": "Big Shoulders",
+        "vi": "Big Shoulders",
+        "zh": "Big Shoulders"
+      },
+      "family": "Big Shoulders",
+      "version": 1,
+      "score": 8780,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 161389,
+        "sha256": "396358da3b1481efb80c680830c7b50a9dbe36a411b3d687d707e40ecfa8ea49"
+      }
+    },
+    {
+      "id": "big-shoulders-stencil",
+      "name": "Big Shoulders Stencil",
+      "names": {
+        "de": "Big Shoulders Stencil",
+        "en": "Big Shoulders Stencil",
+        "es": "Big Shoulders Stencil",
+        "fr": "Big Shoulders Stencil",
+        "ja": "Big Shoulders Stencil",
+        "ko": "Big Shoulders Stencil",
+        "pt": "Big Shoulders Stencil",
+        "ru": "Big Shoulders Stencil",
+        "vi": "Big Shoulders Stencil",
+        "zh": "Big Shoulders Stencil"
+      },
+      "family": "Big Shoulders Stencil",
+      "version": 1,
+      "score": 8130,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 167385,
+        "sha256": "f31b5953d8af1be8fef77892d2b42c7607b14def04dde1b57b01df4dadbb010f"
+      }
+    },
+    {
+      "id": "birthstone",
+      "name": "Birthstone",
+      "names": {
+        "de": "Birthstone",
+        "en": "Birthstone",
+        "es": "Birthstone",
+        "fr": "Birthstone",
+        "ja": "Birthstone",
+        "ko": "Birthstone",
+        "pt": "Birthstone",
+        "ru": "Birthstone",
+        "vi": "Birthstone",
+        "zh": "Birthstone"
+      },
+      "family": "Birthstone",
+      "version": 1,
+      "score": 3940,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 187684,
+        "sha256": "8a350e4f4d41c1c81416261f2975eb2df751700badcbba810b9d22d1c1b0c4f7"
+      }
+    },
+    {
+      "id": "bitter",
+      "name": "Bitter",
+      "names": {
+        "de": "Bitter",
+        "en": "Bitter",
+        "es": "Bitter",
+        "fr": "Bitter",
+        "ja": "Bitter",
+        "ko": "Bitter",
+        "pt": "Bitter",
+        "ru": "Bitter",
+        "vi": "Bitter",
+        "zh": "Bitter"
+      },
+      "family": "Bitter",
+      "version": 1,
+      "score": 5630,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 303297,
+        "sha256": "bb30fd24417967cadb7f2056345cb8a9aadafe4f166bcc14bbd6c3940842d88a"
+      }
+    },
+    {
+      "id": "black-ops-one",
+      "name": "Black Ops One",
+      "names": {
+        "de": "Black Ops One",
+        "en": "Black Ops One",
+        "es": "Black Ops One",
+        "fr": "Black Ops One",
+        "ja": "Black Ops One",
+        "ko": "Black Ops One",
+        "pt": "Black Ops One",
+        "ru": "Black Ops One",
+        "vi": "Black Ops One",
+        "zh": "Black Ops One"
+      },
+      "family": "Black Ops One",
+      "version": 1,
+      "score": 8195,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 76619,
+        "sha256": "a61f53972b9382cf42c7b1c232dff53ba8f02b05a0aeff2c00dfda68653963bf"
+      }
+    },
+    {
+      "id": "bricolage-grotesque",
+      "name": "Bricolage Grotesque",
+      "names": {
+        "de": "Bricolage Grotesque",
+        "en": "Bricolage Grotesque",
+        "es": "Bricolage Grotesque",
+        "fr": "Bricolage Grotesque",
+        "ja": "Bricolage Grotesque",
+        "ko": "Bricolage Grotesque",
+        "pt": "Bricolage Grotesque",
+        "ru": "Bricolage Grotesque",
+        "vi": "Bricolage Grotesque",
+        "zh": "Bricolage Grotesque"
+      },
+      "family": "Bricolage Grotesque",
+      "version": 1,
+      "score": 9885,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 255339,
+        "sha256": "c6f8451cc3dc12ea9e1761b4addbd9618e2d2baf609f5db264cebd05175f1b38"
+      }
+    },
+    {
+      "id": "bungee",
+      "name": "Bungee",
+      "names": {
+        "de": "Bungee",
+        "en": "Bungee",
+        "es": "Bungee",
+        "fr": "Bungee",
+        "ja": "Bungee",
+        "ko": "Bungee",
+        "pt": "Bungee",
+        "ru": "Bungee",
+        "vi": "Bungee",
+        "zh": "Bungee"
+      },
+      "family": "Bungee",
+      "version": 1,
+      "score": 8585,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 57792,
+        "sha256": "6ec4e94c938e0fa3f6cccc0cae7b3234f35670ff5a296568d3ced32cc7f749d1"
+      }
+    },
+    {
+      "id": "bungee-inline",
+      "name": "Bungee Inline",
+      "names": {
+        "de": "Bungee Inline",
+        "en": "Bungee Inline",
+        "es": "Bungee Inline",
+        "fr": "Bungee Inline",
+        "ja": "Bungee Inline",
+        "ko": "Bungee Inline",
+        "pt": "Bungee Inline",
+        "ru": "Bungee Inline",
+        "vi": "Bungee Inline",
+        "zh": "Bungee Inline"
+      },
+      "family": "Bungee Inline",
+      "version": 1,
+      "score": 8455,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 76196,
+        "sha256": "49cf93dc948139d4c20136b27e9187b8b0a39b33856fac880b92828fcb1fd3b9"
+      }
+    },
+    {
+      "id": "bungee-outline",
+      "name": "Bungee Outline",
+      "names": {
+        "de": "Bungee Outline",
+        "en": "Bungee Outline",
+        "es": "Bungee Outline",
+        "fr": "Bungee Outline",
+        "ja": "Bungee Outline",
+        "ko": "Bungee Outline",
+        "pt": "Bungee Outline",
+        "ru": "Bungee Outline",
+        "vi": "Bungee Outline",
+        "zh": "Bungee Outline"
+      },
+      "family": "Bungee Outline",
+      "version": 1,
+      "score": 8520,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 99853,
+        "sha256": "55aa324d9a388ba87c07ca1d2bc2be2ded6916acd6a9a36f25dfc6b3c3d81e79"
+      }
+    },
+    {
+      "id": "bungee-shade",
+      "name": "Bungee Shade",
+      "names": {
+        "de": "Bungee Shade",
+        "en": "Bungee Shade",
+        "es": "Bungee Shade",
+        "fr": "Bungee Shade",
+        "ja": "Bungee Shade",
+        "ko": "Bungee Shade",
+        "pt": "Bungee Shade",
+        "ru": "Bungee Shade",
+        "vi": "Bungee Shade",
+        "zh": "Bungee Shade"
+      },
+      "family": "Bungee Shade",
+      "version": 1,
+      "score": 8650,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 124678,
+        "sha256": "f6623628a90759337d582ecfcdf0cf0fe7a41abc9714d0b906e3bcd4d2d3df54"
+      }
+    },
+    {
+      "id": "cal-sans",
+      "name": "Cal Sans",
+      "names": {
+        "de": "Cal Sans",
+        "en": "Cal Sans",
+        "es": "Cal Sans",
+        "fr": "Cal Sans",
+        "ja": "Cal Sans",
+        "ko": "Cal Sans",
+        "pt": "Cal Sans",
+        "ru": "Cal Sans",
+        "vi": "Cal Sans",
+        "zh": "Cal Sans"
+      },
+      "family": "Cal Sans",
+      "version": 1,
+      "score": 9365,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 541238,
+        "sha256": "c7a0e0e6f7ca25efecda0ddbf677af9de0338d0369601c99e4aec7162119235f"
+      }
+    },
+    {
+      "id": "calistoga",
+      "name": "Calistoga",
+      "names": {
+        "de": "Calistoga",
+        "en": "Calistoga",
+        "es": "Calistoga",
+        "fr": "Calistoga",
+        "ja": "Calistoga",
+        "ko": "Calistoga",
+        "pt": "Calistoga",
+        "ru": "Calistoga",
+        "vi": "Calistoga",
+        "zh": "Calistoga"
+      },
+      "family": "Calistoga",
+      "version": 1,
+      "score": 5825,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 124766,
+        "sha256": "9bca7c46a4836427a627587b31eee626a912aaa3d416d38ff80f0cb26d0f2f29"
       }
     },
     {
@@ -152,6 +677,81 @@
       }
     },
     {
+      "id": "chakra-petch",
+      "name": "Chakra Petch",
+      "names": {
+        "de": "Chakra Petch",
+        "en": "Chakra Petch",
+        "es": "Chakra Petch",
+        "fr": "Chakra Petch",
+        "ja": "Chakra Petch",
+        "ko": "Chakra Petch",
+        "pt": "Chakra Petch",
+        "ru": "Chakra Petch",
+        "vi": "Chakra Petch",
+        "zh": "Chakra Petch"
+      },
+      "family": "Chakra Petch",
+      "version": 1,
+      "score": 7925,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 231515,
+        "sha256": "f6d461309a834e1b0d3f095e424ca44f92264195119ad1e5140cf27b08f3aa21"
+      }
+    },
+    {
+      "id": "cherry-bomb-one",
+      "name": "Cherry Bomb One",
+      "names": {
+        "de": "Cherry Bomb One",
+        "en": "Cherry Bomb One",
+        "es": "Cherry Bomb One",
+        "fr": "Cherry Bomb One",
+        "ja": "Cherry Bomb One",
+        "ko": "Cherry Bomb One",
+        "pt": "Cherry Bomb One",
+        "ru": "Cherry Bomb One",
+        "vi": "Cherry Bomb One",
+        "zh": "Cherry Bomb One"
+      },
+      "family": "Cherry Bomb One",
+      "version": 1,
+      "score": 7330,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 102718,
+        "sha256": "7971020ae295fd066bbcac156a854bcd19d7f918e553c0e337cdf057772d59fe"
+      }
+    },
+    {
+      "id": "chonburi",
+      "name": "Chonburi",
+      "names": {
+        "de": "Chonburi",
+        "en": "Chonburi",
+        "es": "Chonburi",
+        "fr": "Chonburi",
+        "ja": "Chonburi",
+        "ko": "Chonburi",
+        "pt": "Chonburi",
+        "ru": "Chonburi",
+        "vi": "Chonburi",
+        "zh": "Chonburi"
+      },
+      "family": "Chonburi",
+      "version": 1,
+      "score": 5695,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 73891,
+        "sha256": "2ea9e9848b4e14c9932911c3b70fe53869ce493b7baea1b9c03ba33e81283fc8"
+      }
+    },
+    {
       "id": "coiny",
       "name": "Coiny",
       "names": {
@@ -177,6 +777,56 @@
       }
     },
     {
+      "id": "comfortaa",
+      "name": "Comfortaa",
+      "names": {
+        "de": "Comfortaa",
+        "en": "Comfortaa",
+        "es": "Comfortaa",
+        "fr": "Comfortaa",
+        "ja": "Comfortaa",
+        "ko": "Comfortaa",
+        "pt": "Comfortaa",
+        "ru": "Comfortaa",
+        "vi": "Comfortaa",
+        "zh": "Comfortaa"
+      },
+      "family": "Comfortaa",
+      "version": 1,
+      "score": 6995,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 102398,
+        "sha256": "8675a0780369ceb264b83f3a9aa33b00ee9af70bec58fdfadb8a04ee6068cb03"
+      }
+    },
+    {
+      "id": "comforter-brush",
+      "name": "Comforter Brush",
+      "names": {
+        "de": "Comforter Brush",
+        "en": "Comforter Brush",
+        "es": "Comforter Brush",
+        "fr": "Comforter Brush",
+        "ja": "Comforter Brush",
+        "ko": "Comforter Brush",
+        "pt": "Comforter Brush",
+        "ru": "Comforter Brush",
+        "vi": "Comforter Brush",
+        "zh": "Comforter Brush"
+      },
+      "family": "Comforter Brush",
+      "version": 1,
+      "score": 4915,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 419342,
+        "sha256": "166df2d55562c2977d3201ec428cb04645383b7ac2266645425ef7d218c842f2"
+      }
+    },
+    {
       "id": "corben",
       "name": "Corben",
       "names": {
@@ -199,6 +849,56 @@
       "package": {
         "size": 59884,
         "sha256": "2eef87857e142bb8c711ef1e9346dfa4ce0cd99385c3dda439eba418d245e5d4"
+      }
+    },
+    {
+      "id": "corinthia",
+      "name": "Corinthia",
+      "names": {
+        "de": "Corinthia",
+        "en": "Corinthia",
+        "es": "Corinthia",
+        "fr": "Corinthia",
+        "ja": "Corinthia",
+        "ko": "Corinthia",
+        "pt": "Corinthia",
+        "ru": "Corinthia",
+        "vi": "Corinthia",
+        "zh": "Corinthia"
+      },
+      "family": "Corinthia",
+      "version": 1,
+      "score": 4005,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 197722,
+        "sha256": "ba0599b5ccdb34cda2835152fb277b632dc3b3cfc869ead55c05a9a80177502f"
+      }
+    },
+    {
+      "id": "cormorant-garamond",
+      "name": "Cormorant Garamond",
+      "names": {
+        "de": "Cormorant Garamond",
+        "en": "Cormorant Garamond",
+        "es": "Cormorant Garamond",
+        "fr": "Cormorant Garamond",
+        "ja": "Cormorant Garamond",
+        "ko": "Cormorant Garamond",
+        "pt": "Cormorant Garamond",
+        "ru": "Cormorant Garamond",
+        "vi": "Cormorant Garamond",
+        "zh": "Cormorant Garamond"
+      },
+      "family": "Cormorant Garamond",
+      "version": 1,
+      "score": 6605,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 540938,
+        "sha256": "1d0eae516824cc20471e381be01a65076f8b2adfd357cd3bff1c096501318e28"
       }
     },
     {
@@ -277,6 +977,31 @@
       }
     },
     {
+      "id": "dosis",
+      "name": "Dosis",
+      "names": {
+        "de": "Dosis",
+        "en": "Dosis",
+        "es": "Dosis",
+        "fr": "Dosis",
+        "ja": "Dosis",
+        "ko": "Dosis",
+        "pt": "Dosis",
+        "ru": "Dosis",
+        "vi": "Dosis",
+        "zh": "Dosis"
+      },
+      "family": "Dosis",
+      "version": 1,
+      "score": 6930,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 62233,
+        "sha256": "c92a1a2a7a3457d90b74f59c88c76db02f08a5237d0e7b8b584f58bcec7a56cf"
+      }
+    },
+    {
       "id": "dynapuff",
       "name": "DynaPuff",
       "names": {
@@ -299,6 +1024,156 @@
       "package": {
         "size": 67084,
         "sha256": "f782c632f3d6393b366fb9ab41ee86a4be294376c0b677575e8a46af9a74b67c"
+      }
+    },
+    {
+      "id": "eb-garamond",
+      "name": "EB Garamond",
+      "names": {
+        "de": "EB Garamond",
+        "en": "EB Garamond",
+        "es": "EB Garamond",
+        "fr": "EB Garamond",
+        "ja": "EB Garamond",
+        "ko": "EB Garamond",
+        "pt": "EB Garamond",
+        "ru": "EB Garamond",
+        "vi": "EB Garamond",
+        "zh": "EB Garamond"
+      },
+      "family": "EB Garamond",
+      "version": 1,
+      "score": 6345,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 789561,
+        "sha256": "1ce5eed9c7b2c5f69e741c5f0de37484d9d1225edb543e04cdd50d08809ae8e1"
+      }
+    },
+    {
+      "id": "epilogue",
+      "name": "Epilogue",
+      "names": {
+        "de": "Epilogue",
+        "en": "Epilogue",
+        "es": "Epilogue",
+        "fr": "Epilogue",
+        "ja": "Epilogue",
+        "ko": "Epilogue",
+        "pt": "Epilogue",
+        "ru": "Epilogue",
+        "vi": "Epilogue",
+        "zh": "Epilogue"
+      },
+      "family": "Epilogue",
+      "version": 1,
+      "score": 9755,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 216150,
+        "sha256": "e373e920c837fcddd283d955b07327f286d930db344d7f9f89e02d46448a9aa8"
+      }
+    },
+    {
+      "id": "exo-2",
+      "name": "Exo 2",
+      "names": {
+        "de": "Exo 2",
+        "en": "Exo 2",
+        "es": "Exo 2",
+        "fr": "Exo 2",
+        "ja": "Exo 2",
+        "ko": "Exo 2",
+        "pt": "Exo 2",
+        "ru": "Exo 2",
+        "vi": "Exo 2",
+        "zh": "Exo 2"
+      },
+      "family": "Exo 2",
+      "version": 1,
+      "score": 7665,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 281157,
+        "sha256": "16b7d25e19c404b1e215e2ae47e134b833ce13aa9a048de28011479b47761368"
+      }
+    },
+    {
+      "id": "fjalla-one",
+      "name": "Fjalla One",
+      "names": {
+        "de": "Fjalla One",
+        "en": "Fjalla One",
+        "es": "Fjalla One",
+        "fr": "Fjalla One",
+        "ja": "Fjalla One",
+        "ko": "Fjalla One",
+        "pt": "Fjalla One",
+        "ru": "Fjalla One",
+        "vi": "Fjalla One",
+        "zh": "Fjalla One"
+      },
+      "family": "Fjalla One",
+      "version": 1,
+      "score": 8975,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 111403,
+        "sha256": "9c7f44c92bc343b64b9a8f81c0518a86522b410c7c21798702df6351ef4aa5d9"
+      }
+    },
+    {
+      "id": "francois-one",
+      "name": "Francois One",
+      "names": {
+        "de": "Francois One",
+        "en": "Francois One",
+        "es": "Francois One",
+        "fr": "Francois One",
+        "ja": "Francois One",
+        "ko": "Francois One",
+        "pt": "Francois One",
+        "ru": "Francois One",
+        "vi": "Francois One",
+        "zh": "Francois One"
+      },
+      "family": "Francois One",
+      "version": 1,
+      "score": 8910,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 43956,
+        "sha256": "c2629cf2e02e8d8f3492a1809e7cfdb00b4a52a987272abd6111db7eed1dc92a"
+      }
+    },
+    {
+      "id": "fraunces",
+      "name": "Fraunces",
+      "names": {
+        "de": "Fraunces",
+        "en": "Fraunces",
+        "es": "Fraunces",
+        "fr": "Fraunces",
+        "ja": "Fraunces",
+        "ko": "Fraunces",
+        "pt": "Fraunces",
+        "ru": "Fraunces",
+        "vi": "Fraunces",
+        "zh": "Fraunces"
+      },
+      "family": "Fraunces",
+      "version": 1,
+      "score": 6670,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 545232,
+        "sha256": "7769ed11d5b5cc4011578c9bd2e508322a6f953faf102828367d62e6c213387b"
       }
     },
     {
@@ -327,6 +1202,156 @@
       }
     },
     {
+      "id": "freeman",
+      "name": "Freeman",
+      "names": {
+        "de": "Freeman",
+        "en": "Freeman",
+        "es": "Freeman",
+        "fr": "Freeman",
+        "ja": "Freeman",
+        "ko": "Freeman",
+        "pt": "Freeman",
+        "ru": "Freeman",
+        "vi": "Freeman",
+        "zh": "Freeman"
+      },
+      "family": "Freeman",
+      "version": 1,
+      "score": 8715,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 121268,
+        "sha256": "2534c1251b1fd8269510d97e2c91478ddaa79c68222d3f7affd590d453a80e1b"
+      }
+    },
+    {
+      "id": "fruktur",
+      "name": "Fruktur",
+      "names": {
+        "de": "Fruktur",
+        "en": "Fruktur",
+        "es": "Fruktur",
+        "fr": "Fruktur",
+        "ja": "Fruktur",
+        "ko": "Fruktur",
+        "pt": "Fruktur",
+        "ru": "Fruktur",
+        "vi": "Fruktur",
+        "zh": "Fruktur"
+      },
+      "family": "Fruktur",
+      "version": 1,
+      "score": 4785,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 231730,
+        "sha256": "92cca4d2cca0ae2d07bdcb60ed441eb92b97a5a3ca60e238ebd2d6274dc3e7e6"
+      }
+    },
+    {
+      "id": "fuzzy-bubbles",
+      "name": "Fuzzy Bubbles",
+      "names": {
+        "de": "Fuzzy Bubbles",
+        "en": "Fuzzy Bubbles",
+        "es": "Fuzzy Bubbles",
+        "fr": "Fuzzy Bubbles",
+        "ja": "Fuzzy Bubbles",
+        "ko": "Fuzzy Bubbles",
+        "pt": "Fuzzy Bubbles",
+        "ru": "Fuzzy Bubbles",
+        "vi": "Fuzzy Bubbles",
+        "zh": "Fuzzy Bubbles"
+      },
+      "family": "Fuzzy Bubbles",
+      "version": 1,
+      "score": 4525,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 132058,
+        "sha256": "6d7b56f17e9696e71a84cd88ea006c5bc4cdac72ef5ffabea53dc15233a860a5"
+      }
+    },
+    {
+      "id": "genos",
+      "name": "Genos",
+      "names": {
+        "de": "Genos",
+        "en": "Genos",
+        "es": "Genos",
+        "fr": "Genos",
+        "ja": "Genos",
+        "ko": "Genos",
+        "pt": "Genos",
+        "ru": "Genos",
+        "vi": "Genos",
+        "zh": "Genos"
+      },
+      "family": "Genos",
+      "version": 1,
+      "score": 7590,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 161093,
+        "sha256": "91d0deddffc86f35548912bd636cfe697ad53fe76c159e76728a445690120a52"
+      }
+    },
+    {
+      "id": "gluten",
+      "name": "Gluten",
+      "names": {
+        "de": "Gluten",
+        "en": "Gluten",
+        "es": "Gluten",
+        "fr": "Gluten",
+        "ja": "Gluten",
+        "ko": "Gluten",
+        "pt": "Gluten",
+        "ru": "Gluten",
+        "vi": "Gluten",
+        "zh": "Gluten"
+      },
+      "family": "Gluten",
+      "version": 1,
+      "score": 7125,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 210783,
+        "sha256": "6176665ea838c0f99df587379eca8a918b3da9ea495be5eecf1b07dbc95ede9f"
+      }
+    },
+    {
+      "id": "goldman",
+      "name": "Goldman",
+      "names": {
+        "de": "Goldman",
+        "en": "Goldman",
+        "es": "Goldman",
+        "fr": "Goldman",
+        "ja": "Goldman",
+        "ko": "Goldman",
+        "pt": "Goldman",
+        "ru": "Goldman",
+        "vi": "Goldman",
+        "zh": "Goldman"
+      },
+      "family": "Goldman",
+      "version": 1,
+      "score": 7795,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 83384,
+        "sha256": "9f2b6aa97a81d99ec208664820487d85dcd200310801c00e52ac32c6983e3e6e"
+      }
+    },
+    {
       "id": "google-sans",
       "name": "Google Sans",
       "names": {
@@ -349,6 +1374,206 @@
       "package": {
         "size": 2444451,
         "sha256": "7ee6199a4116ff7ebfc9d45e47f5656130a3c1761fddd74a3d9219355d22841e"
+      }
+    },
+    {
+      "id": "grandstander",
+      "name": "Grandstander",
+      "names": {
+        "de": "Grandstander",
+        "en": "Grandstander",
+        "es": "Grandstander",
+        "fr": "Grandstander",
+        "ja": "Grandstander",
+        "ko": "Grandstander",
+        "pt": "Grandstander",
+        "ru": "Grandstander",
+        "vi": "Grandstander",
+        "zh": "Grandstander"
+      },
+      "family": "Grandstander",
+      "version": 1,
+      "score": 7190,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 210022,
+        "sha256": "8c4fa02eb5ce927c906feb4380025a77cb3c1637db2a099782fb971448f7cdb9"
+      }
+    },
+    {
+      "id": "great-vibes",
+      "name": "Great Vibes",
+      "names": {
+        "de": "Great Vibes",
+        "en": "Great Vibes",
+        "es": "Great Vibes",
+        "fr": "Great Vibes",
+        "ja": "Great Vibes",
+        "ko": "Great Vibes",
+        "pt": "Great Vibes",
+        "ru": "Great Vibes",
+        "vi": "Great Vibes",
+        "zh": "Great Vibes"
+      },
+      "family": "Great Vibes",
+      "version": 1,
+      "score": 4070,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 219479,
+        "sha256": "e5fecbc0a95320c5d9cd3936029b3f402979892f87f05ba21330eeffae181433"
+      }
+    },
+    {
+      "id": "grenze-gotisch",
+      "name": "Grenze Gotisch",
+      "names": {
+        "de": "Grenze Gotisch",
+        "en": "Grenze Gotisch",
+        "es": "Grenze Gotisch",
+        "fr": "Grenze Gotisch",
+        "ja": "Grenze Gotisch",
+        "ko": "Grenze Gotisch",
+        "pt": "Grenze Gotisch",
+        "ru": "Grenze Gotisch",
+        "vi": "Grenze Gotisch",
+        "zh": "Grenze Gotisch"
+      },
+      "family": "Grenze Gotisch",
+      "version": 1,
+      "score": 4850,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 104209,
+        "sha256": "ad0e480516c55e34ea6b7fb76ef42926b87285a4c04d3638a1729f90ce9f38e0"
+      }
+    },
+    {
+      "id": "handjet",
+      "name": "Handjet",
+      "names": {
+        "de": "Handjet",
+        "en": "Handjet",
+        "es": "Handjet",
+        "fr": "Handjet",
+        "ja": "Handjet",
+        "ko": "Handjet",
+        "pt": "Handjet",
+        "ru": "Handjet",
+        "vi": "Handjet",
+        "zh": "Handjet"
+      },
+      "family": "Handjet",
+      "version": 1,
+      "score": 7395,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 75287,
+        "sha256": "fd88b41bad0a865c3902c1fe2901a7a2d2de7f1e0d5593544698ec9178379a2c"
+      }
+    },
+    {
+      "id": "hepta-slab",
+      "name": "Hepta Slab",
+      "names": {
+        "de": "Hepta Slab",
+        "en": "Hepta Slab",
+        "es": "Hepta Slab",
+        "fr": "Hepta Slab",
+        "ja": "Hepta Slab",
+        "ko": "Hepta Slab",
+        "pt": "Hepta Slab",
+        "ru": "Hepta Slab",
+        "vi": "Hepta Slab",
+        "zh": "Hepta Slab"
+      },
+      "family": "Hepta Slab",
+      "version": 1,
+      "score": 5500,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 265784,
+        "sha256": "7a2d9d844383ee53d5eae1fd4d9878cfa492c7c19aa0078dc389f695faa161b5"
+      }
+    },
+    {
+      "id": "ibm-plex-mono",
+      "name": "IBM Plex Mono",
+      "names": {
+        "de": "IBM Plex Mono",
+        "en": "IBM Plex Mono",
+        "es": "IBM Plex Mono",
+        "fr": "IBM Plex Mono",
+        "ja": "IBM Plex Mono",
+        "ko": "IBM Plex Mono",
+        "pt": "IBM Plex Mono",
+        "ru": "IBM Plex Mono",
+        "vi": "IBM Plex Mono",
+        "zh": "IBM Plex Mono"
+      },
+      "family": "IBM Plex Mono",
+      "version": 1,
+      "score": 3615,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 361067,
+        "sha256": "f4953f38fbff872aea1d92e67afde7147a4f2d82fb241106f5b686f2a4b70892"
+      }
+    },
+    {
+      "id": "imbue",
+      "name": "Imbue",
+      "names": {
+        "de": "Imbue",
+        "en": "Imbue",
+        "es": "Imbue",
+        "fr": "Imbue",
+        "ja": "Imbue",
+        "ko": "Imbue",
+        "pt": "Imbue",
+        "ru": "Imbue",
+        "vi": "Imbue",
+        "zh": "Imbue"
+      },
+      "family": "Imbue",
+      "version": 1,
+      "score": 6085,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 113649,
+        "sha256": "dcc764994bb4c885a36929dc0409db5ed2db6612803fc8b6803b88ccc871ca7c"
+      }
+    },
+    {
+      "id": "indie-flower",
+      "name": "Indie Flower",
+      "names": {
+        "de": "Indie Flower",
+        "en": "Indie Flower",
+        "es": "Indie Flower",
+        "fr": "Indie Flower",
+        "ja": "Indie Flower",
+        "ko": "Indie Flower",
+        "pt": "Indie Flower",
+        "ru": "Indie Flower",
+        "vi": "Indie Flower",
+        "zh": "Indie Flower"
+      },
+      "family": "Indie Flower",
+      "version": 1,
+      "score": 4200,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 57034,
+        "sha256": "b1fee743691f34f41bf50f8a9e80ef279954382f3859cdc3330ba02ad8c058cc"
       }
     },
     {
@@ -377,6 +1602,31 @@
       }
     },
     {
+      "id": "itim",
+      "name": "Itim",
+      "names": {
+        "de": "Itim",
+        "en": "Itim",
+        "es": "Itim",
+        "fr": "Itim",
+        "ja": "Itim",
+        "ko": "Itim",
+        "pt": "Itim",
+        "ru": "Itim",
+        "vi": "Itim",
+        "zh": "Itim"
+      },
+      "family": "Itim",
+      "version": 1,
+      "score": 4330,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 145747,
+        "sha256": "347af4cfd46d4bb9bc4681be228737ef59632e72711ac4a9f2e71be7dd6da72f"
+      }
+    },
+    {
       "id": "jetbrains-mono",
       "name": "JetBrains Mono",
       "names": {
@@ -399,6 +1649,156 @@
       "package": {
         "size": 190664,
         "sha256": "59670a12ce8dcd890ab095568269b98610897d87627b425f7c16f15d13169185"
+      }
+    },
+    {
+      "id": "jura",
+      "name": "Jura",
+      "names": {
+        "de": "Jura",
+        "en": "Jura",
+        "es": "Jura",
+        "fr": "Jura",
+        "ja": "Jura",
+        "ko": "Jura",
+        "pt": "Jura",
+        "ru": "Jura",
+        "vi": "Jura",
+        "zh": "Jura"
+      },
+      "family": "Jura",
+      "version": 1,
+      "score": 7730,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 104834,
+        "sha256": "99c9bd66459eea25ae0d13ac749f90a06075ae45291b7b2af0033c758592c0e3"
+      }
+    },
+    {
+      "id": "kablammo",
+      "name": "Kablammo",
+      "names": {
+        "de": "Kablammo",
+        "en": "Kablammo",
+        "es": "Kablammo",
+        "fr": "Kablammo",
+        "ja": "Kablammo",
+        "ko": "Kablammo",
+        "pt": "Kablammo",
+        "ru": "Kablammo",
+        "vi": "Kablammo",
+        "zh": "Kablammo"
+      },
+      "family": "Kablammo",
+      "version": 1,
+      "score": 7060,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1154520,
+        "sha256": "b4f2e448c235d638b885ce7c34a2bfc0b384392100017328777d98cdb2b7ae1a"
+      }
+    },
+    {
+      "id": "kanit",
+      "name": "Kanit",
+      "names": {
+        "de": "Kanit",
+        "en": "Kanit",
+        "es": "Kanit",
+        "fr": "Kanit",
+        "ja": "Kanit",
+        "ko": "Kanit",
+        "pt": "Kanit",
+        "ru": "Kanit",
+        "vi": "Kanit",
+        "zh": "Kanit"
+      },
+      "family": "Kanit",
+      "version": 1,
+      "score": 9495,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 429002,
+        "sha256": "e406b01d6db74ef7b465366e81b0c7af6059797371f6753f9a5379120e85e471"
+      }
+    },
+    {
+      "id": "league-gothic",
+      "name": "League Gothic",
+      "names": {
+        "de": "League Gothic",
+        "en": "League Gothic",
+        "es": "League Gothic",
+        "fr": "League Gothic",
+        "ja": "League Gothic",
+        "ko": "League Gothic",
+        "pt": "League Gothic",
+        "ru": "League Gothic",
+        "vi": "League Gothic",
+        "zh": "League Gothic"
+      },
+      "family": "League Gothic",
+      "version": 1,
+      "score": 8845,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 36810,
+        "sha256": "6ca0351b4c4c6838834202f8df6d9c01eb59a9637b3da2aef983a2db929acae8"
+      }
+    },
+    {
+      "id": "league-spartan",
+      "name": "League Spartan",
+      "names": {
+        "de": "League Spartan",
+        "en": "League Spartan",
+        "es": "League Spartan",
+        "fr": "League Spartan",
+        "ja": "League Spartan",
+        "ko": "League Spartan",
+        "pt": "League Spartan",
+        "ru": "League Spartan",
+        "vi": "League Spartan",
+        "zh": "League Spartan"
+      },
+      "family": "League Spartan",
+      "version": 1,
+      "score": 9625,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 53319,
+        "sha256": "107e0196632f379daef9f21353b11f1620e4f2b157ba75c6d614dd22fea3efc9"
+      }
+    },
+    {
+      "id": "lemonada",
+      "name": "Lemonada",
+      "names": {
+        "de": "Lemonada",
+        "en": "Lemonada",
+        "es": "Lemonada",
+        "fr": "Lemonada",
+        "ja": "Lemonada",
+        "ko": "Lemonada",
+        "pt": "Lemonada",
+        "ru": "Lemonada",
+        "vi": "Lemonada",
+        "zh": "Lemonada"
+      },
+      "family": "Lemonada",
+      "version": 1,
+      "score": 6735,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 104452,
+        "sha256": "47bf6cdec76d3c9541189d5665d704edb26ddf7f7ab6baf5c696a2347764b23b"
       }
     },
     {
@@ -427,6 +1827,56 @@
       }
     },
     {
+      "id": "libre-bodoni",
+      "name": "Libre Bodoni",
+      "names": {
+        "de": "Libre Bodoni",
+        "en": "Libre Bodoni",
+        "es": "Libre Bodoni",
+        "fr": "Libre Bodoni",
+        "ja": "Libre Bodoni",
+        "ko": "Libre Bodoni",
+        "pt": "Libre Bodoni",
+        "ru": "Libre Bodoni",
+        "vi": "Libre Bodoni",
+        "zh": "Libre Bodoni"
+      },
+      "family": "Libre Bodoni",
+      "version": 1,
+      "score": 6215,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 114258,
+        "sha256": "4dce516234d3bffa1496963c27ddedb7c02391a503a2f8b72d717b4f3603eeb6"
+      }
+    },
+    {
+      "id": "lobster",
+      "name": "Lobster",
+      "names": {
+        "de": "Lobster",
+        "en": "Lobster",
+        "es": "Lobster",
+        "fr": "Lobster",
+        "ja": "Lobster",
+        "ko": "Lobster",
+        "pt": "Lobster",
+        "ru": "Lobster",
+        "vi": "Lobster",
+        "zh": "Lobster"
+      },
+      "family": "Lobster",
+      "version": 1,
+      "score": 6020,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 149960,
+        "sha256": "d7a069f15c3fb04f53e69cd4351d0250b77bde63c0b7776b8e740e1adf3a9833"
+      }
+    },
+    {
       "id": "lora",
       "name": "Lora",
       "names": {
@@ -452,6 +1902,81 @@
       }
     },
     {
+      "id": "mali",
+      "name": "Mali",
+      "names": {
+        "de": "Mali",
+        "en": "Mali",
+        "es": "Mali",
+        "fr": "Mali",
+        "ja": "Mali",
+        "ko": "Mali",
+        "pt": "Mali",
+        "ru": "Mali",
+        "vi": "Mali",
+        "zh": "Mali"
+      },
+      "family": "Mali",
+      "version": 1,
+      "score": 4460,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 368987,
+        "sha256": "8660cc059efd05921e53f36c64de884e70b6fae3a631e03ec1c75199c6396e9f"
+      }
+    },
+    {
+      "id": "manrope",
+      "name": "Manrope",
+      "names": {
+        "de": "Manrope",
+        "en": "Manrope",
+        "es": "Manrope",
+        "fr": "Manrope",
+        "ja": "Manrope",
+        "ko": "Manrope",
+        "pt": "Manrope",
+        "ru": "Manrope",
+        "vi": "Manrope",
+        "zh": "Manrope"
+      },
+      "family": "Manrope",
+      "version": 1,
+      "score": 9820,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 70444,
+        "sha256": "f3f15d5d320689f2c94ada61412d3030b835c858c72b7db6fdd9b1d5cec84ff0"
+      }
+    },
+    {
+      "id": "mona-sans",
+      "name": "Mona Sans",
+      "names": {
+        "de": "Mona Sans",
+        "en": "Mona Sans",
+        "es": "Mona Sans",
+        "fr": "Mona Sans",
+        "ja": "Mona Sans",
+        "ko": "Mona Sans",
+        "pt": "Mona Sans",
+        "ru": "Mona Sans",
+        "vi": "Mona Sans",
+        "zh": "Mona Sans"
+      },
+      "family": "Mona Sans",
+      "version": 1,
+      "score": 9430,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 432173,
+        "sha256": "c5b81e627d400d95c4421b5af971a7938aac5750228d43600563925cb5b428d1"
+      }
+    },
+    {
       "id": "montserrat",
       "name": "Montserrat",
       "names": {
@@ -474,6 +1999,81 @@
       "package": {
         "size": 619597,
         "sha256": "8a235b99fb36bbc83cec74a6eae89518436c0a9c08a69c4378b2453ce7593d8c"
+      }
+    },
+    {
+      "id": "mynerve",
+      "name": "Mynerve",
+      "names": {
+        "de": "Mynerve",
+        "en": "Mynerve",
+        "es": "Mynerve",
+        "fr": "Mynerve",
+        "ja": "Mynerve",
+        "ko": "Mynerve",
+        "pt": "Mynerve",
+        "ru": "Mynerve",
+        "vi": "Mynerve",
+        "zh": "Mynerve"
+      },
+      "family": "Mynerve",
+      "version": 1,
+      "score": 4135,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 149834,
+        "sha256": "bbcf41397eda21cc8cb11791098cf3b38e68fa6e64decfac4fb49e344241e578"
+      }
+    },
+    {
+      "id": "neonderthaw",
+      "name": "Neonderthaw",
+      "names": {
+        "de": "Neonderthaw",
+        "en": "Neonderthaw",
+        "es": "Neonderthaw",
+        "fr": "Neonderthaw",
+        "ja": "Neonderthaw",
+        "ko": "Neonderthaw",
+        "pt": "Neonderthaw",
+        "ru": "Neonderthaw",
+        "vi": "Neonderthaw",
+        "zh": "Neonderthaw"
+      },
+      "family": "Neonderthaw",
+      "version": 1,
+      "score": 8260,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 118314,
+        "sha256": "fb210ff114af677f8482b6deb6900ee0e8d9733e849a6b700095bcc0c0522bd8"
+      }
+    },
+    {
+      "id": "newsreader",
+      "name": "Newsreader",
+      "names": {
+        "de": "Newsreader",
+        "en": "Newsreader",
+        "es": "Newsreader",
+        "fr": "Newsreader",
+        "ja": "Newsreader",
+        "ko": "Newsreader",
+        "pt": "Newsreader",
+        "ru": "Newsreader",
+        "vi": "Newsreader",
+        "zh": "Newsreader"
+      },
+      "family": "Newsreader",
+      "version": 1,
+      "score": 6150,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 574502,
+        "sha256": "08241f879749aceb4e564f8012cf9adb0cc9b644a8f6be965afa4b9a6449e77b"
       }
     },
     {
@@ -524,6 +2124,56 @@
       "package": {
         "size": 269311,
         "sha256": "6b4d33b522f47c85dca1924bc452bed0169858646e24420f5aa5aa332c437608"
+      }
+    },
+    {
+      "id": "old-standard-tt",
+      "name": "Old Standard TT",
+      "names": {
+        "de": "Old Standard TT",
+        "en": "Old Standard TT",
+        "es": "Old Standard TT",
+        "fr": "Old Standard TT",
+        "ja": "Old Standard TT",
+        "ko": "Old Standard TT",
+        "pt": "Old Standard TT",
+        "ru": "Old Standard TT",
+        "vi": "Old Standard TT",
+        "zh": "Old Standard TT"
+      },
+      "family": "Old Standard TT",
+      "version": 1,
+      "score": 5435,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 298784,
+        "sha256": "4755d20de365046cd777e6535d3d5968e7d5284a4c61c80418a020ddaf501bb5"
+      }
+    },
+    {
+      "id": "oooh-baby",
+      "name": "Oooh Baby",
+      "names": {
+        "de": "Oooh Baby",
+        "en": "Oooh Baby",
+        "es": "Oooh Baby",
+        "fr": "Oooh Baby",
+        "ja": "Oooh Baby",
+        "ko": "Oooh Baby",
+        "pt": "Oooh Baby",
+        "ru": "Oooh Baby",
+        "vi": "Oooh Baby",
+        "zh": "Oooh Baby"
+      },
+      "family": "Oooh Baby",
+      "version": 1,
+      "score": 3745,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 69042,
+        "sha256": "944074c64e248d3852573d99eb87e44b7d69f6b7d1bd06df45655e8a3c745ead"
       }
     },
     {
@@ -602,6 +2252,81 @@
       }
     },
     {
+      "id": "pangolin",
+      "name": "Pangolin",
+      "names": {
+        "de": "Pangolin",
+        "en": "Pangolin",
+        "es": "Pangolin",
+        "fr": "Pangolin",
+        "ja": "Pangolin",
+        "ko": "Pangolin",
+        "pt": "Pangolin",
+        "ru": "Pangolin",
+        "vi": "Pangolin",
+        "zh": "Pangolin"
+      },
+      "family": "Pangolin",
+      "version": 1,
+      "score": 4395,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 235307,
+        "sha256": "ac30d5d427cc80946b13c30698f0be82cb3d09cfc3899b7ec52532213681517a"
+      }
+    },
+    {
+      "id": "patrick-hand",
+      "name": "Patrick Hand",
+      "names": {
+        "de": "Patrick Hand",
+        "en": "Patrick Hand",
+        "es": "Patrick Hand",
+        "fr": "Patrick Hand",
+        "ja": "Patrick Hand",
+        "ko": "Patrick Hand",
+        "pt": "Patrick Hand",
+        "ru": "Patrick Hand",
+        "vi": "Patrick Hand",
+        "zh": "Patrick Hand"
+      },
+      "family": "Patrick Hand",
+      "version": 1,
+      "score": 4720,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 90547,
+        "sha256": "7a6d8c70c387c7e9e7b9f5cdfd59af289d49c1847daaab75481806ba8eb6115b"
+      }
+    },
+    {
+      "id": "pattaya",
+      "name": "Pattaya",
+      "names": {
+        "de": "Pattaya",
+        "en": "Pattaya",
+        "es": "Pattaya",
+        "fr": "Pattaya",
+        "ja": "Pattaya",
+        "ko": "Pattaya",
+        "pt": "Pattaya",
+        "ru": "Pattaya",
+        "vi": "Pattaya",
+        "zh": "Pattaya"
+      },
+      "family": "Pattaya",
+      "version": 1,
+      "score": 5760,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 154759,
+        "sha256": "76c1a90eda83c818a54448e09bfc6ad1658f54f379a80f11b1345beae619397d"
+      }
+    },
+    {
       "id": "paytone-one",
       "name": "Paytone One",
       "names": {
@@ -624,6 +2349,81 @@
       "package": {
         "size": 56137,
         "sha256": "09026aa8dd0067682ddbe4970e214bca26c18df408f3c5a76cf1e5605d44db5f"
+      }
+    },
+    {
+      "id": "phudu",
+      "name": "Phudu",
+      "names": {
+        "de": "Phudu",
+        "en": "Phudu",
+        "es": "Phudu",
+        "fr": "Phudu",
+        "ja": "Phudu",
+        "ko": "Phudu",
+        "pt": "Phudu",
+        "ru": "Phudu",
+        "vi": "Phudu",
+        "zh": "Phudu"
+      },
+      "family": "Phudu",
+      "version": 1,
+      "score": 9235,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 58588,
+        "sha256": "d00ed01ac6b9c6e2a8e56940590e51efee156b66874b6a8f4e1dc58a53cd76af"
+      }
+    },
+    {
+      "id": "platypi",
+      "name": "Platypi",
+      "names": {
+        "de": "Platypi",
+        "en": "Platypi",
+        "es": "Platypi",
+        "fr": "Platypi",
+        "ja": "Platypi",
+        "ko": "Platypi",
+        "pt": "Platypi",
+        "ru": "Platypi",
+        "vi": "Platypi",
+        "zh": "Platypi"
+      },
+      "family": "Platypi",
+      "version": 1,
+      "score": 6280,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 183582,
+        "sha256": "8b04a682a5785a00071900f5344043f5bd873ae2932aee75bb641e519e790869"
+      }
+    },
+    {
+      "id": "playball",
+      "name": "Playball",
+      "names": {
+        "de": "Playball",
+        "en": "Playball",
+        "es": "Playball",
+        "fr": "Playball",
+        "ja": "Playball",
+        "ko": "Playball",
+        "pt": "Playball",
+        "ru": "Playball",
+        "vi": "Playball",
+        "zh": "Playball"
+      },
+      "family": "Playball",
+      "version": 1,
+      "score": 5890,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 94585,
+        "sha256": "24c096b41c18d73faf3adc4f9e28971c4e54ffba335a88398ebcb6ce6a18a94a"
       }
     },
     {
@@ -652,6 +2452,31 @@
       }
     },
     {
+      "id": "playpen-sans",
+      "name": "Playpen Sans",
+      "names": {
+        "de": "Playpen Sans",
+        "en": "Playpen Sans",
+        "es": "Playpen Sans",
+        "fr": "Playpen Sans",
+        "ja": "Playpen Sans",
+        "ko": "Playpen Sans",
+        "pt": "Playpen Sans",
+        "ru": "Playpen Sans",
+        "vi": "Playpen Sans",
+        "zh": "Playpen Sans"
+      },
+      "family": "Playpen Sans",
+      "version": 1,
+      "score": 4590,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 881438,
+        "sha256": "521d4973a4726418dada00df8003700a78b4cde2bf072b7a565b171cd8c68632"
+      }
+    },
+    {
       "id": "plus-jakarta-sans",
       "name": "Plus Jakarta Sans",
       "names": {
@@ -674,6 +2499,106 @@
       "package": {
         "size": 168392,
         "sha256": "e892d1917b8b7ef81bd76c8331202af7e3ef092d5cdde74bb80e25f2e8317b93"
+      }
+    },
+    {
+      "id": "prata",
+      "name": "Prata",
+      "names": {
+        "de": "Prata",
+        "en": "Prata",
+        "es": "Prata",
+        "fr": "Prata",
+        "ja": "Prata",
+        "ko": "Prata",
+        "pt": "Prata",
+        "ru": "Prata",
+        "vi": "Prata",
+        "zh": "Prata"
+      },
+      "family": "Prata",
+      "version": 1,
+      "score": 6410,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 51804,
+        "sha256": "5e66e5b0fa0c03ffe227ffe46de28d4571430a0f9f3c3152f0d144df0b161edd"
+      }
+    },
+    {
+      "id": "protest-guerrilla",
+      "name": "Protest Guerrilla",
+      "names": {
+        "de": "Protest Guerrilla",
+        "en": "Protest Guerrilla",
+        "es": "Protest Guerrilla",
+        "fr": "Protest Guerrilla",
+        "ja": "Protest Guerrilla",
+        "ko": "Protest Guerrilla",
+        "pt": "Protest Guerrilla",
+        "ru": "Protest Guerrilla",
+        "vi": "Protest Guerrilla",
+        "zh": "Protest Guerrilla"
+      },
+      "family": "Protest Guerrilla",
+      "version": 1,
+      "score": 5305,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 44841,
+        "sha256": "5f2f3d3fd5675abbc231fc568de8caa4b0972daa813fba429c80c1cd38167945"
+      }
+    },
+    {
+      "id": "protest-revolution",
+      "name": "Protest Revolution",
+      "names": {
+        "de": "Protest Revolution",
+        "en": "Protest Revolution",
+        "es": "Protest Revolution",
+        "fr": "Protest Revolution",
+        "ja": "Protest Revolution",
+        "ko": "Protest Revolution",
+        "pt": "Protest Revolution",
+        "ru": "Protest Revolution",
+        "vi": "Protest Revolution",
+        "zh": "Protest Revolution"
+      },
+      "family": "Protest Revolution",
+      "version": 1,
+      "score": 5370,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 353126,
+        "sha256": "277eb71c9f033c8036904609825ec9ad95df916ea4bf64aca0bb5eaeecaaea8d"
+      }
+    },
+    {
+      "id": "protest-strike",
+      "name": "Protest Strike",
+      "names": {
+        "de": "Protest Strike",
+        "en": "Protest Strike",
+        "es": "Protest Strike",
+        "fr": "Protest Strike",
+        "ja": "Protest Strike",
+        "ko": "Protest Strike",
+        "pt": "Protest Strike",
+        "ru": "Protest Strike",
+        "vi": "Protest Strike",
+        "zh": "Protest Strike"
+      },
+      "family": "Protest Strike",
+      "version": 1,
+      "score": 5240,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 43945,
+        "sha256": "f9ddfa7dd9d8b28292f402f69e91ce959a04d9910eeb272f6d0f15ec4dd1ce87"
       }
     },
     {
@@ -702,6 +2627,31 @@
       }
     },
     {
+      "id": "road-rage",
+      "name": "Road Rage",
+      "names": {
+        "de": "Road Rage",
+        "en": "Road Rage",
+        "es": "Road Rage",
+        "fr": "Road Rage",
+        "ja": "Road Rage",
+        "ko": "Road Rage",
+        "pt": "Road Rage",
+        "ru": "Road Rage",
+        "vi": "Road Rage",
+        "zh": "Road Rage"
+      },
+      "family": "Road Rage",
+      "version": 1,
+      "score": 5175,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 171535,
+        "sha256": "f9c39d30bd64bf3260437016f3361e239b93dcccad8c33e9978cc85098ae5f05"
+      }
+    },
+    {
       "id": "roboto",
       "name": "Roboto",
       "names": {
@@ -724,6 +2674,131 @@
       "package": {
         "size": 608046,
         "sha256": "b1d2fa9d3d442ef08cad2bb2fb804e7345f19290ef2b55ee30798aa39521fa5f"
+      }
+    },
+    {
+      "id": "rowdies",
+      "name": "Rowdies",
+      "names": {
+        "de": "Rowdies",
+        "en": "Rowdies",
+        "es": "Rowdies",
+        "fr": "Rowdies",
+        "ja": "Rowdies",
+        "ko": "Rowdies",
+        "pt": "Rowdies",
+        "ru": "Rowdies",
+        "vi": "Rowdies",
+        "zh": "Rowdies"
+      },
+      "family": "Rowdies",
+      "version": 1,
+      "score": 9105,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 123040,
+        "sha256": "73f293629ca4c1ff76cc2591a48f9747ba4bc5df337f302bf72fc0617c500b5c"
+      }
+    },
+    {
+      "id": "sansita-swashed",
+      "name": "Sansita Swashed",
+      "names": {
+        "de": "Sansita Swashed",
+        "en": "Sansita Swashed",
+        "es": "Sansita Swashed",
+        "fr": "Sansita Swashed",
+        "ja": "Sansita Swashed",
+        "ko": "Sansita Swashed",
+        "pt": "Sansita Swashed",
+        "ru": "Sansita Swashed",
+        "vi": "Sansita Swashed",
+        "zh": "Sansita Swashed"
+      },
+      "family": "Sansita Swashed",
+      "version": 1,
+      "score": 5955,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 122910,
+        "sha256": "8bdc8fdc70e5d79d640de629d51ab4a4322890c3e8ee6ef9a154e01e56880c2a"
+      }
+    },
+    {
+      "id": "science-gothic",
+      "name": "Science Gothic",
+      "names": {
+        "de": "Science Gothic",
+        "en": "Science Gothic",
+        "es": "Science Gothic",
+        "fr": "Science Gothic",
+        "ja": "Science Gothic",
+        "ko": "Science Gothic",
+        "pt": "Science Gothic",
+        "ru": "Science Gothic",
+        "vi": "Science Gothic",
+        "zh": "Science Gothic"
+      },
+      "family": "Science Gothic",
+      "version": 1,
+      "score": 7525,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1414668,
+        "sha256": "772bf253897b2d800f76aa5e379cb23e40ad5d921611143a9de1eeb9b66261d8"
+      }
+    },
+    {
+      "id": "sedgwick-ave-display",
+      "name": "Sedgwick Ave Display",
+      "names": {
+        "de": "Sedgwick Ave Display",
+        "en": "Sedgwick Ave Display",
+        "es": "Sedgwick Ave Display",
+        "fr": "Sedgwick Ave Display",
+        "ja": "Sedgwick Ave Display",
+        "ko": "Sedgwick Ave Display",
+        "pt": "Sedgwick Ave Display",
+        "ru": "Sedgwick Ave Display",
+        "vi": "Sedgwick Ave Display",
+        "zh": "Sedgwick Ave Display"
+      },
+      "family": "Sedgwick Ave Display",
+      "version": 1,
+      "score": 5110,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 71471,
+        "sha256": "77383fac95ff005e08a93c5a3c192f849e26b55f5119c01b349b24ec4374e67c"
+      }
+    },
+    {
+      "id": "shantell-sans",
+      "name": "Shantell Sans",
+      "names": {
+        "de": "Shantell Sans",
+        "en": "Shantell Sans",
+        "es": "Shantell Sans",
+        "fr": "Shantell Sans",
+        "ja": "Shantell Sans",
+        "ko": "Shantell Sans",
+        "pt": "Shantell Sans",
+        "ru": "Shantell Sans",
+        "vi": "Shantell Sans",
+        "zh": "Shantell Sans"
+      },
+      "family": "Shantell Sans",
+      "version": 1,
+      "score": 4655,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1385456,
+        "sha256": "183c58b0e994735eca624536a4d64329824ab0b4e949d6a3a4d1dcce4dccfe78"
       }
     },
     {
@@ -752,6 +2827,106 @@
       }
     },
     {
+      "id": "space-grotesk",
+      "name": "Space Grotesk",
+      "names": {
+        "de": "Space Grotesk",
+        "en": "Space Grotesk",
+        "es": "Space Grotesk",
+        "fr": "Space Grotesk",
+        "ja": "Space Grotesk",
+        "ko": "Space Grotesk",
+        "pt": "Space Grotesk",
+        "ru": "Space Grotesk",
+        "vi": "Space Grotesk",
+        "zh": "Space Grotesk"
+      },
+      "family": "Space Grotesk",
+      "version": 1,
+      "score": 9690,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 66360,
+        "sha256": "832756ccc03e5b9f734546b35be4b02a02f00ee0cdaffda4c4100a4a07a7f1dd"
+      }
+    },
+    {
+      "id": "space-mono",
+      "name": "Space Mono",
+      "names": {
+        "de": "Space Mono",
+        "en": "Space Mono",
+        "es": "Space Mono",
+        "fr": "Space Mono",
+        "ja": "Space Mono",
+        "ko": "Space Mono",
+        "pt": "Space Mono",
+        "ru": "Space Mono",
+        "vi": "Space Mono",
+        "zh": "Space Mono"
+      },
+      "family": "Space Mono",
+      "version": 1,
+      "score": 3680,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 199894,
+        "sha256": "706a3ed9b40f8e872b0612e7d7b0a75f19a3d8500385d28fba92247a5f6ef58f"
+      }
+    },
+    {
+      "id": "splash",
+      "name": "Splash",
+      "names": {
+        "de": "Splash",
+        "en": "Splash",
+        "es": "Splash",
+        "fr": "Splash",
+        "ja": "Splash",
+        "ko": "Splash",
+        "pt": "Splash",
+        "ru": "Splash",
+        "vi": "Splash",
+        "zh": "Splash"
+      },
+      "family": "Splash",
+      "version": 1,
+      "score": 4980,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 591947,
+        "sha256": "ddcee56dc01fe759af0db4e4b4dd81918dc74f6d5c9f87c48a8cbd2db697400c"
+      }
+    },
+    {
+      "id": "sriracha",
+      "name": "Sriracha",
+      "names": {
+        "de": "Sriracha",
+        "en": "Sriracha",
+        "es": "Sriracha",
+        "fr": "Sriracha",
+        "ja": "Sriracha",
+        "ko": "Sriracha",
+        "pt": "Sriracha",
+        "ru": "Sriracha",
+        "vi": "Sriracha",
+        "zh": "Sriracha"
+      },
+      "family": "Sriracha",
+      "version": 1,
+      "score": 4265,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 124449,
+        "sha256": "2bbdaaf67bdf901a65cfd26e55886f933b6abf0427192ed01773132bd4da125e"
+      }
+    },
+    {
       "id": "stilu",
       "name": "Stilu",
       "names": {
@@ -774,6 +2949,331 @@
       "package": {
         "size": 67684,
         "sha256": "73941c8398c22a630a2a75062c9b486e0c2e8a53794cd0113de256cc7388d6c8"
+      }
+    },
+    {
+      "id": "tektur",
+      "name": "Tektur",
+      "names": {
+        "de": "Tektur",
+        "en": "Tektur",
+        "es": "Tektur",
+        "fr": "Tektur",
+        "ja": "Tektur",
+        "ko": "Tektur",
+        "pt": "Tektur",
+        "ru": "Tektur",
+        "vi": "Tektur",
+        "zh": "Tektur"
+      },
+      "family": "Tektur",
+      "version": 1,
+      "score": 7990,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 81063,
+        "sha256": "b65796572714eb4e9a2c6b38b5fb6f597a0c409dd9d322c3885f4d8e916ed3a4"
+      }
+    },
+    {
+      "id": "tiktok-sans",
+      "name": "TikTok Sans",
+      "names": {
+        "de": "TikTok Sans",
+        "en": "TikTok Sans",
+        "es": "TikTok Sans",
+        "fr": "TikTok Sans",
+        "ja": "TikTok Sans",
+        "ko": "TikTok Sans",
+        "pt": "TikTok Sans",
+        "ru": "TikTok Sans",
+        "vi": "TikTok Sans",
+        "zh": "TikTok Sans"
+      },
+      "family": "TikTok Sans",
+      "version": 1,
+      "score": 9950,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 447796,
+        "sha256": "f8b9dac238531f0346ff548cc4f8badbf3928c6e4032a1e625ff60228578e2fc"
+      }
+    },
+    {
+      "id": "tilt-neon",
+      "name": "Tilt Neon",
+      "names": {
+        "de": "Tilt Neon",
+        "en": "Tilt Neon",
+        "es": "Tilt Neon",
+        "fr": "Tilt Neon",
+        "ja": "Tilt Neon",
+        "ko": "Tilt Neon",
+        "pt": "Tilt Neon",
+        "ru": "Tilt Neon",
+        "vi": "Tilt Neon",
+        "zh": "Tilt Neon"
+      },
+      "family": "Tilt Neon",
+      "version": 1,
+      "score": 8325,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 346305,
+        "sha256": "f5fe751b55db7233d5ae933407f2836cb23659d490bd974b99aa8fc38098706d"
+      }
+    },
+    {
+      "id": "tilt-prism",
+      "name": "Tilt Prism",
+      "names": {
+        "de": "Tilt Prism",
+        "en": "Tilt Prism",
+        "es": "Tilt Prism",
+        "fr": "Tilt Prism",
+        "ja": "Tilt Prism",
+        "ko": "Tilt Prism",
+        "pt": "Tilt Prism",
+        "ru": "Tilt Prism",
+        "vi": "Tilt Prism",
+        "zh": "Tilt Prism"
+      },
+      "family": "Tilt Prism",
+      "version": 1,
+      "score": 8390,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 570232,
+        "sha256": "ed27776e953d543229a033f021663c962b24d460a6101c5ebdb29973c8777238"
+      }
+    },
+    {
+      "id": "tourney",
+      "name": "Tourney",
+      "names": {
+        "de": "Tourney",
+        "en": "Tourney",
+        "es": "Tourney",
+        "fr": "Tourney",
+        "ja": "Tourney",
+        "ko": "Tourney",
+        "pt": "Tourney",
+        "ru": "Tourney",
+        "vi": "Tourney",
+        "zh": "Tourney"
+      },
+      "family": "Tourney",
+      "version": 1,
+      "score": 7860,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 130348,
+        "sha256": "1f2e2f0ab9fa0c8b1555c5247b2310aacc8410777dc9f4a38f9e95199d35f8ea"
+      }
+    },
+    {
+      "id": "unbounded",
+      "name": "Unbounded",
+      "names": {
+        "de": "Unbounded",
+        "en": "Unbounded",
+        "es": "Unbounded",
+        "fr": "Unbounded",
+        "ja": "Unbounded",
+        "ko": "Unbounded",
+        "pt": "Unbounded",
+        "ru": "Unbounded",
+        "vi": "Unbounded",
+        "zh": "Unbounded"
+      },
+      "family": "Unbounded",
+      "version": 1,
+      "score": 9300,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 388700,
+        "sha256": "57bde24333ebfaa9352c351a2e14639d1296f13737d3961e0067adc50de09588"
+      }
+    },
+    {
+      "id": "viaoda-libre",
+      "name": "Viaoda Libre",
+      "names": {
+        "de": "Viaoda Libre",
+        "en": "Viaoda Libre",
+        "es": "Viaoda Libre",
+        "fr": "Viaoda Libre",
+        "ja": "Viaoda Libre",
+        "ko": "Viaoda Libre",
+        "pt": "Viaoda Libre",
+        "ru": "Viaoda Libre",
+        "vi": "Viaoda Libre",
+        "zh": "Viaoda Libre"
+      },
+      "family": "Viaoda Libre",
+      "version": 1,
+      "score": 6540,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 93317,
+        "sha256": "6a5a83bcba75b8bacd257725bab70a4b133a394594b883e650632d6326cf9c63"
+      }
+    },
+    {
+      "id": "victor-mono",
+      "name": "Victor Mono",
+      "names": {
+        "de": "Victor Mono",
+        "en": "Victor Mono",
+        "es": "Victor Mono",
+        "fr": "Victor Mono",
+        "ja": "Victor Mono",
+        "ko": "Victor Mono",
+        "pt": "Victor Mono",
+        "ru": "Victor Mono",
+        "vi": "Victor Mono",
+        "zh": "Victor Mono"
+      },
+      "family": "Victor Mono",
+      "version": 1,
+      "score": 3485,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 201194,
+        "sha256": "241e8d75b4bb173bd31822a4cdd22395cbf1bf3b8d0222e408cd9da37b3d7db0"
+      }
+    },
+    {
+      "id": "vina-sans",
+      "name": "Vina Sans",
+      "names": {
+        "de": "Vina Sans",
+        "en": "Vina Sans",
+        "es": "Vina Sans",
+        "fr": "Vina Sans",
+        "ja": "Vina Sans",
+        "ko": "Vina Sans",
+        "pt": "Vina Sans",
+        "ru": "Vina Sans",
+        "vi": "Vina Sans",
+        "zh": "Vina Sans"
+      },
+      "family": "Vina Sans",
+      "version": 1,
+      "score": 9170,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 44646,
+        "sha256": "942358c1510a7f0e811228bace1da909f81090eea5c5ce0ea5803e27f6bce98d"
+      }
+    },
+    {
+      "id": "vt323",
+      "name": "VT323",
+      "names": {
+        "de": "VT323",
+        "en": "VT323",
+        "es": "VT323",
+        "fr": "VT323",
+        "ja": "VT323",
+        "ko": "VT323",
+        "pt": "VT323",
+        "ru": "VT323",
+        "vi": "VT323",
+        "zh": "VT323"
+      },
+      "family": "VT323",
+      "version": 1,
+      "score": 7460,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 46142,
+        "sha256": "974941fcb0692e30e97c22b369d867554cff49eca0ee6d56c1c5dd2e46dc802f"
+      }
+    },
+    {
+      "id": "water-brush",
+      "name": "Water Brush",
+      "names": {
+        "de": "Water Brush",
+        "en": "Water Brush",
+        "es": "Water Brush",
+        "fr": "Water Brush",
+        "ja": "Water Brush",
+        "ko": "Water Brush",
+        "pt": "Water Brush",
+        "ru": "Water Brush",
+        "vi": "Water Brush",
+        "zh": "Water Brush"
+      },
+      "family": "Water Brush",
+      "version": 1,
+      "score": 5045,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 159583,
+        "sha256": "091091628e42f7043cadd8b6f9a433353aac38f3855534b13a4e0f2d81ea1eb7"
+      }
+    },
+    {
+      "id": "xanh-mono",
+      "name": "Xanh Mono",
+      "names": {
+        "de": "Xanh Mono",
+        "en": "Xanh Mono",
+        "es": "Xanh Mono",
+        "fr": "Xanh Mono",
+        "ja": "Xanh Mono",
+        "ko": "Xanh Mono",
+        "pt": "Xanh Mono",
+        "ru": "Xanh Mono",
+        "vi": "Xanh Mono",
+        "zh": "Xanh Mono"
+      },
+      "family": "Xanh Mono",
+      "version": 1,
+      "score": 3550,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 67530,
+        "sha256": "bcb55ea403b330509d9640953b2a9b7b47e779d0bbd31604266d58d1af61f687"
+      }
+    },
+    {
+      "id": "yeseva-one",
+      "name": "Yeseva One",
+      "names": {
+        "de": "Yeseva One",
+        "en": "Yeseva One",
+        "es": "Yeseva One",
+        "fr": "Yeseva One",
+        "ja": "Yeseva One",
+        "ko": "Yeseva One",
+        "pt": "Yeseva One",
+        "ru": "Yeseva One",
+        "vi": "Yeseva One",
+        "zh": "Yeseva One"
+      },
+      "family": "Yeseva One",
+      "version": 1,
+      "score": 6475,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 50748,
+        "sha256": "7abccda173eda8e9e87f39b892d53f3d14839817c540fe0c6fba0794603be7c9"
       }
     }
   ]
