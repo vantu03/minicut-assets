@@ -22709,6 +22709,204 @@
         "size": 7761,
         "sha256": "b7b697e2107788c4d943884305ee8a1ff337ba97caba67336246d2f3d461e4c4"
       }
+    },
+    {
+      "id": "shrink-pop-bounce",
+      "name": "Shrink & Pop Bounce",
+      "names": {
+        "en": "Shrink & Pop Bounce",
+        "vi": "Thu nhỏ & Bật nảy",
+        "de": "Schrumpfen & Aufpoppen",
+        "es": "Encoger y Saltar",
+        "fr": "Réduire & Rebondir",
+        "ja": "シュリンク＆ポップバウンス",
+        "ko": "축소 후 팝 바운스",
+        "pt": "Encolher e Saltar",
+        "ru": "Сжатие и упругий всплеск",
+        "zh": "缩小弹出回弹"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9940,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2520,
+        "sha256": "30a3c44ff542c3d388d5c76b5771c9cd7993428565fb8cd20a76e3e6b7db4754"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 4,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "recede-blur-pop",
+      "name": "Recede Blur & Pop",
+      "names": {
+        "en": "Recede Blur & Pop",
+        "vi": "Lùi mờ & Bật bung",
+        "de": "Zurückweichen & Aufpoppen",
+        "es": "Retroceder y Saltar",
+        "fr": "Recul Flou & Pop Avant",
+        "ja": "リシードブラー＆ポップ",
+        "ko": "뒤로 축소 & 앞으로 팝",
+        "pt": "Recuar Suave e Saltar",
+        "ru": "Отдаление в размытие и всплеск",
+        "zh": "后退虚化前弹"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9910,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2620,
+        "sha256": "4e49e7104c34868c449ef4d8e5146ba751596708d67ca9d48f39f95b9872e89e"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "shrink-spin-pop",
+      "name": "Shrink Spin & Pop",
+      "names": {
+        "en": "Shrink Spin & Pop",
+        "vi": "Thu xoay & Bật mở",
+        "de": "Dreh-Schrumpfen & Pop",
+        "es": "Encoger Girando y Saltar",
+        "fr": "Réduction Rotative & Pop",
+        "ja": "シュリンクスピン＆ポップ",
+        "ko": "회전 축소 & 팝업",
+        "pt": "Encolher Girando e Saltar",
+        "ru": "Вращение со сжатием и всплеск",
+        "zh": "旋转缩小弹出"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9830,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2537,
+        "sha256": "c466a23689bba24859bc5af608b84e3654c5134736382fc987bcea7c46091666"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 4,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "corner-pip-pop",
+      "name": "Corner PiP Shrink & Pop",
+      "names": {
+        "en": "Corner PiP Shrink & Pop",
+        "vi": "Thu góc PiP & Bật mở",
+        "de": "PiP-Ecke & Aufpoppen",
+        "es": "Rincón PiP y Expandir",
+        "fr": "Coin PiP & Pop Plein Écran",
+        "ja": "コーナーPiP＆ポップ",
+        "ko": "코너 PiP 축소 & 팝업",
+        "pt": "Canto PiP e Expandir",
+        "ru": "Сжатие в угол PiP и раскрытие",
+        "zh": "缩至画中画再弹出"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9860,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2729,
+        "sha256": "ccb1cce097bb0fa4c272da063285d07186201be70034e4a60184345fe1cdce25"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "elastic-squeeze-pop",
+      "name": "Elastic Squash & Pop",
+      "names": {
+        "en": "Elastic Squash & Pop",
+        "vi": "Bóp gọn & Bung dẻo",
+        "de": "Elastisches Quetschen & Pop",
+        "es": "Aplastar y Saltar Elástico",
+        "fr": "Écraser & Rebond Souple",
+        "ja": "エラスティックスクワッシュ＆ポップ",
+        "ko": "탄성 스쿼시 & 젤리 팝",
+        "pt": "Comprimir e Saltar Elástico",
+        "ru": "Мультяшное сжатие и всплеск",
+        "zh": "Q弹挤压蹦出"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9880,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2526,
+        "sha256": "b9871f7badc52bb8079df5bb841fe74d74804c034d053bcdcb4cf658d501ac18"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 4,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "bento-grid-zoom-pop",
+      "name": "Bento Grid Shrink & Pop",
+      "names": {
+        "en": "Bento Grid Shrink & Pop",
+        "vi": "Thu lưới Bento & Bật phóng",
+        "de": "Bento-Raster & Zoom-Pop",
+        "es": "Cuadrícula Bento y Zoom",
+        "fr": "Grille Bento & Zoom Pop",
+        "ja": "ベントーグリッド＆ポップ",
+        "ko": "벤토 그리드 축소 & 줌 팝",
+        "pt": "Grade Bento e Zoom Pop",
+        "ru": "Сетка Бенто и зум-раскрытие",
+        "zh": "Bento卡片缩格弹出"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9920,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2832,
+        "sha256": "e8582574696db4c563669d18fdf3fa97012fc833a20ebb3023385b097632295c"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 6,
+          "timescale": 5
+        }
+      }
     }
   ]
 }
