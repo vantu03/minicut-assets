@@ -22907,6 +22907,666 @@
           "timescale": 5
         }
       }
+    },
+    {
+      "id": "dip-to-white",
+      "name": "Dip to White",
+      "names": {
+        "en": "Dip to White",
+        "vi": "Chuyển qua trắng tinh",
+        "de": "Überblenden über Weiß",
+        "es": "Fundido a Blanco",
+        "fr": "Fondu au Blanc",
+        "ja": "ホワイトディップ",
+        "ko": "화이트 딥 전환",
+        "pt": "Dissolver para Branco",
+        "ru": "Переход через белое",
+        "zh": "闪白叠化转场"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9960,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1949,
+        "sha256": "c75062a38e45838a297ac7adb31a5d4392a62bf701ce1e7208ef2761dfdae187"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "film-optical-dissolve",
+      "name": "Linear Film Dissolve",
+      "names": {
+        "en": "Linear Film Dissolve",
+        "vi": "Hòa tan phim điện ảnh",
+        "de": "Optische Filmüberblendung",
+        "es": "Disolución Óptica de Cine",
+        "fr": "Fondu Optique Pellicule",
+        "ja": "オプティカルフィルムディゾルブ",
+        "ko": "리니어 필름 디졸브",
+        "pt": "Dissolução Óptica de Filme",
+        "ru": "Оптический кинонаплыв",
+        "zh": "线性光学胶片叠化"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9930,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2049,
+        "sha256": "875d0be60b23691e4f4f80cf469ea373505066b6f59a6eadacaf624b990a9801"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 6,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "rack-focus-bokeh",
+      "name": "Rack Focus Bokeh",
+      "names": {
+        "en": "Rack Focus Bokeh",
+        "vi": "Chuyển nét Bokeh ống kính",
+        "de": "Schärfeverlagerung Bokeh",
+        "es": "Desenfoque Bokeh de Lente",
+        "fr": "Bascule de Point Bokeh",
+        "ja": "ラックフォーカスボケ",
+        "ko": "랙 포커스 보케 디졸브",
+        "pt": "Foco Seletivo Bokeh",
+        "ru": "Перевод фокуса боке",
+        "zh": "镜头虚焦散景叠化"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9950,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2267,
+        "sha256": "34c9bb9c41c9b935d1be133f54c7aa206c71ab8f24ad6793a7309898a1b4adda"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "additive-highlight-dissolve",
+      "name": "Additive Dissolve",
+      "names": {
+        "en": "Additive Dissolve",
+        "vi": "Hòa tan cộng sáng",
+        "de": "Additive Überblendung",
+        "es": "Disolución Aditiva",
+        "fr": "Fondu Additif Lumineux",
+        "ja": "アディティブディゾルブ",
+        "ko": "애디티브 광원 디졸브",
+        "pt": "Dissolução Aditiva",
+        "ru": "Аддитивный наплыв",
+        "zh": "高光叠加溶解"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9840,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2097,
+        "sha256": "7a4f4511b20743ef7d6cb68fa097c652664ffb795dab2206355f460117ecda46"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "whip-pan-left",
+      "name": "Whip Pan Left",
+      "names": {
+        "en": "Whip Pan Left",
+        "vi": "Quét nhanh sang trái",
+        "de": "Reißschwenk links",
+        "es": "Barrido rápido izquierda",
+        "fr": "Panoramique filé gauche",
+        "ja": "ウィップパン左",
+        "ko": "휩 팬 왼쪽",
+        "pt": "Panorâmica rápida esquerda",
+        "ru": "Быстрый сдвиг влево",
+        "zh": "向左急摇甩镜"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9910,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2000,
+        "sha256": "927d588d109e0d8b0154ff92c3de54ff1199d390fa905ae0ae8bd735e4567770"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 4,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "smooth-gimbal-push-left",
+      "name": "Smooth Gimbal Slide",
+      "names": {
+        "en": "Smooth Gimbal Slide",
+        "vi": "Trượt Gimbal mượt",
+        "de": "Sanfter Gimbal-Schub",
+        "es": "Deslizamiento Gimbal Suave",
+        "fr": "Glissement Gimbal Fluide",
+        "ja": "スムースジンバルスライド",
+        "ko": "스무스 짐벌 슬라이드",
+        "pt": "Deslize Gimbal Suave",
+        "ru": "Плавный проезд стедикама",
+        "zh": "稳定器丝滑平移"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9900,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2191,
+        "sha256": "aa9986ac1ea03a17a8d31fe27b7957518c8aca1f06809a2a6506f04b49acb592"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "foreground-pillar-wipe",
+      "name": "Foreground Pillar Pass-By",
+      "names": {
+        "en": "Foreground Pillar Pass-By",
+        "vi": "Lướt qua cột tiền cảnh",
+        "de": "Vordergrund-Säulenblende",
+        "es": "Paso de Columna Frontal",
+        "fr": "Passage Pilier Premier Plan",
+        "ja": "フォアグラウンドピラーパス",
+        "ko": "전경 기둥 패스바이",
+        "pt": "Passagem de Coluna Frontal",
+        "ru": "Проход за колонной",
+        "zh": "前景遮挡无缝擦除"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9940,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2305,
+        "sha256": "d2fee002f94ffe73b0e425f754c29f67771a116f24369d2922f40cab7c2e5b14"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "camera-handheld-impact",
+      "name": "Cinema Impact Shake",
+      "names": {
+        "en": "Cinema Impact Shake",
+        "vi": "Rung chấn ống kính điện ảnh",
+        "de": "Kino-Aufprall-Wackeln",
+        "es": "Impacto Cámara en Mano",
+        "fr": "Impact Caméra Épaule",
+        "ja": "シネマインパクトシェイク",
+        "ko": "시ネ마 임팩트 셰이크",
+        "pt": "Impacto Câmera na Mão",
+        "ru": "Кинематографический удар камеры",
+        "zh": "电影节拍震动切镜"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9830,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2148,
+        "sha256": "3e882c1148692391cfd6d092f396dd6b949eb3dad76dcc0a4f0a3ea519dc6fbf"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 3,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "clean-gradient-wipe",
+      "name": "Feathered Gradient Wipe",
+      "names": {
+        "en": "Feathered Gradient Wipe",
+        "vi": "Gạt mờ chuyển sắc mượt",
+        "de": "Weiche Verlaufsblende",
+        "es": "Barrido Degradado Suave",
+        "fr": "Volet Dégradé Doux",
+        "ja": "フェザーグラデーションワイプ",
+        "ko": "페더 그라데이션 와이프",
+        "pt": "Transição Degradê Suave",
+        "ru": "Мягкое градиентное вытеснение",
+        "zh": "柔和羽化线性擦除"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9850,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 1892,
+        "sha256": "0786e59c85f11b4c17a7a87017ca1e07032c263c8373b33f197d05e8ec8e2570"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "angled-matte-ribbon",
+      "name": "Editorial Ribbon Wipe",
+      "names": {
+        "en": "Editorial Ribbon Wipe",
+        "vi": "Dải băng chéo chuyên nghiệp",
+        "de": "Redaktionelles Band",
+        "es": "Banda Diagonal Editorial",
+        "fr": "Ruban Diagonal Éditorial",
+        "ja": "エディトリアルリボンワイプ",
+        "ko": "에디토리얼 사선 리본",
+        "pt": "Faixa Diagonal Editorial",
+        "ru": "Редакционная диагональная лента",
+        "zh": "商务斜切色带转场"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9870,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2057,
+        "sha256": "7decf7bf214f848e90b0b0d5fbd14d7d41c18fb9f15a58b7a43a32e5a85b4fc9"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 4,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "minimal-frame-inset",
+      "name": "Editorial Frame Inset",
+      "names": {
+        "en": "Editorial Frame Inset",
+        "vi": "Thu khung viền tối giản",
+        "de": "Minimalistischer Galerie-Rahmen",
+        "es": "Marco Editorial Minimalista",
+        "fr": "Cadre Galerie Minimaliste",
+        "ja": "ミニマルフレームインセット",
+        "ko": "미니멀 갤러리 프레임",
+        "pt": "Moldura Editorial Minimalista",
+        "ru": "Минималистичная рамка галереи",
+        "zh": "极简画框滑移转场"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9880,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2201,
+        "sha256": "69f3f49c5c645e51f0dbdb7c8be37264a51b09f97739bb53f473498750059389"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 6,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "split-thirds-columns",
+      "name": "Rule-of-Thirds Triptych",
+      "names": {
+        "en": "Rule-of-Thirds Triptych",
+        "vi": "Ba cột bố cục 1/3",
+        "de": "Drittel-Triptychon",
+        "es": "Tríptico de Tres Columnas",
+        "fr": "Triptyque Trois Colonnes",
+        "ja": "三分割トリプティク",
+        "ko": "3분할 트립틱 슬라이드",
+        "pt": "Tríptico Três Colunas",
+        "ru": "Триптих третей кадра",
+        "zh": "三分法三栏交错"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9860,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2158,
+        "sha256": "3ec8790ced25b2c5642d1054b6c99f2feefa25374279756774d8240a0cc7f8a5"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "microfiche-timeline-pan",
+      "name": "Archive Timeline Scrub",
+      "names": {
+        "en": "Archive Timeline Scrub",
+        "vi": "Trượt dòng thời gian tư liệu",
+        "de": "Archiv-Zeitleiste",
+        "es": "Línea de Tiempo Documental",
+        "fr": "Frise Chronologique Archive",
+        "ja": "アーカイブタイムライン",
+        "ko": "다큐 타임라인 스크럽",
+        "pt": "Linha do Tempo Documental",
+        "ru": "Хроникальная шкала времени",
+        "zh": "纪录片时间轴推拉"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9890,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2251,
+        "sha256": "25d547b8ea945a5667b4410ddb93f2ee9d9ccf9303dd2762fc5bbbb448ae3597"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 6,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "split-diopter-slide",
+      "name": "Split-Focus Parallax",
+      "names": {
+        "en": "Split-Focus Parallax",
+        "vi": "Trượt hai lớp tiêu cự",
+        "de": "Split-Diopter-Parallaxe",
+        "es": "Paralaje Foco Dividido",
+        "fr": "Parallaxe Double Foyer",
+        "ja": "スプリットディオプター",
+        "ko": "스플릿 포커스 패럴랙스",
+        "pt": "Paralaxe Foco Dividido",
+        "ru": "Сплит-диоптрия параллакс",
+        "zh": "双焦分屏视差合拢"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9780,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2252,
+        "sha256": "598a48a0429c28577ea44e2f656693f5562ce4ec31ecd05104964016ca1838d3"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "lightbox-slide-mount",
+      "name": "35mm Slide Projector",
+      "names": {
+        "en": "35mm Slide Projector",
+        "vi": "Máy chiếu slide tư liệu",
+        "de": "35mm-Diaprojektor",
+        "es": "Proyector de Diapositivas",
+        "fr": "Projecteur Diapos 35mm",
+        "ja": "35mmスライドプロジェクター",
+        "ko": "35mm 슬라이드 환등기",
+        "pt": "Projetor de Slides 35mm",
+        "ru": "Диапроектор слайдов 35 мм",
+        "zh": "35mm幻灯片换片"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9810,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2345,
+        "sha256": "5e6e7a4565d289494d467c3f2d29155fa84c70dae586c7582109c13bce076aea"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 4,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "newspaper-halftone-dissolve",
+      "name": "Editorial Halftone Print",
+      "names": {
+        "en": "Editorial Halftone Print",
+        "vi": "Chấm in báo chí tư liệu",
+        "de": "Zeitungs-Rasterdruck",
+        "es": "Trama Semitono Editorial",
+        "fr": "Trame Demi-Teinte Presse",
+        "ja": "ニュースペーパーハーフトーン",
+        "ko": "에디토리얼 하프톤 인쇄",
+        "pt": "Meio-Tom Editorial",
+        "ru": "Газетный растр",
+        "zh": "报刊半调网点转场"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9770,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2310,
+        "sha256": "925dd0e2cca1fb1d036c383a7b61afe47321e76d966fa06a0cff42e75d9547ca"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "soft-shadow-wipe",
+      "name": "Natural Shadow Pass",
+      "names": {
+        "en": "Natural Shadow Pass",
+        "vi": "Bóng đổ lướt tự nhiên",
+        "de": "Weicher Schattenübergang",
+        "es": "Paso de Sombra Natural",
+        "fr": "Passage d'Ombre Naturelle",
+        "ja": "ナチュラルシャドウワイプ",
+        "ko": "내추럴 섀도우 패스",
+        "pt": "Passagem de Sombra Suave",
+        "ru": "Мягкий проход тени",
+        "zh": "自然暗影掠过"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9890,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2038,
+        "sha256": "daa423b2992ac643e6f4971a8a319d912a67cce34ceedddcb9963a97a98cab8a"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 6,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "warm-tungsten-bloom",
+      "name": "Tungsten Studio Flash",
+      "names": {
+        "en": "Tungsten Studio Flash",
+        "vi": "Chớp đèn ấm phòng thu",
+        "de": "Warmes Wolfram-Aufleuchten",
+        "es": "Destello Cálido Tungsteno",
+        "fr": "Éclat Chaud Tungstène",
+        "ja": "タングステンスタジオブルーム",
+        "ko": "텅스텐 스튜디오 웜 플래시",
+        "pt": "Clarão Quente de Estúdio",
+        "ru": "Тёплая студийная вспышка",
+        "zh": "钨丝暖灯柔闪"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9900,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2035,
+        "sha256": "40033238ad51348cbe29bbf7e1aba30d9ff27422c4634e32b02b78a9056654fa"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "anamorphic-defocus-stretch",
+      "name": "Anamorphic Bokeh Pull",
+      "names": {
+        "en": "Anamorphic Bokeh Pull",
+        "vi": "Nhòe dọc Anamorphic Bokeh",
+        "de": "Anamorphotisches Oval-Bokeh",
+        "es": "Desenfoque Bokeh Anamórfico",
+        "fr": "Flou Bokeh Anamorphique",
+        "ja": "アナモルフィック楕円ボケ",
+        "ko": "아나모픽 타원 보케 포커스",
+        "pt": "Desfoque Bokeh Anamórfico",
+        "ru": "Анаморфотное овальное боке",
+        "zh": "宽银幕椭圆散景虚焦"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9920,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2385,
+        "sha256": "2a7a79d0f8e973ca93f5d7fc808df58def1b060b2232d8a581404d246d5cfea4"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "double-exposure-silhouette",
+      "name": "Double Exposure Blend",
+      "names": {
+        "en": "Double Exposure Blend",
+        "vi": "Phơi sáng kép nghệ thuật",
+        "de": "Doppelbelichtungs-Blende",
+        "es": "Doble Exposición Artística",
+        "fr": "Double Exposition Cinéma",
+        "ja": "ダブルエクスポージャー",
+        "ko": "더블 익스포저 실루엣",
+        "pt": "Dupla Exposição Artística",
+        "ru": "Двойная экспозиция",
+        "zh": "双重曝光剪影叠化"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9940,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2288,
+        "sha256": "f619a7e4ebb8d644de37da4037849e8762063570538b0a2656d6f6f140110ee3"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 6,
+          "timescale": 5
+        }
+      }
     }
   ]
 }
