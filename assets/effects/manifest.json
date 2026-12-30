@@ -23567,6 +23567,32 @@
           "timescale": 5
         }
       }
+    },
+    {
+      "id": "tilt-shift-miniature",
+      "name": "Tilt-Shift Miniature",
+      "names": {
+        "en": "Tilt-Shift Miniature",
+        "vi": "Tilt-Shift Mô hình tí hon",
+        "de": "Tilt-Shift-Miniatur",
+        "es": "Tilt-Shift Miniatura",
+        "fr": "Tilt-Shift Miniature",
+        "ja": "ミニチュアチルトシフト",
+        "ko": "미니어처 틸트시프트",
+        "pt": "Tilt-Shift Miniatura",
+        "ru": "Тилт-шифт Миниатюра",
+        "zh": "微缩模型移轴"
+      },
+      "type": "effect",
+      "scope": "video",
+      "version": 1,
+      "score": 9985,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 4102,
+        "sha256": "6e15a94461e25bec9093f2e893c66974132be808170e54e537075e07c20c3f1a"
+      }
     }
   ]
 }
