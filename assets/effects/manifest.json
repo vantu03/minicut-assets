@@ -19759,6 +19759,1656 @@
         "size": 1494,
         "sha256": "673f8f69b9ddff57de58f48c8308407965ce9d5ca6608cb76df765af5c7125dd"
       }
+    },
+    {
+      "id": "whip-pan-right",
+      "name": "Whip Pan Right",
+      "names": {
+        "en": "Whip Pan Right",
+        "vi": "Quét nhanh sang phải",
+        "de": "Reißschwenk rechts",
+        "es": "Barrido rápido derecha",
+        "fr": "Panoramique filé droit",
+        "ja": "ウィップパン右",
+        "ko": "휩 팬 오른쪽",
+        "pt": "Panorâmica rápida direita",
+        "ru": "Быстрый сдвиг вправо",
+        "zh": "向右急摇甩镜"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9850,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2156,
+        "sha256": "57c0eb75eb80b2b9f4b67c273e5a67d75b7ffcde8616553b8f18691dfae4373c"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 4,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "whip-pan-up",
+      "name": "Whip Pan Up",
+      "names": {
+        "en": "Whip Pan Up",
+        "vi": "Quét nhanh lên trên",
+        "de": "Reißschwenk oben",
+        "es": "Barrido rápido arriba",
+        "fr": "Panoramique filé haut",
+        "ja": "ウィップパン上",
+        "ko": "휩 팬 위로",
+        "pt": "Panorâmica rápida cima",
+        "ru": "Быстрый сдвиг вверх",
+        "zh": "向上急摇甩镜"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9750,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2159,
+        "sha256": "bf3eb12fc4c4dea6444a5b71ec8d546a75082e77d67c7799e3517a1878ea4992"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 4,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "whip-pan-down",
+      "name": "Whip Pan Down",
+      "names": {
+        "en": "Whip Pan Down",
+        "vi": "Quét nhanh xuống dưới",
+        "de": "Reißschwenk unten",
+        "es": "Barrido rápido abajo",
+        "fr": "Panoramique filé bas",
+        "ja": "ウィップパン下",
+        "ko": "휩 팬 아래로",
+        "pt": "Panorâmica rápida baixo",
+        "ru": "Быстрый сдвиг вниз",
+        "zh": "向下急摇甩镜"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9700,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2152,
+        "sha256": "0f2c0ebd079ecf38db3710d4d893fbed1f991c5089ea80c3cfd732c41185f6ef"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 4,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "diagonal-whip-slash",
+      "name": "Diagonal Whip Slash",
+      "names": {
+        "en": "Diagonal Whip Slash",
+        "vi": "Quét chéo tốc độ",
+        "de": "Diagonaler Reißschwenk",
+        "es": "Barrido diagonal veloz",
+        "fr": "Filé diagonal rapide",
+        "ja": "斜めウィップパン",
+        "ko": "대각선 휩 슬래시",
+        "pt": "Panorâmica diagonal veloz",
+        "ru": "Диагональный бросок",
+        "zh": "对角极速甩镜"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9650,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2189,
+        "sha256": "95bd7839343011251c7f492dfb50690cf25fa40dc2009c2929feea3349fdd9bc"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 4,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "elastic-overshoot-push",
+      "name": "Elastic Overshoot Push",
+      "names": {
+        "en": "Elastic Overshoot Push",
+        "vi": "Đẩy đàn hồi bật nảy",
+        "de": "Elastischer Schub",
+        "es": "Empuje elástico",
+        "fr": "Poussée élastique",
+        "ja": "エラスティックプッシュ",
+        "ko": "탄성 오버슈트 푸시",
+        "pt": "Empurrão elástico",
+        "ru": "Упругий толчок",
+        "zh": "弹性回弹推镜"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9600,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2053,
+        "sha256": "f0c8d7e57f38cb51b41ab17aa3b9e9e58c3e7503125f68f194c32c557cc495b4"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "zoom-through-in",
+      "name": "Zoom Through In",
+      "names": {
+        "en": "Zoom Through In",
+        "vi": "Phóng xuyên tâm",
+        "de": "Durchzoomen rein",
+        "es": "Zoom atravesado",
+        "fr": "Zoom traversant avant",
+        "ja": "ズームスルーイン",
+        "ko": "줌 스루 인",
+        "pt": "Zoom atravessando",
+        "ru": "Сквозной зум вперёд",
+        "zh": "穿透推进变焦"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9900,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2178,
+        "sha256": "95343dab7d9d7d4674cb3170885ae8b9acb5f9eaf7e5c5b47cc1a5195237dba0"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 4,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "zoom-pull-out",
+      "name": "Pull-Out Zoom",
+      "names": {
+        "en": "Pull-Out Zoom",
+        "vi": "Thu lùi ống kính",
+        "de": "Herauszoomen",
+        "es": "Zoom de alejamiento",
+        "fr": "Zoom arrière optique",
+        "ja": "プルアウトズーム",
+        "ko": "풀아웃 줌",
+        "pt": "Zoom de recuo",
+        "ru": "Отдаляющий зум",
+        "zh": "光学拉远变焦"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9720,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2235,
+        "sha256": "1de1c06d8eff854cd4d1781d1dbc46bb59f2131dc4f68d563fa84c9113050ae1"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 4,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "barrel-spin-cw",
+      "name": "Barrel Spin",
+      "names": {
+        "en": "Barrel Spin",
+        "vi": "Xoay ống kính 180°",
+        "de": "Fass-Drehung",
+        "es": "Giro de barril",
+        "fr": "Rotation barillet",
+        "ja": "バレルスピン",
+        "ko": "배럴 스핀 회전",
+        "pt": "Giro de lente",
+        "ru": "Вращение объектива",
+        "zh": "镜头旋转甩镜"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9680,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2311,
+        "sha256": "c05abbbc0fb43d89943a8108be2fdc08d9d5baf3d2880f314e385c222d4d1cfc"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 4,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "vortex-swirl-portal",
+      "name": "Vortex Swirl Portal",
+      "names": {
+        "en": "Vortex Swirl Portal",
+        "vi": "Xoáy cổng không gian",
+        "de": "Wirbel-Portal",
+        "es": "Portal de vórtice",
+        "fr": "Portail tourbillon",
+        "ja": "ボルテックスポータル",
+        "ko": "소용돌이 포털",
+        "pt": "Portal em espiral",
+        "ru": "Вихревой портал",
+        "zh": "旋涡时空门"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9580,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2302,
+        "sha256": "befeda569c756154ab731a8d752459b46b5907124c7293930b1a516a7e8275be"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "fisheye-hyper-tunnel",
+      "name": "Fisheye Hyper Tunnel",
+      "names": {
+        "en": "Fisheye Hyper Tunnel",
+        "vi": "Đường hầm mắt cá",
+        "de": "Fisheye-Hypertunnel",
+        "es": "Hipertúnel ojo de pez",
+        "fr": "Hyper-tunnel fisheye",
+        "ja": "フィッシュアイトンネル",
+        "ko": "어안 하이퍼 터널",
+        "pt": "Hipertúnel olho de peixe",
+        "ru": "Рыбий глаз гипертуннель",
+        "zh": "鱼眼超空隧道"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9540,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2233,
+        "sha256": "863df8fbfd0096a2b84614529ed83b383e2966379048d18b2fdc8c1137591089"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "cube-3d-left",
+      "name": "3D Cube Left",
+      "names": {
+        "en": "3D Cube Left",
+        "vi": "Khối lập phương 3D trái",
+        "de": "3D-Würfel links",
+        "es": "Cubo 3D izquierda",
+        "fr": "Cube 3D gauche",
+        "ja": "3Dキューブ左",
+        "ko": "3D 큐브 왼쪽",
+        "pt": "Cubo 3D esquerda",
+        "ru": "3D-куб влево",
+        "zh": "3D立方体左旋"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9920,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2504,
+        "sha256": "32e7b8e9ad04574a6538553f84b0b91abe76f428f2dbae15bc78ac097da340b6"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "cube-3d-up",
+      "name": "3D Cube Up",
+      "names": {
+        "en": "3D Cube Up",
+        "vi": "Khối lập phương 3D lên",
+        "de": "3D-Würfel oben",
+        "es": "Cubo 3D arriba",
+        "fr": "Cube 3D haut",
+        "ja": "3Dキューブ上",
+        "ko": "3D 큐브 위로",
+        "pt": "Cubo 3D cima",
+        "ru": "3D-куб вверх",
+        "zh": "3D立方体上翻"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9780,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2403,
+        "sha256": "62660c624d5986c00ad7e3e52bbda1a8dd0716c7944fbdaad5ab97515ff63d73"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "barn-doors-3d",
+      "name": "3D Double Barn Doors",
+      "names": {
+        "en": "3D Double Barn Doors",
+        "vi": "Cửa đôi mở 3D",
+        "de": "3D-Doppeltüren",
+        "es": "Puertas dobles 3D",
+        "fr": "Doubles portes 3D",
+        "ja": "3D観音開きドア",
+        "ko": "3D 양문형 도어",
+        "pt": "Portas duplas 3D",
+        "ru": "Двойные 3D-двери",
+        "zh": "3D双开门"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9740,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2394,
+        "sha256": "89aba3fbf37d0120391e396c85c8fe6793e9cbd4eaf55112880ee96eacbbe8bb"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 6,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "hinged-wall-drop-3d",
+      "name": "3D Hinged Wall Drop",
+      "names": {
+        "en": "3D Hinged Wall Drop",
+        "vi": "Đổ tường bản lề 3D",
+        "de": "3D-Wandklappe",
+        "es": "Caída de pared 3D",
+        "fr": "Mur basculant 3D",
+        "ja": "3Dウォールフォール",
+        "ko": "3D 힌지 월 드롭",
+        "pt": "Queda de parede 3D",
+        "ru": "Падение 3D-стены",
+        "zh": "3D底轴倒墙"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9560,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2294,
+        "sha256": "6f3bb4b15a37c138641c2e9cb28c4c9dddfe2bbc8208fec6976a8ff15a43a7b2"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "carousel-stage-3d",
+      "name": "3D Carousel Stage",
+      "names": {
+        "en": "3D Carousel Stage",
+        "vi": "Sân khấu xoay 3D",
+        "de": "3D-Karussell-Bühne",
+        "es": "Escenario carrusel 3D",
+        "fr": "Scène carrousel 3D",
+        "ja": "3Dカルーセルステージ",
+        "ko": "3D 회전 무대",
+        "pt": "Palco carrossel 3D",
+        "ru": "3D-карусель сцены",
+        "zh": "3D旋转舞台卡片"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9660,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2501,
+        "sha256": "99f268838890b82bc7f053bb79dd8cc7fe1f17a807ff4d1d452c250d6bf1b6ed"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 6,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "split-curtain-horizontal",
+      "name": "Horizontal Split Curtain",
+      "names": {
+        "en": "Horizontal Split Curtain",
+        "vi": "Màn đôi mở ngang",
+        "de": "Horizontaler Vorhang",
+        "es": "Cortina dividida horizontal",
+        "fr": "Rideau fendu horizontal",
+        "ja": "水平スプリットカーテン",
+        "ko": "수평 스플릿 커튼",
+        "pt": "Cortina dividida horizontal",
+        "ru": "Горизонтальный занавес",
+        "zh": "水平双拉开合"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9640,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2098,
+        "sha256": "3a9c8a956828ca571d453099307bb11f53c4e11c8a568c72a3053eb66da7131c"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "split-barn-vertical",
+      "name": "Vertical Split Open",
+      "names": {
+        "en": "Vertical Split Open",
+        "vi": "Mở đôi trên dưới",
+        "de": "Vertikale Teilung",
+        "es": "Apertura vertical doble",
+        "fr": "Ouverture verticale double",
+        "ja": "垂直スプリットオープン",
+        "ko": "수직 스플릿 오픈",
+        "pt": "Abertura vertical dupla",
+        "ru": "Вертикальное раскрытие",
+        "zh": "上下双拉开合"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9520,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2093,
+        "sha256": "84010896a1ecf21293f6b02906388d0ddfb1aaa9910803ce04ae8c5e4c71ef42"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "diagonal-shear-split",
+      "name": "Diagonal Shear Split",
+      "names": {
+        "en": "Diagonal Shear Split",
+        "vi": "Trượt cắt đường chéo",
+        "de": "Diagonaler Scherenschnitt",
+        "es": "Corte diagonal deslizante",
+        "fr": "Cisaillement diagonal",
+        "ja": "ダイアゴナルシアスプリット",
+        "ko": "대각선 전단 스플릿",
+        "pt": "Corte diagonal deslizante",
+        "ru": "Диагональный разрез",
+        "zh": "对角错位切分"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9690,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2185,
+        "sha256": "78f7b462d43ffc1c1f64325e6faa92acd17b3be0df5c607ea83eea7b7289753e"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "venetian-slat-blinds",
+      "name": "Venetian Slat Blinds",
+      "names": {
+        "en": "Venetian Slat Blinds",
+        "vi": "Rèm sáo lật ngang",
+        "de": "Jalousie-Lamellen",
+        "es": "Persiana veneciana",
+        "fr": "Store vénitien",
+        "ja": "ベネチアンブラインド",
+        "ko": "베네치안 블라인드",
+        "pt": "Persiana veneziana",
+        "ru": "Горизонтальные жалюзи",
+        "zh": "百叶窗翻转"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9500,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2181,
+        "sha256": "121b98b9a4ed23dd69799645244a8661c170e85be6764484fb11a7a3dd9b3b63"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "quad-panel-shutter",
+      "name": "Quad Panel Shutter",
+      "names": {
+        "en": "Quad Panel Shutter",
+        "vi": "Cửa chớp 4 góc",
+        "de": "Vier-Platten-Verschluss",
+        "es": "Obturador de 4 paneles",
+        "fr": "Obturateur 4 panneaux",
+        "ja": "クアッドパネルシャッター",
+        "ko": "4분할 쿼드 셔터",
+        "pt": "Obturador 4 painéis",
+        "ru": "Четырёхстворчатый затвор",
+        "zh": "四角机械快门"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9550,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2213,
+        "sha256": "5890cc17e6733acd0bffbd24ecd1697aba80f727b798d9125666023d3fdf516e"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "circle-iris-open",
+      "name": "Circle Iris Open",
+      "names": {
+        "en": "Circle Iris Open",
+        "vi": "Mở vòng tròn Iris",
+        "de": "Kreisblende öffnen",
+        "es": "Iris circular abrir",
+        "fr": "Ouverture iris circulaire",
+        "ja": "サークルアイリスオープン",
+        "ko": "원형 아이리스 열기",
+        "pt": "Abertura íris circular",
+        "ru": "Раскрытие круговой диафрагмы",
+        "zh": "圆形光圈展开"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9760,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2178,
+        "sha256": "828bc01941677d144c5f3531c421978f62cd0211fdddd470e6b504ac71710068"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "circle-iris-close",
+      "name": "Circle Iris Close",
+      "names": {
+        "en": "Circle Iris Close",
+        "vi": "Khép vòng tròn Iris",
+        "de": "Kreisblende schließen",
+        "es": "Iris circular cerrar",
+        "fr": "Fermeture iris circulaire",
+        "ja": "サークルアイリスクローズ",
+        "ko": "원형 아이리스 닫기",
+        "pt": "Fechamento íris circular",
+        "ru": "Закрытие круговой диафрагмы",
+        "zh": "圆形光圈收合"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9620,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2158,
+        "sha256": "ec48559bfa0c9cb965ee22b19cf4afbebcce7d5ab39ca443bfca05a07d468f34"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "diamond-prism-wipe",
+      "name": "Diamond Prism Wipe",
+      "names": {
+        "en": "Diamond Prism Wipe",
+        "vi": "Cắt hình thoi pha lê",
+        "de": "Diamant-Prisma-Blende",
+        "es": "Barrido prisma diamante",
+        "fr": "Volet prisme diamant",
+        "ja": "ダイヤモンドプリズムワイプ",
+        "ko": "다이아몬드 프리즘 와이프",
+        "pt": "Transição prisma diamante",
+        "ru": "Ромбовидная призма",
+        "zh": "菱形水晶擦除"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9590,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2291,
+        "sha256": "533b87315534800295256b07aa90046050df632f5eae4da730ad684437e990c6"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "clock-radar-sweep",
+      "name": "Clock Radar Sweep",
+      "names": {
+        "en": "Clock Radar Sweep",
+        "vi": "Quét kim đồng hồ Radar",
+        "de": "Radar-Uhrzeiger",
+        "es": "Barrido radar reloj",
+        "fr": "Balayage horloge radar",
+        "ja": "クロックレーダースイープ",
+        "ko": "시계 레이더 스윕",
+        "pt": "Varredura radar relógio",
+        "ru": "Радарная часовая стрелка",
+        "zh": "雷达顺时针扫描"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9530,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2250,
+        "sha256": "5f99b842559f9a84e0ba2940d33226f12273cf4076beee77100ebceb3fc09c55"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "cinema-letterbox-clap",
+      "name": "Cinema Letterbox Clap",
+      "names": {
+        "en": "Cinema Letterbox Clap",
+        "vi": "Khung điện ảnh dập mở",
+        "de": "Kino-Letterbox-Klappe",
+        "es": "Cierre cine panorámico",
+        "fr": "Clap bandes cinéma",
+        "ja": "シネマレターボックス",
+        "ko": "시네마 레터박스 클랩",
+        "pt": "Barras de cinema",
+        "ru": "Киношторки леттербокс",
+        "zh": "电影黑边合拢转场"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9670,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2292,
+        "sha256": "a532656c856d3efb6cf342a53da94a926d205e64d1dc31ea521ff03f6953c5b3"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "rgb-chromatic-glitch",
+      "name": "RGB Chromatic Glitch",
+      "names": {
+        "en": "RGB Chromatic Glitch",
+        "vi": "Nhiễu tách màu RGB",
+        "de": "RGB-Chroma-Glitch",
+        "es": "Glitch cromático RGB",
+        "fr": "Glitch chromatique RGB",
+        "ja": "RGBクロマチックグリッチ",
+        "ko": "RGB 색수차 글리치",
+        "pt": "Glitch cromático RGB",
+        "ru": "RGB хроматический глитч",
+        "zh": "RGB色差故障切镜"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9880,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2248,
+        "sha256": "646bc865c654727689d2131e20f5bd0c62c4ece6b169509f80024f0865b14bce"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 3,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "cyber-block-displace",
+      "name": "Cyber Block Displace",
+      "names": {
+        "en": "Cyber Block Displace",
+        "vi": "Vỡ khối kỹ thuật số",
+        "de": "Cyber-Block-Versatz",
+        "es": "Bloques digitales cyber",
+        "fr": "Blocs numériques cyber",
+        "ja": "サイバーブロックノイズ",
+        "ko": "사이버 블록 디스토션",
+        "pt": "Blocos digitais cyber",
+        "ru": "Цифровой распад блоков",
+        "zh": "赛博数码块撕裂"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9710,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2221,
+        "sha256": "08514d5cfa86e3911490f72f61d4c866b849b3c6e3b4bed89dc852c04c6dac80"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 3,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "vhs-tracking-tear",
+      "name": "VHS Tracking Tear",
+      "names": {
+        "en": "VHS Tracking Tear",
+        "vi": "Trôi băng từ VHS",
+        "de": "VHS-Spurfehler",
+        "es": "Desgarro cinta VHS",
+        "fr": "Déchirure bande VHS",
+        "ja": "VHSトラッキングノイズ",
+        "ko": "VHS 트래킹 테어",
+        "pt": "Fita VHS desalinhada",
+        "ru": "Сбой дорожки VHS",
+        "zh": "VHS磁带滚屏撕裂"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9630,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2294,
+        "sha256": "35bee1f2a8858ae7214d255a83f2484a59f1a2c5d8c957878292e79ff7ce940b"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 4,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "pixel-mosaic-dissolve",
+      "name": "Pixel Mosaic Dissolve",
+      "names": {
+        "en": "Pixel Mosaic Dissolve",
+        "vi": "Điểm ảnh Pixel hóa",
+        "de": "Pixel-Mosaik-Blende",
+        "es": "Disolución mosaico píxel",
+        "fr": "Fondu mosaïque pixel",
+        "ja": "ピクセルモザイクディゾルブ",
+        "ko": "픽셀 모자이크 디졸브",
+        "pt": "Dissolução mosaico pixel",
+        "ru": "Пиксельная мозаика",
+        "zh": "像素马赛克溶解"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9610,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2249,
+        "sha256": "ea1bcd440069020de5550a7847c67538a836ac557fbc8601e32357dcc6b69ad6"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "crt-signal-collapse",
+      "name": "CRT Signal Collapse",
+      "names": {
+        "en": "CRT Signal Collapse",
+        "vi": "Tắt bật màn hình CRT",
+        "de": "CRT-Röhren-Kollaps",
+        "es": "Apagado televisor CRT",
+        "fr": "Extinction écran CRT",
+        "ja": "CRTブラウン管スイッチ",
+        "ko": "CRT 브라운관 스위치",
+        "pt": "Colapso de TV CRT",
+        "ru": "Выключение ЭЛТ-экрана",
+        "zh": "老式电视开关机"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9570,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2306,
+        "sha256": "a0bdf01fcfa6fa3be2aa673536a208a86fab75db8e6afb34cb7994ea9354c78d"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 4,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "golden-film-burn",
+      "name": "Golden Film Burn",
+      "names": {
+        "en": "Golden Film Burn",
+        "vi": "Cháy phim 35mm vàng cam",
+        "de": "Goldener Filmbrand",
+        "es": "Quemadura de película dorada",
+        "fr": "Brûlure pellicule dorée",
+        "ja": "ゴールデンフィルムバーン",
+        "ko": "골든 필름 번",
+        "pt": "Queima de filme dourada",
+        "ru": "Золотой прожиг плёнки",
+        "zh": "复古胶片灼烧"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9890,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2225,
+        "sha256": "c848be61dccb72b9f676a34c45607a2138515d15fe90d9a13b23db922719ea37"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "anamorphic-flare-sweep",
+      "name": "Anamorphic Flare Sweep",
+      "names": {
+        "en": "Anamorphic Flare Sweep",
+        "vi": "Lóa ống kính Anamorphic",
+        "de": "Anamorphotischer Lichtstreif",
+        "es": "Destello anamórfico",
+        "fr": "Flare anamorphique",
+        "ja": "アナモルフィックフレア",
+        "ko": "아나모픽 플레어 스윕",
+        "pt": "Reflexo anamórfico",
+        "ru": "Анаморфотный блик",
+        "zh": "宽银幕炫光扫掠"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9770,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2258,
+        "sha256": "24b982a8c5710815b189d508f1fded0a3af3e253bc9a2ac374e3307759204250"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "shutter-flash-frame",
+      "name": "Camera Shutter Flash",
+      "names": {
+        "en": "Camera Shutter Flash",
+        "vi": "Chớp màn trập máy ảnh",
+        "de": "Kamera-Verschlussblitz",
+        "es": "Flash obturador cámara",
+        "fr": "Flash obturateur photo",
+        "ja": "カメラシャッターフラッシュ",
+        "ko": "카메라 셔터 플래시",
+        "pt": "Flash obturador câmera",
+        "ru": "Вспышка затвора камеры",
+        "zh": "相机快门闪光帧"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9650,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2509,
+        "sha256": "10e56b3471ac182b24e44b95bfd3aa55da1d589cd2dcc7e7cb97dae3e720dfc1"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 3,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "rainbow-prism-split",
+      "name": "Rainbow Prism Dispersion",
+      "names": {
+        "en": "Rainbow Prism Dispersion",
+        "vi": "Khúc xạ lăng kính cầu vồng",
+        "de": "Regenbogen-Prisma",
+        "es": "Dispersión prisma arcoíris",
+        "fr": "Dispersion prisme arc-en-ciel",
+        "ja": "レインボープリズム",
+        "ko": "레인보우 프리즘 분산",
+        "pt": "Dispersão prisma arco-íris",
+        "ru": "Радужная дисперсия призмы",
+        "zh": "彩虹棱镜色散"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9600,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2298,
+        "sha256": "9f7bc8846aacd9efe8f36659a20b3a15070a0dd288919ee88a0d62572bfc7ff5"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "dreamy-halation-bloom",
+      "name": "Dreamy Halation Bloom",
+      "names": {
+        "en": "Dreamy Halation Bloom",
+        "vi": "Phát sáng mờ ảo Halation",
+        "de": "Traumhaftes Halation-Leuchten",
+        "es": "Resplandor ensueño halación",
+        "fr": "Halo lumineux onirique",
+        "ja": "ドリーミーハレーション",
+        "ko": "드리미 할레이션 블룸",
+        "pt": "Brilho suave onírico",
+        "ru": "Мягкое свечение гало",
+        "zh": "梦幻柔光晕染"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9510,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2202,
+        "sha256": "d1e25e29a79183638b35293ae61479db09105bafb047c51f18ec9443199a52bf"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 6,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "water-drop-ripple",
+      "name": "Water Drop Ripple",
+      "names": {
+        "en": "Water Drop Ripple",
+        "vi": "Sóng gợn giọt nước",
+        "de": "Wassertropfen-Wellen",
+        "es": "Ondas gota de agua",
+        "fr": "Ondulation goutte d'eau",
+        "ja": "ウォータードロップリップル",
+        "ko": "물방울 파동 리플",
+        "pt": "Ondulação gota d'água",
+        "ru": "Круги на воде",
+        "zh": "水滴涟漪扩散"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9820,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2271,
+        "sha256": "aa1d3e443dfb899fadcb01da8b137f9bfedd026c9ace81f4ab3630a90ac23d73"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "liquid-wave-morph",
+      "name": "Liquid Wave Morph",
+      "names": {
+        "en": "Liquid Wave Morph",
+        "vi": "Sóng lỏng biến hình",
+        "de": "Flüssige Wellenblende",
+        "es": "Onda líquida fluida",
+        "fr": "Vague liquide fluide",
+        "ja": "リキッドウェーブモーフ",
+        "ko": "리퀴드 웨이브 모프",
+        "pt": "Onda líquida suave",
+        "ru": "Жидкая волна",
+        "zh": "流体波浪变形"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9730,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2184,
+        "sha256": "831a0e02dd382ebeb15f2844a01b4a585cc3f33346a3ae6a9a6fe72697095e76"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "fluted-glass-sweep",
+      "name": "Fluted Ribbed Glass",
+      "names": {
+        "en": "Fluted Ribbed Glass",
+        "vi": "Kính sọc khúc xạ",
+        "de": "Riffglas-Brechung",
+        "es": "Cristal estriado",
+        "fr": "Verre cannelé réfractif",
+        "ja": "フルートガラススイープ",
+        "ko": "플루티드 유리 굴절",
+        "pt": "Vidro canelado",
+        "ru": "Рифлёное стекло",
+        "zh": "长虹玻璃折射转场"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9940,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2403,
+        "sha256": "5300bdb9e7730aed486bddc28a907a56e40f2eba5e8c1ef5d75c1ea10ff31de0"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "luma-bright-reveal",
+      "name": "Luma Highlight Reveal",
+      "names": {
+        "en": "Luma Highlight Reveal",
+        "vi": "Hiện theo vùng sáng",
+        "de": "Luma-Lichter-Blende",
+        "es": "Revelado por luminancia",
+        "fr": "Révélation par luminance",
+        "ja": "ルマハイライトリビール",
+        "ko": "루마 하이라이트 리빌",
+        "pt": "Revelação por luminância",
+        "ru": "Проявление по яркости",
+        "zh": "亮度高光渐变"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9580,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2111,
+        "sha256": "27322e9ad6c942344c6edc4d588ca4bcb584221460172dc7e558f598c6ce1e0f"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "ink-bleed-dissolve",
+      "name": "Ink Wash Bleed",
+      "names": {
+        "en": "Ink Wash Bleed",
+        "vi": "Loang mực thủy mặc",
+        "de": "Tusche-Verlauf",
+        "es": "Mancha de tinta",
+        "fr": "Diffusion d'encre",
+        "ja": "インクブリードディゾルブ",
+        "ko": "수묵 잉크 번짐",
+        "pt": "Mancha de nanquim",
+        "ru": "Размытие тушью",
+        "zh": "水墨晕染转场"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9620,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2259,
+        "sha256": "cf03ed03bf164c8b02c5808301384c2ab07dbf04f16b9cb50a4a4314ec03ce56"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 6,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "filmstrip-35mm-roll",
+      "name": "35mm Sprocket Film Roll",
+      "names": {
+        "en": "35mm Sprocket Film Roll",
+        "vi": "Cuộn phim nhựa 35mm",
+        "de": "35mm-Filmrolle",
+        "es": "Rollo de película 35mm",
+        "fr": "Pellicule 35mm défilante",
+        "ja": "35mmフィルムロール",
+        "ko": "35mm 필름 스트립 롤",
+        "pt": "Rolo de filme 35mm",
+        "ru": "Прокрутка плёнки 35 мм",
+        "zh": "35mm齿孔胶片滚动"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9910,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2468,
+        "sha256": "fbd0db02f99a4d93e6f7e2aaddacd32b4d7330e3fea811e497bfd14ac2a121b8"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "contact-sheet-strip",
+      "name": "Contact Sheet Strip",
+      "names": {
+        "en": "Contact Sheet Strip",
+        "vi": "Dải phim phóng sự ngang",
+        "de": "Kontaktbogen-Streifen",
+        "es": "Tira hoja de contactos",
+        "fr": "Planche-contact horizontale",
+        "ja": "コンタクトシートストリップ",
+        "ko": "콘택트 시트 스트립",
+        "pt": "Tira de prova fotográfica",
+        "ru": "Контактный фотолист",
+        "zh": "横向胶片样片推拉"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9640,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2357,
+        "sha256": "d756aeb50c5b34eeaea081b51bfcb2043f1c031f455765462702e020ebcdeddd"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 6,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "polaroid-photo-drop",
+      "name": "Polaroid Photo Drop",
+      "names": {
+        "en": "Polaroid Photo Drop",
+        "vi": "Thả ảnh Polaroid",
+        "de": "Polaroid-Fotofall",
+        "es": "Caída foto Polaroid",
+        "fr": "Chute photo Polaroid",
+        "ja": "ポラロイドフォトドロップ",
+        "ko": "폴라로이드 포토 드롭",
+        "pt": "Foto Polaroid caindo",
+        "ru": "Падение фото Полароид",
+        "zh": "拍立得照片落下"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9860,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2521,
+        "sha256": "72f097b20d49add22853ec14946de0b47d1dda54f3003daa3ce705c58005b0c2"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 6,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "accordion-pleat-fold",
+      "name": "Accordion Pleat Fold",
+      "names": {
+        "en": "Accordion Pleat Fold",
+        "vi": "Gấp nếp quạt giấy",
+        "de": "Akkordeon-Faltung",
+        "es": "Pliegue acordeón",
+        "fr": "Pliage accordéon",
+        "ja": "アコーディオンフォールド",
+        "ko": "아코디언 주름 접기",
+        "pt": "Dobra sanfona",
+        "ru": "Складка гармошкой",
+        "zh": "手风琴折纸推拉"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9540,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2244,
+        "sha256": "3ccc3124600d3d44731804e57ce0bf08cbe02bcdad05fe978b9df751083d59b5"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "parallax-window-drift",
+      "name": "Parallax Multi-Window",
+      "names": {
+        "en": "Parallax Multi-Window",
+        "vi": "Trượt cửa sổ Parallax",
+        "de": "Parallax-Streifen",
+        "es": "Ventanas paralaje",
+        "fr": "Fenêtres parallaxe",
+        "ja": "パララックスマルチウィンドウ",
+        "ko": "패럴랙스 멀티 윈도우",
+        "pt": "Janelas paralaxe",
+        "ru": "Параллакс-полосы",
+        "zh": "视差多窗错位滑移"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9680,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2351,
+        "sha256": "34307b2bf9c51fe41eebd39f347976605e5c71408adca992a24d9eeea7cfd746"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "vox-stopmotion-12fps",
+      "name": "Vox Stop-Motion Push",
+      "names": {
+        "en": "Vox Stop-Motion Push",
+        "vi": "Hoạt hình cắt giấy 12fps",
+        "de": "Stop-Motion-Papierschub",
+        "es": "Empuje stop-motion papel",
+        "fr": "Poussée papier stop-motion",
+        "ja": "ストップモーションペーパー",
+        "ko": "스톱모션 종이 컷",
+        "pt": "Stop-motion recorte papel",
+        "ru": "Стоп-моушн бумага 12fps",
+        "zh": "定格剪纸推镜12帧"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9800,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2027,
+        "sha256": "8c224b35c5a0f7ceabd5d4386091b44570a569c6ddbdedf260c35635ef822fd2"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 4,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "anime-diagonal-slash",
+      "name": "Anime Speed Slash",
+      "names": {
+        "en": "Anime Speed Slash",
+        "vi": "Nhát chém tốc độ Anime",
+        "de": "Anime-Schwertstreich",
+        "es": "Corte veloz anime",
+        "fr": "Entaille rapide anime",
+        "ja": "アニメスピードスラッシュ",
+        "ko": "애니메 스피드 슬래시",
+        "pt": "Corte veloz anime",
+        "ru": "Аниме-разрез клинком",
+        "zh": "动漫刀光斜斩"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9870,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2423,
+        "sha256": "db550561829ab58b1c2daca2c58259c7afd2d69a596bcf2009a7c04129375e5b"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 3,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "thermal-infrared-surge",
+      "name": "Thermal Infrared Surge",
+      "names": {
+        "en": "Thermal Infrared Surge",
+        "vi": "Quét nhiệt hồng ngoại",
+        "de": "Infrarot-Wärmewelle",
+        "es": "Pulso térmico infrarrojo",
+        "fr": "Onde thermique infrarouge",
+        "ja": "サーマル赤外線スキャン",
+        "ko": "열화상 적외선 서지",
+        "pt": "Onda térmica infravermelha",
+        "ru": "Тепловизорная волна",
+        "zh": "红外热成像扫描"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9630,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2268,
+        "sha256": "ed7a7326258c6889b73c0fe0671005b6ecee8029bfc45031434bee68d7b6c73d"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 4,
+          "timescale": 5
+        }
+      }
+    },
+    {
+      "id": "kaleidoscope-mirror-bloom",
+      "name": "Kaleidoscope Mirror",
+      "names": {
+        "en": "Kaleidoscope Mirror",
+        "vi": "Kính vạn hoa đối xứng",
+        "de": "Kaleidoskop-Spiegel",
+        "es": "Espejo caleidoscopio",
+        "fr": "Miroir kaléidoscope",
+        "ja": "カレイドスコープミラー",
+        "ko": "만화경 미러 블룸",
+        "pt": "Espelho caleidoscópio",
+        "ru": "Зеркальный калейдоскоп",
+        "zh": "万花筒对称折叠"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9790,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2307,
+        "sha256": "014bfb6d217e0608b07a4eab6238b267d71c6260099c50628e9122b1f0ea5dca"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
+    },
+    {
+      "id": "keyhole-spotlight-zoom",
+      "name": "Keyhole Spotlight Zoom",
+      "names": {
+        "en": "Keyhole Spotlight Zoom",
+        "vi": "Ống nhòm tâm điểm",
+        "de": "Schlüsselloch-Zoom",
+        "es": "Zoom cerradura",
+        "fr": "Zoom trou de serrure",
+        "ja": "キーホールスポットズーム",
+        "ko": "열쇠구멍 스포트라이트 줌",
+        "pt": "Zoom buraco de fechadura",
+        "ru": "Замочная скважина",
+        "zh": "钥匙孔聚光推进"
+      },
+      "type": "transition",
+      "scope": "video",
+      "version": 1,
+      "score": 9690,
+      "status": "active",
+      "listed": true,
+      "package": {
+        "size": 2565,
+        "sha256": "bf6e4685f011a377e59e30ef1ded56a1d91b0aa78715a298366b1d67e92264b0"
+      },
+      "transition": {
+        "overlap": true,
+        "duration": {
+          "value": 1,
+          "timescale": 1
+        }
+      }
     }
   ]
 }
